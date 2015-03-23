@@ -1,4 +1,4 @@
-# BRMO ofwel BasisRegistraties MidOffice
+# BasisRegistraties MidOffice (BRMO)
 Na de Basisregistratie Adressen en Gebouwen (BAG) komen nu ook de Basisregistratie Kadaster (BRK) en het Nieuwe Handelsregister (NHR)beschikbaar. De samenhang tussen de verschillende basisregistraties wordt steeds interessanter. Het Kwaliteitsinstituut Nederlandse Gemeenten (KING)heeft dit onderkend en het Referentiemodel Stelsel van Gemeentelijke BasisGegevens (RSGB) ontwikkeld. Het RSGB biedt plaats aan de meeste basisregistraties, dus naast voornoemde registraties ook aan BRP/GBA, WOZ en BGT. Hiermee kunnen deze basisregistraties in samenhang worden onderhouden en meervoudig gebruikt worden. 
 
 BRMO biedt een gegevensmagazijn conform RSGB voor eenmalige opslag en efficiënt gebruik van de basisregistraties. Het gegevensmagazijn ondersteunt zowel geografische als administratieve gegevens en biedt vele mogelijkheden voor het laden en het gebruik van informatie. Zowel backoffice- als frontofficeapplicaties kunnen hiervan gebruik maken. Hiernaast biedt BRMO mogelijkheden om de informatie direct in te zien, te rapporteren of te downloaden.
