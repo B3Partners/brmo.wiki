@@ -6,7 +6,7 @@ Bij het daadwerkelijk doen van de installatie wordt ook vaak een scherm-voor-sch
 De webapplicatie BRMO-service combineert een aantal functies: ophalen van berichten en verwerken van de berichten in een database. In bepaalde gevallen kunnen deze functies vanuit één instantie gebruikt worden, maar bij andere configuraties worden twee instanties ingezet, waarbij telkens een deel van de functies wordt geactiveerd.
 
 In het volgende plaatje staan de meest logische configuraties.
-
+![configuratie](https://github.com/B3Partners/brmo/blob/master/docs/images/brmo_topologie_alt_abcd.png)
 Alle configuraties hebben de volgende gemeenschappelijke kenmerken.
 De pijlen tussen de componenten geven aan vanuit welke component de communicatie wordt gestart;
 De data uit de basisregistraties wordt verzameld in één database op het LAN;
@@ -19,14 +19,14 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * D: Bij deze configuratie ligt de verantwoordelijkheid voor het ophalen van de berichten volledig bij de ESB. Deze functie van BRMO-service wordt niet gebruikt. De ESB levert de berichten af bij de BRMO-service op het LAN. Deze BRMO-service schrijft de resultaten dan weer in de database op het LAN.
 
 # Databaseserver installatie
-Aanmaken postgresql gebruiker “brmo” met hetzelfde wachtwoord
-Aanmaken databases “brmo_staging” en “brmo_rsgb” met owner “brmo”
-Postgis extensie installeren op “brmo_rsgb” database via SQL (als superuser):
-Uitvoeren “ 10_ create staging postgres .sql” op brmo_staging database als user “brmo”
-In de staging database staan ook inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
-Als superuser uitvoeren op de “brmo_rsgb” database: “grant select on spatial_ref_sys to public;” en “grant select on geometry_columns to public;”
-Uitvoeren “rsgb.sql” als user “brmo” op “brmo_rsgb” database
-Let op dat de applicatieserver moet kunnen verbinden met de databaseserver. PostgreSQL instellingen hiervoor staan in “pg_hba.conf”.
+* Aanmaken postgresql gebruiker “brmo” met hetzelfde wachtwoord
+* Aanmaken databases “brmo_staging” en “brmo_rsgb” met owner “brmo”
+* Postgis extensie installeren op “brmo_rsgb” database via SQL (als superuser):
+* Uitvoeren “ 10_ create staging postgres .sql” op brmo_staging database als user “brmo”
+* In de staging database staan ook inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
+* Als superuser uitvoeren op de “brmo_rsgb” database: “grant select on spatial_ref_sys to public;” en “grant select on geometry_columns to public;”
+* Uitvoeren “rsgb.sql” als user “brmo” op “brmo_rsgb” database
+* Let op dat de applicatieserver moet kunnen verbinden met de databaseserver. PostgreSQL instellingen hiervoor staan in “pg_hba.conf”.
 
 # Applicatieserver installatie
 Het is het handigst om de webapplicaties voor de BRMO in een aparte Tomcat instantie te installeren die alleen voor de BRMO wordt gebruikt. Indien de applicatieserver al voor andere applicaties een Tomcat installatie heeft kan dit door Tomcat opnieuw te installeren en andere poorten en een andere service naam te kiezen. Let op dat je bij het installeren van Tomcat expliciet “Start service on startup” (oid) moet aanvinken. 
