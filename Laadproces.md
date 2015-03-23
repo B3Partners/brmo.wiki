@@ -1,0 +1,9 @@
+![laadproces](https://github.com/B3Partners/brmo/blob/master/docs/images/brmo_proces_2.png)
+
+Enige belangrijke beslismomenten in de flow zijn de volgende:
+* Is data authentiek of comfort?
+* Wordt bestaande data geüpdatet?
+
+Voor de verwerking van een nieuw bericht wordt eerst gecontroleerd of er al een oud bericht bestaat voor het zelfde object. In geval van authentieke data wordt de informatie dan geüpdatet en wordt het oude bericht in het archief geplaatst. In geval van comfort data wordt de informatie eenvoudigweg overschreven.
+
+Zowel authentieke informatie als comfort data wordt in de zelfde tabellen opgeslagen. In een speciale metadata tabel wordt bijgehouden welke data comfort is, zodat de gebruiker dit later altijd kan vaststellen. Indien een bepaald object eerst als comfort data is opgenomen en later komt de authentieke variant binnen. Dan wordt de informatie geüpdatet en de verwijzing in de metadata tabel voor comfort data verwijderd.
