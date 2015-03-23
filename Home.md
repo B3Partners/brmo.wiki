@@ -14,3 +14,5 @@ BRMO heeft op dit moment laders voor de landelijke voorziening van BAG en BRK we
 Basisregistraties waarvan de gemeente bronhouder is, zoals BAG en BGT, kunnen ook via een laadproces vanuit de backoffice worden geladen. Dit proces wordt klantspecifiek geconfigureerd. 
 
 BRMO is leveranciersonafhankelijk en via standaard services bevraagbaar. Er wordt een brug geslagen tussen de administratieve en geografische wereld met oog voor toekomstige ontwikkelingen.
+
+Voor meer informatie zie [B3Partners BV](https://github.com/B3Partners/brmo/wiki/B3Partners-BV) 
