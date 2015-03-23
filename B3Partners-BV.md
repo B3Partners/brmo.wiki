@@ -1,0 +1,3 @@
+B3Partners is de oorspronkelijke ontwikkelaar van BRMO. Op dit moment maken een aantal gemeenten, provincies, veiligheidsregio's en waterschappen gebruik van BRMO. Grote delen zijn door deze klanten gefinancierd. Telkens als nieuwe gebruikers onderdelen laten bouwen, worden deze onderdelen aan de code hier toegevoegd.
+
+Voor meer informatie kunt u contact opnemen met Chris van Lith via info@b3partners.nl of 030 214 2081.
