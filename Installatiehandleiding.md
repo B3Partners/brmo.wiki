@@ -1,0 +1,71 @@
+# Introductie
+In dit hoofdstuk staan de installatieinstructies voor de BRMO. Uitgangspunt hierbij is dat het operating systeem en de database al geinstalleerd zijn.
+Bij het daadwerkelijk doen van de installatie wordt ook vaak een scherm-voor-scherm installatiehandleiding gemaakt. Een voorbeeld hiervan is los beschikbaar.
+
+# Configuraties
+De webapplicatie BRMO-service combineert een aantal functies: ophalen van berichten en verwerken van de berichten in een database. In bepaalde gevallen kunnen deze functies vanuit één instantie gebruikt worden, maar bij andere configuraties worden twee instanties ingezet, waarbij telkens een deel van de functies wordt geactiveerd.
+
+In het volgende plaatje staan de meest logische configuraties.
+
+Alle configuraties hebben de volgende gemeenschappelijke kenmerken.
+De pijlen tussen de componenten geven aan vanuit welke component de communicatie wordt gestart;
+De data uit de basisregistraties wordt verzameld in één database op het LAN;
+Deze database wordt ontsloten door een server met GIS en SOAP services;
+De berichten worden via een push of pull mechanisme en via de cloud/internet opgehaald bij de landelijke voorzieningen.
+
+* A: Dit is de meest eenvoudige configuratie. De BRMO-service staat in de DMZ en is endpoint voor pushmechanismen (bv BAG mutaties), maar initieert ook communicatie voor pullmechanismen (bv. BRK mutaties). De BRMO-service schrijft de resultaten zelf in de database op het LAN.
+* B: Bij deze configuratie wordt een isolatie gecreëerd doordat twee instanties van de BRMO-service worden geïnstalleerd. De instantie in de DMZ zorgt voor de communicatie met de landelijke voorziening via zowel push- als pullmechanismen. De ontvangen berichten worden op een fileserver in de DMZ geplaatst. Een tweede instantie van BRMO-service staat op het LAN en haalt de berichten op van de fileserver in de DMZ. Deze BRMO-service schrijft de resultaten dan weer in de database op het LAN.
+* C: Bij deze configuratie wordt een ESB ingezet voor de distributie van de berichten. Er zijn weer twee instanties van BRMO-service, maar in plaats van een fileserver wordt nu de ESB ingezet. Deze ESB ontvangt de berichten van de BRMO-service in de DMZ en levert deze af bij de BRMO-service op het LAN.  Deze BRMO-service schrijft de resultaten dan weer in de database op het LAN. Vanzelfsprekend kunnen ook andere applicaties de berichten van de ESB afnemen.
+* D: Bij deze configuratie ligt de verantwoordelijkheid voor het ophalen van de berichten volledig bij de ESB. Deze functie van BRMO-service wordt niet gebruikt. De ESB levert de berichten af bij de BRMO-service op het LAN. Deze BRMO-service schrijft de resultaten dan weer in de database op het LAN.
+
+# Databaseserver installatie
+Aanmaken postgresql gebruiker “brmo” met hetzelfde wachtwoord
+Aanmaken databases “brmo_staging” en “brmo_rsgb” met owner “brmo”
+Postgis extensie installeren op “brmo_rsgb” database via SQL (als superuser):
+Uitvoeren “ 10_ create staging postgres .sql” op brmo_staging database als user “brmo”
+In de staging database staan ook inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
+Als superuser uitvoeren op de “brmo_rsgb” database: “grant select on spatial_ref_sys to public;” en “grant select on geometry_columns to public;”
+Uitvoeren “rsgb.sql” als user “brmo” op “brmo_rsgb” database
+Let op dat de applicatieserver moet kunnen verbinden met de databaseserver. PostgreSQL instellingen hiervoor staan in “pg_hba.conf”.
+
+# Applicatieserver installatie
+Het is het handigst om de webapplicaties voor de BRMO in een aparte Tomcat instantie te installeren die alleen voor de BRMO wordt gebruikt. Indien de applicatieserver al voor andere applicaties een Tomcat installatie heeft kan dit door Tomcat opnieuw te installeren en andere poorten en een andere service naam te kiezen. Let op dat je bij het installeren van Tomcat expliciet “Start service on startup” (oid) moet aanvinken. 
+
+Op de server is deze instantie met de volgende configuratie geïnstalleerd (admin wachtwoord “brmo”):
+
+# Configureren JNDI data sources
+Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. Voeg na “<GlobalNamingResources>” de configuratieregels voor de JNDI data sources toe met de juiste connectiegegevens (gebruikersnaam/wachtwoord, database naam en hostname). 
+
+Download van http://jdbc.postgresql.org/ de laatste JDBC (v3) driver met de versie die overeenkomt met de geinstalleerde PostgreSQL. Plaats het JAR bestand in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie.
+
+# Configureren geheugeninstellingen Tomcat
+Voor de goede werking van de BRMO wordt geadviseerd minimaal 2GB RAM toe te wijzen aan Tomcat. Dit is in de service instellingen op de “Java” tab in te stellen. De 2GB is op te delen in de “Maximum memory pool” en de extra Java optie “-XX:MaxPermSize=nnM”.
+
+Hierna de Tomcat instantie herstarten.
+
+# Deployen webapplicatie
+Deploy de “brmo-service.war” door deze te kopiëren naar de “webapps” directory. Controleer in de “logs” directory in het “brmo-service.log” bestand of er geen fouten optreden en of de applicatie werkt (http://localhost:8081/brmo-service/).
+
+# Inladen beginstand basisregistraties
+## BAG -via ETL
+Voor de BAG kan de BRMO RSGB database gevuld worden via de ETL-tool van B3Partners (DataStoreLinker) indien een organisatie zelf bronhouder is van de BAG of de BAG al in een database beschikbaar heeft.
+
+## BAG -via NLExtract
+Indien er nog geen BAG database aanwezig is kan de beginstand worden ingeladen door een BAG Extract te bestellen bij het Kadaster. 
+
+Een alternatief is ook beschikbaar. Vanwege Europese INSPIRE-wetgeving wordt de BAG ook gepubliceerd via de volgende link: http://geodata.nationaalgeoregister.nl/inspireadressen/atom/inspireadresse n.xml
+In deze Atom-feed staat een link om de BAG te downloaden (inspireadressen.zip). Let op: dit bestand is ongeveer 1GB groot. 
+
+In de BRMO wordt de Open-Source tool NLExtract gebruikt om de BAG in te laden in een PostgreSQL database en de DataStoreLinker om deze in de RSGB in te laden. Deze eenmalige actie kan naar keuze ook door B3Partners worden uitgevoerd en het resultaat als PostgreSQL database-dump worden opgeleverd. Dit is de meest efficiënte manier om de BAG in te laden in de BMRO omgeving.
+
+## BAG en BRK - mutaties
+Mutaties kunnen worden verstuurd naar de brmo-service webapp. Deze moet dus via Internet bereikbaar zijn om de mutaties te ontvangen. De service verwacht deze als een HTTP POST op http://<adres-vanserver>:<poort>/brmo-service/post/bag (of brk)
+
+# Geoserver
+Zie www.geoserver.org. Download de “Web Archive (war) for servlet containers.” en deploy deze. http://docs.geoserver.org/2.5.x/en/user/installation/war.html
+De applicatie is getest met GeoServer 2.5.2.
+
+Kopieer geoserver.war naar de webapps directory
+Kopieer de inhoud van webapps/geoserver/data naar E:\Software\geoserver_data
+Zet de environment variabele GEOSERVER_DATA_DIR naar E:\Software/geoserver_data
+Herstart Tomcat.
