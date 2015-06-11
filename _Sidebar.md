@@ -3,6 +3,6 @@
 * [BRMO-componenten](https://github.com/B3Partners/brmo/wiki/BRMO-componenten)
 * [Laadproces](https://github.com/B3Partners/brmo/wiki/Laadproces)
 * [Installatiehandleiding](https://github.com/B3Partners/brmo/wiki/Installatiehandleiding)
-* [Handleiding (pdf)](https://github.com/B3Partners/brmo/blob/master/docs/Handleiding%20BRMO%201.1.pdf)
+* [Handleiding 1.2 (pdf)](https://github.com/B3Partners/brmo/blob/master/docs/Handleiding%20BRMO%201.2.pdf)
 * [B3Partners BV](https://github.com/B3Partners/brmo/wiki/B3Partners-BV)
 * [Naar de code](https://github.com/B3Partners/brmo)
