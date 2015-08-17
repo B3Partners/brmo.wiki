@@ -18,7 +18,7 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * C: Bij deze configuratie wordt een ESB ingezet voor de distributie van de berichten. Er zijn weer twee instanties van BRMO-service, maar in plaats van een fileserver wordt nu de ESB ingezet. Deze ESB ontvangt de berichten van de BRMO-service in de DMZ en levert deze af bij de BRMO-service op het LAN.  Deze BRMO-service schrijft de resultaten dan weer in de database op het LAN. Vanzelfsprekend kunnen ook andere applicaties de berichten van de ESB afnemen.
 * D: Bij deze configuratie ligt de verantwoordelijkheid voor het ophalen van de berichten volledig bij de ESB. Deze functie van BRMO-service wordt niet gebruikt. De ESB levert de berichten af bij de BRMO-service op het LAN. Deze BRMO-service schrijft de resultaten dan weer in de database op het LAN.
 
-# Databaseserver installatie
+# Databaseserver installatie [Postgresql]
 * Aanmaken postgresql gebruiker “brmo” met hetzelfde wachtwoord
 * Aanmaken databases “brmo_staging” en “brmo_rsgb” met owner “brmo”
 * Postgis extensie installeren op “brmo_rsgb” database via SQL (als superuser):
@@ -28,6 +28,15 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Uitvoeren “rsgb.sql” als user “brmo” op “brmo_rsgb” database
 * Let op dat de applicatieserver moet kunnen verbinden met de databaseserver. PostgreSQL instellingen hiervoor staan in “pg_hba.conf”.
 
+# Databaseserver installatie [Oracle]
+* Aanmaken user/schema “brmo_staging” 
+* Uitvoeren “create-brmo-persistence-oracle.sql” op brmo_staging schema
+* Uitvoeren “01_create_indexes.sql” op brmo_staging schema
+* Uitvoeren “02_insert_default_user.sql” op brmo_staging schema
+* In de brmo_staging schema staan inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
+* Aanmaken user/schema “brmo_rsgb”
+* Uitvoeren “datamodel_oracle.sql” op “brmo_rsgb” schema
+* Let op dat de applicatieserver moet kunnen verbinden met de databaseserver.
 # Applicatieserver installatie
 Het is het handigst om de webapplicaties voor de BRMO in een aparte Tomcat instantie te installeren die alleen voor de BRMO wordt gebruikt. Indien de applicatieserver al voor andere applicaties een Tomcat installatie heeft kan dit door Tomcat opnieuw te installeren en andere poorten en een andere service naam te kiezen. Let op dat je bij het installeren van Tomcat expliciet “Start service on startup” (oid) moet aanvinken. 
 
