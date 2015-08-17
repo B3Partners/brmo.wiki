@@ -22,10 +22,12 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Aanmaken postgresql gebruiker “brmo” met hetzelfde wachtwoord
 * Aanmaken databases “brmo_staging” en “brmo_rsgb” met owner “brmo”
 * Postgis extensie installeren op “brmo_rsgb” database via SQL (als superuser):
-* Uitvoeren “ 10_ create staging postgres .sql” op brmo_staging database als user “brmo”
+* Uitvoeren “create-brmo-persistence-postgres.sql” op brmo_staging database
+* Uitvoeren “01_create_indexes.sql” op brmo_staging database
+* Uitvoeren “02_insert_default_user.sql” op brmo_staging database
 * In de staging database staan ook inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Als superuser uitvoeren op de “brmo_rsgb” database: “grant select on spatial_ref_sys to public;” en “grant select on geometry_columns to public;”
-* Uitvoeren “rsgb.sql” als user “brmo” op “brmo_rsgb” database
+* Uitvoeren “datamodel_postgres.sql” als user “brmo” op “brmo_rsgb” database
 * Let op dat de applicatieserver moet kunnen verbinden met de databaseserver. PostgreSQL instellingen hiervoor staan in “pg_hba.conf”.
 
 # Databaseserver installatie [Oracle]
