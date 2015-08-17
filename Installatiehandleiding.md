@@ -37,6 +37,7 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Aanmaken user/schema “brmo_rsgb”
 * Uitvoeren “datamodel_oracle.sql” op “brmo_rsgb” schema
 * Let op dat de applicatieserver moet kunnen verbinden met de databaseserver.
+
 # Applicatieserver installatie
 Het is het handigst om de webapplicaties voor de BRMO in een aparte Tomcat instantie te installeren die alleen voor de BRMO wordt gebruikt. Indien de applicatieserver al voor andere applicaties een Tomcat installatie heeft kan dit door Tomcat opnieuw te installeren en andere poorten en een andere service naam te kiezen. Let op dat je bij het installeren van Tomcat expliciet “Start service on startup” (oid) moet aanvinken. 
 
