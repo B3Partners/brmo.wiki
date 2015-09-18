@@ -81,3 +81,13 @@ Kopieer geoserver.war naar de webapps directory
 Kopieer de inhoud van webapps/geoserver/data naar E:\Software\geoserver_data
 Zet de environment variabele GEOSERVER_DATA_DIR naar E:\Software/geoserver_data
 Herstart Tomcat.
+
+# ArcGIS op PostgreSQL
+Het is mogelijk om ArcGIS REST services te maken op de BRMO tabellen bij toepassing van Oracle en PostgreSQL.
+Hier wordt een overzicht gegeven van de versies van PostgreSQL (met PostGIS 2.0) welke ondersteund worden bij de recente versies van ArcGIS:
+* ArcGIS 10.1 SP1 ondersteunt PostgreSQL 9.1.3
+* ArcGIS 10.2 ondersteunt PostgreSQL 9.2.2
+* ArcGIS 10.3 ondersteunt PostgreSQL 9.3.5
+Voor een uitgebreide database als de BRMO is de beschikbaarheid van materialized view erg fijn. Dit wordt vanaf PostgreSQL 9.3 ondersteund; hiervoor is dus ArcGIS 10.3 nodig.
+
+
