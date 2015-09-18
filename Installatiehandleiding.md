@@ -88,6 +88,7 @@ Hier wordt een overzicht gegeven van de versies van PostgreSQL (met PostGIS 2.0)
 * ArcGIS 10.1 SP1 ondersteunt PostgreSQL 9.1.3
 * ArcGIS 10.2 ondersteunt PostgreSQL 9.2.2
 * ArcGIS 10.3 ondersteunt PostgreSQL 9.3.5
+
 Voor een uitgebreide database als de BRMO is de beschikbaarheid van materialized view erg fijn. Dit wordt vanaf PostgreSQL 9.3 ondersteund; hiervoor is dus ArcGIS 10.3 nodig.
 
 
