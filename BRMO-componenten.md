@@ -11,7 +11,10 @@ Elke basisregistratie heeft zijn eigen lader nodig. Een lader is een transformat
 Het gegevensmagazijn bevat de tabellen en views conform de RSGB. Hierin worden de basisregistraties in samenhang geladen.
 
 # BRMO-service
-De BRMO-service is een webapplicaties waar een beheerder mutatieberichten kan toevoegen en doorzetten naar de RSGB database. De status van elk proces is in te zien.
+De BRMO-service is een webapplicatie waar een beheerder mutatieberichten kan toevoegen en doorzetten naar de RSGB database. De status van elk proces is in te zien.
+
+# BRMO-soap
+De brmo-soap webapplicatie is een SOAP endpoint waar een ESB gegevens kan opvragen uit het RSGB gegevensmagazijn.
 
 # Mapserver
 Een mapserver zorgt voor de OGC-services op de RSGB database. Hiermee komt de data als WMS en/of WFS service beschikbaar aan de buitenwereld. Dit is de basis van een service georiënteerde architectuur.
