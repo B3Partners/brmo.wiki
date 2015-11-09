@@ -49,11 +49,12 @@ Het SOAP request bevat een aantal zoektermen welke allemaal optioneel zijn. Als 
 
 De meeste zoektermen spreken voor zich. In het veld Zoekgebied wordt WKT; dit is een tekstuele weergaven van een geografisch gebied. Voor een punt is het formaat: POINT(177753 576550). Er wordt uitgegaan van RD-coordinaten. Hiernaast kan een bufferlengte worden opgegeven. Hiermee wordt een cirkel met die straal om het punt berekend en alle BRK percelen binnen die cirkel worden opgezocht.
 
-##SOAP request
+##SOAP response
 
+De informatie in het SOAP response spreekt veelal voor zich. Indien een response gevoelige informatie bevat wordt dit in het bericht aangegeven. Een ESB kan bijvoorbeeld hierop controleren.
 
       <ns2:getBrkInfoResponse xmlns:ns2="http://brk.soap.brmo.b3p.nl/">
-         <return bevatGevoeligeInfo="true" timestamp="2015-11-09T11:59:32.757+01:00">
+         <return bevatGevoeligeInfo="true" timestamp="2014-11-05T11:59:32.757+01:00">
             <kadOnrndZk>
                <aandSoortGrootte>1</aandSoortGrootte>
                <aardCultuurOnbebouwd>Erf - Tuin</aardCultuurOnbebouwd>
@@ -68,7 +69,7 @@ De meeste zoektermen spreken voor zich. In het veld Zoekgebied wordt WKT; dit is
                <bedrag>0.0</bedrag>
                <datumBeginGeldigheid>2014-09-01T00:00:00+02:00</datumBeginGeldigheid>
                <gemeentecode>AAA00</gemeentecode>
-               <groottePerceel>1487.0</groottePerceel>
+               <groottePerceel>1490</groottePerceel>
                <identificatie>9999999999999</identificatie>
                <koopjaar>0</koopjaar>
                <meerOnroerendgoed>false</meerOnroerendgoed>
@@ -103,5 +104,7 @@ De meeste zoektermen spreken voor zich. In het veld Zoekgebied wordt WKT; dit is
          </return>
       </ns2:getBrkInfoResponse>
 
+##Authenticatie
 
+De SOAP service gebruikt het zelfde authenticatiemechanisme als de brmo-service. De gebruikersnaam en wachtwoord gelden ook hiervoor. Standaard wordt de SOAP service met BASIC authentication en SSL toegepast. Encryptie en certificaten zijn ook mogelijk.
 
