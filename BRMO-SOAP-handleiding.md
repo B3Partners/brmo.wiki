@@ -12,7 +12,8 @@ Het SOAP request bevat een aantal zoektermen welke allemaal optioneel zijn. Als 
 
      <brk:getBrkInfo>
          <!--Optional:-->
-         <request adressenToevoegen="?" gevoeligeInfoOphalen="?" maxAantalResultaten="?" subjectsToevoegen="?">
+         <request adressenToevoegen="?" gevoeligeInfoOphalen="?" 
+                 maxAantalResultaten="?" subjectsToevoegen="?">
             <!--Optional:-->
             <bufferLengte>?</bufferLengte>
             <!--Optional:-->
@@ -46,6 +47,61 @@ Het SOAP request bevat een aantal zoektermen welke allemaal optioneel zijn. Als 
          </request>
       </brk:getBrkInfo>
 
-De meeste zoektermen spreken voor zich. In het veld Zoekgebied wordt WKT; dit is een tekstuele weergaven van een geografisch gebied. Voor een punt is het formaat: POINT(177753 576550). Er wordt uitgegaan van RD-coordinaten. Hiernaast kan een bufferlengte worden opgegeven. Hiermee wordt een cirkel met die straal om het punt berekend en alle BRK percelen binnen de cirkel worden opgezocht.
+De meeste zoektermen spreken voor zich. In het veld Zoekgebied wordt WKT; dit is een tekstuele weergaven van een geografisch gebied. Voor een punt is het formaat: POINT(177753 576550). Er wordt uitgegaan van RD-coordinaten. Hiernaast kan een bufferlengte worden opgegeven. Hiermee wordt een cirkel met die straal om het punt berekend en alle BRK percelen binnen die cirkel worden opgezocht.
+
+##SOAP request
+
+
+      <ns2:getBrkInfoResponse xmlns:ns2="http://brk.soap.brmo.b3p.nl/">
+         <return bevatGevoeligeInfo="true" timestamp="2015-11-09T11:59:32.757+01:00">
+            <kadOnrndZk>
+               <aandSoortGrootte>1</aandSoortGrootte>
+               <aardCultuurOnbebouwd>Erf - Tuin</aardCultuurOnbebouwd>
+               <adressen>
+                  <BAGAdres>
+                     <huisnummer>9</huisnummer>
+                     <postcode>9999ZZ</postcode>
+                     <straatNaam>xxxxxxxxxxxx</straatNaam>
+                     <woonplaatsNaam>xxxxxxxx</woonplaatsNaam>
+                  </BAGAdres>
+               </adressen>
+               <bedrag>0.0</bedrag>
+               <datumBeginGeldigheid>2014-09-01T00:00:00+02:00</datumBeginGeldigheid>
+               <gemeentecode>AAA00</gemeentecode>
+               <groottePerceel>1487.0</groottePerceel>
+               <identificatie>9999999999999</identificatie>
+               <koopjaar>0</koopjaar>
+               <meerOnroerendgoed>false</meerOnroerendgoed>
+               <perceelnummer>9999</perceelnummer>
+               <rechten>
+                  <zakelijkRecht>
+                     <aardVerkregenRecht>Eigendom (recht van)</aardVerkregenRecht>
+                     <indicatieBetrokkenInSplitsing>false</indicatieBetrokkenInSplitsing>
+                     <nietNatuurlijkPersoon>
+                        <naam>Stichting A</naam>
+                        <rechtsvorm>Stichting</rechtsvorm>
+                        <statutaireZetel>AAAAA</statutaireZetel>
+                     </nietNatuurlijkPersoon>
+                     <noemer>1</noemer>
+                     <teller>1</teller>
+                  </zakelijkRecht>
+                  <zakelijkRecht>
+                     <aardVerkregenRecht>Opstalrecht Nutsvoorzieningen</aardVerkregenRecht>
+                     <indicatieBetrokkenInSplitsing>false</indicatieBetrokkenInSplitsing>
+                     <nietNatuurlijkPersoon>
+                        <naam>BBBBBB</naam>
+                        <rechtsvorm>Naamloze vennootschap</rechtsvorm>
+                        <statutaireZetel>ZZZZZZZZZZZ</statutaireZetel>
+                     </nietNatuurlijkPersoon>
+                     <noemer>1</noemer>
+                     <teller>1</teller>
+                  </zakelijkRecht>
+               </rechten>
+               <sectie>C</sectie>
+               <type>perceel</type>
+            </kadOnrndZk>
+         </return>
+      </ns2:getBrkInfoResponse>
+
 
 
