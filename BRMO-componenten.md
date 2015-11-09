@@ -14,7 +14,7 @@ Het gegevensmagazijn bevat de tabellen en views conform de RSGB. Hierin worden d
 De BRMO-service is een webapplicatie waar een beheerder mutatieberichten kan toevoegen en doorzetten naar de RSGB database. De status van elk proces is in te zien.
 
 # BRMO-soap
-De brmo-soap webapplicatie is een SOAP endpoint waar een ESB gegevens kan opvragen uit het RSGB gegevensmagazijn.
+De brmo-soap webapplicatie is een SOAP endpoint waar een ESB gegevens kan opvragen uit het RSGB gegevensmagazijn. <a href="BRMO-SOAP-handleiding">meer info</a>
 
 # Mapserver
 Een mapserver zorgt voor de OGC-services op de RSGB database. Hiermee komt de data als WMS en/of WFS service beschikbaar aan de buitenwereld. Dit is de basis van een service georiënteerde architectuur.
