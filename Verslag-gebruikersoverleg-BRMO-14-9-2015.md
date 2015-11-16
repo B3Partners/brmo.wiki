@@ -1,5 +1,5 @@
 Aanwezig:
-- Chris van Lith, B3-partners 
+- Chris van Lith, B3Partners 
 - Jannie Groenendaal, Provincie Gelderland
 - Wim Wispelweij, Provincie Gelderland
 - Carel Stortelder, Provincie Gelderland
