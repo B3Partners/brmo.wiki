@@ -13,8 +13,8 @@ Acties verslag zijn gerealiseerd, er zijn geen acties n.a.v. verslag
 Afgesproken is dat Chris iedereen op de hoogte houdt via een mailing lijst, aan de deelnemers van het overleg wordt gevraagd aan te geven als er extra adressen moeten worden opgenomen in deze lijst.
 
 GitHub, adres: 
-https:/Github.com/b3partners/brmo
-https:/Github.com/b3partners/brmo/wiki
+* https:/Github.com/b3partners/brmo
+* https:/Github.com/b3partners/brmo/wiki
 
 * Op de wiki staan alle handleidingen en ook de views en de beschrijving daarvan staan op de GitHub
 * Ook is er een document waarop is aangegeven welke tabellen gevuld zijn en waarmee, inclusief de bijzonderheden
