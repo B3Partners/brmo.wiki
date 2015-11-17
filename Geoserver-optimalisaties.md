@@ -24,3 +24,5 @@ Zie het script `403_create_geotools_primarykey_metatable.sql` in de [utility_scr
 Na het aanmaken en vullen van de tabel moet in geoserver de tabel opgenomen worden in het invulveld "Primary key metadata table", eventueel met de schema naam.
 
 Zie verder: [Controlling feature ID generation in spatial databases](http://docs.geoserver.org/latest/en/user/data/database/primarykey.html)
+
+![Geoserver connectie met geometry_columns en gt_pk_metadata tabellen](./geoserver_meta_tabellen.png)
