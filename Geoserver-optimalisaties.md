@@ -1,9 +1,8 @@
-# Geoserver optimalisaties
-
 Om gegevens uit het RSGB model te publiceren met geoserver zijn een aantal optimalisaties mogelijk; met name views die gebruikt worden om kaarten te maken profiteren hiervan.
 
-1. [constructie van een geometrie metadata tabel](#constructie-van-een-geometrie-metadata-tabel)
-1. [constructie van primary key metadata tabel](#constructie-van-primary-key-metadata-tabel)
+1. [Constructie van een geometrie metadata tabel](#constructie-van-een-geometrie-metadata-tabel)
+1. [Constructie van primary key metadata tabel](#constructie-van-primary-key-metadata-tabel)
+1. [Meerdere geometrie kolommen](#meerdere-geometrie-kolommen)
 
 ## Constructie van een geometrie metadata tabel
 
@@ -26,3 +25,14 @@ Na het aanmaken en vullen van de tabel moet in geoserver de tabel opgenomen word
 Zie verder: [Controlling feature ID generation in spatial databases](http://docs.geoserver.org/latest/en/user/data/database/primarykey.html)
 
 ![Geoserver connectie met geometry_columns en gt_pk_metadata tabellen](./geoserver_meta_tabellen.png)
+
+## Meerdere geometrie kolommen
+
+Indien niet anders aangegeven gebruikt geoserver de eerste geometrie kolom uit de tabel/view om de kaart te tekenen. Als een andere of specifieke geometrie kolom gebruikt moet worden kun je dit in de SLD van de laag aangeven met de volgende snippet:
+```xml
+<PointSymbolizer> 
+  <Geometry><ogc:PropertyName>alternateGeom</ogc:PropertyName></Geometry>
+```
+Uiteraard is dit niet beperkt tot de `PointSymbolizer`
+
+Voor de WFS worden altijd beide kolommen gebruikt.
