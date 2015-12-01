@@ -47,9 +47,73 @@ Het is het handigst om de webapplicaties voor de BRMO in een aparte Tomcat insta
 Op de server is deze instantie met de volgende configuratie geïnstalleerd (admin wachtwoord “brmo”):
 
 # Configureren JNDI data sources
-Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. Voeg na “<GlobalNamingResources>” de configuratieregels voor de JNDI data sources toe met de juiste connectiegegevens (gebruikersnaam/wachtwoord, database naam en hostname). 
+Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. Voeg na “\<GlobalNamingResources\>” de configuratieregels voor de JNDI data sources toe met de juiste connectiegegevens (gebruikersnaam/wachtwoord, database naam en hostname). 
+
+**Voor Postgres**
+
+{{{
+   <Resource 
+	name="jdbc/brmo_staging"
+	auth="Container"
+	type="javax.sql.DataSource"
+	username="brmo_staging"
+	password="brmo_staging"
+	driverClassName="org.postgresql.Driver"
+	url="jdbc:postgresql://localhost:5432/brmo_staging"
+	maxActive="40"
+	validationQuery="select 1"
+	timeBetweenEvictionRunsMillis="30000"
+	minEvictableIdleTimeMillis="5000"
+   />
+   <Resource 
+	name="jdbc/brmo_rsgb"
+	auth="Container"
+	type="javax.sql.DataSource"
+	username="brmo_rsgb"
+	password="brmo_rsgb"
+	driverClassName="org.postgresql.Driver"
+	url="jdbc:postgresql://localhost:5432/brmo_rsgb"
+	maxActive="40"
+	validationQuery="select 1"
+	timeBetweenEvictionRunsMillis="30000"
+	minEvictableIdleTimeMillis="5000"
+   />
+}}}
+
+**Voor Oracle**
+
+{{{
+   <Resource 
+	name="jdbc/brmo_staging" 
+	auth="Container" 
+	type="javax.sql.DataSource" 
+	username="brmo_staging"  
+	password="brmo_staging" 
+	driverClassName="oracle.jdbc.OracleDriver"
+	url="jdbc:oracle:thin:@<server>:1526/<sid>"
+	maxActive="100" 
+	validationQuery="select 1 from dual"
+	timeBetweenEvictionRunsMillis="30000" 
+	minEvictableIdleTimeMillis="5000"
+   />
+   <Resource 
+	name="jdbc/brmo_rsgb" 
+	auth="Container" 
+	type="javax.sql.DataSource" 
+	username="brmo_rsgb"  
+	password="brmo_rsgb" 
+	driverClassName="oracle.jdbc.OracleDriver"
+	url="jdbc:oracle:thin:@<server>:1526/<sid>"
+	maxActive="100" 
+	validationQuery="select 1 from dual"
+	timeBetweenEvictionRunsMillis="30000" 
+	minEvictableIdleTimeMillis="5000"
+   />
+}}} 
 
 Download van http://jdbc.postgresql.org/ de laatste JDBC (v3) driver met de versie die overeenkomt met de geinstalleerde PostgreSQL. Plaats het JAR bestand in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie.
+
+Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client installatie nodig. Plaats ojdbc6.jar of ojdbc7.jar in de Tomcat lib directory. Let op dat de laatste versie van de driver gebruikt wordt.
 
 # Configureren geheugeninstellingen Tomcat
 Voor de goede werking van de BRMO wordt geadviseerd minimaal 2GB RAM toe te wijzen aan Tomcat. Dit is in de service instellingen op de “Java” tab in te stellen. De 2GB is op te delen in de “Maximum memory pool” en de extra Java optie “-XX:MaxPermSize=nnM”.
