@@ -114,7 +114,7 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client ins
 ```
 
 # Configureren geheugeninstellingen Tomcat
-Voor de goede werking van de BRMO wordt geadviseerd minimaal 2GB RAM toe te wijzen aan Tomcat. Dit is in de service instellingen op de “Java” tab in te stellen. De 2GB is op te delen in de “Maximum memory pool” en de extra Java optie “-XX:MaxPermSize=nnM”.
+Voor de goede werking van de BRMO wordt geadviseerd minimaal 2GB RAM toe te wijzen aan Tomcat. Dit is in de service instellingen op de “Java” tab in te stellen. De 2GB is op te delen in de “Maximum memory pool” en de extra Java optie “-XX:MaxPermSize=nnM”. Voor Java 8 is de MaxPermSize optie niet meer nodig.
 
 Hierna de Tomcat instantie herstarten.
 
