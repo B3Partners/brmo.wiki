@@ -53,64 +53,64 @@ Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. 
 
 Download van http://jdbc.postgresql.org/ de laatste JDBC (v3) driver met de versie die overeenkomt met de geïnstalleerde PostgreSQL. Plaats het JAR bestand in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie.
 ```
-   <Resource 
-	name="jdbc/brmo/staging"
-	auth="Container"
-	type="javax.sql.DataSource"
-	username="brmo_staging"
-	password="brmo_staging"
-	driverClassName="org.postgresql.Driver"
-	url="jdbc:postgresql://localhost:5432/brmo_staging"
-	maxActive="40"
-	validationQuery="select 1"
-	timeBetweenEvictionRunsMillis="30000"
-	minEvictableIdleTimeMillis="5000"
-   />
-   <Resource 
-	name="jdbc/brmo/rsgb"
-	auth="Container"
-	type="javax.sql.DataSource"
-	username="brmo_rsgb"
-	password="brmo_rsgb"
-	driverClassName="org.postgresql.Driver"
-	url="jdbc:postgresql://localhost:5432/brmo_rsgb"
-	maxActive="40"
-	validationQuery="select 1"
-	timeBetweenEvictionRunsMillis="30000"
-	minEvictableIdleTimeMillis="5000"
-   />
+    <Resource name="jdbc/brmo/staging"
+        auth="Container"
+        type="javax.sql.DataSource"
+        username="staging"
+        password="**"
+        driverClassName="org.postgresql.Driver"
+        url="jdbc:postgresql://hostname/staging"
+        maxActive="40"
+        validationQuery="select 1"
+        timeBetweenEvictionRunsMillis="30000"
+        minEvictableIdleTimeMillis="5000"
+    />
+    <Resource name="jdbc/brmo/rsgb"
+        auth="Container"
+        type="javax.sql.DataSource"
+        username="rsgb"
+        password="**"
+        driverClassName="org.postgresql.Driver"
+        url="jdbc:postgresql://hostname/rsgb"
+        maxActive="40"
+        validationQuery="select 1"
+        timeBetweenEvictionRunsMillis="30000"
+        minEvictableIdleTimeMillis="5000"
+    />
 ```
 
 **Voor Oracle**
 
 Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client installatie nodig. Plaats ojdbc6.jar of ojdbc7.jar in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie. Let op dat de laatste versie van de driver gebruikt wordt.
 ```
-   <Resource 
-	name="jdbc/brmo_staging" 
-	auth="Container" 
-	type="javax.sql.DataSource" 
-	username="brmo_staging"  
-	password="brmo_staging" 
-	driverClassName="oracle.jdbc.OracleDriver"
-	url="jdbc:oracle:thin:@<server>:1526/<sid>"
-	maxActive="100" 
-	validationQuery="select 1 from dual"
-	timeBetweenEvictionRunsMillis="30000" 
-	minEvictableIdleTimeMillis="5000"
-   />
-   <Resource 
-	name="jdbc/brmo_rsgb" 
-	auth="Container" 
-	type="javax.sql.DataSource" 
-	username="brmo_rsgb"  
-	password="brmo_rsgb" 
-	driverClassName="oracle.jdbc.OracleDriver"
-	url="jdbc:oracle:thin:@<server>:1526/<sid>"
-	maxActive="100" 
-	validationQuery="select 1 from dual"
-	timeBetweenEvictionRunsMillis="30000" 
-	minEvictableIdleTimeMillis="5000"
-   />
+    <Resource name="jdbc/brmo/staging"
+        auth="Container"
+        type="javax.sql.DataSource"
+        driverClassName="oracle.jdbc.driver.OracleDriver"
+        url="jdbc:oracle:thin:@hostname:1521:orcl"
+        username="brmo_staging"
+        password="**"
+        maxActive="100"
+        maxIdle="30"
+        maxWait="8000"
+        validationQuery="select 1 from dual"
+        timeBetweenEvictionRunsMillis="30000"
+        minEvictableIdleTimeMillis="5000"
+    />
+    <Resource name="jdbc/brmo/rsgb"
+        auth="Container"
+        type="javax.sql.DataSource"
+        driverClassName="oracle.jdbc.driver.OracleDriver"
+        url="jdbc:oracle:thin:@hostname:1521:orcl"
+        username="brmo_rsgb"
+        password="**"
+        maxActive="100"
+        maxIdle="30"
+        maxWait="8000"
+        validationQuery="select 1 from dual"
+        timeBetweenEvictionRunsMillis="30000"
+        minEvictableIdleTimeMillis="5000"
+    />
 ```
 
 # Configureren geheugeninstellingen Tomcat
