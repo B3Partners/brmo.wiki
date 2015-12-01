@@ -51,7 +51,7 @@ Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. 
 
 **Voor Postgres**
 
-{{{
+```
    <Resource 
 	name="jdbc/brmo_staging"
 	auth="Container"
@@ -78,11 +78,11 @@ Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. 
 	timeBetweenEvictionRunsMillis="30000"
 	minEvictableIdleTimeMillis="5000"
    />
-}}}
+```
 
 **Voor Oracle**
 
-{{{
+```
    <Resource 
 	name="jdbc/brmo_staging" 
 	auth="Container" 
@@ -109,7 +109,7 @@ Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. 
 	timeBetweenEvictionRunsMillis="30000" 
 	minEvictableIdleTimeMillis="5000"
    />
-}}} 
+```
 
 Download van http://jdbc.postgresql.org/ de laatste JDBC (v3) driver met de versie die overeenkomt met de geinstalleerde PostgreSQL. Plaats het JAR bestand in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie.
 
