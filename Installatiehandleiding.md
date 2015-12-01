@@ -51,6 +51,7 @@ Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. 
 
 **Voor Postgres**
 
+Download van http://jdbc.postgresql.org/ de laatste JDBC (v3) driver met de versie die overeenkomt met de geïnstalleerde PostgreSQL. Plaats het JAR bestand in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie.
 ```
    <Resource 
 	name="jdbc/brmo_staging"
@@ -82,6 +83,7 @@ Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. 
 
 **Voor Oracle**
 
+Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client installatie nodig. Plaats ojdbc6.jar of ojdbc7.jar in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie. Let op dat de laatste versie van de driver gebruikt wordt.
 ```
    <Resource 
 	name="jdbc/brmo_staging" 
@@ -110,10 +112,6 @@ Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. 
 	minEvictableIdleTimeMillis="5000"
    />
 ```
-
-Download van http://jdbc.postgresql.org/ de laatste JDBC (v3) driver met de versie die overeenkomt met de geinstalleerde PostgreSQL. Plaats het JAR bestand in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie.
-
-Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client installatie nodig. Plaats ojdbc6.jar of ojdbc7.jar in de Tomcat lib directory. Let op dat de laatste versie van de driver gebruikt wordt.
 
 # Configureren geheugeninstellingen Tomcat
 Voor de goede werking van de BRMO wordt geadviseerd minimaal 2GB RAM toe te wijzen aan Tomcat. Dit is in de service instellingen op de “Java” tab in te stellen. De 2GB is op te delen in de “Maximum memory pool” en de extra Java optie “-XX:MaxPermSize=nnM”.
