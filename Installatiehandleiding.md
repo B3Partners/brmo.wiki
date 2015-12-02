@@ -41,6 +41,12 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Uitvoeren “datamodel_oracle.sql” op “brmo_rsgb” schema
 * Let op dat de applicatieserver moet kunnen verbinden met de databaseserver.
 
+## Let op!
+
+Bij gebruik van bepaalde SQL-tools, zoals Toad of sqlplus (maar bijvoorbeeld niet DbVisualiser) worden tekens als & of %, zelfs als deze in een tekenreeks waarde staan, aangezien als query parameter. In het datamodel_oracle.sql script staan INSERT statements voor de tabellen 'wijk' en 'buurt' met & tekens. Zet bij het gebruik van deze tools dan bovenaan het script:
+
+`SET DEFINE OFF;`
+
 # Applicatieserver installatie
 Het is het handigst om de webapplicaties voor de BRMO in een aparte Tomcat instantie te installeren die alleen voor de BRMO wordt gebruikt. Indien de applicatieserver al voor andere applicaties een Tomcat installatie heeft kan dit door Tomcat opnieuw te installeren en andere poorten en een andere service naam te kiezen. Let op dat je bij het installeren van Tomcat expliciet “Start service on startup” (oid) moet aanvinken. 
 
