@@ -17,11 +17,11 @@ De volgorde van laden is niet zo heel belangrijk; immers voor ieder bestand word
 ## Transformatie volgorde
 De volgorde van transformeren is wel belangrijk; hou de onderstaande volgorde aan:
 
-1. WPL
-1. PND
-1. OPR
-1. NUM
-1. LIG 
-1. STA
-1. VBO
+1. WPL - Woonplaats
+1. PND - Pand
+1. OPR - Openbare ruimte
+1. NUM - Nummeraanduiding
+1. LIG - Ligplaats 
+1. STA - Standplaats
+1. VBO - Verblijfsobject
 
