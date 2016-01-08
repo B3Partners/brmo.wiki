@@ -27,3 +27,4 @@ De volgorde van transformeren is wel belangrijk; hou de onderstaande volgorde aa
 1. STA - Standplaats
 1. VBO - Verblijfsobject
 
+Dit kan door per (selectie/set van) laadprocessen te transformeren.
