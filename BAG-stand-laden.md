@@ -12,6 +12,8 @@ De volgorde van laden is niet zo heel belangrijk; immers voor ieder bestand word
 1. E:\Deploy\brmotest\BAG Amstelveen\unzipped\1050VBO08032011-01022011.ZIP
 1. E:\Deploy\brmotest\BAG Amstelveen\unzipped\1050WPL08032011-01022011.ZIP
 
+
+
 ## Transformatie volgorde
 De volgorde van transformeren is wel belangrijk; hou de onderstaande volgorde aan:
 
