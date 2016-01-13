@@ -41,6 +41,16 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Uitvoeren “datamodel_oracle.sql” op “brmo_rsgb” schema
 * Let op dat de applicatieserver moet kunnen verbinden met de databaseserver.
 
+# Databaseserver installatie [SQL server]
+* Aanmaken user/schema “brmo_staging” 
+* Uitvoeren “create-brmo-persistence-oracle.sql” op brmo_staging schema
+* Uitvoeren “01_create_indexes.sql” op brmo_staging schema
+* Uitvoeren “02_insert_default_user.sql” op brmo_staging schema
+* In de brmo_staging schema staan inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
+* Aanmaken user/schema “brmo_rsgb”
+* Uitvoeren “datamodel_sqlserver.sql” op “brmo_rsgb” schema
+* Let op dat de applicatieserver moet kunnen verbinden met de databaseserver.
+
 ## Let op!
 
 Bij gebruik van bepaalde SQL-tools, zoals Toad of sqlplus (maar bijvoorbeeld niet DbVisualiser) worden tekens als & of %, zelfs als deze in een tekenreeks waarde staan, aangezien als query parameter. In het datamodel_oracle.sql script staan INSERT statements voor de tabellen 'wijk' en 'buurt' met & tekens. Zet bij het gebruik van deze tools dan bovenaan het script:
@@ -119,6 +129,37 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client ins
     />
 ```
 
+** SQL server**
+
+Voor SQL server wordt de jDTS driver gebruikt.
+
+```
+<Resource name="jdbc/brmo/staging"
+        auth="Container"
+        type="javax.sql.DataSource"
+        username="XXXX"
+        password="XXXX"
+        driverClassName="net.sourceforge.jtds.jdbc.Driver"
+        url="jdbc:jtds:sqlserver://HOSTNAME:1433/staging;instance=oltp"
+        maxActive="40"
+        validationQuery="select 1"
+        timeBetweenEvictionRunsMillis="30000"
+        minEvictableIdleTimeMillis="5000"
+    />
+    <Resource name="jdbc/brmo/rsgb"
+        auth="Container"
+        type="javax.sql.DataSource"
+        username="XXXX"
+        password="XXXX"
+        driverClassName="net.sourceforge.jtds.jdbc.Driver"
+        url="jdbc:jtds:sqlserver://HOSTNAME:1433/rsgb;instance=INSTANCE"
+        maxActive="40"
+        validationQuery="select 1"
+        timeBetweenEvictionRunsMillis="30000"
+        minEvictableIdleTimeMillis="5000"
+    />
+```
+
 # Configureren geheugeninstellingen Tomcat
 Voor de goede werking van de BRMO wordt geadviseerd minimaal 2GB RAM toe te wijzen aan Tomcat. Dit is in de service instellingen op de “Java” tab in te stellen. De 2GB is op te delen in de “Maximum memory pool” en de extra Java optie “-XX:MaxPermSize=nnM”. Voor Java 8 is de MaxPermSize optie niet meer nodig.
 
@@ -159,5 +200,4 @@ Hier wordt een overzicht gegeven van de versies van PostgreSQL (met PostGIS 2.0)
 * ArcGIS 10.3 ondersteunt PostgreSQL 9.3.5
 
 Voor een uitgebreide database als de BRMO is de beschikbaarheid van materialized view erg fijn. Dit wordt vanaf PostgreSQL 9.3 ondersteund; hiervoor is dus ArcGIS 10.3 nodig.
-
 
