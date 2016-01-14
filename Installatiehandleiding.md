@@ -65,7 +65,7 @@ Op de server is deze instantie met de volgende configuratie geïnstalleerd (admi
 # Configureren JNDI data sources
 Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. Voeg na “\<GlobalNamingResources\>” de configuratieregels voor de JNDI data sources toe met de juiste connectiegegevens (gebruikersnaam/wachtwoord, database naam en hostname). 
 
-**Voor Postgres**
+###Voor Postgres
 
 Download van http://jdbc.postgresql.org/ de laatste JDBC (v3) driver met de versie die overeenkomt met de geïnstalleerde PostgreSQL. Plaats het JAR bestand in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie.
 ```
@@ -95,7 +95,7 @@ Download van http://jdbc.postgresql.org/ de laatste JDBC (v3) driver met de vers
     />
 ```
 
-**Voor Oracle**
+###Voor Oracle
 
 Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client installatie nodig. Plaats ojdbc6.jar of ojdbc7.jar in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie. Let op dat de laatste versie van de driver gebruikt wordt.
 ```
@@ -129,7 +129,7 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client ins
     />
 ```
 
-** SQL server**
+###SQL server
 
 Voor SQL server wordt de jDTS driver gebruikt.
 
@@ -184,13 +184,13 @@ In de BRMO wordt de Open-Source tool NLExtract gebruikt om de BAG in te laden in
 Mutaties kunnen worden verstuurd naar de brmo-service webapp. Deze moet dus via Internet bereikbaar zijn om de mutaties te ontvangen. De service verwacht deze als een HTTP POST op http://<adres-vanserver>:<poort>/brmo-service/post/bag (of brk)
 
 # Geoserver
-Zie www.geoserver.org. Download de “Web Archive (war) for servlet containers.” en deploy deze. http://docs.geoserver.org/2.5.x/en/user/installation/war.html
-De applicatie is getest met GeoServer 2.5.2.
+Zie www.geoserver.org. Download de “Web Archive (war) for servlet containers.” en deploy deze. http://docs.geoserver.org/stable/en/user/installation/war.html
+De applicatie is getest met GeoServer 2.8.1.
 
-Kopieer geoserver.war naar de webapps directory
-Kopieer de inhoud van webapps/geoserver/data naar E:\Software\geoserver_data
-Zet de environment variabele GEOSERVER_DATA_DIR naar E:\Software/geoserver_data
-Herstart Tomcat.
+* Kopieer geoserver.war naar de webapps directory
+* Kopieer de inhoud van webapps/geoserver/data naar E:\Software\geoserver_data
+* Zet de environment variabele GEOSERVER_DATA_DIR naar E:\Software/geoserver_data , zie http://docs.geoserver.org/stable/en/user/datadirectory/data-dir-setting.html
+* Herstart Tomcat.
 
 # ArcGIS op PostgreSQL
 Het is mogelijk om ArcGIS REST services te maken op de BRMO tabellen bij toepassing van Oracle en PostgreSQL.
@@ -200,4 +200,3 @@ Hier wordt een overzicht gegeven van de versies van PostgreSQL (met PostGIS 2.0)
 * ArcGIS 10.3 ondersteunt PostgreSQL 9.3.5
 
 Voor een uitgebreide database als de BRMO is de beschikbaarheid van materialized view erg fijn. Dit wordt vanaf PostgreSQL 9.3 ondersteund; hiervoor is dus ArcGIS 10.3 nodig.
-
