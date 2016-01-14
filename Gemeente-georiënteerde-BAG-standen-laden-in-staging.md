@@ -24,6 +24,6 @@ unzip "*.zip" -d standen
 
 ![laadprocessen overzicht](Gemeente-georiënteerde-BAG-standen-laden-2.png)
 
-De BAGScanner heeft 7x78=546 bestanden om te verwerken; dat levert (in ons voorbeeld) met een doorlooptijd van <??> uur 
+De BAGScanner heeft 7x78=546 bestanden om te verwerken; dat levert (in ons voorbeeld) <??> laadprocessen in een doorlooptijd van <??> uur 
 
-
+Na het laden in de staging database kan er getransformeerd worden naar de rsgb database (let daarbij op de volgorde; zie ook [BAG stand laden](BAG-stand-laden))
