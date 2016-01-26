@@ -3,6 +3,6 @@ Er wordt dan een null (\0) karakter ingevoegd in de waarde die uit de database k
 
 Er zijn twee manieren om hier omheen te komen. We zouden in de code kunnen testen of de db_xml precies 8000 bytes is en dan een spatie toevoegen. Hier hebben we voorlopig niet voor gekozen.
 
-Ten tweede kan via een query na het inladen van de stand elk record opgezocht worden met dat probleem en dan handmatig een spatie teovoegen.
+Ten tweede kan via een query (select * from bericht where length(db_xml) = 8000;) na het inladen van de stand elk record opgezocht worden met dat probleem en dan kan vervolgens handmatig in ieder record een spatie toegevoegd worden.
 
 Erg lelijk, maar ook erg raar van Oracle.
