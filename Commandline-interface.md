@@ -2,7 +2,7 @@
 
 Voor gevorderde gebruikers biedt BRMO een command line interface die het mogelijk maakt om bepaalde acties in een script uit te voeren.
 
-usage: `java -jar brmo-loader.jar <mode> <staging-db-opties> <out-db-opties>`
+usage: `java -cp "brmo-loader.jar;postgresql-9.3-1102.jdbc41.jar;lib/*" <mode> <staging-db-opties> <out-db-opties>`
 
 Modes:
 ```
