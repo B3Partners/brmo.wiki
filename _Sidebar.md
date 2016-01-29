@@ -2,6 +2,7 @@
 * [Architectuurplaat](https://github.com/B3Partners/brmo/wiki/Architectuurplaat)
 * [BRMO-componenten](https://github.com/B3Partners/brmo/wiki/BRMO-componenten)
 * [Laadproces](https://github.com/B3Partners/brmo/wiki/Laadproces)
+* [FAQ](https://github.com/B3Partners/brmo/wiki/FAQ-(veel-gestelde-vragen-en-bijzonderheden))
 * [Installatiehandleiding](https://github.com/B3Partners/brmo/wiki/Installatiehandleiding)
 * [Handleiding 1.2 (pdf)](https://github.com/B3Partners/brmo/blob/master/docs/Handleiding%20BRMO%201.2.pdf)
 * [B3Partners BV](https://github.com/B3Partners/brmo/wiki/B3Partners-BV)
