@@ -1,8 +1,11 @@
 De pagina beschrijft de procesflow van het laadproces. Dit is voor mutaties en stand in principe het zelfde, maar voor standleveringen worden een aantal controles overgeslagen omdat deze niet nodig zijn en het proces versnellen.
 
 Voor een instructie hoe de stand- en mutatieleveringen in de praktijk via de BRMO verlopen, zie de volgende links:
-![Instructies voor laden stand](https://github.com/B3Partners/brmo/wiki/Standleveringen-laden-in-de-BRMO)
-![Instructies voor laden mutaties](https://github.com/B3Partners/brmo/wiki/Mutaties-laden-in-de-BRMO)
+* [Instructies voor laden van een standlevering](https://github.com/B3Partners/brmo/wiki/Standleveringen-laden-in-de-BRMO)
+* [Instructies voor laden van mutaties](https://github.com/B3Partners/brmo/wiki/Mutaties-laden-in-de-BRMO)
+
+### Procesflow
+In de volgende figuur staat de procesflow van de verwerking van berichten beschreven. Dit is achtergrondinformatie voor diegene die meer details willen weten aangaande het onderliggende proces.
 
 ![laadproces](https://github.com/B3Partners/brmo/blob/master/docs/images/brmo_proces_2.png)
 
