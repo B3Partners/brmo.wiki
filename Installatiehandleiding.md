@@ -51,7 +51,9 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Uitvoeren “datamodel_sqlserver.sql” op “brmo_rsgb” schema
 * Let op dat de applicatieserver moet kunnen verbinden met de databaseserver.
 
-## Let op!
+**NB** De scripts voor het maken van de database schema's kunnen niet in MS SSQL Server management Stdio worden gedraaid vanwege de manier waarop deze jobs als batch uitvoert. Gebruik van deze tool levert eldingen op als `CREATE VIEW must be the first statement in a batch`. De installatie sql scripts moeten dus vaaf de commandline worden uitgevoerd of met een andere tool. De portable versie van [heidisql](http://www.heidisql.com/download.php) is met succes gebruikt.
+
+# Let op!
 
 Bij gebruik van bepaalde SQL-tools, zoals Toad of sqlplus (maar bijvoorbeeld niet DbVisualiser) worden tekens als & of %, zelfs als deze in een tekenreeks waarde staan, aangezien als query parameter. In het datamodel_oracle.sql script staan INSERT statements voor de tabellen 'wijk' en 'buurt' met & tekens. Zet bij het gebruik van deze tools dan bovenaan het script:
 
