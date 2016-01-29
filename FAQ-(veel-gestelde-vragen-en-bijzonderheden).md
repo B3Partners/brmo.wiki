@@ -4,6 +4,7 @@
 * [Commandline interface](https://github.com/B3Partners/brmo/wiki/Commandline-interface)
 * [Gemeente-georiënteerde BAG-standen laden](https://github.com/B3Partners/brmo/wiki/Gemeente-geori%C3%ABnteerde-BAG-standen-laden-in-staging)
 * [Geoserver optimalisaties](https://github.com/B3Partners/brmo/wiki/Geoserver-optimalisaties)
+* [BRMO SOAP handleiding](https://github.com/B3Partners/brmo/wiki/BRMO-SOAP-handleiding)
 
 #Oracle
 
