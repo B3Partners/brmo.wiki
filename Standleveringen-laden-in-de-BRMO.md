@@ -12,4 +12,6 @@ Alle bestanden uit de standlevering moeten getransformeerd zijn voordat mutaties
 
 Uiteindelijk dienen alle berichten de status RSGB_OK te hebben. Als berichten de status RSGB_NOK hebben dan dient het lograpport van het bericht beoordeeld te worden. Er kan dan vastgesteld worden wat het probleem is en mogelijk kan dit opgelost worden. Het is mogelijk om op de berichten-pagina een enkel bericht nogmaals de transformeren. Indien een fout onduidelijk is, dan kan het beste contact opgenomen worden met B3Partners. Het is van het grootste belang niet met het laden van mutaties te beginnen voordat de complete standlevering correct is getransformeerd en in de RSGB-database is opgenomen.
 
+![laadproces](https://github.com/B3Partners/brmo/blob/master/docs/images/Knoppen_Berichtenpagina.png)
+
 Voor het laden van de mutaties worden de knoppen "Selectie transformeren naar RSGB" op de laadprocessen-pagina en op de berichten-pagina gebruikt. Deze knoppen kunnen ook gebruikt worden voor het laden van een stand. Er worden dan extra sorteringen en controles uitgevoerd die geen kwaad kunnen, maar die het proces langer doen lopen. Standberichten zullen dan als mutatie worden beschouwd als er al berichten in de RSGB-database zijn opgenomen. Er zijn scenario's denkbaar waar dit nuttig is, maar normaal wordt dit niet aangeraden.
