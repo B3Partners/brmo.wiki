@@ -1,4 +1,5 @@
 #Algemeen
+* [BAG stand laden](https://github.com/B3Partners/brmo/wiki/BAG-stand-laden)
 * [Certificaten converteren](https://github.com/B3Partners/brmo/wiki/certificaten-converteren)
 * [Commandline interface](https://github.com/B3Partners/brmo/wiki/Commandline-interface)
 * [Gemeente-georiënteerde BAG-standen laden](https://github.com/B3Partners/brmo/wiki/Gemeente-geori%C3%ABnteerde-BAG-standen-laden-in-staging)
