@@ -1,3 +1,5 @@
 #Algemeen
 
 #Oracle
+
+[ORA-01000:-Maximum-aantal-open-cursors-is-overschreden-fout-oplossen](https://github.com/B3Partners/brmo/wiki/%22ORA-01000:-Maximum-aantal-open-cursors-is-overschreden%22-fout-oplossen)
