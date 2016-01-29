@@ -1,5 +1,6 @@
 #Algemeen
 * [Certificaten converteren](https://github.com/B3Partners/brmo/wiki/certificaten-converteren)
+* [Commandline interface](https://github.com/B3Partners/brmo/wiki/Commandline-interface)
 
 #Oracle
 
