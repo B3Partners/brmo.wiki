@@ -51,7 +51,7 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Uitvoeren “datamodel_sqlserver.sql” op “brmo_rsgb” schema
 * Let op dat de applicatieserver moet kunnen verbinden met de databaseserver.
 
-**NB** De scripts voor het maken van de database schema's kunnen niet in MS SSQL Server management Stdio worden gedraaid vanwege de manier waarop deze jobs als batch uitvoert. Gebruik van deze tool levert eldingen op als `CREATE VIEW must be the first statement in a batch`. De installatie sql scripts moeten dus vaaf de commandline worden uitgevoerd of met een andere tool. De portable versie van [heidisql](http://www.heidisql.com/download.php) is met succes gebruikt.
+**NB** De scripts voor het maken van de database schema's kunnen niet in MS SSQL Server Management Studio worden gedraaid vanwege de manier waarop deze jobs als batch uitvoert. Gebruik van deze tool levert eldingen op als `CREATE VIEW must be the first statement in a batch`. De installatie sql scripts moeten dus vanaf de commandline worden uitgevoerd of met een andere tool. De portable versie van [heidisql](http://www.heidisql.com/download.php) is met succes gebruikt.
 
 # Let op!
 
