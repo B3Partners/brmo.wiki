@@ -7,3 +7,4 @@
 #Oracle
 
 * [ORA-01000:-Maximum-aantal-open-cursors-is-overschreden-fout-oplossen](https://github.com/B3Partners/brmo/wiki/%22ORA-01000:-Maximum-aantal-open-cursors-is-overschreden%22-fout-oplossen)
+* [Oracle 8000 bytes bug](https://github.com/B3Partners/brmo/wiki/Oracle-8000-bytes-bug)
