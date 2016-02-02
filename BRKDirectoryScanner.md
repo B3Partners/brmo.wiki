@@ -1,0 +1,1 @@
+Het BRKDirectoryScanner proces wordt gebruikt om BAG berichten uit een directory op het bestandsysteem in de staging database te laden.
