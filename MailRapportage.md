@@ -9,4 +9,4 @@ De emails worden afgeleverd bij een kommagescheiden lijst met emailadressen onde
 
 Hiermee kan de beheerder kiezen of hij alleen foutcondities wil zien of alles.
 
-Voor dit proces kunnen een label (proces ID) en een cron expressie te worden opgegeven. Via een cron [cron expressie](planning_configuratie) kan de periodiciteit worden opgegeven.
+Voor dit proces kunnen een label (proces ID) en een cron expressie te worden opgegeven. Via een cron [cron expressie](Geplande-taken-configuratie) kan de periodiciteit worden opgegeven.
