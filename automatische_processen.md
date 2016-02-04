@@ -1,3 +1,4 @@
+
 **GDS2Ophaalproces**
 
 Een voorbeeld van een automatisch process is een GDS2OphaalProces. Voor dit proces dienen een label (process ID) en een cron expressie te worden opgegeven. Via een cron expressie (zie uitleg hierna) kan de periodiciteit worden opgegeven. 
