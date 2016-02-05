@@ -72,7 +72,7 @@ FROM
        (SELECT ST_Union(begrenzing_perceel) FROM kad_perceel) 
    ) AS geom) AS "raakt aan gat"
 WHERE 
-    ST_Touches(gaten.geom, kad_perceel.begrenzing_perceel);
+    ST_Touches("raakt aan gat".geom, kad_perceel.begrenzing_perceel);
 ```
 
 Het is mogelijk dat bovenstaande query te zwaar is, in dat geval kunnen stapsgewijs het omhullende, bevattende en verschil/gaten vlak worden uitgerekend. Deze zijn ook handig voor de visualisatie.
