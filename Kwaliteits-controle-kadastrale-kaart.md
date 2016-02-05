@@ -2,7 +2,7 @@
 Een aantal ruimtelijke controles die uitgevoerd kunnen worden op de kadastrale percelen in de RSGB database. 
 **NB** in deze voorbeelden gaan we uit van een Postgis versie van het RSGB schema.
 
-* [[geometrie check|#geometrie check]]
+* [[geometrie check|Kwaliteits controle kadastrale kaart#geometrie check]]
 * [#consistentie check]
 * [#overlap controle]
 * [#gaten controle]
