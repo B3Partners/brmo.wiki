@@ -47,16 +47,19 @@ WHERE NOT
 ```
 
 ### overlap controle
-In de kadastrale kaart mogen geen overlappen voorkomen.
+In de kadastrale kaart mogen geen overlappen voorkomen; de meest interessante resultaten zijn de significate overlappen.
 ```sql
--- zoek overlappende percelen
+-- zoek overlappende percelen, sorteer op overlappende oppervlakte
 SELECT 
-    k1.sc_kad_identif,k2.sc_kad_identif AS "overlapt met"
+    k1.sc_kad_identif,k2.sc_kad_identif AS "overlapt met",
+    ST_Area(ST_Intersection(k1.begrenzing_perceel, k2.begrenzing_perceel)) "overlap oppervlakte m2"
 FROM 
     kad_perceel k1,kad_perceel k2
 WHERE 
     k1.sc_kad_identif < k2.sc_kad_identif AND
-    ST_Overlaps(k1.begrenzing_perceel, k2.begrenzing_perceel);
+    ST_Overlaps(k1.begrenzing_perceel, k2.begrenzing_perceel)
+ORDER BY 
+    "overlap oppervlakte m2" DESC;
 ```
 
 ### gaten controle
