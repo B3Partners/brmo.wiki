@@ -1,6 +1,6 @@
 ## kadastrale percelen
 Een aantal ruimtelijke controles die uitgevoerd kunnen worden op de kadastrale percelen in de RSGB database. 
-**NB** in deze voorbeelden gan we uit van een Postgis versie van het RSGB schema
+**NB** in deze voorbeelden gaan we uit van een Postgis versie van het RSGB schema.
 
 Resultaten lijstjes uit onderstaande queries kunnen in bijvoorbeeld QGIS worden gevisualiseerd met een filter op de attribuutlijst:
 
