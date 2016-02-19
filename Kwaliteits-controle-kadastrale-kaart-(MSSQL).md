@@ -41,3 +41,22 @@ Bijvoorbeeld:
 -- TODO
 
 ```
+
+### overlap controle
+In de kadastrale kaart mogen geen overlappen voorkomen; de meest interessante resultaten zijn de significante overlappen.
+```sql
+-- zoek overlappende percelen, sorteer op overlappende oppervlakte
+
+-- TODO
+
+```
+
+
+### gaten controle
+Binnen het leveringsgebied mogen geen gaten in de kadastrale kaart voorkomen.
+```sql
+-- zoek percelen die raken aan een gat in de kaart
+
+-- TODO
+
+```
