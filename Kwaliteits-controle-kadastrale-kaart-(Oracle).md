@@ -3,6 +3,9 @@ Een aantal ruimtelijke controles die uitgevoerd kunnen worden op de kadastrale p
 **NB** in deze voorbeelden gaan we uit van een Oracle versie van het RSGB schema.
 
 * [[geometrie check|Kwaliteits controle kadastrale kaart (Oracle)#geometrie check]]
+* [[consistentie check|Kwaliteits controle kadastrale kaart (Oracle)#consistentie check]]
+* [[overlap controle|Kwaliteits controle kadastrale kaart (Oracle)#overlap controle]]
+* [[gaten controle|Kwaliteits controle kadastrale kaart (Oracle)#gaten controle]]
 
 Resultaten lijstjes uit onderstaande queries kunnen in bijvoorbeeld QGIS worden gevisualiseerd met een filter op de attribuutlijst:
 
@@ -50,4 +53,22 @@ FROM
 WHERE 
     -- NB '0.0005' is de nauwkeurigheid tolerantie in meter
     SDO_GEOM.RELATE(plaatscoordinaten_perceel,'CONTAINS', begrenzing_perceel, 0.0005) = 'FALSE';
+```
+
+### overlap controle
+In de kadastrale kaart mogen geen overlappen voorkomen; de meest interessante resultaten zijn de significate overlappen.
+```sql
+-- zoek overlappende percelen, sorteer op overlappende oppervlakte
+
+-- TODO
+
+```
+
+### gaten controle
+Binnen het leveringsgebied mogen geen gaten in de kadastrale kaart voorkomen.
+```sql
+-- zoek percelen die raken aan een gat in de kaart
+
+-- TODO
+
 ```
