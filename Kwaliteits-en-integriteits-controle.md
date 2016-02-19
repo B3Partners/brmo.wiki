@@ -13,3 +13,13 @@ Voor PostgreSQL databases:
 Voor Oracle databases:
 * [[Kwaliteits controle kadastrale kaart (Oracle)]]
   * [[geometrie check|Kwaliteits controle kadastrale kaart (Oracle)#geometrie check]]
+  * [[consistentie check|Kwaliteits controle kadastrale kaart (Oracle)#consistentie check]]
+  * [[overlap controle|Kwaliteits controle kadastrale kaart (Oracle)#overlap controle]]
+  * [[gaten controle|Kwaliteits controle kadastrale kaart (Oracle)#gaten controle]]
+
+Voor MS SQL Server databases:
+* [[Kwaliteits controle kadastrale kaart (MSSQL)]]
+  * [[geometrie check|Kwaliteits controle kadastrale kaart (MSSQL)#geometrie check]]
+  * [[consistentie check|Kwaliteits controle kadastrale kaart (MSSQL)#consistentie check]]
+  * [[overlap controle|Kwaliteits controle kadastrale kaart (MSSQL)#overlap controle]]
+  * [[gaten controle|Kwaliteits controle kadastrale kaart (MSSQL)#gaten controle]]
