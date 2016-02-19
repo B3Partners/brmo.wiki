@@ -56,7 +56,7 @@ WHERE
 ```
 
 ### overlap controle
-In de kadastrale kaart mogen geen overlappen voorkomen; de meest interessante resultaten zijn de significate overlappen.
+In de kadastrale kaart mogen geen overlappen voorkomen; de meest interessante resultaten zijn de significante overlappen.
 ```sql
 -- zoek overlappende percelen, sorteer op overlappende oppervlakte
 
