@@ -22,7 +22,7 @@ Afwezig:
 * Veiligheidsregio Utrecht
 
 
-#Inleiding
+#1 Inleiding
 – vaststellen agenda
 – verslag vorig overleg (bijgevoegd en op github)
 
@@ -34,7 +34,7 @@ De agenda wordt vastgesteld met toevoeging van de onderwerpen:
 
 Het verslag van vorige keer wordt goedgekeurd.
 
-#Voortgang/aandachtspunten implementatie
+#2 Voortgang/aandachtspunten implementatie
 
 Chris heeft een lijst opgesteld met:
 – Bugfixes sinds 14-9-15
@@ -85,19 +85,18 @@ Gelderland – pas als dit hersteld is
 BRK prioriteit
 BAG mutaties? Wanneer ze binnen zijn bij SKP – kunnen deze verwerkt worden, de de BRMO kan de gegevens verwerken.via SKP-meest handige manier
  
-#Opbouw extra views
+#3 Opbouw extra views
 Hein heeft een aantal views gemaakt. Afgesproken is dat hij de laatste versie aanlevert aan de GitHub nadat hij commentaar aan de views heeft toegevoegd  .
 Inhoudelijk – geen opmerkingen
 Aanpassingen – via overleg (wijzigingen kunnen altijd terug gezet worden)
 Github – gezamenlijk – maar B3Partners is centraal  (zij kunnen bepalen of de wijziging ok is)= moderator
 
-#Administratieve ontsluiting
-##SOAP
+#4 Administratieve ontsluiting
+##4a SOAP
 Via de brmo-soap webapplicatie kan een SOAP(Simple Object Access Protocol) request worden beantwoord.
 BRK info request -ESB- xml – zie schema  wsdl
 Gevoelige informatie- wel/niet doorgestuurd
 Chris laat een voorbeeld zien van Weterskip Fryslan, dit is in samenwerking met B3P opgesteld. Zij gebruiken het voor de Belasting zaken. Bij de deelnemers aan het overleg is interesse in deze SOAP.
-
 
 Als er meer ideeën zijn voor SOAP's dit svp doorgeven aan Chris.
 De ontwikkelde SOAP  wordt voornamelijk gebruikt voor niet GIS gerelateerde gegevens.
@@ -108,30 +107,30 @@ https://github.com/B3Partners/brmo/wiki/BRMO-SOAP-handleiding
 
 Actie Chris: Linkjes naar de handleiding opnemen in wiki (is beter leesbaar)
 
-##StUF
+##4b StUF
 Standaard Uitwisseling Formaat
 Volgens Chris is het onmogelijk alle StUF versies te ondersteunen. Er zijn meer dan 100 soorten berichten. B3P wil StUF gaan ondersteunen, echter de vraag is voor welke StUF versie worden door de afnemers ondersteuning gewenst. 
 Actie allen: navragen bij SKP welke StUF versie zij ondersteunen. Wat wordt wel/niet gebruikt? Als er iets concreets is graag doorgeven aan B3P.
 
-#RSGB 3.0
+#5 RSGB 3.0
 Sinds vorige vergadering is niet veel veranderd. In december wordt RSGB 3.0 de nieuwe standaard.
 (B3P heeft ca. half jaar nodig om dit om te zetten)
 
-##P8
+##5a P8
 P8 (Vastgoedapplicatie), voor beheer grondzaken zoals bv. Pachtcontracten, wordt inmiddels bij 7 provincies gebruikt.
 Gelderland en PZH inmiddels in productie, de views van Gelderland zullen op de GitHub worden geplaatst. Actie: Sven Knoeff
 – bijhouden van processen
 Zeeland is bezig met het maken van views.
 Statische views graag op github plaatsen.
 
-##Beheer BRMO
+##5b Beheer BRMO
 Er zijn verschillende soorten SLA contracten afgesloten met B3Partners (dit verschilt per klant)
 Is er een contactpersoon aangewezen? 
 Graag bij de problemen / vermeende fouten een email sturen naar support@b3partners.nl (en erbij vermelden hoe dringend het is). Er wordt dan een ticket voor aangemaakt en vervolgens opgepakt door de support team van B3Partners.
 Dit doe je ook als je iets wilt publiceren.
 Jannie meldt dat er problemen waren in productie, de fout was al bij B3P bekend echter stond niet in de GitHub, verzoek de meldingen die bekend zijn op te nemen in de GitHub, zodat bekend is dat het probleem al is onderkend.
 
-#W.v.t.t.k.
+#6 W.v.t.t.k.
 – ontbreken van rechten (historie, wat gemuteerd is)
 In Flevoland draait BRMO sinds vandaag.
 Wie gebruiken op dit moment BRMO? Provincies, Veiligheidsregio's en Wetterskip Fryslan,
