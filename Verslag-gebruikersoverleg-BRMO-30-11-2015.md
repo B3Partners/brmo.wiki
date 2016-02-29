@@ -23,14 +23,15 @@ Afwezig:
 
 
 #1 Inleiding
+
 – vaststellen agenda
 – verslag vorig overleg (bijgevoegd en op github)
 
 Chris opent de vergadering en heet de aanwezigen welkom. Alle aanwezigen stellen zich vervolgens kort voor.
 De agenda wordt vastgesteld met toevoeging van de onderwerpen:
 
-– P8 (punt 5a)
-– Beheer BRMO (punt 5b)
+–P8 (punt 5a)
+–Beheer BRMO (punt 5b)
 
 Het verslag van vorige keer wordt goedgekeurd.
 
