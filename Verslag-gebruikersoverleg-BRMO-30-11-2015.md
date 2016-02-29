@@ -1,25 +1,25 @@
 Aanwezig:
-*Chris van Lith (B3Partners)
-*Jannie Groenendaal (Provincie Gelderland)
-*Carel Stortelder (Provincie Gelderland)
-*Harrie van Dijk (Provincie Gelderland)
-*Wim van Deijzen (Provincie Gelderland)
-*Aart Allemekinders (Provincie Zeeland)
-*Hein Peters (Provincie Zeeland)
-*Maaike Bos (Provincie Drenthe)
-*Corné Hogerheijde (Provincie Drenthe)
-*Hans Pettinga (Provincie Drenthe)
-*Marieke de Jong (Provincie Flevoland)
-*Reinier van den Anker (Provincie Overijssel)
-*Marco Soetens (Provincie Zuid-Holland)
-*Niels van Rijn (Provincie Zuid-Holland)
+* Chris van Lith (B3Partners)
+* Jannie Groenendaal (Provincie Gelderland)
+* Carel Stortelder (Provincie Gelderland)
+* Harrie van Dijk (Provincie Gelderland)
+* Wim van Deijzen (Provincie Gelderland)
+* Aart Allemekinders (Provincie Zeeland)
+* Hein Peters (Provincie Zeeland)
+* Maaike Bos (Provincie Drenthe)
+* Corné Hogerheijde (Provincie Drenthe)
+* Hans Pettinga (Provincie Drenthe)
+* Marieke de Jong (Provincie Flevoland)
+* Reinier van den Anker (Provincie Overijssel)
+* Marco Soetens (Provincie Zuid-Holland)
+* Niels van Rijn (Provincie Zuid-Holland)
 
 Afwezig:
-*Wim Wispelweij (Provincie Gelderland)
-*Jan Haasnoot (Provincie Overijssel)
-*Dick Vastenhoud (Watterskip Fryslan)
-*Corné de Zwart (Veiligheidsregio Hollands Midden)
-*Veiligheidsregio Utrecht
+* Wim Wispelweij (Provincie Gelderland)
+* Jan Haasnoot (Provincie Overijssel)
+* Dick Vastenhoud (Watterskip Fryslan)
+* Corné de Zwart (Veiligheidsregio Hollands Midden)
+* Veiligheidsregio Utrecht
 
 
 #Inleiding
@@ -44,7 +44,7 @@ Chris heeft een lijst opgesteld met:
 Deze aandachtspunten zijn te vinden op GitHub. Daarnaast kun je hier zien welke issues reeds gemeld zijn (het beste is om eerst even te controleren of de issues die je wilt gaan melden al bestaan, zo voorkom je dubbele meldingen.)
 Een aantal voortgang/aandachtspunten worden direct behandeld:
 
-# 105 Oude rechten worden niet altijd opgeruimd BRK bug
+#105 Oude rechten worden niet altijd opgeruimd BRK bug
 Wat ging hier precies mis? De oorzaak was dat de oude rechten niet werden verwijderd. Voor het oplossen van dit probleem is een systematiek bedacht. Deze moet eerst goed doorgetest worden.
 Jannie liep nog tegen een ander probleem aan. Geen eigenaar of een verkeerde eigenaar en geen aard recht in archief. Daar is nog geen oplossing voor, onderzoek loopt.
 
@@ -52,17 +52,17 @@ Meldingen zichtbaar, rechten ontbreken?
 Bug ? rechten op de verschillende kadastrale objecten, teveel rechten meerdere eigenaren oplossing wordt nog uitgetest
 Bij meerdere mutaties op dezelfde dag zijn niet alle mutaties juist verwerkt, dit is opgelost.
 
-# 100
+#100
 Oracle
 Oracle problematiek is aangepast, Drenthe heeft database opnieuw moeten laden
 Nieuwe versie (bij de volgende oplevering) is geschikt voor alle databases
 
 
-# 55 Fout bij deployen 1.2.1. release op Java 6
+#55 Fout bij deployen 1.2.1. release op Java 6
 Bij release op Java 6 ging van alles mis. Volgens Chris is eigenlijk de beste oplossing geen Java 6 te gebruiken (bovendien wordt deze niet meer ondersteund, en is daardoor niet veilig)
 Besloten is dat dit ticket gesloten mag worden en Java6 niet meer wordt ondersteund door B3P.
 
-# 65 Pagina voor voortgang laadproces gooit exceptie
+#65 Pagina voor voortgang laadproces gooit exceptie
 BUG m.b.t. de logging bij grote aantallen dan loopt applicatie vast.
 Oplossing: loggin opsplitsen in processen andere wijze van committen, B3Partnes verwacht dit in januari opgelost te hebben
 
