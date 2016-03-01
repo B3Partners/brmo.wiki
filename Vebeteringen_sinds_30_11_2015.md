@@ -1,4 +1,11 @@
-Vebetering in 1.3.0 (sinds 30-11-2015)
+Samenvatting
++ verbeterde logging, ook bij lage processen loopt die niet meer vol
++ MS SQL server toegevoegd
++ onderscheid tussen stand en mutatie lezen
++ herstart van afgebroken proces
++ bugs opgelost
+
+Details van verbetering in 1.3.0 (sinds 30-11-2015)
 + Bij ophalen oud bericht worden nu alle kandidaten opgehaald en gelogd  …	ec60623
 + consequentere logging mbt effect van sql-commando's  …	c55fe19
 + zetten status bericht niet langer in aparte thread,  …	 3178bbd
