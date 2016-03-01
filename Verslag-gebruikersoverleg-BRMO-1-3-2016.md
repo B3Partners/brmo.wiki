@@ -4,6 +4,16 @@
 #2 Kwaliteit van de data
 ##2a BRK
 ##2b BAG
+###mapping
+###meerdere gebruiksdoelen
+###actualiteitvan gemeente, buurt, wijk en woonplaats
+###filter van BAG objecten op status, geldigheid e.a.
+###woonplaats vanuit openbare ruimte of nummeraanduiding
+###inactieve records meenemen of niet
+###VBO zonder PAND
+###in onderzoek
+###authentiek vs comfort
+###terugmeldfaciliteit
 #3 Snelheid/betrouwbaarheid van verwerking berichten
 ##3a Stand
 ##3b Mutaties
