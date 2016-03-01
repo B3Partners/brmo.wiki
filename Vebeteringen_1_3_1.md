@@ -1,7 +1,8 @@
 Samenvatting
 + BAG loader leest alleen nog actuele objecten uit stand
 + laden gaat nu via een aparte job-tabel (snelheid vergroting)
-+ bug opgelost
++ bug opgelost  
+
 Details aan verbeteringen in volgende release 1.3.1
 * id wordt ambigue opgehaald, ging fout  bij VBO, LIG en STA
 * status attribuut BAG objecten verkeerde schrijfwijze in filter
