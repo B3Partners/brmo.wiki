@@ -3,6 +3,9 @@
 ##1b verslag vorig overleg (zie Github)
 #2 Kwaliteit van de data
 ##2a BRK
+###onderzoek tbv provincie Gelderland
+###eigendomsrechten
+###missen van (verwijder)berichten
 ##2b BAG
 ###mapping
 ###meerdere gebruiksdoelen
