@@ -1,3 +1,26 @@
+Aanwezig:
+* Hein Peters (Provincie Zeeland)
+* Aart Allemekinders (Provincie Zeeland)
+* Maaike Bos (Provincie Drenthe)
+* Marco Soetens (Provincie Zuid-Holland)
+* Niels van Rijn (Provincie Zuid-Holland)
+* Robin Wevers (Provincie Zuid-Holland)
+* Carel Stortelder (Provincie Gelderland)
+* Marieke de Jong (Provincie Flevoland)
+* Harrie van Dijk (Provincie Gelderland)
+* Wim van Deijzen (Provincie Gelderland)
+* Dick Vastenhoud (Watterskip Fryslan)
+* Reinier van den Anker (Provincie Overijssel)
+* Chris van Lith (B3Partners)
+
+Afwezig:
+* Corné Hogerheijde (Provincie Drenthe)
+* Hans Pettinga (Provincie Drenthe)
+* Wim Wispelweij (Provincie Gelderland)
+* Jan Haasnoot (Provincie Overijssel)
+* Corné de Zwart (Veiligheidsregio Hollands Midden)
+* Veiligheidsregio Utrecht
+
 #1 Opening
 ##1a vaststellen agenda
 ##1b verslag vorig overleg (zie Github)
