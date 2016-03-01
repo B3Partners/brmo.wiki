@@ -1,5 +1,5 @@
 Samenvatting
-+ verbeterde logging, ook bij lage processen loopt die niet meer vol
++ verbeterde logging, ook bij lange processen loopt die niet meer vol
 + MS SQL server toegevoegd
 + onderscheid tussen stand en mutatie lezen
 + herstart van afgebroken proces
