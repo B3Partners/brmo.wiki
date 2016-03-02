@@ -134,7 +134,7 @@ BRK is ingelezen via SKP. Dat ging goed.
 fase mutaties lezen - contact opnemen met Kadaster   
 (maand vertraging)  
 
-Zeeland:   
+aart (Zeeland):   
 opdracht gegeven voor Imro harvester, deze komt in apart schema naast rsgb.  
 
 #7 Sluiting
