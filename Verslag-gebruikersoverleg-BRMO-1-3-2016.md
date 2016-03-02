@@ -71,12 +71,19 @@ B3P moet een ander woord vinden voor Authentiek, bv registratie-eigen en comfort
 ###terugmeldfaciliteit
 Een email sturen is niet voldoende, dit moet volgens de DIGI melding gebeuren.
 #3 Snelheid/betrouwbaarheid van verwerking berichten
+Het inladen van BAG gaat erg traag. Het zijn grote database tabellen. B3P heeft een oplossing bedacht. Ze maken een kopie van tabel en de status wordt teruggeschreven in de originele tabel. De snelheid loopt nu op tot 300000 records per uur.
+Betrouwbaarheid: een niet geldig bericht wordt wel opgeslagen
 ##3a Stand
+Bij PZH is momenteel de snelheid bij het inlezen van BRK 10 000 records per uur. 
+B3P heeft de BAG van heel NL ingelezen in 5 dagen. Dit moet nog wel getest worden! Begin volgende week beschikbaar.
 ##3b Mutaties
+Mutaties gaan nu ook sneller, maar is hiervoor minder relevant.
+Wens van PZH  is het testen met de versie waarmee ze ook live gaan.
 #4 Voortgang/aandachtspunten implementatie
-##4a Bugfixes
-##4b Bugs open
-##4c Verbeteringen
+Actie programmeurs: bij het aanmaken van een issue graag wat meer omschrijving (ook voor niet techneut moet dit begrijpelijk zijn). Graag ook vermelden door welke klant/provincie dit issue aangemeld is.  
+De eerste versie van de provinciale views staan op Github. Door Hein (PZ) is commentaar aan de views toegevoegd: https://github.com/B3Partners/brmo/tree/master/datamodel/utility_scripts/postgresql (300 scripts).  
+De documentatie is ook op github te vinden: https://github.com/B3Partners/brmo/tree/master/docs/utility_scripts  
+
 #5 Allerlei
 ##5a beheer via commandline
 ##5b RSGB 3.0
