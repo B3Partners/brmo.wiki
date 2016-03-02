@@ -101,7 +101,8 @@ De tabellenstructuur van de BRMO wordt voor de nieuwe registraties geent op RSGB
 NHR en BGT wordt nu aangepakt.  
 
 #6 WVTTK
-Hein (Zeeland): de laatste versie van BRMO moet nog geïnstalleerd worden. Het werkt wel. De mutaties komen binnen, ze zijn wel erg groot en de server capaciteit is beperkt. Daarom moeten ze de bestanden zippen. SKP levert helaas de berichten ongezipt. Request SKP: gezipte berichten sturen!  
+Hein (Zeeland):  
+de laatste versie van BRMO moet nog geïnstalleerd worden. Het werkt wel. De mutaties komen binnen, ze zijn wel erg groot en de server capaciteit is beperkt. Daarom moeten ze de bestanden zippen. SKP levert helaas de berichten ongezipt. Request SKP: gezipte berichten sturen!  
 
 Maaike (Drenthe): de mutaties van BRK lopen. Dat gaat goed.  
 scripts views
@@ -129,10 +130,12 @@ Is het mogelijk om de rapporten van de verschillende provincies te delen?
 BRK mutaties lopen rechtstreeks via Kadaster (niet via SKP)  
 Kadaster online wordt vaak gebruikt ter controle gegevens.  
 
-Reinier (Overijssel): BRK is ingelezen via SKP. Dat ging goed.  
-fase mutaties - contact opnemen met Kadaster   
+Reinier (Overijssel):   
+BRK is ingelezen via SKP. Dat ging goed.  
+fase mutaties lezen - contact opnemen met Kadaster   
 (maand vertraging)  
 
-Zeeland: opdracht gegeven?
-Imro harvester
+Zeeland:   
+opdracht gegeven voor Imro harvester, deze komt in apart schema naast rsgb.  
+
 #7 Sluiting
