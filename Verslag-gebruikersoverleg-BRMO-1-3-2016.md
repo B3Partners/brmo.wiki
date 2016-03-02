@@ -84,10 +84,21 @@ Actie programmeurs: bij het aanmaken van een issue graag wat meer omschrijving (
 De eerste versie van de provinciale views staan op Github. Door Hein (PZ) is commentaar aan de views toegevoegd: https://github.com/B3Partners/brmo/tree/master/datamodel/utility_scripts/postgresql (300 scripts).  
 De documentatie is ook op github te vinden: https://github.com/B3Partners/brmo/tree/master/docs/utility_scripts  
 
+Voor SQL Server en Oracle moeten de provinciale views nog omgezet worden.  
+
+Gelderland heeft views aangepast/verbeterd. Carel vraagt Sven om deze "as is" op te sturen, verbeteren kan later. Ook de P8 views worden graag ontvangen zodat ze op Github gezet kunnen worden.  
+
+Bij de volgende vergadering worden de praktische voorbeelden gepresenteerd (met versie 1.0 van de provinciale views wordt in de database gekeken).  
+
 #5 Allerlei
 ##5a beheer via commandline
+Bij afwezigheid van Gert-Jan niet in detail besproken. PZH heeft mogelijk interesse.  
+
 ##5b RSGB 3.0
-##5c NHR
-##5d BGT
+De tabellenstructuur van de BRMO wordt voor de nieuwe registraties geent op RSGB 3.0. Voor de BAG en BRK wordt later overgegaan op 3.0.  
+
+##5c NHR en BGT
+NHR en BGT wordt nu aangepakt.  
+
 #6 WVTTK
 #7 Sluiting
