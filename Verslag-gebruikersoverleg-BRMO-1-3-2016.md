@@ -43,19 +43,33 @@ Gelderland heeft een testbestand aangevraagd bij Kadaster (van een klein gebied)
 
 Is er een Gebruikersraad Kadaster met vertegenwoordiger van provincies? Peter vd Zaan (PZH) was vertegenwoordiger maar raad is opgeheven. Provincies gaan punten verzamelen – na analyse door B3P – doorspelen naar contactpersoon BRK van de  Content werk groep. Chris overlegt met Carel en Reinier en koppelt terug via de mailinglijst.  
 
-
+Gelderland vraagt of de koppeling BRP wordt gerealiseerd. Hiervoor is Autorisatie vereist!   
+Drenthe: autorisatie model opstellen?  
+Actie: Gezamenlijk oppakken  
 
 ##2b BAG
 ###mapping
+PZH heeft BAG ingeladen. Robin heeft een document (analyse) opgesteld. Hij gaat samen met Chris de punten doorlopen en daarna terugkoppelen aan de groep.
 ###meerdere gebruiksdoelen
+Dit is een bug en moet gecorrigeerd worden.
 ###actualiteitvan gemeente, buurt, wijk en woonplaats
+Eind van de maand moet update script draaien en daarna periodiek 1x per jaar.
 ###filter van BAG objecten op status, geldigheid e.a.
+Bij het inlezen van een nieuwe stand kan een filter gebruikt worden (bijvoorbeeld “geen historie”). Bij PZH is BAG nog wel met historie ingeladen.
+In actuele situatie is begin- en eindgeldigheid van bijvoorbeeld een pand opgenomen. Stel nu komt er een mutatie bericht na eind geldigheid binnen; hoe om te gaan met toekomstmutaties? Robin en Chris gaan hierover overleggen en vervolgens terugkoppelen aan de groep.
 ###woonplaats vanuit openbare ruimte of nummeraanduiding
+Nummeraanduiding zit in datamodel. Chris en Robin gaan dit verder uitzoeken en terugkoppelen.
+Bij Zeeland is BAG via ETL tool ingelezen; dit gaf afwijkende aantallen, bij PZH via BRMO lader en dit is goed gegaan (geen afwijkende aantallen).
 ###inactieve records meenemen of niet
+Graag wel meenemen.
 ###VBO zonder PAND
+Fout bij Kadaster: Pand al gesloopt. B3P heeft heel NL ingeladen, hierin zaten 148 fouten (relatief weinig). Dit moet wel gemeld worden aan Kadaster (apart  voor BAG en BRK)
 ###in onderzoek
+Bij de provincies wordt niet gebruikt, bij de gemeentes wordt deze bijgehouden.
 ###authentiek vs comfort
+B3P moet een ander woord vinden voor Authentiek, bv registratie-eigen en comfort.
 ###terugmeldfaciliteit
+Een email sturen is niet voldoende, dit moet volgens de DIGI melding gebeuren.
 #3 Snelheid/betrouwbaarheid van verwerking berichten
 ##3a Stand
 ##3b Mutaties
