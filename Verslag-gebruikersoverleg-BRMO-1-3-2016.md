@@ -106,17 +106,14 @@ de laatste versie van BRMO moet nog geïnstalleerd worden. Het werkt wel. De mut
 
 Maaike (Drenthe): de mutaties van BRK lopen. Dat gaat goed.  
 scripts views
-BRMO verzoek: wil graag stand per 1 januari van BRK ( mutaties vanaf 1 januari)
-view: begin - einddatum
-voor archief functies
-Graag iedereen nakijken
-BAG: ze zijn bezig met het inladen (heel NL)
-opschoonfunctie voor staging
+Drenthe wil graag stand per 1 januari van BRK. Hiervoor moet een complexe view gemaakt worden die per datum het juiste record opzoekt ofwel in de huidige tabellen ofwel in de archief tabellen. Dit is een stevige klus; B3P zal meekijken.  
+BAG: ze zijn bezig met het inladen (heel NL)  
+opschoonfunctie voor staging zou mooie feature zijn, echter volgens B3P heb je van elk object het meest recent record nodig voor het verwerken van mutaties.  
 
 Marco (PZH):   
 BAG is initieel geladen. BRK is klaar en is in acceptatie omgeving. Aangezien het laden erg lang duurt maken ze hier een back up van en dit gaat naar de productie.  
 Voor BAG mutaties is digi levering nodig.  
-Niels: Views sql server klopt niet (aantallen)?
+Niels: Views sql server klopt niet (aantallen)?  
 Het openen in ArcGIS lukt meestal niet zonder object_id.
 Op wiki zetten hoe dit moet!
 
@@ -126,9 +123,11 @@ BAG is initieel geladen. BRK is in productie.
 Marieke (Flevoland):   
 Er zijn veel fouten ontdekt in BRK. Dit moet uitgezocht worden. Er wordt een Rapport (analyse) opgesteld.  
 kwaliteits test: kwaliteit gegevens door onjuiste query  
-Is het mogelijk om de rapporten van de verschillende provincies te delen?  
-BRK mutaties lopen rechtstreeks via Kadaster (niet via SKP)  
 Kadaster online wordt vaak gebruikt ter controle gegevens.  
+BRK mutaties lopen rechtstreeks via Kadaster (niet via SKP)  
+ 
+Er wordt afgesproken de kwaliteitsrapporten onderling te delen.  
+
 
 Reinier (Overijssel):   
 BRK is ingelezen via SKP. Dat ging goed.  
