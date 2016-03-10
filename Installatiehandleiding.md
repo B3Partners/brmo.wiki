@@ -25,6 +25,7 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Uitvoeren “create-brmo-persistence-postgres.sql” op brmo_staging database
 * Uitvoeren “01_create_indexes.sql” op brmo_staging database
 * Uitvoeren “02_insert_default_user.sql” op brmo_staging database
+* Uitvoeren eventuele andere scripts in de db-map (let op juiste db-versie)
 * In de staging database staan ook inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Als superuser uitvoeren op de “brmo_rsgb” database: “grant select on spatial_ref_sys to public;” en “grant select on geometry_columns to public;”
 * Uitvoeren “datamodel_postgres.sql” als user “brmo” op “brmo_rsgb” database
@@ -36,6 +37,7 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Uitvoeren “01_create_indexes.sql” op brmo_staging schema
 * Uitvoeren “02_insert_default_user.sql” op brmo_staging schema
 * Uitvoeren “04_create_triggers_oracle.sql” op brmo_staging schema
+* Uitvoeren eventuele andere scripts in de db-map (let op juiste db-versie)
 * In de brmo_staging schema staan inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Aanmaken user/schema “brmo_rsgb”
 * Uitvoeren “datamodel_oracle.sql” op “brmo_rsgb” schema
@@ -46,6 +48,7 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Uitvoeren “create-brmo-persistence-oracle.sql” op brmo_staging schema
 * Uitvoeren “01_create_indexes.sql” op brmo_staging schema
 * Uitvoeren “02_insert_default_user.sql” op brmo_staging schema
+* Uitvoeren eventuele andere scripts in de db-map (let op juiste db-versie)
 * In de brmo_staging schema staan inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Aanmaken user/schema “brmo_rsgb”
 * Uitvoeren “datamodel_sqlserver.sql” op “brmo_rsgb” schema
