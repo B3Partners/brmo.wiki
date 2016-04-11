@@ -18,6 +18,28 @@ rm GEM-WPL-RELATIE-15122015.zip
 unzip "*.zip" -d standen
 ```
 
+Als je de bestanden per type wilt kunnen laden kun je de volgende commands gebruiken:
+
+```
+cd standen
+md "01 - WPL" 2> nul
+md "02 - PND" 2> nul
+md "03 - OPR" 2> nul
+md "04 - NUM" 2> nul
+md "05 - LIG" 2> nul
+md "06 - STA" 2> nul
+md "07 - VBO" 2> nul
+
+move /-y "*WPL*.zip" "01 - WPL"
+move /-y "*PND*.zip" "02 - PND"
+move /-y "*OPR*.zip" "03 - OPR"
+move /-y "*NUM*.zip" "04 - NUM"
+move /-y "*LIG*.zip" "05 - LIG"
+move /-y "*STA*.zip" "06 - STA"
+move /-y "*VBO*.zip" "07 - VBO"
+
+```
+
 ### screen shots
 
 ![BAG scanner configuratie](Gemeente-georiënteerde-BAG-standen-laden-1.png)
