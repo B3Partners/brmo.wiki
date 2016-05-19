@@ -2,3 +2,5 @@
 
 De provincie Zuid-Holland heeft een aanvulling geschreven op de handleiding mbt de BAG. Via onderstaande link kunt u het document inzien. Als u vragen of opmerkingen heeft, dan horen we deze graag.
 * [Aanvulling handleiding 1.2 (pdf)](https://github.com/B3Partners/brmo/blob/master/docs/Handleiding_BRMO_1_2 aanvullingen.pdf)
+
+Na verwerking van de opmerkingen zal deze aanvulling worden opgenomen in de volgende versie van de handleiding.
