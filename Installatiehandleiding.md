@@ -85,6 +85,7 @@ Download van http://jdbc.postgresql.org/ de laatste JDBC (v3) driver met de vers
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
+        testOnBorrow="true"
     />
     <Resource name="jdbc/brmo/rsgb"
         auth="Container"
@@ -97,6 +98,7 @@ Download van http://jdbc.postgresql.org/ de laatste JDBC (v3) driver met de vers
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
+        testOnBorrow="true"
     />
 ```
 
@@ -117,6 +119,7 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client ins
         validationQuery="select 1 from dual"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
+        testOnBorrow="true"
     />
     <Resource name="jdbc/brmo/rsgb"
         auth="Container"
@@ -131,6 +134,7 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client ins
         validationQuery="select 1 from dual"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
+        testOnBorrow="true"
     />
 ```
 
@@ -150,6 +154,7 @@ Voor SQL server wordt de jDTS driver gebruikt.
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
+        testOnBorrow="true"
     />
     <Resource name="jdbc/brmo/rsgb"
         auth="Container"
@@ -162,8 +167,11 @@ Voor SQL server wordt de jDTS driver gebruikt.
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
+        testOnBorrow="true"
     />
 ```
+
+Zie [deze pagina](http://tomcat.apache.org/tomcat-8.0-doc/jndi-resources-howto.html#JDBC_Data_Sources) voor de Tomcat documentatie.
 
 # Configureren geheugeninstellingen Tomcat
 Voor de goede werking van de BRMO wordt geadviseerd minimaal 2GB RAM toe te wijzen aan Tomcat. Dit is in de service instellingen op de “Java” tab in te stellen. De 2GB is op te delen in de “Maximum memory pool” en de extra Java optie “-XX:MaxPermSize=nnM”. Voor Java 8 is de MaxPermSize optie niet meer nodig.
