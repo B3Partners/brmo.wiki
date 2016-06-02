@@ -2,6 +2,7 @@ In de BRMO zijn de volgende automatische processen beschikbaar:
 
 * [BAGDirectoryScanner](BAGDirectoryScanner)
 * [BGTLightDirectoryScanner](BGTLightDirectoryScanner)
+* [BGTLightOphaalProces](BGTLightOphaalProces)
 * [BRKDirectoryScanner](BRKDirectoryScanner)
 * [WebMirrorBAGDirectoryScanner](WebMirrorBAGDirectoryScanner)
 * [BerichtTransformatieUitvoeren](BerichtTransformatieUitvoeren)
