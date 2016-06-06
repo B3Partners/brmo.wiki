@@ -9,6 +9,8 @@ Verder kunnen (optioneel) een label en een [cron expressie](Geplande-taken-confi
 
 ![configuratie overzicht BGT GML Light ophaal proces](BGTLightOphaalProces.png)
 
+Aangezien het koppelvlak van het Kadaster vrij langzaam is kan het zinvol zijn om meerdere jobs the maken die tegelijkertijd bestanden downloaden (verschillende verzameling grid ids), eea. afhankelijk de capaciteit van de server en bandbreedte.
+
 ## Grid ids bepalen met QGIS
 Met behulp van QGIS kunnen voor een gebied de grid id's worden bepaald.
 Laadt hiervoor de laag `https://www.pdok.nl/download/service/tileinfo.json?dataset=bgt&format=citygml` als geojson in QGIS, zorg dat de projectie op Rijksdriehoek (EPSG:28992) wordt ingesteld voor de laag.
