@@ -4,7 +4,7 @@ Voer een HTTP-POST uit naar /brmo-service/post/_\<basisregistratie\>_ en stuur h
 
 Bij een HTTP 200 respons is het bericht succesvol ontvangen. Elke andere status-code duidt een fout aan, in de HTTP response body staat een foutmelding in plain text. Mogelijk dat in de brmo-service logfile meer informatie staat.
 
-<basisregistratie> kan zijn:
+_\<basisregistratie\>_ kan zijn:
 - bag
 - brk
 - nhr
