@@ -26,4 +26,5 @@ Afwezig:
 * Mario van Wanrooij (Veiligheidsregio Limburg-Noord)
 * Mark Wolters (Veiligheidsregio Limburg-Noord)
 
-# Opening
+# 1. Opening
+## 1a. vaststellen agenda
