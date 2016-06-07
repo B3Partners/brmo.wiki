@@ -28,12 +28,12 @@ Afwezig:
 
 # 1. Opening
 ## a. vaststellen agenda
-## b. veerslag vorig overleg
+## b. verslag vorig overleg
 
 # 2. Terugkoppeling Robin/Chris - BAG
-## mapping analyse
-## filter van BAG
-## woonplaats vanuit openbare ruimte of nummeraanduiding
+* ## mapping analyse
+* ## filter van BAG
+* ## woonplaats vanuit openbare ruimte of nummeraanduiding
 
 # 3. Vragen email Marieke de Jong:
 ## Object ID voor gebruik in ArcGIS
