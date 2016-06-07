@@ -27,4 +27,33 @@ Afwezig:
 * Mark Wolters (Veiligheidsregio Limburg-Noord)
 
 # 1. Opening
-## 1a. vaststellen agenda
+## a. vaststellen agenda
+## b. veerslag vorig overleg
+
+# 2. Terugkoppeling Robin/Chris - BAG
+## mapping analyse
+## filter van BAG
+## woonplaats vanuit openbare ruimte of nummeraanduiding
+
+# 3. Vragen email Marieke de Jong:
+## Object ID voor gebruik in ArcGIS
+## mogelijkheid om de datum van de laatste actualisatie van het Kadaster weer te geven in een viewer?
+
+## 4. RSGB 3.0
+## invoering in fasen
+
+# 5. Nieuwe modules
+## NHR
+## BGT
+
+# 6. Opbouw extra views/services
+## P8
+## Provinciale views (database types)
+## Klantspecifieke services
+
+# 7. Voortgang/aandachtspunten implementatie
+## per gebruiker korte stand van zaken
+
+# 8. Rondvraag
+
+# 9. Sluiting
