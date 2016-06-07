@@ -36,23 +36,23 @@ Afwezig:
 ### woonplaats vanuit openbare ruimte of nummeraanduiding
 
 # 3. Vragen email Marieke de Jong:
-## Object ID voor gebruik in ArcGIS
-## mogelijkheid om de datum van de laatste actualisatie van het Kadaster weer te geven in een viewer?
+### Object ID voor gebruik in ArcGIS
+### mogelijkheid om de datum van de laatste actualisatie van het Kadaster weer te geven in een viewer?
 
 ## 4. RSGB 3.0
-## invoering in fasen
+### invoering in fasen
 
 # 5. Nieuwe modules
-## NHR
-## BGT
+### NHR
+### BGT
 
 # 6. Opbouw extra views/services
-## P8
-## Provinciale views (database types)
-## Klantspecifieke services
+### P8
+### Provinciale views (database types)
+### Klantspecifieke services
 
 # 7. Voortgang/aandachtspunten implementatie
-## per gebruiker korte stand van zaken
+### per gebruiker korte stand van zaken
 
 # 8. Rondvraag
 
