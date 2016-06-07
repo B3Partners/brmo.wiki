@@ -19,6 +19,47 @@ Beveiligen met een wachtwoord via HTTP Basic kan ook worden ingeregeld met Apach
 
 ## Script voor POSTen berichten
 
-Onderstaand bash-script gebruikt wget om berichten uit het bestandssysteem te POSTen naar de brmo-service, en handelt fouten af door berichten te verplaatsen naar een aparte map. Het geeft het totaal aan van het aantal berichten dat is aangeboden.
+Onderstaand bash-script gebruikt curl om gezipte BRK mutatieberichten uit het bestandssysteem te POSTen naar de brmo-service, en handelt fouten af door berichten te verplaatsen naar een aparte map. Het geeft het totaal aan van het aantal berichten dat is aangeboden.
 
-TODO bash script hier plaatsen
+```
+#!/bin/bash
+
+BASE=/directory/met/mutaties
+DIR=$BASE
+
+VERWERKT_DIR=$BASE/verwerkt
+FOUT_DIR=$BASE/fout
+
+
+BRMO_SERVICE=http://localhost:8080/brmo-service/post/brk
+
+mkdir $VERWERKT_DIR 2>/dev/null
+mkdir $FOUT_DIR 2>/dev/null
+
+F_FOUT=0
+F_OK=0
+
+for f in $DIR/*.zip; do
+  V=$(basename $f)
+  echo Inladen mutatiebestand $V...
+
+  CODE_TEST=$(curl -X POST --silent --data-binary @"$f" --output /tmp/curl_out --write-out "%{http_code}" -H "Content-Type: application/octet-stream" $BRMO_SERVICE)
+
+  if [[ $CODE_TEST != 200 ]]; then
+    echo Fout bij laden bestand $f:
+    cat /tmp/curl_out
+    cp $f $FOUT_DIR
+    F_FOUT=$[$F_FOUT +1]
+  else
+    cat /tmp/curl_out
+    cp $f $VERWERKT_DIR
+    F_OK=$[$F_OK +1]
+  fi   
+
+  rm -f $f
+
+done
+
+echo Verwerkt: $F_OK, fouten: $F_FOUT
+
+```
