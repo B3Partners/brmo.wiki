@@ -145,3 +145,64 @@ isOvergedragenAan|fk_1ond_kvk_nummer|1)
 ## Vestiging (vestg, vestg_naam, vestg_activiteit, subject)
 NHR elementen nietCommercieleVestiging en commercieleVestiging.
 
+Eigenschappen *subject*:
+
+NHR element|BRMO kolom|Opmerking
+-----------|----------|---------
+vestigingsnummer|identif|PK, extra namespace prefix
+|clazz|waarde 'VESTIGING'
+|typering|waarde 'VESTIGING'
+bezoekLocatie/binnenlandsAdres/|adres_binnenland|Alleen de waarde van volledigAdres wordt ingevuld indien aanwezig. Geen losse elementen of BAG id's
+bezoekLocatie/buitenlandsAdres|adres_buitenland|Alleen de waarde van volledigAdres wordt ingevuld indien aanwezig.
+naam||Zie vestg.verkorte_naam
+communicatiegegevens|emailadres|Alleen het eerste emailadres
+communicatiegegevens|telefoonnummer|Alleen het eerste telefoonnummer
+communicatiegegevens|fax_nummer|Alleen het eerste faxnummer
+communicatiegegevens|website_url|Alleen de eerste domeinNaam
+postLocatie|pa_postadres_*|Alleen ingevuld indien postbusnummer element aanwezig is. 
+postLocatie//bagId|fk_15aoa_identif|Alleen binnenlands adres
+postLocatie/buitenlandsAdres|Ontbreekt|
+
+Eigenschappen *vestg*:
+
+NHR element|BRMO kolom|Opmerking
+-----------|----------|---------
+registratie/datumAanvang|datum_aanvang|Speciale kolom, mogelijk leeg
+registratie/datumEinde|datum_einde_geldig|Speciale kolom, geen archivering
+vestigingsnummer|sc_identif|PK, extra namespace prefix
+datumVoortzetting|datum_voortzetting|
+nietCommercieleVestiging|typering|'Niet-commerciele vestiging'
+commercieleVestiging|typering|'Commerciele vestiging'
+activiteiten/omschrijving|activiteit_omschr|
+activiteiten/import||
+activiteiten/export||
+activiteiten/hoofdSbiActiviteit||TODO, koppeltabel maken
+activiteiten/sbiActiviteit||TODO, koppeltabel maken
+eersteHandelsnaam||Geen testcase
+ |verkorte_naam|Eerste 45 tekens van eersteHandelsnaam (indien aanwezig) of eerste handeltOnder
+handeltOnder|vestg_naam.naam|0..n (BRMO 500 lang, NHR 625). In BRMO geen volgorde, is dit belangrijk?
+fulltimeWerkzamePersonen|fulltime_werkzame_mannen|1)
+ |fulltime_werkzame_vrouwen|1)
+parttimeWerkzamePersonen|parttime_werkzame_mannen|1)
+ |parttime_werkzame_vrouwen|1)
+totaalWerkzamePersonen|fulltime_werkzame_mannen|1)
+bezoekLocatie/toevoegingAdres|toevoeging_adres|
+ookGenoemd||Niet in RSGB
+
+1) In het NHR wordt aantal werkzame personen niet uitgesplitst in mannen en vrouwen zoals in RSGB, daarom worden alleen de mannelijke kolommen gevuld. Indien fulltimeWerkzamePersonen en parttimeWerkzamePersonen  beide aanwezig zijn worden de fulltime_werkzame_mannen en parttime_werkzame_mannen kolommen gevuld, indien totaalWerkzamePersonen aanwezig is wordt alleen fulltime_werkzame_mannen gevuld.
+
+Relaties vestiging:
+
+NHR element|BRMO kolom|Opmerking
+-----------|----------|---------
+wordtUitgeoefendDoor|fk_15ond_kvk_nummer|Foreign key naar onderneming, 1)
+ |fk_16tgo_identif|Nee, 2)
+ |fk_17mac_kvk_nummer|
+ |fk_18ves_sc_identif|TODO 'is samengevoegd met' 
+ |fk_19mac_kvk_nummer|TODO 'is hoofdvestiging van' (wordtGeleidVanuit)
+activiteit||3)
+isBijeengevoegdMet||TODO Wat is het verschil met samengevoegd?
+
+1) fk_15ond_kvk_nummer wordt alleen gehaald uit parent element van vestiging, niet uit wordtUitgeoefendDoor. NHR berichten met Vestiging als hoofdelement van inhoud worden dus niet ondersteund.  
+2) 'heeft hoofdlocatie in of op' als koppeling naar een BAG benoemd_obj is leuk bedacht maar kan niet worden gevuld vanuit de NHR gegevenscatalogus  
+3) Koppeltabel vestg_activiteit(fk_vestg_nummer, fk_sbi_activiteit_code, indicatie_hoofdactiviteit)
