@@ -1,6 +1,7 @@
 * [BRMO](https://github.com/B3Partners/brmo/wiki)
 * [Architectuurplaat](https://github.com/B3Partners/brmo/wiki/Architectuurplaat)
 * [BRMO-componenten](https://github.com/B3Partners/brmo/wiki/BRMO-componenten)
+* [Mapping basisregistraties](https://github.com/B3Partners/brmo/wiki/Mapping-basisregistraties)
 * [Laadproces](https://github.com/B3Partners/brmo/wiki/Laadproces)
 * [FAQ](https://github.com/B3Partners/brmo/wiki/FAQ-(veel-gestelde-vragen-en-bijzonderheden))
 * [Installatiehandleiding](https://github.com/B3Partners/brmo/wiki/Installatiehandleiding)
