@@ -60,6 +60,16 @@ De commercieleVestiging en nietCommercieleVestiging objecten worden afgesplitst 
 Bij het transformeren van een maatschappelijkeActiviteit worden geen vestigingen omgezet in RSGB, omdat deze afgesplitst zijn. Onderneming, alhoewel ook als los product opvraagbaar, is altijd (?) gekoppeld aan een maatschappelijkeActiviteit met hetzelfde kvkNummer. Deze wordt voorlopig niet opgesplitst.
 De subelementen van heeftAlsEigenaar worden afgesplitst.
 
+# Zelf verzonnen namespace voor NHR objecten
+
+Zie [deze XSL stylesheet](https://github.com/B3Partners/brmo/blob/master/brmo-loader/src/main/resources/xsl/nhr-object-ref.xsl).
+
+De NHR gebruikt geen unieke identifiers met namespace zoals in de BRK. Dit kan tot een clash leiden in gemeenschappelijke superclass tabellen zoals subject. Daarom wordt bijvoorbeeld een vestigingsnummer geprefixed met de zelf verzonnen namespace 'nhr.comVestg.' of 'nhr.nietComVestg', omdat in subject ook andere classes met andere keys kunnen komen. Zonder prefix zouden deze clashen. Hier wordt niet de code 31 voor gebruikt zoals in RSGB 2.2 pagina 441, een namespace is duidelijker dan een numerieke code en de BRK gebruikt al namespaces.
+
+Een authentiek NHR-object zal dus een ander ID hebben dan hetzelfde object als comfort-data uit de BRK, ook al hebben ze hetzelfde kvk nummer. Het object kan dus ook niet geupgrade worden van comfort naar authentiek. 
+
+Het is wel mogelijk om de lijst met kvk nummers van comfort-data te gebruiken om authentieke objecten bij de NHR Dataservice op te halen en in te laden. Via een view kan bij een zakelijk recht van een kadastraal object de authentieke NHR-objecten gejoined worden.
+
 # Mapping naar RSGB
 
 De mapping naar RSGB wordt gedaan door [deze XSL stylesheet](https://github.com/B3Partners/brmo/blob/master/brmo-loader/src/main/resources/xsl/nhr-to-rsgb-xml.xsl).
@@ -131,3 +141,7 @@ heeftOvergenomenVan||
 isOvergedragenAan|fk_1ond_kvk_nummer|1)
 
 1) isOvergedragenAan wordt in NHR via het OndernemingRelatieRegistratieType geregistreerd met datum aanvang en datum einde, in RSGB 2.2 niet. In RSGB 3.0 is dit afwezig. Geen testcase voor aanwezig, alleen een kvk_nummer in de kolom zetten is niet voldoende. Dus of de foreign key verwijderen of, indien de onderneming waaraan is overgedragen in het product is opgenomen (is niet duidelijk zonder testcase), deze onderneming eerst (recursief) inserten. Voorlopig wordt dit genegeerd.
+
+## Vestiging (vestg, vestg_naam, vestg_activiteit, subject)
+NHR elementen nietCommercieleVestiging en commercieleVestiging.
+
