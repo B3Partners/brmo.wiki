@@ -8,4 +8,4 @@ Op deze plaats worden de verslagen van het gebruikersoverleg BRMO geplaatst.
 
 Het volgende overleg vindt plaats op 14 september 2016.  
  
-[Verbeteringen sinds 1 3 2016](https://github.com/B3Partners/brmo/wiki/Vebeteringen_sinds_01_03_2016)  
+
