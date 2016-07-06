@@ -50,10 +50,7 @@ In een BAG-stand kan ook de historie worden opgegenomen. De BRMO negeert deze hi
 Opmerking Gelderland mbt BAG; SKP gaat BAG mutaties leveren. Dit is technisch OK maar er zal wel een behoorlijk achterstand moeten worden ingehaald. SKP gebruikt Digilevering hiervoor en dan worden mutaties van heel NL doorgestuurd. Op zich is voor de BRMO geen probleem, maar de mutaties buiten het oorspronkelijke gebied wordt wel gewoon toegevoegd (geen filter hierop). Het is ook mogelijk een mutatie abonnement (per maand of dag) aan te schaffen bij Kadaster?
 Via B3P worden de maandmutaties gratis aangeboden.
 
-### mapping analyse
-### filter van BAG
-
-### woonplaats vanuit openbare ruimte of nummeraanduiding
+Tot slot dient gekeken worden naar het puntobject van de verblijfsobjecten in een pand. Dit is vooral van belang bij appartementen. Als een selectie op basis van locatie gedaan wordt dan moet men zich realiseren dat het verblijfsobject op een willekeurige plaats in het pand geplaatst kan zijn. Ook de views moeten hierop nagekeken worden.
 
 # 3. Vragen email Marieke de Jong:
 ### Object ID voor gebruik in ArcGIS
