@@ -66,10 +66,19 @@ De burgelijke gemeente en de kadastrale gemeente zijn niet een-op-een gelijk. Er
 
 ## 4. RSGB 3.0
 ### invoering in fasen
+B3P geeft aan dat er geen big bang overgang naar RSGB 3.0 komt. Per basisregistratie wordt de update geleidelijk gedaan. Iedereen is het daarmee eens.
 
 # 5. Nieuwe modules
-### NHR
-### BGT
+Aan de BRMO zijn NHR en BGT modules toegevoegd. Corné (Prov. Drenthe) is aan het testen. 
+Het NHR schema is complex. Tot nu toe gaat het goed. Corne legt uit hoe NHR berichten in de BRMO komen. Via HR services (soap koppeling) worden mutaties opgehaald en deze worden in de BRMO geladen. Via een pilot (1 juni?) worden eenmalig alle bedrijven als set opgehaald. Vervolgens komen de mutaties via digilevering.
+Bij Noord Brabant wordt een keer per jaar LISA gebruikt om de NHR gegevens op te halen en te actualiseren. Een nadeel is dat de gegevens niet up-to-date zijn.
+
+Bij BGT worden tegels bv. 2x2km opgehaald en in de database geplaatst.
+Deze kun je periodiek laten lopen (kun je zelf opgeven:1x per maand?). De oude tegels worden  verwijderen en de nieuwe neergezet.
+
+Marco: plan van PZH is BGT in BRMO op te nemen.
+Carel: beheer wordt al gedaan door provincie in andere applicatie.
+BGT wordt meer gebruikt bij de gemeentes (monitoring) dan bij de provincies.
 
 # 6. Opbouw extra views/services
 ### P8
