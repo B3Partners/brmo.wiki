@@ -27,12 +27,29 @@ Afwezig:
 * Mark Wolters (Veiligheidsregio Limburg-Noord)
 
 # 1. Opening
+Chris opent de vergadering en heet de aanwezigen welkom in het bijzonder Dini Scheffer en Jacques Zeguers die voor het eerst deel nemen aan het BRMO overleg.
 ## a. vaststellen agenda
+Aangezien Robin Wevers (PZH) afwezig is, zal alleen Chris in grote lijnen terugkoppeling geven;zie agendapunt 2. Bij de volgende vergadering zal dit onderwerp uitgebreid worden besproken.
 ## b. verslag vorig overleg
+Het verslag van vorige keer wordt goedgekeurd.
 
 # 2. Terugkoppeling Robin/Chris - BAG
+Robin Wevers (BAG expert bij PZH) heeft een document opgesteld “Aanvullingen handleiding BRMO”
+(zie [wiki](https://github.com/B3Partners/brmo/wiki/Handleidingen) )
+
+Chris geeft hier korte uitleg over:
+Inactieve gegevens: In de BAG komen soms mutaties voor met ingangsdatum in de toekomst, deze moeten nog niet worden opgenomen in de huidige tabellen. Hier is een oplossing voor bedacht. Deze mutaties worden 'geparkeerd' in de staging-database, en later op het juiste tijdstip alsnog toegevoegd aan de huidige tabellen. 
+
+Inactieve gegevens ontstaan ook bij synchronisaties tussen de BAG in een gemeente en de BAG Landelijke Voorziening. Hier is nog geen oplossing voor bedacht. Moeten deze gegevens later wel toegevoegd/gecorrigeerd worden? Bij de volgende vergadering zal hierover gediscussieerd worden/wordt beslissing genomen.
+
+Robin heeft alle relaties tussen BAG tabellen in BRMO opgeschreven. (zie tabel handleiding)
+De begrippenlijst moet gesynchroniseerd worden (dit volgt na volgend overleg) 
+
+In een BAG-stand kan ook de historie worden opgegenomen. De BRMO negeert deze historie en haalt alleen de huidige stand uit de standlevering. Dit is om de verschillende basisregistraties op de zelfde manier te behandelen. De vraag is: Wordt dit vaak gebruikt? Soms wel bv. om te zien hoe de steden groeien.  Op dit moment wordt de historie niet opgebouwd, technisch gezien is dit wel mogelijk.
+
 ### mapping analyse
 ### filter van BAG
+
 ### woonplaats vanuit openbare ruimte of nummeraanduiding
 
 # 3. Vragen email Marieke de Jong:
