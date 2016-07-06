@@ -129,5 +129,8 @@ In BRK – standlevering – ontbreken objecten, via SKP- op BRMO server – dat
 Daarnaast Problemen met de certificaten Kadaster, en contracten Digilevering: hierdoor duurt het langer dan verwacht
 
 # 8. Rondvraag
-
+P8view Drenthe is klaar (Maaike heeft deze aangepast op Oracle)
+Jacques vraagt zich af waarom SKP alleen op vrijdag (1dag) open is! 
+Gebruikers willen soms weten wat de status van de informatie van de kolom is: authentiek of comfort. Deze info staat nu in een aparte tabel waarover een join gelegd kan worden. Op die manier kan de gebruiker geinformeerd worden.
 # 9. Sluiting
+De nieuwe vergadering zal plaatsvinden op 14 september 2016 (bij BIJ12, vergaderruimte In het Bos)
