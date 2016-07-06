@@ -47,6 +47,9 @@ De begrippenlijst moet gesynchroniseerd worden (dit volgt na volgend overleg)
 
 In een BAG-stand kan ook de historie worden opgegenomen. De BRMO negeert deze historie en haalt alleen de huidige stand uit de standlevering. Dit is om de verschillende basisregistraties op de zelfde manier te behandelen. De vraag is: Wordt dit vaak gebruikt? Soms wel bv. om te zien hoe de steden groeien.  Op dit moment wordt de historie niet opgebouwd, technisch gezien is dit wel mogelijk.
 
+Opmerking Gelderland mbt BAG; SKP gaat BAG mutaties leveren. Dit is technisch OK maar er zal wel een behoorlijk achterstand moeten worden ingehaald. SKP gebruikt Digilevering hiervoor en dan worden mutaties van heel NL doorgestuurd. Op zich is voor de BRMO geen probleem, maar de mutaties buiten het oorspronkelijke gebied wordt wel gewoon toegevoegd (geen filter hierop). Het is ook mogelijk een mutatie abonnement (per maand of dag) aan te schaffen bij Kadaster?
+Via B3P worden de maandmutaties gratis aangeboden.
+
 ### mapping analyse
 ### filter van BAG
 
