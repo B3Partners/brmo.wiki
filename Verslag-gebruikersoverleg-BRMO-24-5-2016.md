@@ -52,7 +52,7 @@ Via B3P worden de maandmutaties gratis aangeboden.
 
 Tot slot dient gekeken worden naar het puntobject van de verblijfsobjecten in een pand. Dit is vooral van belang bij appartementen. Als een selectie op basis van locatie gedaan wordt dan moet men zich realiseren dat het verblijfsobject op een willekeurige plaats in het pand geplaatst kan zijn. Ook de views moeten hierop nagekeken worden.
 
-# 3. Vragen email Marieke de Jong:
+# 3. Vragen per email:
 ### Object ID voor gebruik in ArcGIS
 Sommige object ID's die gebruikt worden zijn niet geschikt voor ArcGIS. (je moet een uniek nummer hebben)
 Wens: object ID toevoegen aan alle views. B3P gaat dit uitvoeren.
@@ -61,6 +61,8 @@ Wens: object ID toevoegen aan alle views. B3P gaat dit uitvoeren.
 Men wil weten hoe actueel een object is. Aan de datum van een object kun je niet zien of het onlangs gecontroleerd is of er een update is geweest (ofwel er was geen update gedaan ofwel het object is niet veranderd). Info is wel beschikbaar in staging-database, maar dan zou je een join moeten maken met alle datatabellen: complex en traag.
 Een soap service kan info geven over de datum van de laatste mutatie, beter zou zijn om zo'n service in staging database te hebben. Metadata zou hierbij de mooiste oplossing zijn. (view waarbij datum steeds uit staging database wordt opgehaald). B3P gaat nog hierover nadenken (beslissing bij de volgende vergadering)?
 Er is ook twijfel in hoeverre dit gebruikt gaat worden.
+
+De burgelijke gemeente en de kadastrale gemeente zijn niet een-op-een gelijk. Er is wel behoefte aan de vulling van de tabel van de kadastrale gemeente met een geometrie. B3P zal een voorstel doen om die tabel eenmalig te genereren.
 
 ## 4. RSGB 3.0
 ### invoering in fasen
