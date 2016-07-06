@@ -92,7 +92,41 @@ Hein: snelheid P8 views checken bij de andere provincies; zoeken in database- wa
 B3P zal views van Sven vergelijken met de algemene views; er zitten mogelijk doublures in.
 
 # 7. Voortgang/aandachtspunten implementatie
-### per gebruiker korte stand van zaken
+Dick (Wetterskip Fryslan) : niet verder gekomen ivm verhuizing. 
+Postgres database draait op dit moment bij B3P maar ze willen deze intern hebben draaien (ivm authorisatie, beveiliging persoons- gegevens)
+
+Jacques (Prv. Limburg): sinds een maand zijn ze bezig met het inladen van de data, eerst BRK berichten
+daarna BAG en misschien BGT
+
+Hein (Zeeland): BRK – berichten soms te groot, gaat niet automatisch via SKP, de laatste mutaties van 23 april!
+BGT- apart traject
+Bezig met ESRI – BRMO – capaciteit problemen – ze hebben meer mensen nodig
+
+Dini (Prov. Gelderland): sinds 2 maanden bezig met BR, vooral uitzoeken wat wel/niet loopt
+Laatste berichten van BRK van 5 april! Ze lopen achter.
+Bij PDOK recente data ophalen  – stand van zaken in beeld brengen
+
+Carel (Prov. Gelderland): test Kadaster van 2 gemeentes– 0 levering BAG – 49 regels niet correct -geen geometrie. Volgens Chris komt dit regelmatig voor.
+Software is geüpdatet
+standlevering BAG
+BRK wordt gebruikt (proces B3P loopt goed)
+De aangeleverde gegevens van Kadaster zijn niet altijd correct. 
+Problemen van Kadaster verzamelen – vanuit provincies (via werkgroep content; zie ook verslag vorige vergadering). 
+Actie: Carel zal contact opnemen met Peter vd Zwaan.
+
+Corné (Prov. Drenthe) : BRK is in productie
+ –een aantal RSGB_NOK berichten in de de staging database: foutmelding 28992?
+Kees-Jan (van B3P) is ermee bezig. Geometrie ?aantal records zonder referentie? 
+Mogelijke oplossing: Kadaster moet de gegevens opnieuw versturen.
+NHR koppeling wordt getest
+BAG laden – heel NL was te groot, nu alleen Drenthe en Groningen 
+
+Reinier (Prov. Overijssel): de aangeleverde berichten van Kadaster waren een paar keer niet correct!
+
+Niels/Marco (PZH): ze gaan BAG en BRK inladen
+Eerst hebben ze zelf BAG ingeladen, maar dat gaf veel fouten. Vervolgens bij B3P. Uiteindelijk is het gelukt ; initieel geladen
+In BRK – standlevering – ontbreken objecten, via SKP- op BRMO server – datums ontbreken, al bij aanlevering van Kadaster
+Daarnaast Problemen met de certificaten Kadaster, en contracten Digilevering: hierdoor duurt het langer dan verwacht
 
 # 8. Rondvraag
 
