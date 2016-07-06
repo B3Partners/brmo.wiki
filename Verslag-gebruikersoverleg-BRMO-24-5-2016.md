@@ -54,7 +54,13 @@ Tot slot dient gekeken worden naar het puntobject van de verblijfsobjecten in ee
 
 # 3. Vragen email Marieke de Jong:
 ### Object ID voor gebruik in ArcGIS
+Sommige object ID's die gebruikt worden zijn niet geschikt voor ArcGIS. (je moet een uniek nummer hebben)
+Wens: object ID toevoegen aan alle views. B3P gaat dit uitvoeren.
+
 ### mogelijkheid om de datum van de laatste actualisatie van het Kadaster weer te geven in een viewer?
+Men wil weten hoe actueel een object is. Aan de datum van een object kun je niet zien of het onlangs gecontroleerd is of er een update is geweest (ofwel er was geen update gedaan ofwel het object is niet veranderd). Info is wel beschikbaar in staging-database, maar dan zou je een join moeten maken met alle datatabellen: complex en traag.
+Een soap service kan info geven over de datum van de laatste mutatie, beter zou zijn om zo'n service in staging database te hebben. Metadata zou hierbij de mooiste oplossing zijn. (view waarbij datum steeds uit staging database wordt opgehaald). B3P gaat nog hierover nadenken (beslissing bij de volgende vergadering)?
+Er is ook twijfel in hoeverre dit gebruikt gaat worden.
 
 ## 4. RSGB 3.0
 ### invoering in fasen
