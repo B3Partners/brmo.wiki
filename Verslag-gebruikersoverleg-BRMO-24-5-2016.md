@@ -82,8 +82,14 @@ BGT wordt meer gebruikt bij de gemeentes (monitoring) dan bij de provincies.
 
 # 6. Opbouw extra views/services
 ### P8
-### Provinciale views (database types)
+B3P loopt achter door tijdgebrek. 
+Maaike heeft P8 views van Drenthe omgezet naar Oracle. Ze zal deze op github plaatsen.
+Rechten: zakelijke rechten komen altijd mee, P8 views gebruiken geen filters (alle rechten worden opgehaald)
+Soms is de oplossing: de juiste filter toepassen. (zie email Dick)
+Hein: snelheid P8 views checken bij de andere provincies; zoeken in database- wanneer index niet wordt gebruikt gaat dit traag)
+
 ### Klantspecifieke services
+B3P zal views van Sven vergelijken met de algemene views; er zitten mogelijk doublures in.
 
 # 7. Voortgang/aandachtspunten implementatie
 ### per gebruiker korte stand van zaken
