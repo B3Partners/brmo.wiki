@@ -13,22 +13,24 @@ De data uit de basisregistraties wordt verzameld in één database op het LAN;
 Deze database wordt ontsloten door een server met GIS en SOAP services;
 De berichten worden via een push of pull mechanisme en via de cloud/internet opgehaald bij de landelijke voorzieningen.
 
-* A: Dit is de meest eenvoudige configuratie. De BRMO-service staat in de DMZ en is endpoint voor pushmechanismen (bv BAG mutaties), maar initieert ook communicatie voor pullmechanismen (bv. BRK mutaties). De BRMO-service schrijft de resultaten zelf in de database op het LAN.
-* B: Bij deze configuratie wordt een isolatie gecreëerd doordat twee instanties van de BRMO-service worden geïnstalleerd. De instantie in de DMZ zorgt voor de communicatie met de landelijke voorziening via zowel push- als pullmechanismen. De ontvangen berichten worden op een fileserver in de DMZ geplaatst. Een tweede instantie van BRMO-service staat op het LAN en haalt de berichten op van de fileserver in de DMZ. Deze BRMO-service schrijft de resultaten dan weer in de database op het LAN.
-* C: Bij deze configuratie wordt een ESB ingezet voor de distributie van de berichten. Er zijn weer twee instanties van BRMO-service, maar in plaats van een fileserver wordt nu de ESB ingezet. Deze ESB ontvangt de berichten van de BRMO-service in de DMZ en levert deze af bij de BRMO-service op het LAN.  Deze BRMO-service schrijft de resultaten dan weer in de database op het LAN. Vanzelfsprekend kunnen ook andere applicaties de berichten van de ESB afnemen.
-* D: Bij deze configuratie ligt de verantwoordelijkheid voor het ophalen van de berichten volledig bij de ESB. Deze functie van BRMO-service wordt niet gebruikt. De ESB levert de berichten af bij de BRMO-service op het LAN. Deze BRMO-service schrijft de resultaten dan weer in de database op het LAN.
+ - **A** Dit is de meest eenvoudige configuratie. De BRMO-service staat in de DMZ en is endpoint voor pushmechanismen (bv BAG mutaties), maar initieert ook communicatie voor pullmechanismen (bv. BRK mutaties). De BRMO-service schrijft de resultaten zelf in de database op het LAN.
+ - **B** Bij deze configuratie wordt een isolatie gecreëerd doordat twee instanties van de BRMO-service worden geïnstalleerd. De instantie in de DMZ zorgt voor de communicatie met de landelijke voorziening via zowel push- als pullmechanismen. De ontvangen berichten worden op een fileserver in de DMZ geplaatst. Een tweede instantie van BRMO-service staat op het LAN en haalt de berichten op van de fileserver in de DMZ. Deze BRMO-service schrijft de resultaten dan weer in de database op het LAN.
+ - **C** Bij deze configuratie wordt een ESB ingezet voor de distributie van de berichten. Er zijn weer twee instanties van BRMO-service, maar in plaats van een fileserver wordt nu de ESB ingezet. Deze ESB ontvangt de berichten van de BRMO-service in de DMZ en levert deze af bij de BRMO-service op het LAN.  Deze BRMO-service schrijft de resultaten dan weer in de database op het LAN. Vanzelfsprekend kunnen ook andere applicaties de berichten van de ESB afnemen.
+ - **D** Bij deze configuratie ligt de verantwoordelijkheid voor het ophalen van de berichten volledig bij de ESB. Deze functie van BRMO-service wordt niet gebruikt. De ESB levert de berichten af bij de BRMO-service op het LAN. Deze BRMO-service schrijft de resultaten dan weer in de database op het LAN.
 
 # Databaseserver installatie [Postgresql]
 * Aanmaken postgresql gebruiker “brmo” met hetzelfde wachtwoord
-* Aanmaken databases “brmo_staging” en “brmo_rsgb” met owner “brmo”
-* Postgis extensie installeren op “brmo_rsgb” database via SQL (als superuser):
-* Uitvoeren “create-brmo-persistence-postgres.sql” op brmo_staging database
+* Aanmaken databases “brmo_staging”, “brmo_rsgb” met owner “brmo”
+* Aanmaken van een schema "rsgbbgt"
+* Postgis extensie installeren op “brmo_rsgb” database (public en rsgbbgt schema) via SQL (als superuser):
+* Uitvoeren “create-brmo-persistence-postgres.sql” op brmo_staging database, `public` schema
 * Uitvoeren “01_create_indexes.sql” op brmo_staging database
 * Uitvoeren “02_insert_default_user.sql” op brmo_staging database
 * Uitvoeren eventuele andere scripts in de db-map (let op juiste db-versie)
 * In de staging database staan ook inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Als superuser uitvoeren op de “brmo_rsgb” database: “grant select on spatial_ref_sys to public;” en “grant select on geometry_columns to public;”
-* Uitvoeren “datamodel_postgres.sql” als user “brmo” op “brmo_rsgb” database
+* Uitvoeren “datamodel_postgres.sql” als user “brmo” op “brmo_rsgb” database, `public` schema
+* Uitvoeren “create_rsgb_bgt.sql” op brmo_staging database, `rsgbbgt` schema
 * Let op dat de applicatieserver moet kunnen verbinden met de databaseserver. PostgreSQL instellingen hiervoor staan in “pg_hba.conf”.
 
 # Databaseserver installatie [Oracle]
@@ -40,7 +42,9 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Uitvoeren eventuele andere scripts in de db-map (let op juiste db-versie)
 * In de brmo_staging schema staan inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Aanmaken user/schema “brmo_rsgb”
+* Aanmaken user/schema “brmo_rsgbbgt” 
 * Uitvoeren “datamodel_oracle.sql” op “brmo_rsgb” schema
+* Uitvoeren “create_rsgb_bgt.sql” op “brmo_rsgbbgt” schema
 * Let op dat de applicatieserver moet kunnen verbinden met de databaseserver.
 
 # Databaseserver installatie [SQL server]
@@ -51,14 +55,18 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Uitvoeren eventuele andere scripts in de db-map (let op juiste db-versie)
 * In de brmo_staging schema staan inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Aanmaken user/schema “brmo_rsgb”
+* Aanmaken user/schema “brmo_rsgbbgt” of een subschema in de brmo_rsgb database
 * Uitvoeren “datamodel_sqlserver.sql” op “brmo_rsgb” schema
+* Uitvoeren “create_rsgb_bgt.sql” op “brmo_rsgbbgt” schema
 * Let op dat de applicatieserver moet kunnen verbinden met de databaseserver.
+
+Als er een BGT subschema wordt gebruikt in SQL server (niet `dbo` waarin rsgb zit) dan moet voor dat met een andere dan de reguliere rsgb gebruiker worden benaderd welk dat schema als dafault heeft ingesteld staan, dit omdat de jDTS driver geen schema selectie ondersteund.
 
 **NB** De scripts voor het maken van de database schema's kunnen niet in MS SSQL Server Management Studio worden gedraaid vanwege de manier waarop deze jobs als batch uitvoert. Gebruik van deze tool levert eldingen op als `CREATE VIEW must be the first statement in a batch`. De installatie sql scripts moeten dus vanaf de commandline worden uitgevoerd of met een andere tool. De portable versie van [heidisql](http://www.heidisql.com/download.php) is met succes gebruikt.
 
 # Let op!
 
-Bij gebruik van bepaalde SQL-tools, zoals Toad of sqlplus (maar bijvoorbeeld niet DbVisualiser) worden tekens als & of %, zelfs als deze in een tekenreeks waarde staan, aangezien als query parameter. In het datamodel_oracle.sql script staan INSERT statements voor de tabellen 'wijk' en 'buurt' met & tekens. Zet bij het gebruik van deze tools dan bovenaan het script:
+Bij gebruik van bepaalde SQL-tools, zoals Toad of sqlplus (maar bijvoorbeeld niet DbVisualiser) worden tekens als & of %, zelfs als deze in een tekenreeks waarde staan, aangezien als query parameter. In het datamodel_oracle.sql script staan INSERT statements voor de tabellen 'wijk' en 'buurt' met & tekens. Zet bij het gebruik van deze tools dan bovenaan het script de regel:
 
 `SET DEFINE OFF;`
 
@@ -70,9 +78,9 @@ Op de server is deze instantie met de volgende configuratie geïnstalleerd (admi
 # Configureren JNDI data sources
 Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. Voeg na “\<GlobalNamingResources\>” de configuratieregels voor de JNDI data sources toe met de juiste connectiegegevens (gebruikersnaam/wachtwoord, database naam en hostname). 
 
-###Voor Postgres
+### Voor Postgres
 
-Download van http://jdbc.postgresql.org/ de laatste JDBC (v3) driver met de versie die overeenkomt met de geïnstalleerde PostgreSQL. Plaats het JAR bestand in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie.
+Download van http://jdbc.postgresql.org/ de laatste JDBC (v4 of v41) driver met de versie die overeenkomt met de geïnstalleerde PostgreSQL. Plaats het JAR bestand in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie.
 ```
     <Resource name="jdbc/brmo/staging"
         auth="Container"
@@ -81,7 +89,7 @@ Download van http://jdbc.postgresql.org/ de laatste JDBC (v3) driver met de vers
         password="**"
         driverClassName="org.postgresql.Driver"
         url="jdbc:postgresql://hostname/staging"
-        maxActive="40"
+        maxTotal="40"
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
@@ -93,16 +101,31 @@ Download van http://jdbc.postgresql.org/ de laatste JDBC (v3) driver met de vers
         username="rsgb"
         password="**"
         driverClassName="org.postgresql.Driver"
-        url="jdbc:postgresql://hostname/rsgb"
-        maxActive="40"
+        schema="public"
+        url="jdbc:postgresql://hostname/rsgb?currentSchema=public,searchpath=public"
+        maxTotal="40"
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
     />
+
+	<Resource name="jdbc/brmo/rsgbbgt"
+		auth="Container"
+		type="javax.sql.DataSource"
+		username="rsgb"
+		password="rsgb"
+		schema="rsgbbgt"
+		driverClassName="org.postgresql.Driver"
+		url="jdbc:postgresql://hostname/rsgb?currentSchema=rsgbbgt,searchpath=rsgbbgt,public"
+		maxTotal="40"
+		validationQuery="select 1"
+		timeBetweenEvictionRunsMillis="30000"
+		minEvictableIdleTimeMillis="5000"
+	/>
 ```
 
-###Voor Oracle
+### Voor Oracle
 
 Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client installatie nodig. Plaats ojdbc6.jar of ojdbc7.jar in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie. Let op dat de laatste versie van de driver gebruikt wordt.
 ```
@@ -136,9 +159,25 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client ins
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
     />
+    <Resource name="jdbc/brmo/rsgbbgt"
+        auth="Container"
+        type="javax.sql.DataSource"
+        driverClassName="oracle.jdbc.driver.OracleDriver"
+        url="jdbc:oracle:thin:@hostname:1521:orcl"
+        username="brmo_rsgbbgt"
+        password="**"
+        maxActive="100"
+        maxIdle="30"
+        maxWait="8000"
+        validationQuery="select 1 from dual"
+        timeBetweenEvictionRunsMillis="30000"
+        minEvictableIdleTimeMillis="5000"
+        testOnBorrow="true"
+    />
+    
 ```
 
-###SQL server
+### MS SQL server
 
 Voor SQL server wordt de jDTS driver gebruikt.
 
@@ -157,6 +196,19 @@ Voor SQL server wordt de jDTS driver gebruikt.
         testOnBorrow="true"
     />
     <Resource name="jdbc/brmo/rsgb"
+        auth="Container"
+        type="javax.sql.DataSource"
+        username="XXXX"
+        password="XXXX"
+        driverClassName="net.sourceforge.jtds.jdbc.Driver"
+        url="jdbc:jtds:sqlserver://HOSTNAME:1433/rsgb;instance=INSTANCE"
+        maxActive="40"
+        validationQuery="select 1"
+        timeBetweenEvictionRunsMillis="30000"
+        minEvictableIdleTimeMillis="5000"
+        testOnBorrow="true"
+    />
+    <Resource name="jdbc/brmo/rsgbbgt"
         auth="Container"
         type="javax.sql.DataSource"
         username="XXXX"
@@ -195,6 +247,9 @@ In de BRMO wordt de Open-Source tool NLExtract gebruikt om de BAG in te laden in
 
 ## BAG en BRK - mutaties
 Mutaties kunnen worden verstuurd naar de brmo-service webapp. Deze moet dus via Internet bereikbaar zijn om de mutaties te ontvangen. De service verwacht deze als een HTTP POST op http://<adres-vanserver>:<poort>/brmo-service/post/bag (of brk)
+
+## BGT laden
+Op dit moment wordt het [laden van BGT in GML Light formaat ondersteund](BGT-laden).
 
 # Geoserver
 Zie www.geoserver.org. Download de “Web Archive (war) for servlet containers.” en deploy deze. http://docs.geoserver.org/stable/en/user/installation/war.html
