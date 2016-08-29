@@ -384,7 +384,7 @@ De volgende tabel levert meer detail en geeft de mapping per kolom in een BRMO t
 | zak_recht_aantek               | fk_5zkr_kadaster_identif      | brk      | gevuld  | recht:Aantekening//heeftBetrekkingOp                                                             |                                                                                                         |                                                                 | [FK] , FK naar zak_recht.kadaster_identif: "behoort bij"                                                                                               |
 | zak_recht_aantek               | kadaster_identif_aantek_recht | brk      | gevuld  | recht:Aantekening/identificatie                                                                  |                                                                                                         |                                                                 | [PK]  - Kadaster identificatie aantekening recht'                                                                                                      |
 
-De mapping is vaak het resultaat van een berekening welke niet in een tabel te beschrijven is. Zie hieronder de echte mapping in de transformatie stylesheets.
+De mapping is vaak het resultaat van een berekening welke niet eenvoudig in een tabel beschreven kan worden. Zie hieronder de echte mapping in de transformatie stylesheets.
 
 * [BRK](https://github.com/B3Partners/brmo/blob/master/brmo-loader/src/main/resources/xsl/brk-snapshot-to-rsgb-xml.xsl) (XSL stylesheet)
 * [BAG](https://github.com/B3Partners/brmo/blob/master/brmo-loader/src/main/resources/xsl/bag-mutatie-to-rsgb-xml.xsl) (XSL stylesheet)
