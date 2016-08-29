@@ -61,6 +61,7 @@ De basisregistraties BAG, BRK en NHR worden geladen in de BRMO volgens de hiervo
 | zak_recht                      | brk     | deels gevuld | RSGB class ZAKELIJK RECHT                                                                                                                                                     |   |
 | zak_recht_aantek               | brk     | deels gevuld | RSGB class ZAKELIJK RECHT AANTEKENING                                                                                                                                         |   |
 
+Op de pagina [Mapping per kolom in tabel](https://github.com/B3Partners/brmo/wiki/Mapping-Basisregistraties-per-tabel-kolom) kan per kolom worden opgezocht hoe deze uit de basisregistraties wordt gevuld.
 
 De mapping is vaak het resultaat van een berekening welke niet eenvoudig in een tabel beschreven kan worden. Zie hieronder de echte mapping in de transformatie stylesheets.
 
