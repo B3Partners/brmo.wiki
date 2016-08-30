@@ -1,5 +1,5 @@
 Het LaadprocesTransformatieUitvoeren proces kan gebruikt worden om niet-bericht-georienteerde registraties 
-welke alleen als laadprocessen in de staging voorkomen te transformeren. Een voorbeeld hiervan zijn de `bgtlight` laadprocessen.
+welke alleen als laadprocessen in de staging voorkomen te transformeren. Dit automatische proces transformeert alle laadprocessen van een gekozen soort welke status `STAGING_OK` hebben. Een voorbeeld hiervan zijn de `bgtlight` laadprocessen welke via het [[BGTLightOphaalProces]] zijn geladen.
 
 ## Configuratie
 Bij het aanmaken van een nieuw LaadprocesTransformatieUitvoeren proces dient een keuze gemaakt 
