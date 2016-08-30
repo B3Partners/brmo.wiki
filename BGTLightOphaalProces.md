@@ -20,7 +20,7 @@ Uit de csv kan de lijst met ids worden gehaald.
   - [QGIS project](BGTLightOphaalProces.qgs)
   - [voorbeeld csv export Drenthe](BGTLightOphaalProces.csv)
 
-Als de server niet naar PDOK kan verbinden kunnen de grids "met de hand" worden opgehaald en via een [[BGTLightDirectoryScanner]] wordn ingeladen.
+Als de server niet naar PDOK kan verbinden kunnen de grids "met de hand" worden opgehaald en via een [[BGTLightDirectoryScanner]] worden ingeladen.
 voor mogelijke scripting zie: https://github.com/B3Partners/brmo/blob/master/bgt-gml-loader/src/test/resources/nederlandmultizip/README.md
 
 ![qgis met selectie](BGTLightOphaalProces-qgis.png)
