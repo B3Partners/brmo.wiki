@@ -25,3 +25,5 @@ Afwezig:
 * Corné de Zwart (Veiligheidsregio Hollands Midden) 
 * Mario van Wanrooij (Veiligheidsregio Limburg-Noord)
 * Mark Wolters (Veiligheidsregio Limburg-Noord)
+
+# 1. Opening
