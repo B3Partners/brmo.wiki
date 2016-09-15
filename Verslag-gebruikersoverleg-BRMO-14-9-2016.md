@@ -30,3 +30,17 @@ Afwezig:
 
 ## vaststellen agenda
 ## verslag vorig overleg (zie github)
+
+# 2. Terugkoppeling analyse BAG-mapping
+
+# 3. Controle ontvangen berichten (zeker stellen dat alles ontvangen is)
+
+# 4. Behoefte aan BRP - informatie
+
+# 5. Update naar Java8
+
+# 6. Voortgang/Aandachtspunten implementatie
+
+# 7. Rondvraag
+
+# 8. Sluiting
