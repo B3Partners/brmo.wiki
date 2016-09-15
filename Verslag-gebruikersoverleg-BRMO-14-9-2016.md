@@ -27,3 +27,6 @@ Afwezig:
 * Mark Wolters (Veiligheidsregio Limburg-Noord)
 
 # 1. Opening
+
+## vaststellen agenda
+## verslag vorig overleg (zie github)
