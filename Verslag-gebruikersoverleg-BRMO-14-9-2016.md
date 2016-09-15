@@ -27,8 +27,11 @@ Afwezig:
 * Mark Wolters (Veiligheidsregio Limburg-Noord)
 
 # 1. Opening
+Chris opent de vergadering en heet de aanwezigen welkom.
 
 ## vaststellen agenda
+Agenda wordt ongewijzigd vastgesteld.
+
 ## verslag vorig overleg (zie github)
 
 # 2. Terugkoppeling analyse BAG-mapping
