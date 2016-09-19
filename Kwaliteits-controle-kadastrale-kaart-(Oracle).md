@@ -59,30 +59,36 @@ WHERE
 In de kadastrale kaart mogen geen overlappen voorkomen; de meest interessante resultaten zijn de significante overlappen.
 ```sql
 -- zoek overlappende percelen
--- NB niet getest, mislukt iig als er ongeldige geometrieën zijn
 --
-SELECT a.sc_kad_identif ,
-  b.sc_kad_identif AS "overlapt met",
-  -- NB '0.0005' is de nauwkeurigheid tolerantie in meter
-  SDO_GEOM.SDO_AREA(
-    SDO_GEOM.SDO_INTERSECTION(
-       a.begrenzing_perceel, b.begrenzing_perceel, 0.0005
-    ), 
-    0.0005, 'unit=SQ_M'
-  ) AS "opp"
-FROM 
-  kad_perceel a
-INNER JOIN kad_perceel b
-ON a.sc_kad_identif < b.sc_kad_identif
-AND SDO_GEOM.SDO_INTERSECTION(
-  a.begrenzing_perceel, b.begrenzing_perceel,0.0005
+SELECT
+    a.sc_kad_identif ,
+    b.sc_kad_identif AS "overlapt met",
+    -- NB '0.0005' is de nauwkeurigheid tolerantie in meter
+    SDO_GEOM.SDO_AREA( 
+        SDO_GEOM.SDO_INTERSECTION( 
+                a.begrenzing_perceel, b.begrenzing_perceel,
+                0.0005 
+        ), 0.0005, 'unit=SQ_M' 
+    ) AS "opp"
+FROM
+    kad_perceel a
+INNER JOIN
+    kad_perceel b
+ON
+    a.sc_kad_identif < b.sc_kad_identif
+AND a.begrenzing_perceel IS NOT NULL
+AND b.begrenzing_perceel IS NOT NULL
+-- ongeldige geometrie uitsluiten
+AND a.begrenzing_perceel.SDO_GTYPE IS NOT NULL
+AND b.begrenzing_perceel.SDO_GTYPE IS NOT NULL
+AND SDO_GEOM.SDO_INTERSECTION( 
+        a.begrenzing_perceel, b.begrenzing_perceel,0.0005 
 ) IS NOT NULL
-AND SDO_GEOM.SDO_AREA(
-  SDO_GEOM.SDO_INTERSECTION(
-    a.begrenzing_perceel, b.begrenzing_perceel, 0.0005
-  ), 0.0005, 'unit=SQ_M'
+AND SDO_GEOM.SDO_AREA( 
+        SDO_GEOM.SDO_INTERSECTION( 
+                a.begrenzing_perceel, b.begrenzing_perceel, 0.0005 ), 
+        0.0005, 'unit=SQ_M' 
 ) > 0;
-
 ```
 
 ### gaten controle
@@ -90,7 +96,6 @@ Binnen het leveringsgebied mogen geen gaten in de kadastrale kaart voorkomen.
 
 ```sql
 -- zoek percelen die raken aan een gat in de kaart
-
 -- TODO
 
 <!--
