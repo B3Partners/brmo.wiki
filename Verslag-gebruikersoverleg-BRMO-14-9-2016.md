@@ -13,7 +13,7 @@ Aanwezig:
 Afwezig:
 
 * Aart Allemekinders (Provincie Zeeland) 
-* Edgar Karel (Provincie Zuid-Holland'
+* Edgar Karel (Provincie Zuid-Holland)
 * Carel Stortelder (Provincie Gelderland) 
 * Harrie van Dijk (Provincie Gelderland)  
 * Wim van Deijzen (Provincie Gelderland) 
