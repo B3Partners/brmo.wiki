@@ -1,0 +1,17 @@
+Er zijn een aantal problematische jdbc drivers door Oracle gereleased; 
+
+Te vermijden zijn in ieder geval de volgende versies:
+  - ojdbc7 versie 12.1.0.1
+  - ojdbc6 versie 12.1.0.1
+
+Stabiele resultaten zijn bereikt met:
+  - ojdbc7 versie 12.1.0.2
+  - ojdbc6 versie 12.1.0.2
+  - ojdbc6 versie 11.2.0.4
+
+Oracle heeft een compatibiliteitsmatrix gepubliceerd op: http://www.oracle.com/technetwork/database/application-development/index-099369.html
+
+De laatste drivers zijn te downloaden via: http://www.oracle.com/technetwork/database/features/jdbc/index-091264.html
+
+zie ook: 
+  - https://github.com/B3Partners/brmo/issues/89 waar een driver testcase beschikbaar is om een probleem met stored procedures aan het licht te brengen
