@@ -21,7 +21,7 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 # Databaseserver installatie [Postgresql]
 * Aanmaken postgresql gebruiker “brmo” met hetzelfde wachtwoord
 * Aanmaken databases “brmo_staging”, “brmo_rsgb” met owner “brmo”
-* Aanmaken van een schema "rsgbbgt"
+* Aanmaken van een schema "rsgbbgt" in “brmo_rsgb” database
 * Postgis extensie installeren op “brmo_rsgb” database (public en rsgbbgt schema) via SQL (als superuser):
 * Uitvoeren “create-brmo-persistence-postgres.sql” op brmo_staging database, `public` schema
 * Uitvoeren “01_create_indexes.sql” op brmo_staging database
@@ -30,7 +30,7 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * In de staging database staan ook inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Als superuser uitvoeren op de “brmo_rsgb” database: “grant select on spatial_ref_sys to public;” en “grant select on geometry_columns to public;”
 * Uitvoeren “datamodel_postgres.sql” als user “brmo” op “brmo_rsgb” database, `public` schema
-* Uitvoeren “create_rsgb_bgt.sql” op brmo_staging database, `rsgbbgt` schema
+* Uitvoeren “create_rsgb_bgt.sql” als user “brmo” op “brmo_rsgb” database, `rsgbbgt` schema
 * Let op dat de applicatieserver moet kunnen verbinden met de databaseserver. PostgreSQL instellingen hiervoor staan in “pg_hba.conf”.
 
 # Databaseserver installatie [Oracle]
