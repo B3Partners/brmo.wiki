@@ -9,8 +9,9 @@ De `basis URL` en de `tileinfo URL` zijn vooraf ingevuld en hoeven niet te worde
 De geometrie wordt standaard gebufferd met 10 meter en per run van deze taak wordt de lijst met gridcellen bijgewerkt
 Verder kunnen (optioneel) een label en een [cron expressie](Geplande-taken-configuratie) worden gegeven.
 
-
 ![configuratie overzicht BGT GML Light ophaal proces](BGTLightOphaalProces.png)
+
+De standaard waarde voor `tileinfo URL` is: `https://www.pdok.nl/download/service/tileinfo.json?dataset=bgt&format=citygml`, de standaard waarde voor `basis URL` is: `https://www.pdok.nl/download/service/extract.zip?extractset=gmllight&tiles=%7B%22layers%22%3A%5B%7B%22aggregateLevel%22%3A0%2C%22codes%22%3A%5BGRID_ID%5D%7D%5D%7D&excludedtypes=plaatsbepalingspunt&history=true&enddate=ENDDATE`
 
 Een voorbeeld lijst met grid ids is: `38324, 38325, 38326, 38327, 38332, 38333, 38334, 38335, 38370, 38371, 38372, 38373, 38374, 38375, 38376, 38377, 38378, 38379, 38380, 38381, 38382, 38383, 38676, 38677, 38679, 38720, 38721, 38722, 38723, 38724, 38725, 38726, 38727`
 
