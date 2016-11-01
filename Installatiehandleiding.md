@@ -40,12 +40,13 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Uitvoeren “02_insert_default_user.sql” op brmo_staging schema
 * Uitvoeren “04_create_triggers_oracle.sql” op brmo_staging schema
 * Uitvoeren eventuele andere scripts in de db-map (let op juiste db-versie)
-* In de brmo_staging schema staan inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
+* In het brmo_staging schema staan inloggegevens voor toegang tot de “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Aanmaken user/schema “brmo_rsgb”
 * Aanmaken user/schema “brmo_rsgbbgt” 
 * Uitvoeren “datamodel_oracle.sql” op “brmo_rsgb” schema
 * Uitvoeren “create_rsgb_bgt.sql” op “brmo_rsgbbgt” schema
-* Let op dat de applicatieserver moet kunnen verbinden met de databaseserver.
+
+**NB** Het verdient de voorkeur om de (tenminste rsgb) database aan te maken met een UTF8 of UTF16 default karakterset en de `NLS_LENGTH_SEMANTICS` op `CHAR` te zetten dit zodat 2-byte characters zoals tekens met een diakriet ook in de kolommen passen. Bijvoorbeeld de verkorte straatnaam in de tabel GEM_OPENB_RMTE (zie ook [#240](https://github.com/B3Partners/brmo/issues/240)).
 
 # Databaseserver installatie [SQL server]
 * Aanmaken user/schema “brmo_staging” 
@@ -58,11 +59,10 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Aanmaken user/schema “brmo_rsgbbgt” of een subschema in de brmo_rsgb database
 * Uitvoeren “datamodel_sqlserver.sql” op “brmo_rsgb” schema
 * Uitvoeren “create_rsgb_bgt.sql” op “brmo_rsgbbgt” schema
-* Let op dat de applicatieserver moet kunnen verbinden met de databaseserver.
 
-Als er een BGT subschema wordt gebruikt in SQL server (niet `dbo` waarin rsgb zit) dan moet voor dat met een andere dan de reguliere rsgb gebruiker worden benaderd welk dat schema als dafault heeft ingesteld staan, dit omdat de jDTS driver geen schema selectie ondersteund.
+Als er een BGT subschema wordt gebruikt in SQL server (niet `dbo` waarin rsgb zit) dan moet dat met een andere dan de reguliere rsgb gebruiker worden benaderd welk dat schema als default heeft ingesteld staan, dit omdat de jDTS driver geen schema selectie ondersteund.
 
-**NB** De scripts voor het maken van de database schema's kunnen niet in MS SSQL Server Management Studio worden gedraaid vanwege de manier waarop deze jobs als batch uitvoert. Gebruik van deze tool levert eldingen op als `CREATE VIEW must be the first statement in a batch`. De installatie sql scripts moeten dus vanaf de commandline worden uitgevoerd of met een andere tool. De portable versie van [heidisql](http://www.heidisql.com/download.php) is met succes gebruikt.
+**NB** Als de scripts in MS SQL Server Management Studio of de commandline `sqlcmd` worden gedraaid dan dient de optie quoted identifier optie te worden gebruikt `SET QUOTED_IDENTIFIER ON` of `-I`) omdat er anders geen ruimtelijke indexen kunnen worden gemaakt.
 
 # Let op!
 
@@ -77,6 +77,11 @@ Op de server is deze instantie met de volgende configuratie geïnstalleerd (admi
 
 # Configureren JNDI data sources
 Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. Voeg na “\<GlobalNamingResources\>” de configuratieregels voor de JNDI data sources toe met de juiste connectiegegevens (gebruikersnaam/wachtwoord, database naam en hostname). 
+
+**NB** Er zijn verschillen in syntax tussen verschillende versies van Tomcat; oa. de `maxActive` optie is in nieuwere versies van Tomcat vervangen door `maxTotal` en `maxWait` door `maxWaitMillis` zie verder: 
+* https://tomcat.apache.org/tomcat-8.5-doc/jndi-datasource-examples-howto.html
+* https://tomcat.apache.org/tomcat-8.0-doc/jndi-datasource-examples-howto.html
+* https://tomcat.apache.org/tomcat-7.0-doc/jndi-datasource-examples-howto.html
 
 ### Voor Postgres
 
@@ -127,12 +132,12 @@ Download van http://jdbc.postgresql.org/ de laatste JDBC (v4 of v41) driver met 
 
 ### Voor Oracle
 
-Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client installatie nodig. Plaats ojdbc6.jar of ojdbc7.jar in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie. Let op dat de laatste versie van de driver gebruikt wordt.
+Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client installatie nodig. Plaats ojdbc7.jar in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie. Let op dat de laatste versie van de driver gebruikt wordt.
 ```
     <Resource name="jdbc/brmo/staging"
         auth="Container"
         type="javax.sql.DataSource"
-        driverClassName="oracle.jdbc.driver.OracleDriver"
+        driverClassName="oracle.driver.OracleDriver"
         url="jdbc:oracle:thin:@hostname:1521:orcl"
         username="brmo_staging"
         password="**"
@@ -147,7 +152,7 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client ins
     <Resource name="jdbc/brmo/rsgb"
         auth="Container"
         type="javax.sql.DataSource"
-        driverClassName="oracle.jdbc.driver.OracleDriver"
+        driverClassName="oracle.driver.OracleDriver"
         url="jdbc:oracle:thin:@hostname:1521:orcl"
         username="brmo_rsgb"
         password="**"
@@ -162,7 +167,7 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client ins
     <Resource name="jdbc/brmo/rsgbbgt"
         auth="Container"
         type="javax.sql.DataSource"
-        driverClassName="oracle.jdbc.driver.OracleDriver"
+        driverClassName="oracle.driver.OracleDriver"
         url="jdbc:oracle:thin:@hostname:1521:orcl"
         username="brmo_rsgbbgt"
         password="**"
