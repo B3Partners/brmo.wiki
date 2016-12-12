@@ -1,0 +1,1 @@
+Voegt het BSN (opnieuw) toe aan de natuurlijke ingeschreven personen
