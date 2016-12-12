@@ -15,7 +15,6 @@ Afwezig:
 * Aart Allemekinders (Provincie Zeeland)
 * Carel Stortelder (Provincie Gelderland)
 * Harrie van Dijk (Provincie Gelderland)  
-* Karel van Buul (Provincie Gelderland)
 * Corné Hogerheijde (Provincie Drenthe)
 * Jan Haasnoot (Provincie Overijssel)
 * Dick Vastenhoud (Wetterskip Fryslan)
