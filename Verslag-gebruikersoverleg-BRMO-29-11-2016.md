@@ -9,6 +9,7 @@ Aanwezig:
 * Reinder Hoekstra (Provincie Overijssel)
 * Marieke de Jong (Provincie Flevoland)
 * Chris van Lith (B3Partners)
+
 Afwezig:
 
 * Aart Allemekinders (Provincie Zeeland)
@@ -25,3 +26,5 @@ Afwezig:
 * Niels van Rijn (Provincie Zuid-Holland)
 * Robin Wevers (Provincie Zuid-Holland)
 * Reinier van den Anker (Provincie Overijssel)
+
+# 1. Opening en vaststellen agenda
