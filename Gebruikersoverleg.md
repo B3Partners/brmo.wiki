@@ -6,5 +6,6 @@ Op deze plaats worden de verslagen van het gebruikersoverleg BRMO geplaatst.
 * [Verslag gebruikersoverleg BRMO 1 3 2016](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-1-3-2016) 
 * [Verslag gebruikersoverleg BRMO 24 5 2016](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-24-5-2016) 
 * [Verslag gebruikersoverleg BRMO 14 9 2016](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-14-9-2016) 
+* [Verslag gebruikersoverleg BRMO 29 11 2016](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-29-11-2016) 
 
-Het volgende overleg vindt plaats op 29 november 2016. 
+Het volgende overleg vindt plaats op 21 februari 2017. 
