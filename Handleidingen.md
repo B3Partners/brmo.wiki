@@ -4,3 +4,11 @@ De provincie Zuid-Holland heeft een aanvulling geschreven op de handleiding mbt 
 * [Aanvulling handleiding 1.2 (pdf)](https://github.com/B3Partners/brmo/blob/master/docs/Handleiding_BRMO_1_2 aanvullingen.pdf)
 
 Na verwerking van de opmerkingen zal deze aanvulling worden opgenomen in de volgende versie van de handleiding.
+
+
+## processen en configuratie in de brmo-service
+
+* [[Automatische processen]] voor reguliere, geautomatiseerde processen zoals het laden en verwerken van berichten
+* [[Snelle updates]] voor het uitvoeren van data fixes
+* [[Geavanceerde-functies]] voor het uitvoeren van archivering acties en datafixes
+* [[Commandline interface]] voor het gescript uitvoeren van een beperkt aantal taken
