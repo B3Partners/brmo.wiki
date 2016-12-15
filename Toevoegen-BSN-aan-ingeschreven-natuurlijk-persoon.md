@@ -1,1 +1,5 @@
 Voegt het BSN (opnieuw) toe aan de natuurlijke ingeschreven personen
+
+_beschikbaar vanaf versie [1.3.1](https://github.com/B3Partners/brmo/releases/tag/v1.3.1) en  [1.4.1](https://github.com/B3Partners/brmo/releases/tag/v1.4.1)_
+
+terug naar [[Snelle updates]]
