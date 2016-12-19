@@ -1,6 +1,6 @@
 Aanwezig:
 
-* Heijn Peeters (Provincie Zeeland)
+* Hein Peeters (Provincie Zeeland)
 * Peter van der Zwaan (Provincie Zuid-Holland)
 * Dini Scheffer (Provincie Gelderland)
 * Karel van Buul (Provincie Gelderland)
