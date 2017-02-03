@@ -75,6 +75,26 @@ Het is het handigst om de webapplicaties voor de BRMO in een aparte Tomcat insta
 
 Op de server is deze instantie met de volgende configuratie geïnstalleerd (admin wachtwoord “brmo”):
 
+# Configureren JavaMail resource
+
+Voor het versturen van mail voor bijvoorbeeld de [[MailRapportage]] dient JavaMail te worden geïnstalleerd en geconfigureerd in Tomcat.
+
+In de `server.xml` dient een resource te worden toegevoegd met de naam "mail/session" met daarin de mail configuratie (na “\<GlobalNamingResources\>”):
+```
+          <Resource name="mail/session"
+                    auth="Container"
+                    type="javax.mail.Session"
+                    mail.smtp.host="<smtp server voor domein>"
+                    mail.from="brmo-no-reply@<fq-domein>"
+          />
+```
+
+Tevens die de JavaMail API library in de tomcat lib directory te worden gezet (download de meest recente .jar file versie via [Maven central](https://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.sun.mail%22%20AND%20a%3A%22javax.mail%22))  - op  moment van schrijven [1.5.6](https://search.maven.org/remotecontent?filepath=com/sun/mail/javax.mail/1.5.6/javax.mail-1.5.6.jar).
+
+Voor meer informatie zie: 
+* http://tomcat.apache.org/tomcat-8.0-doc/jndi-resources-howto.html#JavaMail_Sessions
+* https://java.net/projects/javamail/pages/Home
+
 # Configureren JNDI data sources
 Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. Voeg na “\<GlobalNamingResources\>” de configuratieregels voor de JNDI data sources toe met de juiste connectiegegevens (gebruikersnaam/wachtwoord, database naam en hostname). 
 
@@ -231,12 +251,12 @@ Voor SQL server wordt de jDTS driver gebruikt.
 Zie [deze pagina](http://tomcat.apache.org/tomcat-8.0-doc/jndi-resources-howto.html#JDBC_Data_Sources) voor de Tomcat documentatie.
 
 # Configureren geheugeninstellingen Tomcat
-Voor de goede werking van de BRMO wordt geadviseerd minimaal 2GB RAM toe te wijzen aan Tomcat. Dit is in de service instellingen op de “Java” tab in te stellen. De 2GB is op te delen in de “Maximum memory pool” en de extra Java optie “-XX:MaxPermSize=nnM”. Voor Java 8 is de MaxPermSize optie niet meer nodig.
+Voor de goede werking van de BRMO wordt geadviseerd minimaal 2GB RAM toe te wijzen aan Tomcat. Dit is in de service instellingen op de “Java” tab in te stellen.
 
 Hierna de Tomcat instantie herstarten.
 
 # Deployen webapplicatie
-Deploy de “brmo-service.war” door deze te kopiëren naar de “webapps” directory. Controleer in de “logs” directory in het “brmo-service.log” bestand of er geen fouten optreden en of de applicatie werkt (http://localhost:8081/brmo-service/).
+Deploy de “brmo-service.war” door deze te kopiëren naar de “webapps” directory. Controleer in de “logs” directory in het “brmo-service.log” bestand of er geen fouten optreden en of de applicatie werkt (http://localhost:8080/brmo-service/).
 
 # Inladen beginstand basisregistraties
 ## BAG -via ETL
