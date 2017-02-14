@@ -53,3 +53,8 @@ keytool -importcert -file RootCA-G2.cer -alias "Staat der Nederlanden Root CA G2
 Het wachtwoord van de java certificaten store is `changeit`. 
 
 Zie verder: https://cert.pkioverheid.nl/ en https://zoek.officielebekendmakingen.nl/stcrt-2008-1885.html
+
+
+
+
+_[[⇤ terug naar automatische processen overzicht|Automatische-processen]]_
