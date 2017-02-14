@@ -6,4 +6,7 @@ Bij het aanmaken van een nieuw BGTLightDirectoryScanner proces in de BRMO dient 
 
 ![configuratie overzicht BGT GML Light directory scanner](BGTLightDirectoryScanner.png)
 
-beschikbaar vanaf versie 1.3.4
+_beschikbaar vanaf versie 1.3.4_
+
+
+_[[⇤ terug naar automatische processen overzicht|Automatische-processen]]_
