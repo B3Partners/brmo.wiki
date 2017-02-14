@@ -11,3 +11,5 @@ Verder kunnen (optioneel) een label en een [cron expressie](Geplande-taken-confi
 ![configuratie overzicht Laadprocessen transformatie proces](LaadprocesTransformatieUitvoeren.png)
 
 _beschikbaar vanaf versie 1.3.6_
+
+_[[⇤ terug naar automatische processen overzicht|Automatische-processen]]_
