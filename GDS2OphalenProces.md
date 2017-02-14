@@ -10,3 +10,6 @@ Het is mogelijk om berichten van een bepaalde periode op te halen; er kan een `d
 Dit proces heeft als extra functie dat de opgehaalde berichten ook nog bij een ander endpoint kunnen worden afgeleverd, bijvoorbeeld een eigen ESB. Dit afleveringsendpoint moet dan ingevuld worden. zie ook: [[BerichtDoorsturenProces]]
 
 zie ook: [certificaten converteren](SSL-Certificaten-converteren)
+
+
+_[[⇤ terug naar automatische processen overzicht|Automatische-processen]]_
