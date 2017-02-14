@@ -6,3 +6,7 @@ Indien er geen materialized views in de database beschikbaar zijn is er geen keu
 
 
 _beschikbaar vanaf versie 1.4.2 voor databases die `materialized view` ondersteunen_
+
+
+
+_[[⇤ terug naar automatische processen overzicht|Automatische-processen]]_
