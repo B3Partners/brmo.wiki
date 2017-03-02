@@ -4,6 +4,13 @@
 
 Met de commandline tool kunnen een aantal beheer taken worden uitgevoerd. Hieronder vallen bijvoorbeeld het opvragen van informatie over de databases, het laden en verwijderen van bestanden (laadprocessen), het transformeren en het dumpen van GDS2 berichten.
 
+## Installatie
+Pak de zipfile uit de distributie set uit naar een directory; de database drivers voor PostgreSQL en MS SQL server zijn meegeleverd. Omdat de Oracle jdbc driver niet gedistribueerd mag worden dient deze zelf in de lib directory te worden gezet met de aangepaste commando regel zal deze worden opgepikt.
+Daartoe de `ojdbc7.jar` driver library in de 'lib' directory neerzetten en de alternatieve command line gebruiken. De DBA kan de passende versie leveren voor de database, als alternatief downloaden van de [Oracle website](http://www.oracle.com/technetwork/database/features/jdbc/index-091264.html)
+
+Maak een configuratiebestand aan aan de hand van het meegeleverde voorbeeld `/conf/commandline-example.properties`
+
+## Gebruik
 De basis commandoregel is: `java -jar ./brmo-commandline.jar` deze geeft output met de gebruiksinfo als onderstaand:
 
 ```
@@ -46,8 +53,6 @@ De `[format]` optie is optioneel en kan de waarde "json" hebben, de default is t
 De `[archief-directory]` optie is optioneel en kan gebruikt worden om betsanden na laden in een archief directory te plaatsen.
 De `[error-state]` is optioneel, default is "ignore".
 De `[loadingUpdate]` optie is optioneel met een default waarde van "false".
-
-Omdat de Oracle jdbc driver niet gedistribueerd mag worden dient deze zelf in de lib directory te worden gezet met de aangepaste commando regel zal deze worden opgepikt.
 
 De transformatie naar rsgb wordt normaal met de "ignore" `error-state` optie gestart om te voorkomen dat het proces afbreekt als er een transformatie fout optreed bij de verwerking van een bericht, om dit te voorkomen kan er een andere waarde worden opgegeven, bijvoorbeeld "false".
 Na afloop van een transformatie kan de status van de berichten worden gecontroleerd met de `--berichtstatus` optie.
