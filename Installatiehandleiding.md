@@ -103,9 +103,9 @@ Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. 
 * https://tomcat.apache.org/tomcat-8.0-doc/jndi-datasource-examples-howto.html
 * https://tomcat.apache.org/tomcat-7.0-doc/jndi-datasource-examples-howto.html
 
-### Voor Postgres
+### Voor PostgreSQL
 
-Download van http://jdbc.postgresql.org/ de laatste JDBC (v4 of v41) driver met de versie die overeenkomt met de geïnstalleerde PostgreSQL. Plaats het JAR bestand in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie.
+Download van http://jdbc.postgresql.org/ de laatste JDBC (42.0.0 JDBC 42) driver. Plaats het JAR bestand in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie.
 ```
     <Resource name="jdbc/brmo/staging"
         auth="Container"

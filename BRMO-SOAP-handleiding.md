@@ -2,7 +2,13 @@
 
 ##SOAP Algemeen
 Via de brmo-soap webapplicatie kan een SOAP request worden beantwoord. Een SOAP request wordt over het algemeen door een Enterprise Service Bus (ESB) opgesteld, waarna ook het SOAP response door de ESB wordt ontvangen en eventueel na conversie wordt doorgestuurd naar een andere applicatie. Bij SOAP is dus vrijwel altijd sprake van een machine-naar-machine verbinding.
-Een SOAP service wordt gedefinieerd door een WSDL. Via een WSDL kan een SOAP-client uitvinden hoe een vraag gesteld moet worden en hoe het antwoord geinterpreteerd moet worden. Voor de BRMO kan de WSDL worden opgevraagd via de volgende weblink: http://hostnaam/brmo-soap/GetBrkInfoImplService?wsdl.
+Een SOAP service wordt gedefinieerd door een WSDL. Via een WSDL kan een SOAP-client uitvinden hoe een vraag gesteld moet worden en hoe het antwoord geinterpreteerd moet worden. Voor de BRMO kan de WSDL worden opgevraagd via de volgende weblink: http://<hostnaam>/brmo-soap/GetBrkInfoImplService?wsdl. Een overzicht van alle endpoints is beschikbaar op de index pagina (http://<hostnaam>/brmo-soap/index.html).
+
+## Installatie
+De BRMO soap bevragingsservice kan in dezelfde servlet container worden geinstalleerd als de BRMO service, als er voor een andere container wordt gekozen dienen daar dezelfde databronnen te worden aangemaakt als voor de BRMO service (zie: [[Installatiehandleiding#applicatieserver-installatie]]). Vergeet ook niet de database driver te plaatsen!
+
+### Metro libraries
+De BRMO soap bevragingsservice maakt gebruik van een aantal webservice libraries die normaal wel in een JEE applicatie server beschikbaar zijn, maar waarin de veel gebruikte Tomcat server niet in voldoet. Hiertoe zit er in de release package een zipfile met de benodigde libaries welke in de tomcat shared classloader directory ( `<tomcat>/shared/lib/` of `<tomcat>/lib/`) geplaatst kunnen worden.
 
 ##GetBrkInfoImplService
 De GetBrkInfoImplService levert BRK informatie (inclusief BAG adres en subjecten) op basis van een of meerdere zoektermen. 
