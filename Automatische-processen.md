@@ -11,5 +11,6 @@ In de BRMO zijn de volgende automatische processen beschikbaar:
 * [LaadprocesTransformatieUitvoeren](LaadprocesTransformatieUitvoeren)
 * [MailRapportage](MailRapportage)
 * [MaterializedViewRefresh](MaterializedViewRefresh)
+* [BerichtstatusRapport](BerichtstatusRapport)
 
 Alle processen kunnen (eenmalig) vanuit de GUI worden gestart dan wel via een [cron expressie](Geplande-taken-configuratie) worden ingepland.
