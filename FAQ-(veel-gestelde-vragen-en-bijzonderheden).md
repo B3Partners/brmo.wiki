@@ -1,4 +1,4 @@
-#Algemeen
+# Algemeen
 * [BAG stand laden](https://github.com/B3Partners/brmo/wiki/BAG-stand-laden)
 * [SSL Certificaten converteren](SSL-Certificaten-converteren)
 * [Commandline interface](https://github.com/B3Partners/brmo/wiki/Commandline-interface)
@@ -9,9 +9,10 @@
 * [Hoeveel mutaties per dag voor BRK](aantal-BRK-mutaties)
 * [Private key formaat GDS2](https://github.com/B3Partners/brmo/wiki/Private key formaat GDS2)
 
-#Oracle
+# Oracle
 
 * [ORA-01000: Maximum aantal open cursors is overschreden fout oplossen](https://github.com/B3Partners/brmo/wiki/%22ORA-01000:-Maximum-aantal-open-cursors-is-overschreden%22-fout-oplossen)
 * [Oracle 8000 bytes bug](https://github.com/B3Partners/brmo/wiki/Oracle-8000-bytes-bug)
-* [[welke jdbc diver?]]
+* [[Welke jdbc driver]]
 * [[tips en tricks]]
+
