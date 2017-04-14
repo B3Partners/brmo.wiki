@@ -4,6 +4,7 @@ Te vermijden zijn in ieder geval de onderstaande versies:
 Vanwege bugs in de ondersteuning van prepared statements ([issue #89](https://github.com/B3Partners/brmo/issues/89)):
   - ojdbc7 versie 12.1.0.1
   - ojdbc6 versie 12.1.0.1
+
 Vanwege bugs in type conversie ([issue #322](https://github.com/B3Partners/brmo/issues/322)):
   - ojdbc6 versie 11.2.0.3
 
