@@ -17,4 +17,4 @@ Oracle heeft een compatibiliteitsmatrix gepubliceerd op: http://www.oracle.com/t
 De laatste drivers zijn te downloaden via: http://www.oracle.com/technetwork/database/features/jdbc/index-091264.html
 
 zie ook: 
-  - https://github.com/B3Partners/brmo/issues/89 waar een driver testcase beschikbaar is om een probleem met stored procedures aan het licht te brengen
+  - https://github.com/B3Partners/brmo/issues/89 waar een driver testcase beschikbaar is om een probleem met prepared statements aan het licht te brengen
