@@ -43,6 +43,7 @@ Voorbeeld bij PLIM: 55 eigenaren van een landbouwperceel staan op Kadaster Onlin
 PLIM heeft dit opgelost met view waarbij gecontroleerd wordt op een totaal groter dan één en het aantal rechthebbende gelijk aan dat totaal.
 Chris heeft gevraagd of Youri een indicatie kan geven, hoe vaak dit voorkomt. Blijkbaar 5500x. 
 Iedereen is het mee eens dat de mutaties doorgevoerd moeten worden zoals aangeleverd vanuit Kadaster, (en dus niet aanpassen)
+
 Moet B3Partners nog iets doen? Nee, even afwachten.
 
 # 3. Informatie over (aankomende) releases
