@@ -99,7 +99,7 @@ B3P is momenteel ook veel bezig met BRP in BRMO.
 
 # 4. Beheertaken BRMO
 Chris geeft een presentatie (beschikbaar op Github en via mailinglijst) over de Beheertaken . Deze presentatie heeft 3 doelen:
-* Een overzicht geven van alle beheertaken die relevant zijn en B3Partners voor haar eigen projecten uitvoerd;
+* Een overzicht geven van alle beheertaken die relevant zijn en B3Partners voor haar eigen projecten uitvoert;
 * Indien opdrachtgevers (een deel van) de taken zelf wil uitvoeren, dan kan deze lijst als checklist gebruikt worden;
 * Indien opdrachtgever (een deel van) de taken wil uitbesteden aan B3partners, dan wordt een idee gegeven van de kosten.
 
