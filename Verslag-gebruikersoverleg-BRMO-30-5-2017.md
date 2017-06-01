@@ -35,3 +35,11 @@ Reinder merkt op dat bij punt 6 staat: Reinder: uit de staging database is het o
 Dit was echter niet zijn opmerking maar die van Youri (Provincie Limburg); daar hebben ze de opslag-ruimte problemen
 
 Het verslag wordt daarna goedgekeurd.
+
+# 2. "Recht: Gezamenlijk aandeel" discussie
+Ontstaan naar aanleiding van de discussie tussen B3P en Provincie Limburg (Youri). Dit is een nieuwe constructie die tot voor kort nooit door Kadaster werd gebruikt. Deze constructie wordt gebruikt als wel bekend is dat er een gezamenlijk aandeel is, maar niet bekend is welke aandeel ieder heeft. Dit kan nooit de definitieve situatie zijn en de RSGB heeft hier geen ruimte voor.
+Het wordt extra lastig omdat kadaster op kadaster Online deze constructie anders weergeeft dan in de mutatieberichten. Medewerkers die dit nazoeken denken mogelijk ten onrechte dat de BRMO de data verkeerd weergeeft. Op Kadaster Online staat bij aandeel 0/0 en in mutatiebericht staat 1/1, maar wel met extra element voor gezamenlijk.
+Voorbeeld bij PLIM: 55 eigenaren van een landbouwperceel staan op Kadaster Online als 0/0 aandeel, in de BRMO staat er 55 keer 1/1 dus totaal aandeel is groter dan 1. PLIM vermoedt dat dit ontstaan is bij overgang van de oude naar nieuwe structuur. PLIM heeft contact met Kadaster. Wat betekent 0/0? Resultaat volgt.
+PLIM heeft dit opgelost met view waarbij gecontroleerd wordt op een totaal groter dan één en het aantal rechthebbende gelijk aan dat totaal.
+Chris heeft gevraagd of Youri een indicatie kan geven, hoe vaak dit voorkomt. Blijkbaar 5500x. 
+Iedereen is het mee eens dat de mutaties doorgevoerd moeten worden zoals aangeleverd vanuit Kadaster, (en dus niet aanpassen)
