@@ -110,6 +110,7 @@ Reinder: Kunnen de beheertaken aangeboden worden ook wanneer via Yenlo verloopt?
 
 Wat vinden de aanwezige van de kosten voor beheer:
 Hein: kosten kunnen reëel zijn, mits niet te veel vragen gesteld worden (Chris: Vragen horen bij de helpdesk en niet bij beheer)
+
 In het algemeen vinden de aanwezigen dit een reëel plaatje, maar dit is ook afhankelijk van de inrichting bij de verschillende provincies.
 Dini: wat betekent dit voor mij?
 
