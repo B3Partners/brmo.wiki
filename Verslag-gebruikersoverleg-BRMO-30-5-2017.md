@@ -95,6 +95,8 @@ v1.4.6 (nog niet gereleased)
 
 Ondersteuning voor buitenlandse vennootschap in NHR
 
+B3P is momenteel ook veel bezig met BRP in BRMO.
+
 # 4. Beheertaken BRMO
 Chris geeft een presentatie (beschikbaar op Github en via mailinglijst) over de Beheertaken . Deze presentatie heeft 3 doelen:
 * Een overzicht geven van alle beheertaken die relevant zijn en B3Partners voor haar eigen projecten uitvoerd;
