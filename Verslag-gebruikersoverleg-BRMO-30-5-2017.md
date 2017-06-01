@@ -95,3 +95,20 @@ v1.4.6 (nog niet gereleased)
 
 Ondersteuning voor buitenlandse vennootschap in NHR
 
+# 4. Beheertaken BRMO
+Chris geeft een presentatie (beschikbaar op Github en via mailinglijst) over de Beheertaken . Deze presentatie heeft 3 doelen:
+* Een overzicht geven van alle beheertaken die relevant zijn en B3Partners voor haar eigen projecten uitvoerd;
+* Indien opdrachtgevers (een deel van) de taken zelf wil uitvoeren, dan kan deze lijst als checklist gebruikt worden;
+* Indien opdrachtgever (een deel van) de taken wil uitbesteden aan B3partners, dan wordt een idee gegeven van de kosten.
+
+Moet Advisering een onderdeel van het BRMO-overleg worden? Nee, advies een-op-een is beter.
+(gebruikers kunnen altijd nog de mailinglist gebruiken; soortgelijke problemen bespreken, ervaringen met elkaar delen)
+
+Reinder: Kunnen de beheertaken aangeboden worden ook wanneer via Yenlo verloopt? Moet per klant bekeken worden wat mogelijk is.
+
+Wat vinden de aanwezige van de kosten voor beheer:
+Hein: kosten kunnen reëel zijn, mits niet te veel vragen gesteld worden (Chris: Vragen horen bij de helpdesk en niet bij beheer)
+In het algemeen vinden de aanwezigen dit een reëel plaatje, maar dit is ook afhankelijk van de inrichting bij de verschillende provincies.
+Dini: wat betekent dit voor mij?
+
+
