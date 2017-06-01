@@ -23,3 +23,9 @@ Afwezig
 * Jacques Zeguers (Provincie Limburg)
 * Corné de Zwart (Veiligheidsregio Hollands Midden)
 * Mario van Wanrooij (Veiligheidsregio Limburg-Noord)
+
+# 1. Opening
+Chris opent de vergadering en heet de aanwezigen welkom.
+
+# a. Vaststellen agenda
+De agenda wordt vastgesteld met de toevoeging van het onderwerp: “Recht: Gezamenlijk aandeel” discussie; dit wordt punt 2 van de agenda.
