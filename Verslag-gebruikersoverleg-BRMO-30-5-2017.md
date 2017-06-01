@@ -114,4 +114,63 @@ Hein: kosten kunnen reëel zijn, mits niet te veel vragen gesteld worden (Chris:
 In het algemeen vinden de aanwezigen dit een reëel plaatje, maar dit is ook afhankelijk van de inrichting bij de verschillende provincies.
 Dini: wat betekent dit voor mij?
 
+# 5. Voortgang/aandachtspunten implementatie
+Dick (Wetterskip Fryslan): 
+Gekozen voor BRMO in house (makkelijker voor beheer); dit geeft wel de opslag-ruimte problemen. Database is klaar, maar nog niet in productie.
+Nieuw Gis platform - alles moest omgezet worden; alles moet via ESB lopen
+PKI aanvragen voor NHR – duurt lang
+BGT actualisatie – voor raadplegen
+Hopelijk eind dit jaar gereed
+
+Reinder (Provincie Overijssel):
+Zij nemen alleen BRK af; gaat redelijk
+Problemen gehad met endpoint van Yenlo, Kadaster zette levering tijdelijk stop en niemand dit dit doorgaf.
+Binnenkort P8 – als je gaat archiveren, invloed signalering? Iemand ervaring?
+Alleen Dini reageert: kan geen inhoudelijk antwoord geven, maar zal dit even uitzoeken
+BRMO endpoint: niet volledig beveiligd! Vanaf niet bevoegd adres moet Apache helemaal geen antwoord geven, nu is er een foutmelding en dat mag niet.
+Reinder zal hierover een issue aanmaken.
+BRMO emails zijn soms wat onduidelijk: het woord Unsuccessful – dit valt niet op – graag aanpassen; wat grotere letters gebruiken
+
+Hein (Provincie Zeeland):
+BRK via Yenlo. – met omzetting issues gehad – nog niet opgelost
+Actuele BRK ingelezen
+NHR nog niet in productie
+
+Youri (Provincie Limburg):
+BRK in productie
+-snelheid via materialized views omhoog
+BRMO: problemen over de gezamenlijke rechten zijn inmiddels genoemd. 
+Ze gaan zich oriënteren ook naar de andere registraties.
+BRK- nu via Yenlo
+BAG: waarschijnlijk rechtstreeks aansluiten 
+
+Dini (Provincie Gelderland):
+NHR buiten BRMO om
+– user interface kijkt in CRM
+BRP mag niet vaak gebruikt worden
+BGT –via aparte afdeling, zij regelen alles zelf- dat gaat goed  
+BRMO in productie, BAG liep achter
+nieuwe Postgres inregelen
+De BRMO in de acceptatieomgeving loopt heel goed- gaan testen
+Positief is dat BRMO nu opgenomen is in de ondersteunde business processen.
+
+Reinder vraagt of Gelderland de acceptatieomgeving ook up-to-date met BRK mutatieberichten. Er was even wat overleg. Mutatieberichten komen binnen in een map via BRMO-proxy en kunnen dan door productie en acceptatie opgehaald worden. Alternatief kan BRMO-proxy BRK berichten bij binnenkomst doorsturen naar acceptatie.
+
+Mark (Veiligheidsregio Limburg-Noord):
+– inventariseren, welke data hebben we intern?- welke wel/niet ontsluiten?
+
+# 6. Rondvraag
+Reinder: heeft iemand ervaring met het inloggen AD account?
+B3P heeft wiki pagina hierover geschreven: Chris zal een linkje doorsturen
+
+Tip van Reinder: goede ervaring met materialized views in Oracle: index tijdelijk afhalen voor het updaten 
+
+Youri: iemand ervaring met SOAP service BRMO?- tot nu toe gaat het bij PLIM goed, volgende keer terugkoppelen
+
+Chris: sinds 1 april B3P uitgebreid, meer ruimte voor medewerkers en instructiemogelijkheden
+
+Moeten voor het volgende overleg ook de gemeentes uitgenodigd worden? Ja
+
+# 7. Sluiting
+
 
