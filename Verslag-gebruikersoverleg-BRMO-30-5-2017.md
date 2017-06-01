@@ -48,10 +48,15 @@ Moet B3Partners nog iets doen? Nee, even afwachten.
 
 # 3. Informatie over (aankomende) releases
 v1.4.3 (3-3-2017)
-Een herschreven BRMO command line tool (#295), wiki: Commandline-interface
-Verschillende kleine bugfixes
-Library updates, van oa. GeoTools, Postgresql JDBC driver (#297, #298)
-Uitbreiding van de automatische test procedures voor Oracle en MS SQLserver
+
+* Een herschreven BRMO command line tool (#295), wiki: Commandline-interface
+
+* Verschillende kleine bugfixes
+
+* Library updates, van oa. GeoTools, Postgresql JDBC driver (#297, #298)
+
+* Uitbreiding van de automatische test procedures voor Oracle en MS SQLserver
+
 v1.4.4 (16-3-2017)
 Laden van NHR versie 2.5 XML berichten (berichten van versie 2.3 worden niet meer ondersteund).
 vestg.verkorteNaam en subject.verkorte_naam wordt in RSGB model ook uit NHR velden ingevuld (nietCommercieleVestiging, rechtspersoon, samenwerkingsverband). Was eerder een afgekapte lange naam. #308
