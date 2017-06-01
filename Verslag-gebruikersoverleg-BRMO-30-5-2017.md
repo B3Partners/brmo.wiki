@@ -58,23 +58,40 @@ v1.4.3 (3-3-2017)
 * Uitbreiding van de automatische test procedures voor Oracle en MS SQLserver
 
 v1.4.4 (16-3-2017)
-Laden van NHR versie 2.5 XML berichten (berichten van versie 2.3 worden niet meer ondersteund).
-vestg.verkorteNaam en subject.verkorte_naam wordt in RSGB model ook uit NHR velden ingevuld (nietCommercieleVestiging, rechtspersoon, samenwerkingsverband). Was eerder een afgekapte lange naam. #308
-Bij nietCommercieleVestiging werd naam niet juist ingevuld omdat de eersteHandelsnaam werd ingevuld maar die is alleen bij commercieleVestiging aanwezig. #307
-kvk_nummer wordt voor maatschappelijkeActiviteit ook ingevuld voor de tabel subject ipv. alleen maatschapp_activiteit. #172
-Bij het inladen van een ZIP bestand met NHR berichten worden lege, dubbele of minder dan 6 foute berichten overgeslagen en wordt dit na inladen gemeld. #310
-Fix ruimtelijke queries werken niet voor soap bevragingservice (#311)
-Verbeteringen in de logging van de soap bevragingservice (#313)
-bericht status rapport (#312) wiki: BerichtstatusRapport
+
+* Laden van NHR versie 2.5 XML berichten (berichten van versie 2.3 worden niet meer ondersteund).
+
+* vestg.verkorteNaam en subject.verkorte_naam wordt in RSGB model ook uit NHR velden ingevuld (nietCommercieleVestiging, rechtspersoon, samenwerkingsverband). Was eerder een afgekapte lange naam. #308
+
+* Bij nietCommercieleVestiging werd naam niet juist ingevuld omdat de eersteHandelsnaam werd ingevuld maar die is alleen bij commercieleVestiging aanwezig. #307
+
+* kvk_nummer wordt voor maatschappelijkeActiviteit ook ingevuld voor de tabel subject ipv. alleen maatschapp_activiteit. #172
+
+* Bij het inladen van een ZIP bestand met NHR berichten worden lege, dubbele of minder dan 6 foute berichten overgeslagen en wordt dit na inladen gemeld. #310
+
+* Fix ruimtelijke queries werken niet voor soap bevragingservice (#311)
+
+* Verbeteringen in de logging van de soap bevragingservice (#313)
+
+* bericht status rapport (#312) wiki: BerichtstatusRapport
 
 v1.4.5 (5-5-2017)
-Het is nu mogelijk om ook BAG Extract via GDS2 op te halen (#316, #317)
-Sinds kort worden de types wijk, buurt en openbareruimte in sommige BGT Light downloads geleverd, deze worden nu verwerkt. (#325)
-Fixes voor BGT light verwerking (#334)
-Gebruik SOAP referentie implementatie libraries voor brmo soap bevragingsservice (#321, #327 ) en uitbreiding logging.
-Bugfixes in brmo soap bevragingsservice (#322)
-Upgrade van GeoTools en andere libraries (#299, #328)
-Verbetering in het bepalen van perceel onderliggend aan appartement (#315 )
+
+* Het is nu mogelijk om ook BAG Extract via GDS2 op te halen (#316, #317)
+
+* Sinds kort worden de types wijk, buurt en openbareruimte in sommige BGT Light downloads geleverd, deze worden nu verwerkt. (#325)
+
+* Fixes voor BGT light verwerking (#334)
+
+* Gebruik SOAP referentie implementatie libraries voor brmo soap bevragingsservice (#321, #327 ) en uitbreiding logging.
+
+* Bugfixes in brmo soap bevragingsservice (#322)
+
+* Upgrade van GeoTools en andere libraries (#299, #328)
+
+* Verbetering in het bepalen van perceel onderliggend aan appartement (#315 )
+
 v1.4.6 (nog niet gereleased)
+
 Ondersteuning voor buitenlandse vennootschap in NHR
 
