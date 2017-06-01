@@ -29,3 +29,9 @@ Chris opent de vergadering en heet de aanwezigen welkom.
 
 # a. Vaststellen agenda
 De agenda wordt vastgesteld met de toevoeging van het onderwerp: “Recht: Gezamenlijk aandeel” discussie; dit wordt punt 2 van de agenda.
+
+# b. Verslag vorig overleg
+Reinder merkt op dat bij punt 6 staat: Reinder: uit de staging database is het originele xml weggegooid (ivm ruimte besparing)…
+Dit was echter niet zijn opmerking maar die van Youri (Provincie Limburg); daar hebben ze de opslag-ruimte problemen
+
+Het verslag wordt daarna goedgekeurd.
