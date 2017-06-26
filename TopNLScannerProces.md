@@ -9,3 +9,4 @@ Om de bestanden in te laden, kunt u de .gml bestanden op het bestandssysteem pla
 
 
 Bij het aanmaken van een nieuw TOpNLScannerProces proces in de BRMO dient de scan directory te worden ingevuld. Verder kunnen (optioneel) een label en een cron expressie worden gegeven.
+![](TopNLScannerProces.png)
