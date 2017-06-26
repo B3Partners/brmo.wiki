@@ -154,6 +154,22 @@ Download van http://jdbc.postgresql.org/ de laatste JDBC (42.0.0 JDBC 42) driver
 		timeBetweenEvictionRunsMillis="30000"
 		minEvictableIdleTimeMillis="5000"
 	/>
+
+ <Resource name="jdbc/brmo/rsgbtopnl"
+        auth="Container"
+        type="javax.sql.DataSource"
+        username="brmo"
+        password="**"
+        driverClassName="org.postgresql.Driver"
+        schema="public"
+        url="jdbc:postgresql://hostname/topnl"
+        maxTotal="40"
+        validationQuery="select 1"
+        timeBetweenEvictionRunsMillis="30000"
+        minEvictableIdleTimeMillis="5000"
+        testOnBorrow="true"
+    />
+
 ```
 
 ### Voor Oracle
@@ -205,6 +221,21 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client ins
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
     />
+    <Resource name="jdbc/brmo/rsgbtopnl"
+        auth="Container"
+        type="javax.sql.DataSource"
+        driverClassName="oracle.driver.OracleDriver"
+        url="jdbc:oracle:thin:@hostname:1521:orcl"
+        username="brmo_rsgbtopnl"
+        password="**"
+        maxActive="100"
+        maxIdle="30"
+        maxWait="8000"
+        validationQuery="select 1 from dual"
+        timeBetweenEvictionRunsMillis="30000"
+        minEvictableIdleTimeMillis="5000"
+        testOnBorrow="true"
+    />
     
 ```
 
@@ -243,6 +274,19 @@ Voor SQL server wordt de jDTS driver gebruikt.
         auth="Container"
         type="javax.sql.DataSource"
         username="XXXX"
+        password="XXXX"
+        driverClassName="net.sourceforge.jtds.jdbc.Driver"
+        url="jdbc:jtds:sqlserver://HOSTNAME:1433/rsgb;instance=INSTANCE"
+        maxActive="40"
+        validationQuery="select 1"
+        timeBetweenEvictionRunsMillis="30000"
+        minEvictableIdleTimeMillis="5000"
+        testOnBorrow="true"
+    />
+    <Resource name="jdbc/brmo/rsgbtopnl"
+        auth="Container"
+        type="javax.sql.DataSource"
+        username="brmo"
         password="XXXX"
         driverClassName="net.sourceforge.jtds.jdbc.Driver"
         url="jdbc:jtds:sqlserver://HOSTNAME:1433/rsgb;instance=INSTANCE"
