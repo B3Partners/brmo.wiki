@@ -20,8 +20,9 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 
 # Databaseserver installatie [Postgresql]
 * Aanmaken postgresql gebruiker “brmo” met hetzelfde wachtwoord
-* Aanmaken databases “brmo_staging”, “brmo_rsgb”, "rsgbbgt" met owner “brmo”
+* Aanmaken databases “brmo_staging”, “brmo_rsgb”, "rsgbbgt", "topnl" met owner “brmo”
 * Postgis extensie installeren op “rsgbbgt” database via SQL (als superuser):
+* Postgis extensie installeren op “topnl” database via SQL (als superuser):
 * Postgis extensie installeren op “brmo_rsgb” database via SQL (als superuser):
 * Uitvoeren “create-brmo-persistence-postgres.sql” op brmo_staging database, `public` schema
 * Uitvoeren “01_create_indexes.sql” op brmo_staging database
@@ -31,6 +32,7 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Als superuser uitvoeren op de “brmo_rsgb” database: “grant select on spatial_ref_sys to public;” en “grant select on geometry_columns to public;”
 * Uitvoeren “datamodel_postgres.sql” als user “brmo” op “brmo_rsgb” database
 * Uitvoeren “create_rsgb_bgt.sql” als user “brmo” op “rsgbbgt” database
+* Uitvoeren “create_topnl.sql” als user “brmo” op “topnl” database
 * Let op dat de applicatieserver moet kunnen verbinden met de databaseserver. PostgreSQL instellingen hiervoor staan in “pg_hba.conf”.
 
 # Databaseserver installatie [Oracle]
@@ -43,8 +45,10 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * In het brmo_staging schema staan inloggegevens voor toegang tot de “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Aanmaken user/schema “brmo_rsgb”
 * Aanmaken user/schema “brmo_rsgbbgt” 
+* Aanmaken user/schema “topnl” 
 * Uitvoeren “datamodel_oracle.sql” op “brmo_rsgb” schema
 * Uitvoeren “create_rsgb_bgt.sql” op “brmo_rsgbbgt” schema
+* Uitvoeren “create_topnl.sql” op “topnl” schema
 
 **NB** Het verdient de voorkeur om de (tenminste rsgb) database aan te maken met een UTF8 of UTF16 default karakterset en de `NLS_LENGTH_SEMANTICS` op `CHAR` te zetten dit zodat 2-byte characters zoals tekens met een diakriet ook in de kolommen passen. Bijvoorbeeld de verkorte straatnaam in de tabel GEM_OPENB_RMTE (zie ook [#240](https://github.com/B3Partners/brmo/issues/240)).
 
@@ -56,9 +60,11 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Uitvoeren eventuele andere scripts in de db-map (let op juiste db-versie)
 * In de brmo_staging schema staan inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Aanmaken user/schema “brmo_rsgb”
+* Aanmaken user/schema “topnl”
 * Aanmaken user/schema “brmo_rsgbbgt” of een subschema in de brmo_rsgb database
 * Uitvoeren “datamodel_sqlserver.sql” op “brmo_rsgb” schema
 * Uitvoeren “create_rsgb_bgt.sql” op “brmo_rsgbbgt” schema
+* Uitvoeren “create_topnl” op “brmo_rsgbbgt” schema
 
 Als er een BGT subschema wordt gebruikt in SQL server (niet `dbo` waarin rsgb zit) dan moet dat met een andere dan de reguliere rsgb gebruiker worden benaderd welk dat schema als default heeft ingesteld staan, dit omdat de jDTS driver geen schema selectie ondersteund.
 
