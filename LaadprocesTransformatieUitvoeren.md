@@ -10,6 +10,6 @@ Verder kunnen (optioneel) een label en een [cron expressie](Geplande-taken-confi
 
 ![configuratie overzicht Laadprocessen transformatie proces](LaadprocesTransformatieUitvoeren.png)
 
-_beschikbaar vanaf versie 1.3.6_
+_beschikbaar vanaf versie 1.3.6_ _(TopNL processen vanaf 1.4.6)_
 
 _[[⇤ terug naar automatische processen overzicht|Automatische-processen]]_
