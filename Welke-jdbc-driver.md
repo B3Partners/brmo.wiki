@@ -10,6 +10,7 @@ Vanwege bugs in type conversie ([issue #322](https://github.com/B3Partners/brmo/
   - ojdbc6 versie 11.2.0.3
 
 Stabiele resultaten zijn bereikt met:
+  - ojdbc8.jar versie 12.2.0.1
   - ojdbc7 versie 12.1.0.2
   - ojdbc6 versie 12.1.0.2
   - ojdbc6 versie 11.2.0.4
