@@ -9,3 +9,4 @@
 * [B3Partners BV](https://github.com/B3Partners/brmo/wiki/B3Partners-BV)
 * [Gebruikersoverleg](https://github.com/B3Partners/brmo/wiki/Gebruikersoverleg)
 * [Naar de code](https://github.com/B3Partners/brmo)
+* [Automatische processen] (https://github.com/B3Partners/brmo/wiki/Automatische-processen)
