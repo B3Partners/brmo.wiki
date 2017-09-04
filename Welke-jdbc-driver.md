@@ -14,6 +14,7 @@ Vanwege bugs in type conversie ([issue #322](https://github.com/B3Partners/brmo/
 Vanwege een 8000 byte bug [issue #362](https://github.com/B3Partners/brmo/issues/362):
   - ~~**ojdbc7 versie 12.1.0.2.0**~~
   - ~~**ojdbc6 versie 12.1.0.2.0**~~
+
 NB. in brmo-service 1.4.6 is een hack toegevoegd die om deze Oracle bug heen werkt.
 
 Stabiele resultaten zijn bereikt met:
