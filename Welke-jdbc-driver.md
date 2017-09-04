@@ -11,10 +11,12 @@ java.sql.SQLException: ORA-00904: "OMERKING": invalid identifier`
 Vanwege bugs in type conversie ([issue #322](https://github.com/B3Partners/brmo/issues/322)):
   - **ojdbc6 versie 11.2.0.3**
 
-Stabiele resultaten zijn bereikt met:
-  - **ojdbc8 versie 12.2.0.1**
+Vanwege een 8000 byte bug [issue #362](https://github.com/B3Partners/brmo/issues/362):
   - **ojdbc7 versie 12.1.0.2**
   - **ojdbc6 versie 12.1.0.2**
+
+Stabiele resultaten zijn bereikt met:
+  - **ojdbc8 versie 12.2.0.1**
   - **ojdbc6 versie 11.2.0.4**
 
 Oracle heeft een compatibiliteitsmatrix gepubliceerd op: http://www.oracle.com/technetwork/database/application-development/index-099369.html 
