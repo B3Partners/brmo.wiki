@@ -21,3 +21,10 @@ Afwezig
 * Jan Haasnoot (Provincie Overijssel)
 * Jacques Zeguers (Provincie Limburg)
 * Mario van Wanrooij (Veiligheidsregio Limburg-Noord)
+
+# 1. Opening
+
+# a. Vaststellen agenda
+# b. Verslag vorig overleg
+
+# 2. Terugkoppeling “Recht: Gezamenlijk aandeel” discussie
