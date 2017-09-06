@@ -28,3 +28,13 @@ Afwezig
 # b. Verslag vorig overleg
 
 # 2. Terugkoppeling “Recht: Gezamenlijk aandeel” discussie
+
+# 3. Introductie CvNHR applicatie
+
+# 4. Informatie over (aankomende) releases
+
+# 5. Voortgang/aandachtspunten implementatie
+
+# 6. Rondvraag
+
+# 7. Sluiting
