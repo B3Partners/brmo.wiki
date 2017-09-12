@@ -2,7 +2,7 @@ Het laden van een standlevering kan een behoorlijke tijd duren voor grote gebied
 
 Een standlevering bestaat meestal uit meerdere bestanden ofwel meerdere bestanden binnen een zip-bestand. In een bestand zitten vele standberichten. Een standlevering wordt normaal gesproken geladen via de BRMO-pagina "Bestand inladen". Er ontstaat dan per bestand een laadproces en per laadproces een zelfde aantal berichten als in het bestand gevonden konden worden. De bestanden van de standlevering kunnen in willekeurige volgorde geladen worden.
 
-![Bestand inladen](https://github.com/B3Partners/brmo/blob/master/docs/images/brmo inladen.PNG)
+![Bestand inladen](https://github.com/B3Partners/brmo/blob/master/docs/images/brmo%20inladen.PNG)
 
 Na het laden van een bestand uit de standlevering moet eerst gecontroleerd worden of het laden goed is verlopen. Hiertoe wordt op de berichten-pagina gecontroleerd of er geen berichten zijn met de status STAGING_NOK. Dit kan door de filteren op die status, als er geen resultaten zijn is het goed. Vervolgens wordt de status van de laadprocessen gecontroleerd. Als hier een een status STAGING_NOK voorkomt dan is minimaal een bericht uit het bestand niet geladen. Dit is uitzonderlijk en kan bijvoorbeeld optreden als de tablespace onvoldoende is. De logfiles zullen moeten worden geraadpleegd.
 
