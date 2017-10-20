@@ -9,7 +9,9 @@ Het is mogelijk om berichten van een bepaalde periode op te halen; er kan een `d
 
 Dit proces heeft als extra functie dat de opgehaalde (BRK) berichten ook nog bij een ander endpoint kunnen worden afgeleverd, bijvoorbeeld een eigen ESB. Dit afleveringsendpoint moet dan ingevuld worden. Voor BAG kan dit niet direct vanwege de structuur van de downloads. zie ook: [[BerichtDoorsturenProces]]. 
 
-zie ook: [certificaten converteren](SSL-Certificaten-converteren)
+zie ook: 
+* [certificaten converteren](SSL-Certificaten-converteren)
+* [BAG Levertermijnen](BAG-levertermijnen.pdf)
 
 _BAG Extract download is beschikbaar vanaf versie 1.4.5_
 
