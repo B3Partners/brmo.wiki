@@ -18,3 +18,8 @@ Om van een x509 .crt certificaat naar een certificaat in PEM formaat te converte
 `openssl x509 -in basreg.crt -out basreg.pem -inform der -outform PEM`
 
 Het certificaat kan met een tekst editor bekeken worden en begint met `-----BEGIN CERTIFICATE-----`
+
+## public certificaat inspecteren
+De gegevens (zoals serienummer/HRN/OIN, Organisatie en "Common Name") van een certificaat zoals de identificatie kunnen met het volgende commando worden weergegeven:
+
+`openssl x509 -in basreg.pem -text`

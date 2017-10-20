@@ -7,7 +7,7 @@
 * [BRMO SOAP handleiding](https://github.com/B3Partners/brmo/wiki/BRMO-SOAP-handleiding)
 * [Hoe controleer ik (de kwaliteit van) de gegevens](Kwaliteits-en-integriteits-controle)
 * [Hoeveel mutaties per dag voor BRK](aantal-BRK-mutaties)
-* [Private key formaat GDS2](https://github.com/B3Partners/brmo/wiki/Private key formaat GDS2)
+* [Private key formaat GDS2](https://github.com/B3Partners/brmo/wiki/Private%20key%20formaat%20GDS2)
 
 # Oracle
 

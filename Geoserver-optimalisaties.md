@@ -8,7 +8,7 @@ Om gegevens uit het RSGB model te publiceren met geoserver zijn een aantal optim
 
 De geometrie metadata tabel "geometry_columns" maakt het mogelijk om een geometrie type en projectie op te geven zodat dit niet uit de metadata of de indexen gelezen hoeft te worden (voor zover al mogelijk). Tevens van belang een up-to-date vulling van de `USER_SDO_GEOM_METADATA` (zie ook: `401_insert_spatial_view_metadata.sql`)
 
-Zie het script `402_create_geotools_geometrycolumns_metatable.sql` in de [utility_scripts](/brmo/tree/master/datamodel/utility_scripts) directory voor een voorbeeld.
+Zie het script `402_create_geotools_geometrycolumns_metatable.sql` in de [utility_scripts](/B3Partners/brmo/tree/master/datamodel/utility_scripts) directory voor een voorbeeld.
 
 Na het aanmaken en vullen van de tabel moet in geoserver de tabel opgenomen worden in het invulveld "Geometry metadata table" op de , eventueel met de schema naam.
 
