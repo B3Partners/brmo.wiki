@@ -77,15 +77,15 @@ Bij gebruik van bepaalde SQL-tools, zoals Toad of sqlplus (maar bijvoorbeeld nie
 `SET DEFINE OFF;`
 
 # Applicatieserver installatie
-Het is het handigst om de webapplicaties voor de BRMO in een aparte Tomcat instantie te installeren die alleen voor de BRMO wordt gebruikt. Indien de applicatieserver al voor andere applicaties een Tomcat installatie heeft kan dit door Tomcat opnieuw te installeren en andere poorten en een andere service naam te kiezen. Let op dat je bij het installeren van Tomcat expliciet “Start service on startup” (oid) moet aanvinken. 
+Het is het handigst om de webapplicaties voor de BRMO in een aparte Tomcat 8 instantie te installeren die alleen voor de BRMO wordt gebruikt. Indien de applicatie server al voor andere applicaties een Tomcat installatie heeft kan dit door Tomcat opnieuw te installeren en andere poorten en een andere service naam te kiezen. Let op dat je bij het installeren van Tomcat expliciet “Start service on startup” (oid) moet aanvinken. 
 
 Op de server is deze instantie met de volgende configuratie geïnstalleerd (admin wachtwoord “brmo”):
 
 # Configureren JavaMail resource
 
-Voor het versturen van mail voor bijvoorbeeld de [[MailRapportage]] dient JavaMail te worden geïnstalleerd en geconfigureerd in Tomcat.
+Voor het versturen van mail voor bijvoorbeeld de [[MailRapportage]] dient JavaMail te worden geïnstalleerd en geconfigureerd in Tomcat. De mail drivers zijn te vinden in de download zip.
 
-In de `server.xml` dient een resource te worden toegevoegd met de naam "mail/session" met daarin de mail configuratie (na “\<GlobalNamingResources\>”):
+In de `server.xml` dient een resource te worden toegevoegd met de naam "mail/session" met daarin de mail configuratie (na `\<GlobalNamingResources\>`):
 ```
           <Resource name="mail/session"
                     auth="Container"
@@ -95,23 +95,20 @@ In de `server.xml` dient een resource te worden toegevoegd met de naam "mail/ses
           />
 ```
 
-Tevens die de JavaMail API library in de tomcat lib directory te worden gezet (download de meest recente .jar file versie via [Maven central](https://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.sun.mail%22%20AND%20a%3A%22javax.mail%22))  - op  moment van schrijven [1.5.6](https://search.maven.org/remotecontent?filepath=com/sun/mail/javax.mail/1.5.6/javax.mail-1.5.6.jar).
-
 Voor meer informatie zie: 
 * http://tomcat.apache.org/tomcat-8.0-doc/jndi-resources-howto.html#JavaMail_Sessions
 * https://java.net/projects/javamail/pages/Home
 
 # Configureren JNDI data sources
-Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. Voeg na “\<GlobalNamingResources\>” de configuratieregels voor de JNDI data sources toe met de juiste connectiegegevens (gebruikersnaam/wachtwoord, database naam en hostname). 
+Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. Voeg na `<GlobalNamingResources\>` de configuratie regels voor de JNDI data sources toe met de juiste connectie gegevens (gebruikersnaam/wachtwoord, database naam en hostname). 
 
 **NB** Er zijn verschillen in syntax tussen verschillende versies van Tomcat; oa. de `maxActive` optie is in nieuwere versies van Tomcat vervangen door `maxTotal` en `maxWait` door `maxWaitMillis` zie verder: 
-* https://tomcat.apache.org/tomcat-8.5-doc/jndi-datasource-examples-howto.html
 * https://tomcat.apache.org/tomcat-8.0-doc/jndi-datasource-examples-howto.html
 * https://tomcat.apache.org/tomcat-7.0-doc/jndi-datasource-examples-howto.html
 
 ### Voor PostgreSQL
 
-Download van http://jdbc.postgresql.org/ de laatste JDBC (42.0.0 JDBC 42) driver. Plaats het JAR bestand in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie.
+De drivers voor PostgreSQL zijn te vinden in de download zip.
 ```
     <Resource name="jdbc/brmo/staging"
         auth="Container"
@@ -174,7 +171,7 @@ Download van http://jdbc.postgresql.org/ de laatste JDBC (42.0.0 JDBC 42) driver
 
 ### Voor Oracle
 
-Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client installatie nodig. Plaats ojdbc7.jar in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie. Let op dat de laatste versie van de driver gebruikt wordt.
+Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client installatie nodig. Plaats ojdbc8.jar in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie. Let op dat de laatste versie van de driver gebruikt wordt. In de download zip is een link te vinden naar de laatste drivers.
 ```
     <Resource name="jdbc/brmo/staging"
         auth="Container"
@@ -241,7 +238,7 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client ins
 
 ### MS SQL server
 
-Voor SQL server wordt de jDTS driver gebruikt.
+Voor SQL server wordt de jDTS driver gebruikt, deze is te vinden in de download zip
 
 ```
 <Resource name="jdbc/brmo/staging"
