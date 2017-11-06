@@ -1,7 +1,7 @@
 Het BGTLightOphaalProces proces wordt gebruikt om [BGT GML Light downloads](https://www.pdok.nl/nl/producten/pdok-downloads/download-basisregistratie-grootschalige-topografie) 
 te downloaden naar een directory op het bestandsysteem en in de staging database te laden.
 
-**Helaas is PDOK gestopt met het publiceren van de grid als datafile, daardoor werkt laden met geometrie op dit moment niet**
+**Helaas is PDOK gestopt met het publiceren van de grid als datafile, daardoor werkt laden met geometrie op dit moment niet en kan er alleen met gridIds worden opgehaald.**
 
 ## Configuratie
 Bij het aanmaken van een nieuw BGTLightOphaalProces proces in de BRMO dient de archief directory te worden ingevuld, 
@@ -46,16 +46,29 @@ tijdens het ophalen van bestanden via HTTPS. Dit is een bekend probleem en [een 
 Het certificaat moet dus met de hand toegevoegd worden (en opnieuw na iedere Java update) 
 aan de java certificaten store; dat kan (bijvoorbeeld) als volgt:
 
-```
+```shell
 cd /tmp
 wget http://cert.pkioverheid.nl/RootCA-G2.cer
 keytool -importcert -file RootCA-G2.cer -alias "Staat der Nederlanden Root CA G2" -keystore /usr/lib/jvm/java-8-oracle/jre/lib/security/cacerts
 ```
-Het wachtwoord van de java certificaten store is `changeit`. 
+
+of
+
+```powershell
+cd C:\TEMP
+Invoke-WebRequest -Uri "http://cert.pkioverheid.nl/RootCA-G2.cer" -OutFile "C:\TEMP\RootCA-G2.cer"
+keytool -importcert -file RootCA-G2.cer -alias "Staat der Nederlanden Root CA G2" -keystore "C:\Program Files\Oracle\Java\jre\lib\security\cacerts"
+```
+
+Het wachtwoord van de java certificaten store is `changeit`. Optioneel kan ook get G3 certificaat worden geïnstalleerd:
+
+```shell
+cd /tmp
+wget http://cert.pkioverheid.nl/RootCA-G3.cer
+keytool -importcert -file RootCA-G3.cer -alias "Staat der Nederlanden Root CA G3" -keystore /usr/lib/jvm/java-8-oracle/jre/lib/security/cacerts
+```
 
 Zie verder: https://cert.pkioverheid.nl/ en https://zoek.officielebekendmakingen.nl/stcrt-2008-1885.html
-
-
 
 
 _[[⇤ terug naar automatische processen overzicht|Automatische-processen]]_
