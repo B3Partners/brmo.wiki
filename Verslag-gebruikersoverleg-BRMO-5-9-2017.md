@@ -113,16 +113,13 @@ Dini: nog steeds niet de actuele situatie in PO
 nieuwe upgrade BRMO database?
 
 # 6. Rondvraag
-Chris: 
-
 email van Youri (24-8):
 Wat betreft het gebruik van de BRMO-SOAP service; tijdens het vorige overleg heb ik aangegeven dat we deze wilde gaan inzetten voor de koppeling met de kadastermodule van P8 en onze bevindingen zouden delen met de gebruikersgroep. De BRMO-SOAP service werkt op dit moment goed, maar helaas worden er te weinig verschillende gegevens aangeboden via dit endpoint en ontbreekt ook de geometrie van het perceel. Vandaar is voor de implementatie toch besloten om de ESB niet de BRMO-SOAP te laten aanroepen voor vragen uit P8, maar dit via query’s op de RSGB database te doen. Het plan is wel om in de nabije toekomst (een gedeelte van) de vragen vanuit P8 toch via de SOAP service te laten lopen, zeker wanneer de BRMO-SOAP service uitgebreid gaat worden. Vanwege de generieke aanpak in de ESB kunnen we deze wisselen zonder aanpassingen aan de P8 kant. 
 
 Actie Chris: verhaal schrijven over de mogelijkheden= wordt volgende keer een agendapunt
 
 Dick: ARCgis views-zaten bij de standaard levering
--handig om aparte schema’s te gebruiken? Besloten is om dit niet te doen, wel voor BGT- dit wordt meegenomen bij de volgende release
-(dmv tabelnaam?)
+-handig om aparte schema’s te gebruiken? Besloten is om dit niet te doen, wel voor BGT- dit wordt meegenomen bij de volgende release, basisregistratienaam kan als prefix voor tabelnaam worden gebruikt.
 
 # 7. Sluiting
 Het volgende overleg vindt plaats op dinsdag 28 november (vergaderzaal “Op de hei”)
