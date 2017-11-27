@@ -11,4 +11,4 @@ Op deze plaats worden de verslagen van het gebruikersoverleg BRMO geplaatst.
 * [Verslag gebruikersoverleg BRMO 30 5 2017](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-30-5-2017) 
 * [Verslag gebruikersoverleg BRMO 5 9 2017](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-5-9-2017)
 
-Het volgende overleg vindt plaats op 28 november 2017. 
+Het volgende overleg vindt plaats op 28 november 2017 bij Bij12 (Leidseveer 2, Utrecht). 
