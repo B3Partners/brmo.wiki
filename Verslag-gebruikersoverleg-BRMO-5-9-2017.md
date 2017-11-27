@@ -39,26 +39,24 @@ Het verslag wordt goedgekeurd.
 Youri is niet aanwezig tijdens het overleg maar naar aanleiding van de discussie van vorige keer reageert hij per email:
 Wat betreft het gezamenlijk aandeel recht; het Kadaster heeft verschillende keren telefonisch contact met ons opgenomen naar aanleiding van onze vraag over het gebruik gezamenlijk aandeel recht, volgens het Kadaster is deze situatie nieuw in de BRK levering en is deze ook aan applicatie ontwikkelaars gecommuniceerd. Ze gaven dezelfde verklaring als dat ook door B3Partners is gegeven tijdens het overleg. We zijn het eens met de conclusie dat mutaties doorgevoerd moeten worden zoals aangeleverd vanuit Kadaster en het gezamenlijk aandeel recht is voor ons geen probleem meer, omdat we dit in een view op de RSGB database oplossen. We laten aandeel 1/1 in het geval van een gezamenlijk aandeel recht presenteren als aandeel onbekend, dit komt in totaal bij 5.506 percelen voor met in totaal 14.595 zakelijke rechten (op een gebied van 955.485 percelen). Dit geeft duidelijkheid aan onze gebruikers en geen situaties waarbij aandeel recht groter is dan 1. Wanneer overige gebruikers de behoefte hebben aan deze query willen we deze delen.
 
-Chris merkt op dat dit nog relatief veel/vaak voorkomt (5%). Vermoedens?: Kadaster geeft aan: wegens criminele activiteiten…?
+Chris merkt op dat dit nog relatief veel/vaak voorkomt (5%). Kadaster geeft aan dat een van de redenen is criminele activiteiten.
 
 # 3. Introductie CvNHR applicatie
 powerpoint + demo
 Chris geeft eerst de powerpoint presentatie over de CvNHR applicatie. Hij zal deze naar de gebruikers mailen. 
 Drenthe heeft de code beschikbaar gesteld voor B3P- waardoor deze applicatie een open soure product wordt
-stand – via digilevering- nog niet beschikbaar
--gemeentes en veiligheidsregio’s niet bij ES bus- maar dit geeft geen problemen
+standlevering – via digilevering- nog niet beschikbaar, via een lijst met nummers worden bedrijven opgehaald.
 
 Daarna volgt demo.
 
 Chris vraagt aan de aanwezigen wat zij van de CvNHR applicatie vinden:
-Dick (Wetterskip Fryslan)- er is wel behoefte- de vraag is voor welk soort informatie? Wat voor soort bedrijf is al voldoende. Applicatie is simple en daardoor aantrekkelijk
-Via eigen ES bus
+Dick (Wetterskip Fryslan)- er is wel behoefte- de vraag is voor welk soort informatie is beschikbaar? Applicatie is simpel en daardoor aantrekkelijk.
 
-Dini (Gelderland): zij hebben eigen koppeling gebruikt, maar deze doet  lang niet zo veel als deze CvNHR applicatie. Ze zijn bezig met de nieuwe/moderne CRM – daarom is dit interessant – interessante aanvulling. Dini komt op terug.
+Dini (Gelderland): zij hebben eigen koppeling gebruikt, maar deze doet  lang niet zo veel als deze CvNHR applicatie. Ze zijn bezig met de nieuwe/moderne CRM – daarom is dit interessant – interessante aanvulling. Dini komt op er terug.
 
 Mark (VR LiNo)- bevat zeker nuttige info
 
-Reinier (Overijssel): hetzelfde probleem als bij Wetterskip – subsidie en daarnaast zit Yenlo tussen
+Reinier (Overijssel): hetzelfde probleem als bij Wetterskip en daarnaast zit Yenlo er tussen
 
 Margot (Gouda): eerst traject via eigen Data Land; xml berichten worden via NHR binnengehaald en daarna ETL-en; probleem persoonsgegevens (nooit bijgehouden)- alleen BRK interessante berichten uitfilteren
 Als het op deze manier niet lukt gaan ze daarna verder kijken naar de andere opties
@@ -68,7 +66,7 @@ Hein (Zeeland)- veel behoefte
 Dick vraagt nog naar de beveiliging – Chris geeft aan dat deze door autorisatie wordt geregeld (active directory)
 
 Chris: digilevering variant = ideale situatie
-Vanaf januari werkt applicatie al op de AO van Drenthe , en kan dus snel ingeregeld worden ook voor anderen 
+Vanaf januari werkt applicatie al op de AO van Drenthe, en kan dus spoedig ingeregeld worden ook voor anderen 
 
 # 4. Informatie over (aankomende) releases
 dit staat in de email van Mark 4/9?
