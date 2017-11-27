@@ -38,6 +38,7 @@ Het verslag wordt goedgekeurd.
 
 Youri is niet aanwezig tijdens het overleg maar naar aanleiding van de discussie van vorige keer reageert hij per email:
 Wat betreft het gezamenlijk aandeel recht; het Kadaster heeft verschillende keren telefonisch contact met ons opgenomen naar aanleiding van onze vraag over het gebruik gezamenlijk aandeel recht, volgens het Kadaster is deze situatie nieuw in de BRK levering en is deze ook aan applicatie ontwikkelaars gecommuniceerd. Ze gaven dezelfde verklaring als dat ook door B3Partners is gegeven tijdens het overleg. We zijn het eens met de conclusie dat mutaties doorgevoerd moeten worden zoals aangeleverd vanuit Kadaster en het gezamenlijk aandeel recht is voor ons geen probleem meer, omdat we dit in een view op de RSGB database oplossen. We laten aandeel 1/1 in het geval van een gezamenlijk aandeel recht presenteren als aandeel onbekend, dit komt in totaal bij 5.506 percelen voor met in totaal 14.595 zakelijke rechten (op een gebied van 955.485 percelen). Dit geeft duidelijkheid aan onze gebruikers en geen situaties waarbij aandeel recht groter is dan 1. Wanneer overige gebruikers de behoefte hebben aan deze query willen we deze delen.
+
 Chris merkt op dat dit nog relatief veel/vaak voorkomt (5%). Vermoedens?: Kadaster geeft aan: wegens criminele activiteiten…?
 
 # 3. Introductie CvNHR applicatie
