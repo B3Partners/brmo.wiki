@@ -69,7 +69,15 @@ Chris: digilevering variant = ideale situatie
 Vanaf januari werkt applicatie al op de AO van Drenthe, en kan dus spoedig ingeregeld worden ook voor anderen 
 
 # 4. Informatie over (aankomende) releases
-dit staat in de email van Mark 4/9?
+1.4.5 is nog steeds de actuele release, er zijn een paar snapshots voor specifieke Oracle problemen bij/aan specifieke klanten uitgegeven.
+Voor 1.4.6 staat op de lijst:
+* Ondersteuning voor buitenlandse vennootschap in NHR
+* Ondersteuning voor laden BRT ingebouwd (Top 10/50/100/250)
+* Bijhouden van applicatie upgrade geschiedenis in de database (#341)
+* Stabiliteitsverbeteringen mbt Oracle databases
+* Comfort data worden nu ge-upgraded naar authentiek als er authentieke data wordt geladen (#346)
+* toevoegen van een aantal context parameters (quartz.threadCount en exportDir.brk) zodat default opties aangepast kunnen worden voor bepaalde installaties (#356, #357), zie ook: Exporteren BRK mutaties en BGTLightOphaalProces
+* en wat kleine updates.
 
 Hein heeft een fout ontdekt in BAG- bericht niet compleet – hij zal dit documenteren en naar B3Partners sturen
 
