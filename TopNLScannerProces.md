@@ -53,7 +53,47 @@ echo "klaar met uitpakken" >> topnl-download.log
 ```
 
 ```ps1
+#
+# powershell script om topnl bladen op te halen bij pdok en uit te pakken.
+# top250 en top100 zijn landsdekkend, van top10 en top50 worden de genoemde kaartbladen opgehaald
+#  - voor het uitpakken is 7zip nodig, pad naar executable in $ZIP
+#  - pas de doel directory $dest aan
+#  - pas de kaartbladen aan
+#
+$dest        = "D:\brmo-service-data\Topnl"
+$kaartbladen = @("44W","44O","45W","45O","46W","50W","50O","51W","51O","52W","56O","57W","57O","58W")
+$ZIP  = 'D:\Program Files\7-Zip\7z'
+$arg1 = 'e'
+$arg2 = '-o'
+$arg3 = '*.gml'
+$arg4 = '-r'
 
-# dat komt nog
+Write-Host "Aanmaken directory structuur"
+New-Item -Force -ItemType "Directory" -Path "$dest\Top10NL"
+New-Item -Force -ItemType "Directory" -Path "$dest\Top50NL"
+New-Item -Force -ItemType "Directory" -Path "$dest\Top100NL"
+New-Item -Force -ItemType "Directory" -Path "$dest\Top250NL"
+
+Write-Host "ophalen top250"
+Invoke-WebRequest -Uri "http://geodata.nationaalgeoregister.nl/top250nl/extract/kaartbladtotaal/top250nl.zip?formaat=gml" -OutFile "$dest\Top250NL\top250nl.zip" -TimeoutSec 60
+Write-Host "uitpakken top250..."
+& $ZIP $arg1 "$dest\Top250NL\top250nl.zip" "-o$dest\Top250NL" $arg3 $arg4
+
+Write-Host "ophalen top100"
+Invoke-WebRequest -Uri "http://geodata.nationaalgeoregister.nl/top100nl/extract/chunkdata/top100nl_gml_filechunks.zip?formaat=gml" -OutFile "$dest\Top100NL\top100nl.zip" -TimeoutSec 60
+Write-Host "uitpakken top100..."
+& $ZIP $arg1 "$dest\Top100NL\top100nl.zip" $arg2 "$dest\Top100NL\" $arg3 $arg4
+
+ForEach ($kaartblad in $kaartbladen) {
+    Write-Host "ophalen top10 blad $kaartblad"
+    Invoke-WebRequest -Uri "http://geodata.nationaalgeoregister.nl/top10nlv2/extract/kaartbladen/TOP10NL_$kaartblad.zip?formaat=gml" -OutFile "$dest\Top10NL\TOP10NL_$kaartblad.zip" -TimeoutSec 60
+    Write-Host "uitpakken top10 blad $kaartblad..."
+    & $ZIP $arg1 "$dest\Top10NL\TOP10NL_$kaartblad.zip" "-o$dest\Top10NL\" $arg3 $arg4
+    Write-Host "ophalen top50 blad $kaartblad"
+    Invoke-WebRequest -Uri "http://geodata.nationaalgeoregister.nl/top50nl/extract/kaartbladen/TOP50NL_$kaartblad.zip?formaat=gml" -OutFile "$dest\Top50NL\TOP50NL_$kaartblad.zip" -TimeoutSec 60
+    Write-Host "uitpakken top50 blad $kaartblad..."
+    & $ZIP $arg1 "$dest\Top50NL\TOP50NL_$kaartblad.zip" "-o$dest\Top50NL\" $arg3 $arg4
+}
+
 
 ```
