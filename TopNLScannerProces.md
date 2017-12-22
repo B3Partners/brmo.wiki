@@ -2,10 +2,10 @@ Het TOpNLScannerProces is gemaakt om de BRT bestanden van het bestandssysteem in
 
 Om de bestanden in te laden, kunt u de .gml bestanden op het bestandssysteem plaatsen. Op dit moment staan de namen van de submappen vast:
 * Topnl  
-  * Top10NL  
-  * Top50NL  
-  * Top100NL  
-  * Top250NL  
+  * top10nl
+  * top50nl
+  * top100nl
+  * top250nl
 
 
 Bij het aanmaken van een nieuw TopNLScannerProces proces in de BRMO dient de scan directory te worden ingevuld. Verder kunnen (optioneel) een label en een cron expressie worden gegeven.
@@ -19,25 +19,25 @@ Hieronder zijn en tweetal voorbeelden gegeven voor het downloaden van een set ka
 #
 # script om topnl bladen op te halen bij pdok
 #
-mkdir -p ./Top{10,50,100,250}NL
+mkdir -p ./top{10,50,100,250}nl
 
 echo "start ophalen: $(date)" >> topnl-download.log
 
 echo "start ophalen top10nl" >> topnl-download.log
-wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top10nlv2/extract/kaartbladen/TOP10NL_07W.zip?formaat=gml" --output-document=./Top10NL/TOP10NL_07W.zip
-wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top10nlv2/extract/kaartbladen/TOP10NL_12W.zip?formaat=gml" --output-document=./Top10NL/TOP10NL_12W.zip
-wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top10nlv2/extract/kaartbladen/TOP10NL_12O.zip?formaat=gml" --output-document=./Top10NL/TOP10NL_12O.zip
+wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top10nlv2/extract/kaartbladen/TOP10NL_07W.zip?formaat=gml" --output-document=./top10nl/TOP10NL_07W.zip
+wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top10nlv2/extract/kaartbladen/TOP10NL_12W.zip?formaat=gml" --output-document=./top10nl/TOP10NL_12W.zip
+wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top10nlv2/extract/kaartbladen/TOP10NL_12O.zip?formaat=gml" --output-document=./top10nl/TOP10NL_12O.zip
 
 echo "start ophalen top50nl" >> topnl-download.log
-wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top50nl/extract/kaartbladen/TOP50NL_07W.zip?formaat=gml" --output-document=./Top50NL/TOP50NL_07W.zip
-wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top50nl/extract/kaartbladen/TOP50NL_12W.zip?formaat=gml" --output-document=./Top50NL/TOP50NL_12W.zip
-wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top50nl/extract/kaartbladen/TOP50NL_12O.zip?formaat=gml" --output-document=./Top50NL/TOP50NL_12O.zip
+wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top50nl/extract/kaartbladen/TOP50NL_07W.zip?formaat=gml" --output-document=./top50nl/TOP50NL_07W.zip
+wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top50nl/extract/kaartbladen/TOP50NL_12W.zip?formaat=gml" --output-document=./top50nl/TOP50NL_12W.zip
+wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top50nl/extract/kaartbladen/TOP50NL_12O.zip?formaat=gml" --output-document=./top50nl/TOP50NL_12O.zip
 
 echo "start ophalen top100nl" >> topnl-download.log
-wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top100nl/extract/chunkdata/top100nl_gml_filechunks.zip?formaat=gml" --output-document=./Top100NL/TOP100NL.zip
+wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top100nl/extract/chunkdata/top100nl_gml_filechunks.zip?formaat=gml" --output-document=./top100nl/TOP100NL.zip
 
 echo "start ophalen top250nl" >> topnl-download.log
-wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top250nl/extract/kaartbladtotaal/top250nl.zip?formaat=gml" --output-document=./Top250NL/TOP250NL.zip
+wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top250nl/extract/kaartbladtotaal/top250nl.zip?formaat=gml" --output-document=./top250nl/TOP250NL.zip
 
 echo "einde ophalen: $(date)" >> topnl-download.log
 
@@ -69,10 +69,10 @@ $arg3 = '*.gml'
 $arg4 = '-r'
 
 Write-Host "Aanmaken directory structuur"
-New-Item -Force -ItemType "Directory" -Path "$dest\Top10NL"
-New-Item -Force -ItemType "Directory" -Path "$dest\Top50NL"
-New-Item -Force -ItemType "Directory" -Path "$dest\Top100NL"
-New-Item -Force -ItemType "Directory" -Path "$dest\Top250NL"
+New-Item -Force -ItemType "Directory" -Path "$dest\top10nl"
+New-Item -Force -ItemType "Directory" -Path "$dest\top50nl"
+New-Item -Force -ItemType "Directory" -Path "$dest\top100nl"
+New-Item -Force -ItemType "Directory" -Path "$dest\top250nl"
 
 Write-Host "ophalen top250"
 Invoke-WebRequest -Uri "http://geodata.nationaalgeoregister.nl/top250nl/extract/kaartbladtotaal/top250nl.zip?formaat=gml" -OutFile "$dest\Top250NL\top250nl.zip" -TimeoutSec 60
@@ -82,7 +82,7 @@ Write-Host "uitpakken top250..."
 Write-Host "ophalen top100"
 Invoke-WebRequest -Uri "http://geodata.nationaalgeoregister.nl/top100nl/extract/chunkdata/top100nl_gml_filechunks.zip?formaat=gml" -OutFile "$dest\Top100NL\top100nl.zip" -TimeoutSec 60
 Write-Host "uitpakken top100..."
-& $ZIP $arg1 "$dest\Top100NL\top100nl.zip" $arg2 "$dest\Top100NL\" $arg3 $arg4
+& $ZIP $arg1 "$dest\Top100NL\top100nl.zip" "-o$dest\Top100NL\" $arg3 $arg4
 
 ForEach ($kaartblad in $kaartbladen) {
     Write-Host "ophalen top10 blad $kaartblad"
