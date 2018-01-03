@@ -309,23 +309,24 @@ Deploy de “brmo-service.war” door deze te kopiëren naar de “webapps” di
 ## BAG -via ETL
 Voor de BAG kan de BRMO RSGB database gevuld worden via de ETL-tool van B3Partners (DataStoreLinker) indien een organisatie zelf bronhouder is van de BAG of de BAG al in een database beschikbaar heeft.
 
-## BAG -via NLExtract
+## BAG -via BAG Extract
 Indien er nog geen BAG database aanwezig is kan de beginstand worden ingeladen door een BAG Extract te bestellen bij het Kadaster. 
 
 Een alternatief is ook beschikbaar. Vanwege Europese INSPIRE-wetgeving wordt de BAG ook gepubliceerd via de volgende link: http://geodata.nationaalgeoregister.nl/inspireadressen/atom/inspireadresse n.xml
 In deze Atom-feed staat een link om de BAG te downloaden (inspireadressen.zip). Let op: dit bestand is ongeveer 1GB groot. 
 
-In de BRMO wordt de Open-Source tool NLExtract gebruikt om de BAG in te laden in een PostgreSQL database en de DataStoreLinker om deze in de RSGB in te laden. Deze eenmalige actie kan naar keuze ook door B3Partners worden uitgevoerd en het resultaat als PostgreSQL database-dump worden opgeleverd. Dit is de meest efficiënte manier om de BAG in te laden in de BMRO omgeving.
+Deze eenmalige actie kan naar keuze ook door B3Partners worden uitgevoerd en het resultaat als PostgreSQL database-dump worden opgeleverd. Dit is de meest efficiënte manier om de BAG in te laden in de BMRO omgeving.
 
 ## BAG en BRK - mutaties
 Mutaties kunnen worden verstuurd naar de brmo-service webapp. Deze moet dus via Internet bereikbaar zijn om de mutaties te ontvangen. De service verwacht deze als een HTTP POST op http://<adres-vanserver>:<poort>/brmo-service/post/bag (of brk)
+Mutaties kunnen ook van het GDS2 koppelvlak van Kadaster worden opgehaald indien een abonnement is afgesloten.
 
 ## BGT laden
 Op dit moment wordt het [laden van BGT in GML Light formaat ondersteund](BGT-laden).
 
 # Geoserver
 Zie www.geoserver.org. Download de “Web Archive (war) for servlet containers.” en deploy deze. http://docs.geoserver.org/stable/en/user/installation/war.html
-De applicatie is getest met GeoServer 2.8.1.
+De applicatie is getest met GeoServer 2.11.1.
 
 * Kopieer geoserver.war naar de webapps directory
 * Kopieer de inhoud van webapps/geoserver/data naar E:\Software\geoserver_data
