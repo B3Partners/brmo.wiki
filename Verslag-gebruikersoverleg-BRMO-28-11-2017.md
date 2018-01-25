@@ -21,3 +21,18 @@ Afwezig
 * Jacques Zeguers (Provincie Limburg)
 * Mark Wolters (Veiligheidsregio Limburg-Noord)
 * Mario van Wanrooij (Veiligheidsregio Limburg-Noord)
+
+# 1. Opening
+
+# a. Vaststellen agenda
+# b. Verslag vorig overleg
+
+# 2. Mogelijkheden gebruik BRMO-SOAP service (koppeling kadastermodule van P8)
+
+# 3. Informatie over (aankomende) releases
+
+# 4. Voortgang/aandachtspunten implementatie
+
+# 5. Rondvraag
+
+# 6. Sluiting
