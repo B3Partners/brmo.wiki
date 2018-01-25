@@ -24,8 +24,8 @@ Afwezig
 
 # 1. Opening
 
-# a. Vaststellen agenda
-# b. Verslag vorig overleg
+# a. vaststellen agenda
+# b. verslag vorig overleg
 
 # 2. Mogelijkheden gebruik BRMO-SOAP service (koppeling kadastermodule van P8)
 
