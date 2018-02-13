@@ -13,5 +13,5 @@ Op deze plaats worden de verslagen van het gebruikersoverleg BRMO geplaatst.
 * [Verslag gebruikersoverleg BRMO 28 11 2017](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-28-11-2017)
 
 Het volgende overleg vindt plaats op 20 februari 2018 bij B3Partners (Zonnebaan 12c, Utrecht):
-* [Agenda gebruikersoverleg BRMO 20 02 2018](https://github.com/B3Partners/brmo/wiki/Agenda-Gebruikersoverleg-BRMO-20-02-2018)
+* [Agenda gebruikersoverleg BRMO 20 02 2018](https://github.com/B3Partners/brmo/wiki/Agenda-Gebruikersoverleg-BRMO-20-2-2018)
 
