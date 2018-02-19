@@ -1,3 +1,29 @@
+Aanwezig
+
+* Reinier van den Anker (Provincie Overijssel)
+* Hein Peeters (Provincie Zeeland)
+* Youri Soemers (Provincie Limburg)
+* Mark Wolters (Veiligheidsregio Limburg-Noord)
+* Maaike Bos (Provincie Drenthe)
+* René Wassink (Provincie Gelderland)
+* Martjan Hendriks (Provincie Gelderland)
+* Arne Peters (Gemeente Tynaarlo)
+* Dennis Flikweert (Gemeente Goeree-Overflakkee)
+* Richard Lagendijk (Gemeente Goeree-Overflakkee)
+* Johan Pruim (Provincie Flevoland)
+* Guust Vriends (Provincie Noord-Brabant)
+* Herwin Kloosterman (B3Partners)
+* Ab Tuyp (B3Partners, notulen)
+* Chris van Lith (B3Partners, voorzitter)
+
+Afgemeld
+
+* Dick Vastenhoud (Wetterskip Fryslan)
+* Reinder Hoekstra (Provincie Overijssel)
+* Margot Quist (Gemeente Gouda)
+* Marieke de Jong (Provincie Flevoland)
+
+
 # 1. Opening
 ## a. vaststellen agenda
 ## b. verslag vorig overleg
