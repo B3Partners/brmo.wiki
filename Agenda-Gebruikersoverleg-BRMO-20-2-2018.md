@@ -13,7 +13,7 @@ Aanwezig
 * Johan Pruim (Provincie Flevoland)
 * Guust Vriends (Provincie Noord-Brabant)
 * Herwin Kloosterman (B3Partners)
-* Ab Tuyp (B3Partners, notulen)
+* Ab Tuyp (B3Partners, notulist)
 * Chris van Lith (B3Partners, voorzitter)
 
 Afgemeld
