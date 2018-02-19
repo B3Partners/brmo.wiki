@@ -1,4 +1,4 @@
-Aanwezig
+Aangemeld
 
 * Reinier van den Anker (Provincie Overijssel)
 * Hein Peeters (Provincie Zeeland)
