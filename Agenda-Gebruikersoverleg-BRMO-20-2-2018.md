@@ -22,7 +22,7 @@ Afgemeld
 * Reinder Hoekstra (Provincie Overijssel)
 * Margot Quist (Gemeente Gouda)
 * Marieke de Jong (Provincie Flevoland)
-
+* Ed van der Linden (Gemeente Vlaardingen)
 
 # 1. Opening
 ## a. vaststellen agenda
