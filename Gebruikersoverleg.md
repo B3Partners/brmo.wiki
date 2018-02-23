@@ -1,5 +1,6 @@
 Op deze plaats worden de verslagen van het gebruikersoverleg BRMO geplaatst.
 
+* [Verslag gebruikersoverleg BRMO 20 02 2018](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-20-02-2018)
 * [Verslag gebruikersoverleg BRMO 28 11 2017](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-28-11-2017)
 * [Verslag gebruikersoverleg BRMO 5 9 2017](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-5-9-2017)
 * [Verslag gebruikersoverleg BRMO 30 5 2017](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-30-5-2017) 
