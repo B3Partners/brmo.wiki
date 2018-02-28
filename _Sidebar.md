@@ -4,7 +4,7 @@
 * [BRMO](https://github.com/B3Partners/brmo/wiki)
 * [BRMO-componenten](https://github.com/B3Partners/brmo/wiki/BRMO-componenten)
 * [FAQ](https://github.com/B3Partners/brmo/wiki/FAQ-(veel-gestelde-vragen-en-bijzonderheden))
-* [Gebruikersoverleg](https://github.com/B3Partners/brmo/wiki/Gebruikersoverleg)
+* [Gebruikersoverleg](https://github.com/B3Partners/brmo/wiki/Gebruikersoverleg-BRMO)
 * [Installatiehandleiding](https://github.com/B3Partners/brmo/wiki/Installatiehandleiding)
 * [Handleidingen](https://github.com/B3Partners/brmo/wiki/Handleidingen)
 * [Laadproces](https://github.com/B3Partners/brmo/wiki/Laadproces)
