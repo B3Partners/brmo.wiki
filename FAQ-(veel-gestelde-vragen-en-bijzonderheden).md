@@ -1,7 +1,7 @@
 # Algemeen
 * [BAG stand laden](https://github.com/B3Partners/brmo/wiki/BAG-stand-laden)
 * [BRMO SOAP handleiding](https://github.com/B3Partners/brmo/wiki/BRMO-SOAP-handleiding)
-* [Commandline interface](https://github.com/B3Partners/brmo/wiki/Commandline-interface)
+* [Command line interface](https://github.com/B3Partners/brmo/wiki/Commandline-interface)
 * [Gemeente-georiënteerde BAG-standen laden](https://github.com/B3Partners/brmo/wiki/Gemeente-geori%C3%ABnteerde-BAG-standen-laden-in-staging)
 * [Geoserver optimalisaties](https://github.com/B3Partners/brmo/wiki/Geoserver-optimalisaties)
 * [Hoe controleer ik (de kwaliteit van) de gegevens](Kwaliteits-en-integriteits-controle)
