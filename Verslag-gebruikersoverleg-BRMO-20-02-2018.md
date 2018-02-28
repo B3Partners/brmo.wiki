@@ -42,7 +42,7 @@ Het geheel is nog voor verbetering vatbaar.
 Het overleg van vandaag is o.m. bedoeld voor feedback. 
 ## Algemene introductie GIThub
 Chris geeft een korte demo op groot scherm.  
-_(Sheets worden nog toegevoegd.)_
+![Klik hier voor plaatje](https://www.dropbox.com/preview/Mesa/Producten/brmo/gebruikersoverleg/20180220/github04_views1.png?role=work)
 
 **GIThub is openbaar**    
 Iedereen kan publiceren op GIThub na aanmaak van een useraccount.  
