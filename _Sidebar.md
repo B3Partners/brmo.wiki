@@ -9,4 +9,4 @@
 * [Handleidingen](https://github.com/B3Partners/brmo/wiki/Handleidingen)
 * [Laadproces](https://github.com/B3Partners/brmo/wiki/Laadproces)
 * [Mapping basisregistraties](https://github.com/B3Partners/brmo/wiki/Mapping-basisregistraties)
-* [Naar de code](https://github.com/B3Partners/brmo)
+
