@@ -50,8 +50,7 @@ _Reactie van een gebruiker_: publiceren gaat niet makkelijk en moet goedgekeurd 
 Op een vraag aan aanwezigen of Github al eens geraadpleegd was, wordt door enkelen bevestigend geantwoord; als naslag.  
   
 **Voorstellen m.b.t. gebruik Github**:   
-* Is het mogelijk om de Wiki als enige informatiebron te gebruiken, dus niet werken met extra PDF's?   
-B3Partners stelt specifieke handleidingen beschikbaar voor klanten. Wiki's moeten worden gezien als openbare informatie.  
+* Is het mogelijk om de Wiki als enige informatiebron te gebruiken, dus niet werken met extra PDF's? B3Partners stelt specifieke handleidingen beschikbaar voor klanten. Wiki's moeten worden gezien als openbare informatie.  
 * Graag een duidelijk verschil aanbrengen tussen GIThub-contributies afkomstig van B3Partners en die van anderen.  
 
 ### Github onderdelen belicht
