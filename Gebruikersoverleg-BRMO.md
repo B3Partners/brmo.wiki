@@ -13,5 +13,5 @@
 
 
 Het laatste overleg vond plaats op 20 februari 2018 bij B3Partners (Zonnebaan 12c, Utrecht) van 10:30u tot 12:30u:
-* [Agenda gebruikersoverleg BRMO 20 2 2018](https://github.com/B3Partners/brmo/wiki/Agenda-Gebruikersoverleg-BRMO-20-2-2018)
+* [Agenda gebruikersoverleg BRMO 20-2-2018](https://github.com/B3Partners/brmo/wiki/Agenda-Gebruikersoverleg-BRMO-20-2-2018)
 
