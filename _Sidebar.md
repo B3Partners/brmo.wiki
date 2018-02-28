@@ -9,5 +9,3 @@
 * [Handleidingen](https://github.com/B3Partners/brmo/wiki/Handleidingen)
 * [Laadproces](https://github.com/B3Partners/brmo/wiki/Laadproces)
 * [Mapping basisregistraties](https://github.com/B3Partners/brmo/wiki/Mapping-basisregistraties)
-
-![](https://www.dropbox.com/preview/Mesa/Producten/brmo/gebruikersoverleg/20180220/github04_views1.png?role=work)
