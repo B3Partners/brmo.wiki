@@ -48,7 +48,11 @@ _(Sheets worden nog toegevoegd.)_
 Iedereen kan publiceren op GIThub na aanmaak van een useraccount.  
 _Reactie van een gebruiker_: publiceren gaat niet makkelijk en moet goedgekeurd worden door B3Partners.
 Op een vraag aan aanwezigen of Github al eens geraadpleegd was, wordt door enkelen bevestigend geantwoord; als naslag.  
-
+  
+**Voorstellen m.b.t. gebruik Github**:   
+* Is het mogelijk om de Wiki als enige informatiebron te gebruiken, dus niet werken met extra PDF's?   
+B3Partners stelt specifieke handleidingen beschikbaar voor klanten. Wiki's moeten worden gezien als openbare informatie.  
+* Graag een duidelijk verschil aanbrengen tussen GIThub-contributies afkomstig van B3Partners en die van anderen.  
 
 ### Github onderdelen belicht
 **Issues (menubalk Github)**  
@@ -61,14 +65,6 @@ Wikipagina's bevatten teksten en documentatie. Tekst ziet u links, een navigatie
 Instanties die geen onderhoudscontract hebben met B3Partners, kunnen hier nieuwe versies ophalen en zelf installeren.   
 Laatste release = groen schildje.  
 Draft = nog niet formeel gereleased.    
-
-
-### Voorstellen van eindgebruikers Github   
-* Is het mogelijk om de Wiki als enige informatiebron te gebruiken, dus niet werken met extra PDF's?   
-B3Partners stelt specifieke handleidingen beschikbaar voor klanten. Wiki's moeten worden gezien als openbare informatie.  
-* Graag een duidelijk verschil aanbrengen tussen GIThubcontributies afkomstig van B3Partners en die van anderen.  
-
-  
 
 ## Views in map Datamodel bij de code op GitHub
 Doel hiervan was om eindgebruikers data te presenteren uit een ingewikkeld datamodel. Een soort tussenlaag met gebruiksvriendelijke views. Het geheel is echter een eigen leven gaan leiden. Prov Zeeland is momenteel bezig met optimalisatieslag en zal hier het volgende overleg inzicht in geven. 
