@@ -42,7 +42,11 @@ Het geheel is nog voor verbetering vatbaar.
 Het overleg van vandaag is o.m. bedoeld voor feedback. 
 
 ## Algemene introductie GIThub
-Chris geeft een korte demo op groot scherm.  
+Chris geeft een korte demo op televisiescherm.  
+
+(https://www.dropbox.com/s/al2g9y0wmqcblqt/github02_alg_intro-brmo%20page.png?dl=0)
+
+
 
 **GIThub is openbaar**    
 Iedereen kan publiceren op GIThub na aanmaak van een useraccount.  
@@ -149,7 +153,7 @@ eigenaar:  (niet-)natuurlijk subject
 ### Discussie voorstel nieuwe views
 Vragen en antwoorden.   
   
-V: Waarom zijn al die views nodig? 
+V: Waarom zijn al die views nodig?  
 A: Een verschil in gebruik door provincies en gemeenten, is dat de laatst groep wat meer zelf doet.  
 Belangrijk is dat geen privacygevoelige gegevens worden vastgelegd.  
   
