@@ -44,7 +44,9 @@ Het overleg van vandaag is o.m. bedoeld voor feedback.
 ## Algemene introductie GIThub
 Chris geeft een korte demo op televisiescherm.  
 
-(https://www.dropbox.com/s/al2g9y0wmqcblqt/github02_alg_intro-brmo%20page.png?dl=0)
+
+![](https://www.dropbox.com/s/al2g9y0wmqcblqt/github02_alg_intro-brmo%20page.png?dl=0)
+
 
 
 
