@@ -1,9 +1,3 @@
-# CONCEPT  
-Vooraf:  
-* Uw notulist nam in dit overleg waar voor een afwezige collega en was nog niet in de materie thuis. Dit concept kan dus nog onvolledig zijn. Op- en aanmerkingen zijn welkom.
-* Onze redacteur is momenteel met vakantie; vandaar de conceptstatus van dit verslag
-* Afbeeldingen worden nog aan dit verslag toegevoegd  
-  
 # Aanwezig
     • René wassink (databasebeheer, BI)
     • Martjan Hendriks (BI BRMO)
