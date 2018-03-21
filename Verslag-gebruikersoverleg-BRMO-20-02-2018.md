@@ -7,7 +7,7 @@
     • Johan Pruim 
     • Maaike Bos (databasebeheer)
     • Reinier van den Anker (proj leider salarisadm)
-    • Youri  Soemers (Gegevensmanagement, BRMO)
+    • Youri Soemers (Gegevensmanagement, BRMO)
     • Hein Peeters (databasebeheer)
     • Jos Bakkes 
     • Mark Wolters 
