@@ -39,7 +39,7 @@ Het overleg van vandaag is o.m. bedoeld voor feedback.
 Chris geeft een korte demo op televisiescherm.  
 
 
-![Afbeelding](https://github.com/B3Partners/brmo/docs/images/github02_alg_intro-brmo page.png)
+![Afbeelding](https://raw.githubusercontent.com/B3Partners/brmo/master/docs/images/github02_alg_intro-brmo%20page.png)
 
 
 
