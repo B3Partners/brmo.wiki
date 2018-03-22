@@ -87,7 +87,7 @@ Moet gestroomlijnd worden.
 ## Voorstel nieuwe structuur views  
 **Subjecten/personen**  
 Scheiding wel/niet privacy gevoelig.   
-Eén grote join van maken: complete subject view AVG (=groen).  
+Eén grote join van maken: complete subject view AVG (=dik).  
   
 * **subjectid: identificatie**
 * **type: natuurlijk of niet-natuurlijk subject**
@@ -113,19 +113,19 @@ Eén grote join van maken: complete subject view AVG (=groen).
 Bevat veel joins.  
 Voorstel: ook hier normaliseren.   
 
-`Adres zonder locatie (nummeraand.)`  
-`identificatie`  
-`gemeente`  
-`woonplaats`  
-`straatnaam`  
-`huisnummer`   
-`huisletter`  
-`huisnummer toevoeging`  
-`postcode`  
-`Adres met locatie door koppeling met:`  
-`Verblijfsobject`  
-`Ligplaats`  
-`Standplaats`  
+* **Adres zonder locatie (nummeraand.)** 
+* **identificatie**
+* **gemeente**
+* **woonplaats**  
+* **straatnaam** 
+* **huisnummer**  
+* **huisletter** 
+* **huisnummer toevoeging**  
+* **postcode**
+* **Adres met locatie door koppeling met:**  
+* **Verblijfsobject**
+* **Ligplaats**
+* **Standplaats**  
   
 ### Kadaster  
 Appartementsrechten hebben geen geografie. Gebeurt nu op veel verschillende plekken.   
