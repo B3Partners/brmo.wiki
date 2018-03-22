@@ -48,7 +48,11 @@ Chris geeft een korte demo op televisiescherm.
 Iedereen kan publiceren op GIThub na aanmaak van een useraccount.  
 _Reactie van een gebruiker_: publiceren gaat niet makkelijk en moet goedgekeurd worden door B3Partners.
 Op een vraag aan aanwezigen of Github al eens geraadpleegd was, wordt door enkelen bevestigend geantwoord; als naslag.  
-  
+
+![Afbeelding](https://raw.githubusercontent.com/B3Partners/brmo/master/docs/images/github04_views1.png)
+ 
+![Afbeelding](https://raw.githubusercontent.com/B3Partners/brmo/master/docs/images/github07_views2_scripts.png)
+ 
 **Voorstellen m.b.t. gebruik Github**:   
 * Is het mogelijk om de Wiki als enige informatiebron te gebruiken, dus niet werken met extra PDF's? B3Partners stelt specifieke handleidingen beschikbaar voor klanten. Wiki's moeten worden gezien als openbare informatie.  
 * Graag een duidelijk verschil aanbrengen tussen GIThub-contributies afkomstig van B3Partners en die van anderen.  
@@ -73,6 +77,9 @@ P8 views zijn beetje uit controle gegroeid, bevatten doublures.
 
 **Opbouw van RSGB datamodel**  
 Mapje unsupported?  
+
+![Afbeelding](https://raw.githubusercontent.com/B3Partners/brmo/master/docs/images/github08_views3_perklant.png)
+
 Per klant mapje met aangeleverde gegevens.  
 Bevat doublures die soms per provincie kleine verschillen bevatten.  
 Moet gestroomlijnd worden.  
