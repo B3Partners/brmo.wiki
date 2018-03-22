@@ -89,25 +89,25 @@ Moet gestroomlijnd worden.
 Scheiding wel/niet privacy gevoelig.   
 Eén grote join van maken: complete subject view AVG (=groen).  
   
-**subjectid: identificatie**
-**type: natuurlijk of niet-natuurlijk subject**
-**generieke_naam**: algemene naam voor (**niet**)-natuurlijk subject
-**niet_natuurlijk_subject_kvk: KvK nummer**
-**niet_natuurlijk_subject_bedrijfsnaam: bedrijfsnaam**
-**niet_natuurlijk_subject_plaats: bedrijfsplaats**
-**niet_natuurlijk_subject_rechtsvorm: rechtsvorm**
-`natuurlijk_subject_voornaam: voornaam`  
-`natuurlijk_subject_tussenvoegsel: tussenvoegsel`  
-`natuurlijk_subject_achternaam: achternaam`  
-`natuurlijk_subject_geslacht: geslacht`  
-`natuurlijk_subject_geboorte_datum: geboortedatum`  
-`natuurlijk_subject_geboorteplaats: geboorteplaats`  
-`natuurlijk_subject_geboorte_land: geboorteland`  
-`natuurlijk_subject_overlijdens_datum: overlijdensdatum`  
-`generiek_adres: volledig adres op één regel`  
-`postcode: postcode (meestal leeg)`  
-`adres: straat en nummer (meestal leeg)`  
-`woonplaats: woonplaats`  
+* **subjectid: identificatie**
+* **type: natuurlijk of niet-natuurlijk subject**
+* **generieke_naam**: algemene naam voor (**niet**)-natuurlijk subject
+* **niet_natuurlijk_subject_kvk: KvK nummer**
+* **niet_natuurlijk_subject_bedrijfsnaam: bedrijfsnaam**
+* **niet_natuurlijk_subject_plaats: bedrijfsplaats**
+* **niet_natuurlijk_subject_rechtsvorm: rechtsvorm**
+* natuurlijk_subject_voornaam: voornaam 
+* natuurlijk_subject_tussenvoegsel: tussenvoegsel
+* natuurlijk_subject_achternaam: achternaam
+* natuurlijk_subject_geslacht: geslacht
+* natuurlijk_subject_geboorte_datum: geboortedatum
+* natuurlijk_subject_geboorteplaats: geboorteplaats
+* natuurlijk_subject_geboorte_land: geboorteland
+* natuurlijk_subject_overlijdens_datum: overlijdensdatum 
+* generiek_adres: volledig adres op één regel
+* postcode: postcode (meestal leeg)
+* adres: straat en nummer (meestal leeg)
+* woonplaats: woonplaats
   
 ### BAG  
 Bevat veel joins.  
