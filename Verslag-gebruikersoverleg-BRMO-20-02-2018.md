@@ -137,21 +137,21 @@ P8 views kunnen ook veel simpeler.
 Kadastraal objecten (optelling van percelen en appartementsrechten)  
   
 
-`Identificatie, aard cultuur onbebouwd, aard bedrag, bedrag, koopjaar, meer onroerend goed, valutasoort, locatie omschrijving (kadastraal object)`  
-`aanduiding soort grootte (alleen perceel)`  
-`grootte perceel (alleen perceel)`  
-`gemeentecode`  
-`sectie`  
-`perceelnummer`  
-`appartementsindex (alleen appartement)`  
-`vereniging van eigenaars  (alleen appartement)`  
-`aanduiding (gemeentecode+sectie+perceelnummer)`  
-`begrenzing perceel (bij appartement: grondperceel)`  
+* **Identificatie, aard cultuur onbebouwd, aard bedrag, bedrag, koopjaar, meer onroerend goed, valutasoort, locatie omschrijving (kadastraal object)**
+* **aanduiding soort grootte (alleen perceel)**  
+* **grootte perceel (alleen perceel)**  
+* **gemeentecode**  
+* **sectie**
+* **perceelnummer**
+* **appartementsindex (alleen appartement)**
+* **vereniging van eigenaars  (alleen appartement)** 
+* **aanduiding (gemeentecode+sectie+perceelnummer)**
+* **begrenzing perceel (bij appartement: grondperceel)**
   
-Zakelijk recht  
-aandeel: teller/noemer  
-aard recht  
-eigenaar:  (niet-)natuurlijk subject  
+* Zakelijk recht  
+* **aandeel: teller/noemer**
+* **aard recht**
+* eigenaar:  (**niet**-)natuurlijk subject  
   
 ### Discussie voorstel nieuwe views
 Vragen en antwoorden.   
