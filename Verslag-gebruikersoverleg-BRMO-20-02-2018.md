@@ -89,13 +89,13 @@ Moet gestroomlijnd worden.
 Scheiding wel/niet privacy gevoelig.   
 Eén grote join van maken: complete subject view AVG (=groen).  
   
-`subjectid: identificatie`  
-`type: natuurlijk of niet-natuurlijk subject`  
-`generieke_naam: algemene naam voor (niet)-natuurlijk subject`  
-`niet_natuurlijk_subject_kvk: KvK nummer`  
-`niet_natuurlijk_subject_bedrijfsnaam: bedrijfsnaam`  
-`niet_natuurlijk_subject_plaats: bedrijfsplaats`  
-`niet_natuurlijk_subject_rechtsvorm: rechtsvorm`  
+`**subjectid: identificatie**`  
+`**type: natuurlijk of niet-natuurlijk subject**`  
+`**generieke_naam**: algemene naam voor (**niet**)-natuurlijk subject`  
+`**niet_natuurlijk_subject_kvk: KvK nummer**`  
+`**niet_natuurlijk_subject_bedrijfsnaam: bedrijfsnaam**`  
+`**niet_natuurlijk_subject_plaats: bedrijfsplaats**`  
+`**niet_natuurlijk_subject_rechtsvorm: rechtsvorm**`  
 `natuurlijk_subject_voornaam: voornaam`  
 `natuurlijk_subject_tussenvoegsel: tussenvoegsel`  
 `natuurlijk_subject_achternaam: achternaam`  
