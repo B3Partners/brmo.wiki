@@ -62,6 +62,34 @@ De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG
   * **v2_kad_onrrnd_zk**
 
 
+# VIEW v2_volledig_subject
+commentaar view v2_volledig_subject:
+samenvoeging alle soorten subjecten: natuurlijk en niet-natuurlijk.
+
+beschikbare kolommen:
+* objectid: uniek id bruikbaar voor arcgis,
+* identif: natuurlijke id van subject      
+* soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
+* geslachtsnaam: -       
+* voorvoegsel: -     
+* voornamen: -     
+* aand_naamgebruik:
+        - E (= Eigen geslachtsnaam)
+        - N (=Geslachtsnaam echtgenoot/geregistreerd partner na eigen geslachtsnaam)
+        - P (= Geslachtsnaam echtgenoot/geregistreerd partner)
+        - V (= Geslachtsnaam evhtgenoot/geregistreerd partner voor eigen geslachtsnaam)        
+* geslachtsaand: M/V   
+* naam: samengestelde naam bruikbaar voor natuurlijke en niet-natuurlijke subjecten
+* woonadres: meegeleverd adres buiten BAG koppeling om      
+* geboortedatum: -       
+* geboorteplaats: -       
+* overlijdensdatum: -       
+* bsn: -       
+* organisatie_naam: naam niet natuurlijk subject      
+* rechtsvorm: -  
+* statutaire_zetel: -      
+* rsin: -        
+* kvk_nummer: -
 
 ```
 CREATE OR REPLACE VIEW
@@ -157,36 +185,7 @@ LEFT JOIN
 ON
     (((
                 innp.sc_identif)::text = (nnp.sc_identif)::text)));
-COMMENT ON VIEW v2_volledig_subject
-IS
-    'commentaar view v2_volledig_subject:
-samenvoeging alle soorten subjecten: natuurlijk en niet-natuurlijk.
 
-beschikbare kolommen:
-* objectid: uniek id bruikbaar voor arcgis,
-* identif: natuurlijke id van subject      
-* soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
-* geslachtsnaam: -       
-* voorvoegsel: -     
-* voornamen: -     
-* aand_naamgebruik:
-        - E (= Eigen geslachtsnaam)
-        - N (=Geslachtsnaam echtgenoot/geregistreerd partner na eigen geslachtsnaam)
-        - P (= Geslachtsnaam echtgenoot/geregistreerd partner)
-        - V (= Geslachtsnaam evhtgenoot/geregistreerd partner voor eigen geslachtsnaam)        
-* geslachtsaand: M/V   
-* naam: samengestelde naam bruikbaar voor natuurlijke en niet-natuurlijke subjecten
-* woonadres: meegeleverd adres buiten BAG koppeling om      
-* geboortedatum: -       
-* geboorteplaats: -       
-* overlijdensdatum: -       
-* bsn: -       
-* organisatie_naam: naam niet natuurlijk subject      
-* rechtsvorm: -  
-* statutaire_zetel: -      
-* rsin: -        
-* kvk_nummer: -
-';
 ```
 ```
 --drop view v2_volledig_adres;
