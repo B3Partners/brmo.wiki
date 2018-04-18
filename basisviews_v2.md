@@ -1269,7 +1269,7 @@ SELECT
     koz.begrenzing_perceel
 FROM
     (v2_zr_rechth zrr
-JOIN
+RIGHT JOIN
     v2_kad_onrrnd_zk koz
 ON
     ((
@@ -1411,7 +1411,7 @@ SELECT
     koz.begrenzing_perceel
 FROM
     (v2_avg_zr_rechth zrr
-JOIN
+RIGHT JOIN
     v2_kad_onrrnd_zk koz
 ON
     ((
