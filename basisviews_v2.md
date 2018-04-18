@@ -193,7 +193,6 @@ ON
 volledig adres zonder locatie
 
 beschikbare kolommen:
-* objectid: uniek id bruikbaar voor arcgis,
 * identif: natuurlijke id van adres      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * gemeente: geen beschrijving!,
@@ -210,7 +209,6 @@ beschikbare kolommen:
 CREATE OR REPLACE VIEW
     v2_volledig_adres
     (
-        objectid,
         identif,
         begin_geldigheid,
         gemeente,
@@ -222,7 +220,6 @@ CREATE OR REPLACE VIEW
         postcode
     ) AS
 SELECT
-    (row_number() OVER ())::INTEGER                            AS objectid,
     na.sc_identif                                              AS identif,
     to_date(addrobj.dat_beg_geldh, 'YYYYMMDDHH24MISSUS'::text) AS begin_geldigheid,
     gem.naam                                                   AS gemeente,
