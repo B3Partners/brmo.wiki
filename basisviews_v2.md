@@ -1,22 +1,23 @@
-```
---brmo views
---drop view v2_volledig_subject cascade;
---drop view v2_volledig_adres cascade;
---drop view v2_vbo_locatie_adres cascade;
---drop view v2_standplaats_locatie_adres cascade;
---drop view v2_ligplaats_locatie_adres cascade;
---drop view v2_pand cascade;
---drop view v2_benoemd_obj_locatie_adres cascade;
---drop view v2_avg_volledig_subject cascade;
---drop view v2_util_app_re_kad_perceel cascade;
---drop view v2_kad_onrrnd_zk cascade;
---drop view v2_volledig_subject;
---drop view v2_util_zk_recht cascade;
---drop view v2_zr_rechth cascade;
---drop view v2_avg_zr_rechth cascade;
---drop view v2_koz_rechth cascade;
---drop view v2_avg_koz_rechth cascade;
-```
+De nieuwe set views is zo opgezet dat samenhangende tabellen eenmaal gekoppeld worden opgehaald. Deze gekoppelde informatie wordt vervolgens in andere views hergebruikt. In de oude views worden bv subjecten in elke view weer opnieuw opgebouwd. Dit maakt de views ondoorzichtig en lastig te onderhouden.
+
+De volgende lijst beschrijft alle views die voor de BAG, BRK en hun samenhang zijn opgesteld. De andere basisregistraties zoals de NHR volgen binnenkort.
+* v2_volledig_subject;
+* v2_volledig_adres;
+* v2_vbo_locatie_adres;
+* v2_standplaats_locatie_adres;
+* v2_ligplaats_locatie_adres;
+* v2_pand;
+* v2_benoemd_obj_locatie_adres;
+* v2_avg_volledig_subject;
+* v2_util_app_re_kad_perceel;
+* v2_kad_onrrnd_zk;
+* v2_volledig_subject;
+* v2_util_zk_recht;
+* v2_zr_rechth;
+* v2_avg_zr_rechth;
+* v2_koz_rechth;
+* v2_avg_koz_rechth;
+
 ```
 CREATE OR REPLACE VIEW
     v2_volledig_subject
