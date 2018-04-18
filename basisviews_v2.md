@@ -39,12 +39,12 @@ De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG
   * aard_verkregen_recht
 * **[v2_avg_volledig_subject](#view-v2_avg_volledig_subject)**
   * **[v2_volledig_subject](#view-v2_volledig_subject)**
-		subject
-		nat_prs
-		ingeschr_nat_prs
-		ander_nat_prs
-		niet_nat_prs
-		ingeschr_niet_nat_prs
+    * subject
+    * nat_prs
+    * ingeschr_nat_prs
+    * ander_nat_prs
+    * niet_nat_prs
+    * ingeschr_niet_nat_prs
 * **[v2_avg_zr_rechth](#view-v2_avg_zr_rechth)**
   * **[v2_util_zk_recht](#view-v2_util_zk_recht)**
   * **[v2_avg_volledig_subject](#view-v2_avg_volledig_subject)**
