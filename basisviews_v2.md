@@ -467,7 +467,7 @@ ON
     (((
                 lna.fk_nn_rh_nra_sc_identif)::text = (bva.identif)::text)));
 ```
-#VIEW v2_pand
+# VIEW v2_pand
 pand met datum veld voor begin geldigheid en objectid voor arcgis
 
 beschikbare kolommen:
