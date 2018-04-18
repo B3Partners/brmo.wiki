@@ -1,27 +1,8 @@
 De nieuwe set views is zo opgezet dat samenhangende tabellen eenmaal gekoppeld worden opgehaald. Deze gekoppelde informatie wordt vervolgens in andere views hergebruikt. In de oude views worden bv subjecten in elke view weer opnieuw opgebouwd. Dit maakt de views ondoorzichtig en lastig te onderhouden.
 
-De volgende lijst beschrijft alle views die voor de BAG, BRK en hun samenhang zijn opgesteld. De andere basisregistraties zoals de NHR volgen binnenkort.
-* v2_volledig_subject;
-* v2_volledig_adres;
-* v2_vbo_locatie_adres;
-* v2_standplaats_locatie_adres;
-* v2_ligplaats_locatie_adres;
-* v2_pand;
-* v2_benoemd_obj_locatie_adres;
-* v2_avg_volledig_subject;
-* v2_util_app_re_kad_perceel;
-* v2_kad_onrrnd_zk;
-* v2_volledig_subject;
-* v2_util_zk_recht;
-* v2_zr_rechth;
-* v2_avg_zr_rechth;
-* v2_koz_rechth;
-* v2_avg_koz_rechth;
-
-
+De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG, BRK en hun samenhang zijn opgesteld. De andere basisregistraties zoals de NHR volgen binnenkort. De views zijn dikgedrukt, de andere items zijn tabellen.
 * v2_pand
   * pand
-	
 * v2_volledig_adres
   * nummeraand
   * addresseerb_obj_aand
@@ -29,7 +10,6 @@ De volgende lijst beschrijft alle views die voor de BAG, BRK en hun samenhang zi
   * openb_rmte_wnplts
   * wnplts
   * gemeente
-
 * v2_benoemd_obj_locatie_adres
   * v2_ligplaats_locatie_adres
     * ligplaats
@@ -48,15 +28,12 @@ De volgende lijst beschrijft alle views die voor de BAG, BRK en hun samenhang zi
     * pand
     * verblijfsobj_nummeraand
     * v2_volledig_adres		
-
 * v2_util_app_re_kad_perceel
   * app_re
   * brondocument
-
 * v2_util_zk_recht
   * zak_recht
   * aard_verkregen_recht
-
 * v2_avg_volledig_subject
   * v2_volledig_subject
 		subject
@@ -65,21 +42,18 @@ De volgende lijst beschrijft alle views die voor de BAG, BRK en hun samenhang zi
 		ander_nat_prs
 		niet_nat_prs
 		ingeschr_niet_nat_prs
-
 * v2_avg_zr_rechth
   * v2_util_zk_recht
   * v2_avg_volledig_subject
 * v2_zr_rechth
   * v2_util_zk_recht
   * v2_volledig_subject
-	
 * v2_kad_onrrnd_zk
   * kad_perceel
   * v2_util_app_re_kad_perceel
   * app_re
   * kad_onrrnd_zk
   * brondocument
-
 * v2_koz_rechth
   * v2_zr_rechth
   * v2_kad_onrrnd_zk
