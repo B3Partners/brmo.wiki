@@ -142,6 +142,7 @@ beschikbare kolommen:
 * kvk_nummer: -
 ';
 ```
+```
 --drop view v2_volledig_adres;
 CREATE OR REPLACE VIEW
     v2_volledig_adres
@@ -224,7 +225,8 @@ beschikbare kolommen:
 * huisnummer_toev: -,
 * postcode: -
 ';
-            
+```
+```            
 --drop view v2_vbo_locatie_adres cascade;
 CREATE OR REPLACE VIEW
     v2_vbo_locatie_adres
@@ -302,7 +304,8 @@ beschikbare kolommen:
 * the_geom: puntlocatie
 
 ';
-                
+```
+```               
                 
 --drop view v2_standplaats_locatie_adres cascade;
 CREATE OR REPLACE VIEW
@@ -366,7 +369,8 @@ beschikbare kolommen:
 * status: -,
 * the_geom: puntlocatie
 ';
-                
+```
+```                
 --drop view v2_ligplaats_locatie_adres cascade;
 CREATE OR REPLACE VIEW
     v2_ligplaats_locatie_adres
@@ -430,7 +434,8 @@ beschikbare kolommen:
 * status: -,
 * the_geom: puntlocatie
 ';
-                
+```
+```                
 --drop view v2_pand cascade;
 CREATE OR REPLACE VIEW
     v2_pand
@@ -463,7 +468,8 @@ beschikbare kolommen:
 * status: -,
 * the_geom: pandvlak
 ';
-    
+```
+```    
 --drop view v2_benoemd_obj_locatie_adres cascade;
 CREATE OR REPLACE VIEW
     v2_benoemd_obj_locatie_adres
@@ -568,7 +574,8 @@ beschikbare kolommen:
 * status: -,
 * the_geom: puntlocatie
 ';
-            
+```
+```            
 --drop view v2_avg_volledig_subject cascade;
 CREATE OR REPLACE VIEW
     v2_avg_volledig_subject
@@ -637,7 +644,8 @@ beschikbare kolommen:
 * rsin: -        
 * kvk_nummer: -
 ';
-    
+```
+```
 --drop view v2_util_app_re_kad_perceel cascade;
 CREATE OR REPLACE VIEW
     v2_util_app_re_kad_perceel
@@ -738,7 +746,8 @@ beschikbare kolommen:
 * perceel_identif: natuurlijk id van grondperceel
 
 ';
-                
+```
+```                
 --drop view v2_kad_onrrnd_zk cascade;
 CREATE OR REPLACE VIEW
     v2_kad_onrrnd_zk
@@ -873,7 +882,8 @@ beschikbare kolommen:
 * loc_omschr: adres buiten BAG om meegegeven,
 * begrenzing_perceel: perceelvlak
 ';
-        
+```
+```       
 --drop view v2_util_zk_recht cascade;
 CREATE OR REPLACE VIEW
     v2_util_zk_recht
@@ -922,7 +932,8 @@ beschikbare kolommen:
 * omschr_aard_verkregenr_recht: tekstuele omschrijving aard recht,
 * fk_3avr_aand: code aard recht
 ';
-                
+```
+```                
 --drop view v2_zr_rechth cascade;
 CREATE OR REPLACE VIEW
     v2_zr_rechth
@@ -1016,7 +1027,8 @@ beschikbare kolommen:
 * rsin: -        
 * kvk_nummer: -
 ';
-                
+```
+```                
 --drop view v2_avg_zr_rechth cascade;
 CREATE OR REPLACE VIEW
     v2_avg_zr_rechth
@@ -1107,7 +1119,8 @@ beschikbare kolommen:
 * kvk_nummer: -
 
 ';
-                
+```
+```                
 --drop view v2_koz_rechth cascade;
 CREATE OR REPLACE VIEW
     v2_koz_rechth
@@ -1254,7 +1267,8 @@ beschikbare kolommen:
 * kvk_nummer: -
 * begrenzing_perceel: perceelvlak
 ';
-            
+```
+```            
 --drop view v2_avg_koz_rechth cascade;
 CREATE OR REPLACE VIEW
     v2_avg_koz_rechth
@@ -1397,6 +1411,7 @@ beschikbare kolommen:
 * kvk_nummer: -
 * begrenzing_perceel: perceelvlak
 ';
-            
+```
+         
             
                                                                                                                                                                            
