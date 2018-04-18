@@ -1,4 +1,4 @@
-`--brmo views
+--brmo views
 --drop view v2_volledig_subject cascade;
 --drop view v2_volledig_adres cascade;
 --drop view v2_vbo_locatie_adres cascade;
@@ -14,7 +14,7 @@
 --drop view v2_zr_rechth cascade;
 --drop view v2_avg_zr_rechth cascade;
 --drop view v2_koz_rechth cascade;
---drop view v2_avg_koz_rechth cascade;`
+--drop view v2_avg_koz_rechth cascade;
 
 CREATE OR REPLACE VIEW
     v2_volledig_subject
