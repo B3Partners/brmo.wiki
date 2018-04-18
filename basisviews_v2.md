@@ -33,21 +33,21 @@ De volgende lijst beschrijft alle views die voor de BAG, BRK en hun samenhang zi
 * v2_benoemd_obj_locatie_adres
   * v2_ligplaats_locatie_adres
     * ligplaats
-		benoemd_terrein
-		ligplaats_nummeraand
-		v2_volledig_adres
+    * benoemd_terrein
+    * ligplaats_nummeraand
+    * v2_volledig_adres
   * v2_standplaats_locatie_adres
-		standplaats
-		benoemd_terrein
-		standplaats_nummeraand
-		v2_volledig_adres
+    * standplaats
+    * benoemd_terrein
+    * standplaats_nummeraand
+    * v2_volledig_adres
   * v2_vbo_locatie_adres
-		verblijfsobj
-		gebouwd_obj
-		verblijfsobj_pand
-		pand
-		verblijfsobj_nummeraand
-		v2_volledig_adres		
+    * verblijfsobj
+    * gebouwd_obj
+    * verblijfsobj_pand
+    * pand
+    * verblijfsobj_nummeraand
+    * v2_volledig_adres		
 
 * v2_util_app_re_kad_perceel
   * app_re
