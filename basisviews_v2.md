@@ -1,3 +1,4 @@
+```
 --brmo views
 --drop view v2_volledig_subject cascade;
 --drop view v2_volledig_adres cascade;
@@ -15,7 +16,8 @@
 --drop view v2_avg_zr_rechth cascade;
 --drop view v2_koz_rechth cascade;
 --drop view v2_avg_koz_rechth cascade;
-
+```
+```
 CREATE OR REPLACE VIEW
     v2_volledig_subject
     (
@@ -139,7 +141,7 @@ beschikbare kolommen:
 * rsin: -        
 * kvk_nummer: -
 ';
-
+```
 --drop view v2_volledig_adres;
 CREATE OR REPLACE VIEW
     v2_volledig_adres
