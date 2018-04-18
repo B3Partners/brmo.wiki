@@ -63,7 +63,6 @@ De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG
 
 
 # VIEW v2_volledig_subject
-commentaar view v2_volledig_subject:
 samenvoeging alle soorten subjecten: natuurlijk en niet-natuurlijk.
 
 beschikbare kolommen:
@@ -187,6 +186,22 @@ ON
                 innp.sc_identif)::text = (nnp.sc_identif)::text)));
 
 ```
+# VIEW v2_volledig_adres
+volledig adres zonder locatie
+
+beschikbare kolommen:
+* objectid: uniek id bruikbaar voor arcgis,
+* identif: natuurlijke id van adres      
+* begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
+* gemeente: -,
+* woonplaats: -,
+* straatnaam: -,
+* huisnummer: -,
+* huisletter: -,
+* huisnummer_toev: -,
+* postcode: -
+
+
 ```
 --drop view v2_volledig_adres;
 CREATE OR REPLACE VIEW
@@ -253,26 +268,29 @@ ON
     ((
             wp.fk_7gem_code = gem.code)));
             
-COMMENT ON VIEW v2_volledig_adres
+```
+COMMENT ON VIEW v2_vbo_locatie_adres
 IS
-    'commentaar view v2_volledig_adres:
-volledig adres zonder locatie
+    'commentaar view v2_vbo_locatie_adres:
+vbo met adres, puntlocatie en referentie naar pand
 
 beschikbare kolommen:
-* objectid: uniek id bruikbaar voor arcgis,
-* identif: natuurlijke id van adres      
+* identif: natuurlijke id van vbo      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
+* pand_identif: natuurlijk id van pand dat aan dit vbo gekoppeld is,
 * gemeente: -,
 * woonplaats: -,
 * straatnaam: -,
 * huisnummer: -,
 * huisletter: -,
 * huisnummer_toev: -,
-* postcode: -
+* postcode: -,
+* status: -,
+* the_geom: puntlocatie
+
 ';
-```
+
 ```            
---drop view v2_vbo_locatie_adres cascade;
 CREATE OR REPLACE VIEW
     v2_vbo_locatie_adres
     (
@@ -329,15 +347,14 @@ LEFT JOIN
 ON
     (((
                 vna.fk_nn_rh_nra_sc_identif)::text = (bva.identif)::text)));
-COMMENT ON VIEW v2_vbo_locatie_adres
+```
+COMMENT ON VIEW v2_standplaats_locatie_adres
 IS
-    'commentaar view v2_vbo_locatie_adres:
-vbo met adres, puntlocatie en referentie naar pand
+    'commentaar view v2_standplaats_locatie_adres:
+standplaats met adres en puntlocatie
 
 beschikbare kolommen:
-* identif: natuurlijke id van vbo      
-* begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
-* pand_identif: natuurlijk id van pand dat aan dit vbo gekoppeld is,
+* identif: natuurlijke id van standplaats      
 * gemeente: -,
 * woonplaats: -,
 * straatnaam: -,
@@ -347,12 +364,9 @@ beschikbare kolommen:
 * postcode: -,
 * status: -,
 * the_geom: puntlocatie
-
 ';
-```
+
 ```               
-                
---drop view v2_standplaats_locatie_adres cascade;
 CREATE OR REPLACE VIEW
     v2_standplaats_locatie_adres
     (
@@ -397,13 +411,15 @@ LEFT JOIN
 ON
     (((
                 sna.fk_nn_rh_nra_sc_identif)::text = (bva.identif)::text)));
-COMMENT ON VIEW v2_standplaats_locatie_adres
+```
+COMMENT ON VIEW v2_ligplaats_locatie_adres
 IS
-    'commentaar view v2_standplaats_locatie_adres:
-standplaats met adres en puntlocatie
+    'commentaar view v2_ligplaats_locatie_adres:
+ligplaats met adres en puntlocatie
 
 beschikbare kolommen:
-* identif: natuurlijke id van standplaats      
+* identif: natuurlijke id van ligplaats      
+* begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * gemeente: -,
 * woonplaats: -,
 * straatnaam: -,
@@ -414,9 +430,8 @@ beschikbare kolommen:
 * status: -,
 * the_geom: puntlocatie
 ';
-```
+
 ```                
---drop view v2_ligplaats_locatie_adres cascade;
 CREATE OR REPLACE VIEW
     v2_ligplaats_locatie_adres
     (
@@ -461,27 +476,21 @@ LEFT JOIN
 ON
     (((
                 lna.fk_nn_rh_nra_sc_identif)::text = (bva.identif)::text)));
-COMMENT ON VIEW v2_ligplaats_locatie_adres
-IS
-    'commentaar view v2_ligplaats_locatie_adres:
-ligplaats met adres en puntlocatie
-
-beschikbare kolommen:
-* identif: natuurlijke id van ligplaats      
-* begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
-* gemeente: -,
-* woonplaats: -,
-* straatnaam: -,
-* huisnummer: -,
-* huisletter: -,
-* huisnummer_toev: -,
-* postcode: -,
-* status: -,
-* the_geom: puntlocatie
-';
 ```
+COMMENT ON VIEW v2_pand
+IS
+    'commentaar view v2_pand:
+pand met datum veld voor begin geldigheid en objectid voor arcgis
+beschikbare kolommen:
+* objectid: uniek id bruikbaar voor arcgis,
+* identif: natuurlijke id van pand      
+* begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
+* bouwjaar: -,
+* status: -,
+* the_geom: pandvlak
+';
+
 ```                
---drop view v2_pand cascade;
 CREATE OR REPLACE VIEW
     v2_pand
     (
@@ -501,21 +510,27 @@ SELECT
     pand.geom_bovenaanzicht AS the_geom
 FROM
     pand;
-COMMENT ON VIEW v2_pand
-IS
-    'commentaar view v2_pand:
-pand met datum veld voor begin geldigheid en objectid voor arcgis
-beschikbare kolommen:
-* objectid: uniek id bruikbaar voor arcgis,
-* identif: natuurlijke id van pand      
-* begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
-* bouwjaar: -,
-* status: -,
-* the_geom: pandvlak
-';
 ```
+COMMENT ON VIEW v2_benoemd_obj_locatie_adres
+IS
+    'commentaar view v2_benoemd_obj_locatie_adres:
+alle benoemde objecten (vbo, standplaats en ligplaats) met adres, puntlocatie, objectid voor arcgis en bij vbo referentie naar pand
+beschikbare kolommen:
+* identif: natuurlijke id van benoemd object      
+* begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
+* pand_identif: natuurlijk id van pand dat aan dit object gekoppeld is (alleen vbo),
+* gemeente: -,
+* woonplaats: -,
+* straatnaam: -,
+* huisnummer: -,
+* huisletter: -,
+* huisnummer_toev: -,
+* postcode: -,
+* status: -,
+* the_geom: puntlocatie
+';
+
 ```    
---drop view v2_benoemd_obj_locatie_adres cascade;
 CREATE OR REPLACE VIEW
     v2_benoemd_obj_locatie_adres
     (
@@ -601,27 +616,33 @@ FROM
             v2_standplaats_locatie_adres.the_geom
         FROM
             v2_standplaats_locatie_adres) qry;
-COMMENT ON VIEW v2_benoemd_obj_locatie_adres
-IS
-    'commentaar view v2_benoemd_obj_locatie_adres:
-alle benoemde objecten (vbo, standplaats en ligplaats) met adres, puntlocatie, objectid voor arcgis en bij vbo referentie naar pand
-beschikbare kolommen:
-* identif: natuurlijke id van benoemd object      
-* begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
-* pand_identif: natuurlijk id van pand dat aan dit object gekoppeld is (alleen vbo),
-* gemeente: -,
-* woonplaats: -,
-* straatnaam: -,
-* huisnummer: -,
-* huisletter: -,
-* huisnummer_toev: -,
-* postcode: -,
-* status: -,
-* the_geom: puntlocatie
-';
 ```
+COMMENT ON VIEW v2_avg_volledig_subject
+IS
+    'commentaar view v2_avg_volledig_subject:
+volledig subject (natuurlijk en niet natuurlijk) geschoond voor avg
+beschikbare kolommen:
+* identif: natuurlijke id van subject      
+* soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
+* geslachtsnaam: NULL (avg)       
+* voorvoegsel: NULL (avg)      
+* voornamen: NULL (avg)       
+* aand_naamgebruik: NULL (avg)         
+* geslachtsaand:NULL (avg)     
+* naam: gelijk aan organisatie_naam
+* woonadres: NULL (avg)        
+* geboortedatum: NULL (avg)        
+* geboorteplaats: NULL (avg)        
+* overlijdensdatum: NULL (avg)        
+* bsn: NULL (avg)         
+* organisatie_naam: naam niet natuurlijk subject      
+* rechtsvorm: -  
+* statutaire_zetel: -      
+* rsin: -        
+* kvk_nummer: -
+';
+
 ```            
---drop view v2_avg_volledig_subject cascade;
 CREATE OR REPLACE VIEW
     v2_avg_volledig_subject
     (
@@ -665,33 +686,19 @@ SELECT
     s.kvk_nummer
 FROM
     v2_volledig_subject s;
-COMMENT ON VIEW v2_avg_volledig_subject
+```
+COMMENT ON VIEW v2_util_app_re_kad_perceel
 IS
-    'commentaar view v2_avg_volledig_subject:
-volledig subject (natuurlijk en niet natuurlijk) geschoond voor avg
+    'commentaar view v2_util_app_re_kad_perceel:
+utility view, niet bedoeld voor direct gebruik, met lijst van appartementsrechten met bijbehorend grondperceel
+
 beschikbare kolommen:
-* identif: natuurlijke id van subject      
-* soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
-* geslachtsnaam: NULL (avg)       
-* voorvoegsel: NULL (avg)      
-* voornamen: NULL (avg)       
-* aand_naamgebruik: NULL (avg)         
-* geslachtsaand:NULL (avg)     
-* naam: gelijk aan organisatie_naam
-* woonadres: NULL (avg)        
-* geboortedatum: NULL (avg)        
-* geboorteplaats: NULL (avg)        
-* overlijdensdatum: NULL (avg)        
-* bsn: NULL (avg)         
-* organisatie_naam: naam niet natuurlijk subject      
-* rechtsvorm: -  
-* statutaire_zetel: -      
-* rsin: -        
-* kvk_nummer: -
+* app_re_identif: natuurlijk is van appartementsrecht,
+* perceel_identif: natuurlijk id van grondperceel
+
 ';
+
 ```
-```
---drop view v2_util_app_re_kad_perceel cascade;
 CREATE OR REPLACE VIEW
     v2_util_app_re_kad_perceel
     (
@@ -781,19 +788,36 @@ LEFT JOIN
 ON
     (((
                 app_re.sc_kad_identif)::text = (rar.app_re_identif)::text)));
-COMMENT ON VIEW v2_util_app_re_kad_perceel
+```
+COMMENT ON VIEW v2_kad_onrrnd_zk
 IS
-    'commentaar view v2_util_app_re_kad_perceel:
-utility view, niet bedoeld voor direct gebruik, met lijst van appartementsrechten met bijbehorend grondperceel
+    'commentaar view v2_kad_onrrnd_zk:
+alle kadastrale onroerende zaken (perceel en appartementsrecht) met opgezochte verkoop datum en objectid voor arcgis
 
 beschikbare kolommen:
-* app_re_identif: natuurlijk is van appartementsrecht,
-* perceel_identif: natuurlijk id van grondperceel
-
+* objectid: uniek id bruikbaar voor arcgis,
+* identif: natuurlijke id van perceel of appartementsrecht      
+* begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
+* type: perceel of appartement,
+* sectie: -,
+* perceelnummer: -,
+* appartementsindex: -,
+* gemeentecode: -,
+* aand_soort_grootte: -,
+* grootte_perceel: -,
+* deelperceelnummer: -,
+* omschr_deelperceel: -,
+* verkoop_datum: laatste datum gevonden akten van verkoop,
+* aard_cultuur_onbebouwd: -,
+* bedrag: -,
+* koopjaar: -,
+* meer_onroerendgoed: -,
+* valutasoort: -,
+* loc_omschr: adres buiten BAG om meegegeven,
+* begrenzing_perceel: perceelvlak
 ';
-```
+
 ```                
---drop view v2_kad_onrrnd_zk cascade;
 CREATE OR REPLACE VIEW
     v2_kad_onrrnd_zk
     (
@@ -900,36 +924,25 @@ JOIN
 ON
     (
         koz.kad_identif::text = b.ref_id);
-COMMENT ON VIEW v2_kad_onrrnd_zk
+```
+COMMENT ON VIEW v2_util_zk_recht
 IS
-    'commentaar view v2_kad_onrrnd_zk:
-alle kadastrale onroerende zaken (perceel en appartementsrecht) met opgezochte verkoop datum en objectid voor arcgis
+    'commentaar view v2_util_zk_recht:
+zakelijk recht met opgezocht aard recht en berekend aandeel
 
 beschikbare kolommen:
-* objectid: uniek id bruikbaar voor arcgis,
-* identif: natuurlijke id van perceel of appartementsrecht      
-* begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
-* type: perceel of appartement,
-* sectie: -,
-* perceelnummer: -,
-* appartementsindex: -,
-* gemeentecode: -,
-* aand_soort_grootte: -,
-* grootte_perceel: -,
-* deelperceelnummer: -,
-* omschr_deelperceel: -,
-* verkoop_datum: laatste datum gevonden akten van verkoop,
-* aard_cultuur_onbebouwd: -,
-* bedrag: -,
-* koopjaar: -,
-* meer_onroerendgoed: -,
-* valutasoort: -,
-* loc_omschr: adres buiten BAG om meegegeven,
-* begrenzing_perceel: perceelvlak
+* identif: natuurlijke id van zakelijk recht     
+* aandeel: samenvoeging van teller en noemer (1/2),
+* ar_teller: teller van aandeel,
+* ar_noemer: noemer van aandeel,
+* subject_identif: natuurlijk id van subject (natuurlijk of niet natuurlijk) welke rechthebbende is,
+* koz_identif: natuurlijk id van kadastrale onroerende zaak (perceel of appratementsrecht) dat gekoppeld is,
+* indic_betrokken_in_splitsing: -,
+* omschr_aard_verkregenr_recht: tekstuele omschrijving aard recht,
+* fk_3avr_aand: code aard recht
 ';
-```
+
 ```       
---drop view v2_util_zk_recht cascade;
 CREATE OR REPLACE VIEW
     v2_util_zk_recht
     (
@@ -961,25 +974,43 @@ JOIN
 ON
     (((
                 zr.fk_3avr_aand)::text = (avr.aand)::text)));
-COMMENT ON VIEW v2_util_zk_recht
+```
+COMMENT ON VIEW v2_zr_rechth
 IS
-    'commentaar view v2_util_zk_recht:
-zakelijk recht met opgezocht aard recht en berekend aandeel
+    'commentaar view v2_zr_rechth:
+alle zakelijke rechten met rechthebbenden en referentie naar kadastraal onroerende zaak (perceel of appartementsrecht)
 
 beschikbare kolommen:
-* identif: natuurlijke id van zakelijk recht     
-* aandeel: samenvoeging van teller en noemer (1/2),
-* ar_teller: teller van aandeel,
-* ar_noemer: noemer van aandeel,
+* identif: natuurlijke id van zakelijk recht 
 * subject_identif: natuurlijk id van subject (natuurlijk of niet natuurlijk) welke rechthebbende is,
 * koz_identif: natuurlijk id van kadastrale onroerende zaak (perceel of appratementsrecht) dat gekoppeld is,
-* indic_betrokken_in_splitsing: -,
+* aandeel: samenvoeging van teller en noemer (1/2),
 * omschr_aard_verkregenr_recht: tekstuele omschrijving aard recht,
-* fk_3avr_aand: code aard recht
+* indic_betrokken_in_splitsing: -,
+* soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
+* geslachtsnaam: -       
+* voorvoegsel: -     
+* voornamen: -     
+* aand_naamgebruik:
+        - E (= Eigen geslachtsnaam)
+        - N (=Geslachtsnaam echtgenoot/geregistreerd partner na eigen geslachtsnaam)
+        - P (= Geslachtsnaam echtgenoot/geregistreerd partner)
+        - V (= Geslachtsnaam evhtgenoot/geregistreerd partner voor eigen geslachtsnaam)        
+* geslachtsaand: M/V   
+* naam: samengestelde naam bruikbaar voor natuurlijke en niet-natuurlijke subjecten
+* woonadres: meegeleverd adres buiten BAG koppeling om      
+* geboortedatum: -       
+* geboorteplaats: -       
+* overlijdensdatum: -       
+* bsn: -       
+* organisatie_naam: naam niet natuurlijk subject      
+* rechtsvorm: -  
+* statutaire_zetel: -      
+* rsin: -        
+* kvk_nummer: -
 ';
-```
+
 ```                
---drop view v2_zr_rechth cascade;
 CREATE OR REPLACE VIEW
     v2_zr_rechth
     (
@@ -1038,43 +1069,40 @@ JOIN
 ON
     (((
                 uzr.subject_identif)::text = (vs.identif)::text)));
-COMMENT ON VIEW v2_zr_rechth
+```
+COMMENT ON VIEW v2_avg_zr_rechth
 IS
-    'commentaar view v2_zr_rechth:
-alle zakelijke rechten met rechthebbenden en referentie naar kadastraal onroerende zaak (perceel of appartementsrecht)
+    'commentaar view v2_avg_zr_rechth:
+alle zakelijke rechten met voor avg geschoonde rechthebbenden en referentie naar kadastraal onroerende zaak (perceel of appartementsrecht)
 
 beschikbare kolommen:
-* identif: natuurlijke id van zakelijk recht 
+* identif: natuurlijke id van zakelijk recht     
 * subject_identif: natuurlijk id van subject (natuurlijk of niet natuurlijk) welke rechthebbende is,
 * koz_identif: natuurlijk id van kadastrale onroerende zaak (perceel of appratementsrecht) dat gekoppeld is,
 * aandeel: samenvoeging van teller en noemer (1/2),
 * omschr_aard_verkregenr_recht: tekstuele omschrijving aard recht,
 * indic_betrokken_in_splitsing: -,
 * soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
-* geslachtsnaam: -       
-* voorvoegsel: -     
-* voornamen: -     
-* aand_naamgebruik:
-        - E (= Eigen geslachtsnaam)
-        - N (=Geslachtsnaam echtgenoot/geregistreerd partner na eigen geslachtsnaam)
-        - P (= Geslachtsnaam echtgenoot/geregistreerd partner)
-        - V (= Geslachtsnaam evhtgenoot/geregistreerd partner voor eigen geslachtsnaam)        
-* geslachtsaand: M/V   
-* naam: samengestelde naam bruikbaar voor natuurlijke en niet-natuurlijke subjecten
-* woonadres: meegeleverd adres buiten BAG koppeling om      
-* geboortedatum: -       
-* geboorteplaats: -       
-* overlijdensdatum: -       
-* bsn: -       
+* geslachtsnaam: NULL (avg)       
+* voorvoegsel: NULL (avg)      
+* voornamen: NULL (avg)       
+* aand_naamgebruik: NULL (avg)         
+* geslachtsaand:NULL (avg)     
+* naam: gelijk aan organisatie_naam
+* woonadres: NULL (avg)        
+* geboortedatum: NULL (avg)        
+* geboorteplaats: NULL (avg)        
+* overlijdensdatum: NULL (avg)        
+* bsn: NULL (avg)         
 * organisatie_naam: naam niet natuurlijk subject      
 * rechtsvorm: -  
 * statutaire_zetel: -      
 * rsin: -        
 * kvk_nummer: -
+
 ';
-```
+
 ```                
---drop view v2_avg_zr_rechth cascade;
 CREATE OR REPLACE VIEW
     v2_avg_zr_rechth
     (
@@ -1133,40 +1161,60 @@ JOIN
 ON
     (((
                 uzr.subject_identif)::text = (vs.identif)::text)));
-COMMENT ON VIEW v2_avg_zr_rechth
+```
+COMMENT ON VIEW v2_koz_rechth
 IS
-    'commentaar view v2_avg_zr_rechth:
-alle zakelijke rechten met voor avg geschoonde rechthebbenden en referentie naar kadastraal onroerende zaak (perceel of appartementsrecht)
-
+    'commentaar view v2_koz_rechth:
+kadastrale percelen een appartementsrechten met rechten en rechthebbenden en objectid voor arcgis
 beschikbare kolommen:
-* identif: natuurlijke id van zakelijk recht     
-* subject_identif: natuurlijk id van subject (natuurlijk of niet natuurlijk) welke rechthebbende is,
-* koz_identif: natuurlijk id van kadastrale onroerende zaak (perceel of appratementsrecht) dat gekoppeld is,
+* objectid: uniek id bruikbaar voor arcgis,
+* identif: natuurlijke id van perceel of appartementsrecht      
+* begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
+* type: perceel of appartement,
+* sectie: -,
+* perceelnummer: -,
+* appartementsindex: -,
+* gemeentecode: -,
+* aand_soort_grootte: -,
+* grootte_perceel: -,
+* deelperceelnummer: -,
+* omschr_deelperceel: -,
+* verkoop_datum: laatste datum gevonden akten van verkoop,
+* aard_cultuur_onbebouwd: -,
+* bedrag: -,
+* koopjaar: -,
+* meer_onroerendgoed: -,
+* valutasoort: -,
+* loc_omschr: adres buiten BAG om meegegeven,
+* subject_identif: natuurlijk id van rechthebbende,
 * aandeel: samenvoeging van teller en noemer (1/2),
 * omschr_aard_verkregenr_recht: tekstuele omschrijving aard recht,
 * indic_betrokken_in_splitsing: -,
 * soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
-* geslachtsnaam: NULL (avg)       
-* voorvoegsel: NULL (avg)      
-* voornamen: NULL (avg)       
-* aand_naamgebruik: NULL (avg)         
-* geslachtsaand:NULL (avg)     
-* naam: gelijk aan organisatie_naam
-* woonadres: NULL (avg)        
-* geboortedatum: NULL (avg)        
-* geboorteplaats: NULL (avg)        
-* overlijdensdatum: NULL (avg)        
-* bsn: NULL (avg)         
+* geslachtsnaam: -       
+* voorvoegsel: -     
+* voornamen: -     
+* aand_naamgebruik:
+        - E (= Eigen geslachtsnaam)
+        - N (=Geslachtsnaam echtgenoot/geregistreerd partner na eigen geslachtsnaam)
+        - P (= Geslachtsnaam echtgenoot/geregistreerd partner)
+        - V (= Geslachtsnaam evhtgenoot/geregistreerd partner voor eigen geslachtsnaam)        
+* geslachtsaand: M/V   
+* naam: samengestelde naam bruikbaar voor natuurlijke en niet-natuurlijke subjecten
+* woonadres: meegeleverd adres buiten BAG koppeling om      
+* geboortedatum: -       
+* geboorteplaats: -       
+* overlijdensdatum: -       
+* bsn: -       
 * organisatie_naam: naam niet natuurlijk subject      
 * rechtsvorm: -  
 * statutaire_zetel: -      
 * rsin: -        
 * kvk_nummer: -
-
+* begrenzing_perceel: perceelvlak
 ';
-```
+
 ```                
---drop view v2_koz_rechth cascade;
 CREATE OR REPLACE VIEW
     v2_koz_rechth
     (
@@ -1261,10 +1309,11 @@ JOIN
 ON
     ((
             zrr.koz_identif = koz.identif)));
-COMMENT ON VIEW v2_koz_rechth
+```
+COMMENT ON VIEW v2_avg_koz_rechth
 IS
-    'commentaar view v2_koz_rechth:
-kadastrale percelen een appartementsrechten met rechten en rechthebbenden en objectid voor arcgis
+    'commentaar view v2_avg_koz_rechth:
+kadastrale percelen een appartementsrechten met rechten en rechthebbenden geschoond voor avg en objectid voor arcgis
 beschikbare kolommen:
 * objectid: uniek id bruikbaar voor arcgis,
 * identif: natuurlijke id van perceel of appartementsrecht      
@@ -1290,21 +1339,17 @@ beschikbare kolommen:
 * omschr_aard_verkregenr_recht: tekstuele omschrijving aard recht,
 * indic_betrokken_in_splitsing: -,
 * soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
-* geslachtsnaam: -       
-* voorvoegsel: -     
-* voornamen: -     
-* aand_naamgebruik:
-        - E (= Eigen geslachtsnaam)
-        - N (=Geslachtsnaam echtgenoot/geregistreerd partner na eigen geslachtsnaam)
-        - P (= Geslachtsnaam echtgenoot/geregistreerd partner)
-        - V (= Geslachtsnaam evhtgenoot/geregistreerd partner voor eigen geslachtsnaam)        
-* geslachtsaand: M/V   
-* naam: samengestelde naam bruikbaar voor natuurlijke en niet-natuurlijke subjecten
-* woonadres: meegeleverd adres buiten BAG koppeling om      
-* geboortedatum: -       
-* geboorteplaats: -       
-* overlijdensdatum: -       
-* bsn: -       
+* geslachtsnaam: NULL (avg)       
+* voorvoegsel: NULL (avg)      
+* voornamen: NULL (avg)       
+* aand_naamgebruik: NULL (avg)         
+* geslachtsaand:NULL (avg)     
+* naam: gelijk aan organisatie_naam
+* woonadres: NULL (avg)        
+* geboortedatum: NULL (avg)        
+* geboorteplaats: NULL (avg)        
+* overlijdensdatum: NULL (avg)        
+* bsn: NULL (avg)         
 * organisatie_naam: naam niet natuurlijk subject      
 * rechtsvorm: -  
 * statutaire_zetel: -      
@@ -1312,9 +1357,8 @@ beschikbare kolommen:
 * kvk_nummer: -
 * begrenzing_perceel: perceelvlak
 ';
-```
+
 ```            
---drop view v2_avg_koz_rechth cascade;
 CREATE OR REPLACE VIEW
     v2_avg_koz_rechth
     (
@@ -1409,53 +1453,6 @@ JOIN
 ON
     ((
             zrr.koz_identif = koz.identif)));
-COMMENT ON VIEW v2_avg_koz_rechth
-IS
-    'commentaar view v2_avg_koz_rechth:
-kadastrale percelen een appartementsrechten met rechten en rechthebbenden geschoond voor avg en objectid voor arcgis
-beschikbare kolommen:
-* objectid: uniek id bruikbaar voor arcgis,
-* identif: natuurlijke id van perceel of appartementsrecht      
-* begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
-* type: perceel of appartement,
-* sectie: -,
-* perceelnummer: -,
-* appartementsindex: -,
-* gemeentecode: -,
-* aand_soort_grootte: -,
-* grootte_perceel: -,
-* deelperceelnummer: -,
-* omschr_deelperceel: -,
-* verkoop_datum: laatste datum gevonden akten van verkoop,
-* aard_cultuur_onbebouwd: -,
-* bedrag: -,
-* koopjaar: -,
-* meer_onroerendgoed: -,
-* valutasoort: -,
-* loc_omschr: adres buiten BAG om meegegeven,
-* subject_identif: natuurlijk id van rechthebbende,
-* aandeel: samenvoeging van teller en noemer (1/2),
-* omschr_aard_verkregenr_recht: tekstuele omschrijving aard recht,
-* indic_betrokken_in_splitsing: -,
-* soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
-* geslachtsnaam: NULL (avg)       
-* voorvoegsel: NULL (avg)      
-* voornamen: NULL (avg)       
-* aand_naamgebruik: NULL (avg)         
-* geslachtsaand:NULL (avg)     
-* naam: gelijk aan organisatie_naam
-* woonadres: NULL (avg)        
-* geboortedatum: NULL (avg)        
-* geboorteplaats: NULL (avg)        
-* overlijdensdatum: NULL (avg)        
-* bsn: NULL (avg)         
-* organisatie_naam: naam niet natuurlijk subject      
-* rechtsvorm: -  
-* statutaire_zetel: -      
-* rsin: -        
-* kvk_nummer: -
-* begrenzing_perceel: perceelvlak
-';
 ```
          
             
