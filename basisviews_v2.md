@@ -269,9 +269,7 @@ ON
             wp.fk_7gem_code = gem.code)));
             
 ```
-COMMENT ON VIEW v2_vbo_locatie_adres
-IS
-    'commentaar view v2_vbo_locatie_adres:
+# VIEW v2_vbo_locatie_adres
 vbo met adres, puntlocatie en referentie naar pand
 
 beschikbare kolommen:
@@ -287,8 +285,6 @@ beschikbare kolommen:
 * postcode: -,
 * status: -,
 * the_geom: puntlocatie
-
-';
 
 ```            
 CREATE OR REPLACE VIEW
@@ -348,9 +344,7 @@ ON
     (((
                 vna.fk_nn_rh_nra_sc_identif)::text = (bva.identif)::text)));
 ```
-COMMENT ON VIEW v2_standplaats_locatie_adres
-IS
-    'commentaar view v2_standplaats_locatie_adres:
+# VIEW v2_standplaats_locatie_adres
 standplaats met adres en puntlocatie
 
 beschikbare kolommen:
@@ -364,7 +358,6 @@ beschikbare kolommen:
 * postcode: -,
 * status: -,
 * the_geom: puntlocatie
-';
 
 ```               
 CREATE OR REPLACE VIEW
@@ -412,9 +405,7 @@ ON
     (((
                 sna.fk_nn_rh_nra_sc_identif)::text = (bva.identif)::text)));
 ```
-COMMENT ON VIEW v2_ligplaats_locatie_adres
-IS
-    'commentaar view v2_ligplaats_locatie_adres:
+# VIEW v2_ligplaats_locatie_adres
 ligplaats met adres en puntlocatie
 
 beschikbare kolommen:
@@ -429,7 +420,6 @@ beschikbare kolommen:
 * postcode: -,
 * status: -,
 * the_geom: puntlocatie
-';
 
 ```                
 CREATE OR REPLACE VIEW
@@ -477,10 +467,9 @@ ON
     (((
                 lna.fk_nn_rh_nra_sc_identif)::text = (bva.identif)::text)));
 ```
-COMMENT ON VIEW v2_pand
-IS
-    'commentaar view v2_pand:
+#VIEW v2_pand
 pand met datum veld voor begin geldigheid en objectid voor arcgis
+
 beschikbare kolommen:
 * objectid: uniek id bruikbaar voor arcgis,
 * identif: natuurlijke id van pand      
@@ -488,7 +477,6 @@ beschikbare kolommen:
 * bouwjaar: -,
 * status: -,
 * the_geom: pandvlak
-';
 
 ```                
 CREATE OR REPLACE VIEW
@@ -511,10 +499,9 @@ SELECT
 FROM
     pand;
 ```
-COMMENT ON VIEW v2_benoemd_obj_locatie_adres
-IS
-    'commentaar view v2_benoemd_obj_locatie_adres:
+# VIEW v2_benoemd_obj_locatie_adres
 alle benoemde objecten (vbo, standplaats en ligplaats) met adres, puntlocatie, objectid voor arcgis en bij vbo referentie naar pand
+
 beschikbare kolommen:
 * identif: natuurlijke id van benoemd object      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
@@ -528,7 +515,6 @@ beschikbare kolommen:
 * postcode: -,
 * status: -,
 * the_geom: puntlocatie
-';
 
 ```    
 CREATE OR REPLACE VIEW
@@ -617,10 +603,9 @@ FROM
         FROM
             v2_standplaats_locatie_adres) qry;
 ```
-COMMENT ON VIEW v2_avg_volledig_subject
-IS
-    'commentaar view v2_avg_volledig_subject:
+# VIEW v2_avg_volledig_subject
 volledig subject (natuurlijk en niet natuurlijk) geschoond voor avg
+
 beschikbare kolommen:
 * identif: natuurlijke id van subject      
 * soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
@@ -640,7 +625,6 @@ beschikbare kolommen:
 * statutaire_zetel: -      
 * rsin: -        
 * kvk_nummer: -
-';
 
 ```            
 CREATE OR REPLACE VIEW
@@ -687,16 +671,12 @@ SELECT
 FROM
     v2_volledig_subject s;
 ```
-COMMENT ON VIEW v2_util_app_re_kad_perceel
-IS
-    'commentaar view v2_util_app_re_kad_perceel:
+# VIEW v2_util_app_re_kad_perceel
 utility view, niet bedoeld voor direct gebruik, met lijst van appartementsrechten met bijbehorend grondperceel
 
 beschikbare kolommen:
 * app_re_identif: natuurlijk is van appartementsrecht,
 * perceel_identif: natuurlijk id van grondperceel
-
-';
 
 ```
 CREATE OR REPLACE VIEW
@@ -789,9 +769,7 @@ ON
     (((
                 app_re.sc_kad_identif)::text = (rar.app_re_identif)::text)));
 ```
-COMMENT ON VIEW v2_kad_onrrnd_zk
-IS
-    'commentaar view v2_kad_onrrnd_zk:
+# VIEW v2_kad_onrrnd_zk
 alle kadastrale onroerende zaken (perceel en appartementsrecht) met opgezochte verkoop datum en objectid voor arcgis
 
 beschikbare kolommen:
@@ -815,7 +793,6 @@ beschikbare kolommen:
 * valutasoort: -,
 * loc_omschr: adres buiten BAG om meegegeven,
 * begrenzing_perceel: perceelvlak
-';
 
 ```                
 CREATE OR REPLACE VIEW
@@ -925,9 +902,7 @@ ON
     (
         koz.kad_identif::text = b.ref_id);
 ```
-COMMENT ON VIEW v2_util_zk_recht
-IS
-    'commentaar view v2_util_zk_recht:
+# VIEW v2_util_zk_recht
 zakelijk recht met opgezocht aard recht en berekend aandeel
 
 beschikbare kolommen:
@@ -940,7 +915,6 @@ beschikbare kolommen:
 * indic_betrokken_in_splitsing: -,
 * omschr_aard_verkregenr_recht: tekstuele omschrijving aard recht,
 * fk_3avr_aand: code aard recht
-';
 
 ```       
 CREATE OR REPLACE VIEW
@@ -975,9 +949,7 @@ ON
     (((
                 zr.fk_3avr_aand)::text = (avr.aand)::text)));
 ```
-COMMENT ON VIEW v2_zr_rechth
-IS
-    'commentaar view v2_zr_rechth:
+# VIEW v2_zr_rechth
 alle zakelijke rechten met rechthebbenden en referentie naar kadastraal onroerende zaak (perceel of appartementsrecht)
 
 beschikbare kolommen:
@@ -1008,7 +980,6 @@ beschikbare kolommen:
 * statutaire_zetel: -      
 * rsin: -        
 * kvk_nummer: -
-';
 
 ```                
 CREATE OR REPLACE VIEW
@@ -1070,9 +1041,7 @@ ON
     (((
                 uzr.subject_identif)::text = (vs.identif)::text)));
 ```
-COMMENT ON VIEW v2_avg_zr_rechth
-IS
-    'commentaar view v2_avg_zr_rechth:
+# VIEW v2_avg_zr_rechth
 alle zakelijke rechten met voor avg geschoonde rechthebbenden en referentie naar kadastraal onroerende zaak (perceel of appartementsrecht)
 
 beschikbare kolommen:
@@ -1099,8 +1068,6 @@ beschikbare kolommen:
 * statutaire_zetel: -      
 * rsin: -        
 * kvk_nummer: -
-
-';
 
 ```                
 CREATE OR REPLACE VIEW
@@ -1162,10 +1129,9 @@ ON
     (((
                 uzr.subject_identif)::text = (vs.identif)::text)));
 ```
-COMMENT ON VIEW v2_koz_rechth
-IS
-    'commentaar view v2_koz_rechth:
+# VIEW v2_koz_rechth
 kadastrale percelen een appartementsrechten met rechten en rechthebbenden en objectid voor arcgis
+
 beschikbare kolommen:
 * objectid: uniek id bruikbaar voor arcgis,
 * identif: natuurlijke id van perceel of appartementsrecht      
@@ -1212,7 +1178,6 @@ beschikbare kolommen:
 * rsin: -        
 * kvk_nummer: -
 * begrenzing_perceel: perceelvlak
-';
 
 ```                
 CREATE OR REPLACE VIEW
@@ -1310,10 +1275,9 @@ ON
     ((
             zrr.koz_identif = koz.identif)));
 ```
-COMMENT ON VIEW v2_avg_koz_rechth
-IS
-    'commentaar view v2_avg_koz_rechth:
+# VIEW v2_avg_koz_rechth
 kadastrale percelen een appartementsrechten met rechten en rechthebbenden geschoond voor avg en objectid voor arcgis
+
 beschikbare kolommen:
 * objectid: uniek id bruikbaar voor arcgis,
 * identif: natuurlijke id van perceel of appartementsrecht      
@@ -1356,7 +1320,6 @@ beschikbare kolommen:
 * rsin: -        
 * kvk_nummer: -
 * begrenzing_perceel: perceelvlak
-';
 
 ```            
 CREATE OR REPLACE VIEW
