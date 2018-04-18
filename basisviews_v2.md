@@ -72,9 +72,9 @@ beschikbare kolommen:
 * objectid: uniek id bruikbaar voor arcgis,
 * identif: natuurlijke id van subject      
 * soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
-* geslachtsnaam: -       
-* voorvoegsel: -     
-* voornamen: -     
+* geslachtsnaam: <geen beschrijving>       
+* voorvoegsel: <geen beschrijving>     
+* voornamen: <geen beschrijving>     
 * aand_naamgebruik:
         - E (= Eigen geslachtsnaam)
         - N (=Geslachtsnaam echtgenoot/geregistreerd partner na eigen geslachtsnaam)
@@ -83,15 +83,15 @@ beschikbare kolommen:
 * geslachtsaand: M/V   
 * naam: samengestelde naam bruikbaar voor natuurlijke en niet-natuurlijke subjecten
 * woonadres: meegeleverd adres buiten BAG koppeling om      
-* geboortedatum: -       
-* geboorteplaats: -       
-* overlijdensdatum: -       
-* bsn: -       
+* geboortedatum: <geen beschrijving>       
+* geboorteplaats: <geen beschrijving>       
+* overlijdensdatum: <geen beschrijving>       
+* bsn: <geen beschrijving>       
 * organisatie_naam: naam niet natuurlijk subject      
-* rechtsvorm: -  
-* statutaire_zetel: -      
-* rsin: -        
-* kvk_nummer: -
+* rechtsvorm: <geen beschrijving>  
+* statutaire_zetel: <geen beschrijving>      
+* rsin: <geen beschrijving>        
+* kvk_nummer: <geen beschrijving>
 
 ```
 CREATE OR REPLACE VIEW
@@ -196,13 +196,13 @@ beschikbare kolommen:
 * objectid: uniek id bruikbaar voor arcgis,
 * identif: natuurlijke id van adres      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
-* gemeente: -,
-* woonplaats: -,
-* straatnaam: -,
-* huisnummer: -,
-* huisletter: -,
-* huisnummer_toev: -,
-* postcode: -
+* gemeente: <geen beschrijving>,
+* woonplaats: <geen beschrijving>,
+* straatnaam: <geen beschrijving>,
+* huisnummer: <geen beschrijving>,
+* huisletter: <geen beschrijving>,
+* huisnummer_toev: <geen beschrijving>,
+* postcode: <geen beschrijving>
 
 
 ```
@@ -279,14 +279,14 @@ beschikbare kolommen:
 * identif: natuurlijke id van vbo      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * pand_identif: natuurlijk id van pand dat aan dit vbo gekoppeld is,
-* gemeente: -,
-* woonplaats: -,
-* straatnaam: -,
-* huisnummer: -,
-* huisletter: -,
-* huisnummer_toev: -,
-* postcode: -,
-* status: -,
+* gemeente: <geen beschrijving>,
+* woonplaats: <geen beschrijving>,
+* straatnaam: <geen beschrijving>,
+* huisnummer: <geen beschrijving>,
+* huisletter: <geen beschrijving>,
+* huisnummer_toev: <geen beschrijving>,
+* postcode: <geen beschrijving>,
+* status: <geen beschrijving>,
 * the_geom: puntlocatie
 
 ```            
@@ -352,14 +352,14 @@ standplaats met adres en puntlocatie
 
 beschikbare kolommen:
 * identif: natuurlijke id van standplaats      
-* gemeente: -,
-* woonplaats: -,
-* straatnaam: -,
-* huisnummer: -,
-* huisletter: -,
-* huisnummer_toev: -,
-* postcode: -,
-* status: -,
+* gemeente: <geen beschrijving>,
+* woonplaats: <geen beschrijving>,
+* straatnaam: <geen beschrijving>,
+* huisnummer: <geen beschrijving>,
+* huisletter: <geen beschrijving>,
+* huisnummer_toev: <geen beschrijving>,
+* postcode: <geen beschrijving>,
+* status: <geen beschrijving>,
 * the_geom: puntlocatie
 
 ```               
@@ -414,14 +414,14 @@ ligplaats met adres en puntlocatie
 beschikbare kolommen:
 * identif: natuurlijke id van ligplaats      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
-* gemeente: -,
-* woonplaats: -,
-* straatnaam: -,
-* huisnummer: -,
-* huisletter: -,
-* huisnummer_toev: -,
-* postcode: -,
-* status: -,
+* gemeente: <geen beschrijving>,
+* woonplaats: <geen beschrijving>,
+* straatnaam: <geen beschrijving>,
+* huisnummer: <geen beschrijving>,
+* huisletter: <geen beschrijving>,
+* huisnummer_toev: <geen beschrijving>,
+* postcode: <geen beschrijving>,
+* status: <geen beschrijving>,
 * the_geom: puntlocatie
 
 ```                
@@ -477,8 +477,8 @@ beschikbare kolommen:
 * objectid: uniek id bruikbaar voor arcgis,
 * identif: natuurlijke id van pand      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
-* bouwjaar: -,
-* status: -,
+* bouwjaar: <geen beschrijving>,
+* status: <geen beschrijving>,
 * the_geom: pandvlak
 
 ```                
@@ -509,14 +509,14 @@ beschikbare kolommen:
 * identif: natuurlijke id van benoemd object      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * pand_identif: natuurlijk id van pand dat aan dit object gekoppeld is (alleen vbo),
-* gemeente: -,
-* woonplaats: -,
-* straatnaam: -,
-* huisnummer: -,
-* huisletter: -,
-* huisnummer_toev: -,
-* postcode: -,
-* status: -,
+* gemeente: <geen beschrijving>,
+* woonplaats: <geen beschrijving>,
+* straatnaam: <geen beschrijving>,
+* huisnummer: <geen beschrijving>,
+* huisletter: <geen beschrijving>,
+* huisnummer_toev: <geen beschrijving>,
+* postcode: <geen beschrijving>,
+* status: <geen beschrijving>,
 * the_geom: puntlocatie
 
 ```    
@@ -624,10 +624,10 @@ beschikbare kolommen:
 * overlijdensdatum: NULL (avg)        
 * bsn: NULL (avg)         
 * organisatie_naam: naam niet natuurlijk subject      
-* rechtsvorm: -  
-* statutaire_zetel: -      
-* rsin: -        
-* kvk_nummer: -
+* rechtsvorm: <geen beschrijving>  
+* statutaire_zetel: <geen beschrijving>      
+* rsin: <geen beschrijving>        
+* kvk_nummer: <geen beschrijving>
 
 ```            
 CREATE OR REPLACE VIEW
@@ -780,20 +780,20 @@ beschikbare kolommen:
 * identif: natuurlijke id van perceel of appartementsrecht      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * type: perceel of appartement,
-* sectie: -,
-* perceelnummer: -,
-* appartementsindex: -,
-* gemeentecode: -,
-* aand_soort_grootte: -,
-* grootte_perceel: -,
-* deelperceelnummer: -,
-* omschr_deelperceel: -,
+* sectie: <geen beschrijving>,
+* perceelnummer: <geen beschrijving>,
+* appartementsindex: <geen beschrijving>,
+* gemeentecode: <geen beschrijving>,
+* aand_soort_grootte: <geen beschrijving>,
+* grootte_perceel: <geen beschrijving>,
+* deelperceelnummer: <geen beschrijving>,
+* omschr_deelperceel: <geen beschrijving>,
 * verkoop_datum: laatste datum gevonden akten van verkoop,
-* aard_cultuur_onbebouwd: -,
-* bedrag: -,
-* koopjaar: -,
-* meer_onroerendgoed: -,
-* valutasoort: -,
+* aard_cultuur_onbebouwd: <geen beschrijving>,
+* bedrag: <geen beschrijving>,
+* koopjaar: <geen beschrijving>,
+* meer_onroerendgoed: <geen beschrijving>,
+* valutasoort: <geen beschrijving>,
 * loc_omschr: adres buiten BAG om meegegeven,
 * begrenzing_perceel: perceelvlak
 
@@ -915,7 +915,7 @@ beschikbare kolommen:
 * ar_noemer: noemer van aandeel,
 * subject_identif: natuurlijk id van subject (natuurlijk of niet natuurlijk) welke rechthebbende is,
 * koz_identif: natuurlijk id van kadastrale onroerende zaak (perceel of appratementsrecht) dat gekoppeld is,
-* indic_betrokken_in_splitsing: -,
+* indic_betrokken_in_splitsing: <geen beschrijving>,
 * omschr_aard_verkregenr_recht: tekstuele omschrijving aard recht,
 * fk_3avr_aand: code aard recht
 
@@ -961,11 +961,11 @@ beschikbare kolommen:
 * koz_identif: natuurlijk id van kadastrale onroerende zaak (perceel of appratementsrecht) dat gekoppeld is,
 * aandeel: samenvoeging van teller en noemer (1/2),
 * omschr_aard_verkregenr_recht: tekstuele omschrijving aard recht,
-* indic_betrokken_in_splitsing: -,
+* indic_betrokken_in_splitsing: <geen beschrijving>,
 * soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
-* geslachtsnaam: -       
-* voorvoegsel: -     
-* voornamen: -     
+* geslachtsnaam: <geen beschrijving>       
+* voorvoegsel: <geen beschrijving>     
+* voornamen: <geen beschrijving>     
 * aand_naamgebruik:
         - E (= Eigen geslachtsnaam)
         - N (=Geslachtsnaam echtgenoot/geregistreerd partner na eigen geslachtsnaam)
@@ -974,15 +974,15 @@ beschikbare kolommen:
 * geslachtsaand: M/V   
 * naam: samengestelde naam bruikbaar voor natuurlijke en niet-natuurlijke subjecten
 * woonadres: meegeleverd adres buiten BAG koppeling om      
-* geboortedatum: -       
-* geboorteplaats: -       
-* overlijdensdatum: -       
-* bsn: -       
+* geboortedatum: <geen beschrijving>       
+* geboorteplaats: <geen beschrijving>       
+* overlijdensdatum: <geen beschrijving>       
+* bsn: <geen beschrijving>       
 * organisatie_naam: naam niet natuurlijk subject      
-* rechtsvorm: -  
-* statutaire_zetel: -      
-* rsin: -        
-* kvk_nummer: -
+* rechtsvorm: <geen beschrijving>  
+* statutaire_zetel: <geen beschrijving>      
+* rsin: <geen beschrijving>        
+* kvk_nummer: <geen beschrijving>
 
 ```                
 CREATE OR REPLACE VIEW
@@ -1053,7 +1053,7 @@ beschikbare kolommen:
 * koz_identif: natuurlijk id van kadastrale onroerende zaak (perceel of appratementsrecht) dat gekoppeld is,
 * aandeel: samenvoeging van teller en noemer (1/2),
 * omschr_aard_verkregenr_recht: tekstuele omschrijving aard recht,
-* indic_betrokken_in_splitsing: -,
+* indic_betrokken_in_splitsing: <geen beschrijving>,
 * soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
 * geslachtsnaam: NULL (avg)       
 * voorvoegsel: NULL (avg)      
@@ -1067,10 +1067,10 @@ beschikbare kolommen:
 * overlijdensdatum: NULL (avg)        
 * bsn: NULL (avg)         
 * organisatie_naam: naam niet natuurlijk subject      
-* rechtsvorm: -  
-* statutaire_zetel: -      
-* rsin: -        
-* kvk_nummer: -
+* rechtsvorm: <geen beschrijving>  
+* statutaire_zetel: <geen beschrijving>      
+* rsin: <geen beschrijving>        
+* kvk_nummer: <geen beschrijving>
 
 ```                
 CREATE OR REPLACE VIEW
@@ -1140,29 +1140,29 @@ beschikbare kolommen:
 * identif: natuurlijke id van perceel of appartementsrecht      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * type: perceel of appartement,
-* sectie: -,
-* perceelnummer: -,
-* appartementsindex: -,
-* gemeentecode: -,
-* aand_soort_grootte: -,
-* grootte_perceel: -,
-* deelperceelnummer: -,
-* omschr_deelperceel: -,
+* sectie: <geen beschrijving>,
+* perceelnummer: <geen beschrijving>,
+* appartementsindex: <geen beschrijving>,
+* gemeentecode: <geen beschrijving>,
+* aand_soort_grootte: <geen beschrijving>,
+* grootte_perceel: <geen beschrijving>,
+* deelperceelnummer: <geen beschrijving>,
+* omschr_deelperceel: <geen beschrijving>,
 * verkoop_datum: laatste datum gevonden akten van verkoop,
-* aard_cultuur_onbebouwd: -,
-* bedrag: -,
-* koopjaar: -,
-* meer_onroerendgoed: -,
-* valutasoort: -,
+* aard_cultuur_onbebouwd: <geen beschrijving>,
+* bedrag: <geen beschrijving>,
+* koopjaar: <geen beschrijving>,
+* meer_onroerendgoed: <geen beschrijving>,
+* valutasoort: <geen beschrijving>,
 * loc_omschr: adres buiten BAG om meegegeven,
 * subject_identif: natuurlijk id van rechthebbende,
 * aandeel: samenvoeging van teller en noemer (1/2),
 * omschr_aard_verkregenr_recht: tekstuele omschrijving aard recht,
-* indic_betrokken_in_splitsing: -,
+* indic_betrokken_in_splitsing: <geen beschrijving>,
 * soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
-* geslachtsnaam: -       
-* voorvoegsel: -     
-* voornamen: -     
+* geslachtsnaam: <geen beschrijving>       
+* voorvoegsel: <geen beschrijving>     
+* voornamen: <geen beschrijving>     
 * aand_naamgebruik:
         - E (= Eigen geslachtsnaam)
         - N (=Geslachtsnaam echtgenoot/geregistreerd partner na eigen geslachtsnaam)
@@ -1171,15 +1171,15 @@ beschikbare kolommen:
 * geslachtsaand: M/V   
 * naam: samengestelde naam bruikbaar voor natuurlijke en niet-natuurlijke subjecten
 * woonadres: meegeleverd adres buiten BAG koppeling om      
-* geboortedatum: -       
-* geboorteplaats: -       
-* overlijdensdatum: -       
-* bsn: -       
+* geboortedatum: <geen beschrijving>       
+* geboorteplaats: <geen beschrijving>       
+* overlijdensdatum: <geen beschrijving>       
+* bsn: <geen beschrijving>       
 * organisatie_naam: naam niet natuurlijk subject      
-* rechtsvorm: -  
-* statutaire_zetel: -      
-* rsin: -        
-* kvk_nummer: -
+* rechtsvorm: <geen beschrijving>  
+* statutaire_zetel: <geen beschrijving>      
+* rsin: <geen beschrijving>        
+* kvk_nummer: <geen beschrijving>
 * begrenzing_perceel: perceelvlak
 
 ```                
@@ -1286,25 +1286,25 @@ beschikbare kolommen:
 * identif: natuurlijke id van perceel of appartementsrecht      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * type: perceel of appartement,
-* sectie: -,
-* perceelnummer: -,
-* appartementsindex: -,
-* gemeentecode: -,
-* aand_soort_grootte: -,
-* grootte_perceel: -,
-* deelperceelnummer: -,
-* omschr_deelperceel: -,
+* sectie: <geen beschrijving>,
+* perceelnummer: <geen beschrijving>,
+* appartementsindex: <geen beschrijving>,
+* gemeentecode: <geen beschrijving>,
+* aand_soort_grootte: <geen beschrijving>,
+* grootte_perceel: <geen beschrijving>,
+* deelperceelnummer: <geen beschrijving>,
+* omschr_deelperceel: <geen beschrijving>,
 * verkoop_datum: laatste datum gevonden akten van verkoop,
-* aard_cultuur_onbebouwd: -,
-* bedrag: -,
-* koopjaar: -,
-* meer_onroerendgoed: -,
-* valutasoort: -,
+* aard_cultuur_onbebouwd: <geen beschrijving>,
+* bedrag: <geen beschrijving>,
+* koopjaar: <geen beschrijving>,
+* meer_onroerendgoed: <geen beschrijving>,
+* valutasoort: <geen beschrijving>,
 * loc_omschr: adres buiten BAG om meegegeven,
 * subject_identif: natuurlijk id van rechthebbende,
 * aandeel: samenvoeging van teller en noemer (1/2),
 * omschr_aard_verkregenr_recht: tekstuele omschrijving aard recht,
-* indic_betrokken_in_splitsing: -,
+* indic_betrokken_in_splitsing: <geen beschrijving>,
 * soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
 * geslachtsnaam: NULL (avg)       
 * voorvoegsel: NULL (avg)      
@@ -1318,10 +1318,10 @@ beschikbare kolommen:
 * overlijdensdatum: NULL (avg)        
 * bsn: NULL (avg)         
 * organisatie_naam: naam niet natuurlijk subject      
-* rechtsvorm: -  
-* statutaire_zetel: -      
-* rsin: -        
-* kvk_nummer: -
+* rechtsvorm: <geen beschrijving>  
+* statutaire_zetel: <geen beschrijving>      
+* rsin: <geen beschrijving>        
+* kvk_nummer: <geen beschrijving>
 * begrenzing_perceel: perceelvlak
 
 ```            
