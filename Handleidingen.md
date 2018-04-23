@@ -12,6 +12,3 @@ Na verwerking van de opmerkingen zal deze aanvulling worden opgenomen in de volg
 * [[Snelle updates]] voor het uitvoeren van data fixes
 * [[Geavanceerde-functies]] voor het uitvoeren van archivering acties en datafixes
 * [[Commandline interface]] voor het gescript uitvoeren van een beperkt aantal taken
-
-Voorstel nieuwe set basis views
-* [[basisviews_v2]] nieuwe set basisviews voor commentaar
