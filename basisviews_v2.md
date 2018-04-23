@@ -66,8 +66,9 @@ De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG
 
 Andere opmerkingen:
 * **Archieftabellen zijn nog niet meegenomen, suggesties zijn welkom.**
-* datumvelden worden allemaal omgezet naar Date kolomtype.
+* datumvelden in de v2 views zijn allemaal omgezet naar Date kolomtype.
 * Kadastrale onroerende zaak aantekening kan direct aan v2_kad_onrrnd_zk gekoppeld worden (datum moet dan nog naar Date omgezet worden).
+* Stukken kunnen worden gekoppeld via de tabel brondocumenten.
 
 # VIEW v2_volledig_subject
 samenvoeging alle soorten subjecten: natuurlijk en niet-natuurlijk.
