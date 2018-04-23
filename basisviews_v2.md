@@ -961,7 +961,7 @@ ON
 alle zakelijke rechten met rechthebbenden en referentie naar kadastraal onroerende zaak (perceel of appartementsrecht)
 
 beschikbare kolommen:
-* identif: natuurlijke id van zakelijk recht 
+* identif: natuurlijke id van zakelijk recht (alleen rechten met een subject worden opgenomen in deze view, zie ook wijzigingsvoorstel Trudy van Linden (Zeeland) 19-4-2018)
 * subject_identif: natuurlijk id van subject (natuurlijk of niet natuurlijk) welke rechthebbende is,
 * koz_identif: natuurlijk id van kadastrale onroerende zaak (perceel of appratementsrecht) dat gekoppeld is,
 * aandeel: samenvoeging van teller en noemer (1/2),
