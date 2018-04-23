@@ -12,6 +12,7 @@
 * [Verslag gebruikersoverleg BRMO 1-7-2015](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-30-5-2017)
 
 
-Het laatste overleg vond plaats op 20 februari 2018 bij B3Partners (Zonnebaan 12c, Utrecht) van 10:30u tot 12:30u:
-* [Agenda gebruikersoverleg BRMO 20-2-2018](https://github.com/B3Partners/brmo/wiki/Agenda-Gebruikersoverleg-BRMO-20-2-2018)
+Het volgende overleg vindt plaats op 29 mei 2018 bij BIJ12 van 10:30u tot 12:30u:
+* De agenda wordt later hier toegevoegd.
+* Onderdeel van de agenda wordt een nieuwe set aan basisviews. Het voorstel kan hier gevonden worden.
 
