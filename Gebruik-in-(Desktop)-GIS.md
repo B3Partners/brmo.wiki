@@ -1,5 +1,6 @@
 ## QGIS
 
+"It just works"™
 
 ## ArcGIS
 Arcgis kan alleen omgaan met tabellen en views waarin een unieke rij-identifier van type integer aanwezig is en welke een enkele geometrie kolom hebben, hiertoe is in een aantal views een [ObjecID kolom toegevoegd](https://github.com/B3Partners/brmo/pull/229) welke met een gegenereerde waarde (rij nummer) wordt gevuld.
