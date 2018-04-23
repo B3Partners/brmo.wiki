@@ -1218,6 +1218,13 @@ beschikbare kolommen:
 * statutaire_zetel: geen beschrijving!      
 * rsin: geen beschrijving!        
 * kvk_nummer: geen beschrijving!
+* gemeente: -,
+* woonplaats: -,
+* straatnaam: -,
+* huisnummer: -,
+* huisletter: -,
+* huisnummer_toev: -,
+* postcode: -,
 * begrenzing_perceel: perceelvlak
 
 ```                
@@ -1264,6 +1271,13 @@ CREATE OR REPLACE VIEW
         statutaire_zetel,
         rsin,
         kvk_nummer,
+        gemeente,
+        woonplaats,
+        straatnaam,
+        huisnummer,
+        huisletter,
+        huisnummer_toev,
+        postcode,
         begrenzing_perceel
     ) AS
 SELECT
@@ -1307,11 +1321,18 @@ SELECT
     zrr.statutaire_zetel,
     zrr.rsin,
     zrr.kvk_nummer,
+    koz.gemeente,
+    koz.woonplaats,
+    koz.straatnaam,
+    koz.huisnummer,
+    koz.huisletter,
+    koz.huisnummer_toev,
+    koz.postcode,
     koz.begrenzing_perceel
 FROM
     (v2_zr_rechth zrr
-RIGHT JOIN
-    v2_kad_onrrnd_zk koz
+right JOIN
+    v2_kad_onrrnd_zk_locatie_adres koz
 ON
     ((
             zrr.koz_identif = koz.identif)));
@@ -1360,6 +1381,13 @@ beschikbare kolommen:
 * statutaire_zetel: geen beschrijving!      
 * rsin: geen beschrijving!        
 * kvk_nummer: geen beschrijving!
+* gemeente: -,
+* woonplaats: -,
+* straatnaam: -,
+* huisnummer: -,
+* huisletter: -,
+* huisnummer_toev: -,
+* postcode: -,
 * begrenzing_perceel: perceelvlak
 
 ```            
@@ -1406,6 +1434,13 @@ CREATE OR REPLACE VIEW
         statutaire_zetel,
         rsin,
         kvk_nummer,
+        gemeente,
+        woonplaats,
+        straatnaam,
+        huisnummer,
+        huisletter,
+        huisnummer_toev,
+        postcode,
         begrenzing_perceel
     ) AS
 SELECT
@@ -1449,11 +1484,18 @@ SELECT
     zrr.statutaire_zetel,
     zrr.rsin,
     zrr.kvk_nummer,
+    koz.gemeente,
+    koz.woonplaats,
+    koz.straatnaam,
+    koz.huisnummer,
+    koz.huisletter,
+    koz.huisnummer_toev,
+    koz.postcode,
     koz.begrenzing_perceel
 FROM
     (v2_avg_zr_rechth zrr
-RIGHT JOIN
-    v2_kad_onrrnd_zk koz
+right JOIN
+    v2_kad_onrrnd_zk_locatie_adres koz
 ON
     ((
             zrr.koz_identif = koz.identif)));
