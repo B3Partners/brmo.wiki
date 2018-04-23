@@ -68,7 +68,7 @@ De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG
 Andere opmerkingen:
 * **Archieftabellen zijn nog niet meegenomen, suggesties zijn welkom.**
 * datumvelden in de v2 views zijn allemaal omgezet naar Date kolomtype.
-* Kadastrale onroerende zaak aantekening kan direct aan v2_kad_onrrnd_zk gekoppeld worden (datum moet dan nog naar Date omgezet worden).
+* Kadastrale onroerende zaak aantekening kan direct aan v2_kad_onrrnd_zk_locatie_adres gekoppeld worden (datum moet dan nog naar Date omgezet worden).
 * Stukken kunnen worden gekoppeld via de tabel brondocumenten.
 
 # VIEW v2_volledig_subject
@@ -775,8 +775,8 @@ ON
     (((
                 app_re.sc_kad_identif)::text = (rar.app_re_identif)::text)));
 ```
-# VIEW v2_kad_onrrnd_zk
-alle kadastrale onroerende zaken (perceel en appartementsrecht) met opgezochte verkoop datum en objectid voor arcgis
+# VIEW v2_kad_onrrnd_zk_locatie_adres
+alle kadastrale onroerende zaken (perceel en appartementsrecht) met opgezochte verkoop datum, objectid voor arcgis en BAG adres
 
 beschikbare kolommen:
 * objectid: uniek id bruikbaar voor arcgis,
@@ -799,11 +799,18 @@ beschikbare kolommen:
 * meer_onroerendgoed: geen beschrijving!,
 * valutasoort: geen beschrijving!,
 * loc_omschr: adres buiten BAG om meegegeven (zie ook wijzigingsvoorstel Trudy van Linden (Zeeland) 19-4-2018),
+* gemeente: -,
+* woonplaats: -,
+* straatnaam: -,
+* huisnummer: -,
+* huisletter: -,
+* huisnummer_toev: -,
+* postcode: -,
 * begrenzing_perceel: perceelvlak
 
 ```                
 CREATE OR REPLACE VIEW
-    v2_kad_onrrnd_zk
+    v2_kad_onrrnd_zk_locatie_adres
     (
         objectid,
         identif,
@@ -825,6 +832,13 @@ CREATE OR REPLACE VIEW
         meer_onroerendgoed,
         valutasoort,
         loc_omschr,
+        gemeente,
+        woonplaats,
+        straatnaam,
+        huisnummer,
+        huisletter,
+        huisnummer_toev,
+        postcode,
         begrenzing_perceel
     ) AS
 SELECT
@@ -848,6 +862,13 @@ SELECT
     koz.ks_meer_onroerendgoed,
     koz.ks_valutasoort,
     koz.lo_loc__omschr,
+    bola.gemeente,
+    bola.woonplaats,
+    bola.straatnaam,
+    bola.huisnummer,
+    bola.huisletter,
+    bola.huisnummer_toev,
+    bola.postcode,
     qry.begrenzing_perceel
 FROM
     (
@@ -901,6 +922,10 @@ ON
     (
         bok.fk_nn_rh_koz_kad_identif = qry.identif)
 LEFT JOIN
+    v2_benoemd_obj_locatie_adres bola
+ON
+    bok.fk_nn_lh_tgo_identif = bola.identif
+LEFT JOIN
     (
         SELECT
             brondocument.ref_id,
@@ -914,7 +939,7 @@ LEFT JOIN
             brondocument.ref_id) b
 ON
     (
-        koz.kad_identif::text = b.ref_id);
+        koz.kad_identif::text = b.ref_id);  
 ```
 # VIEW v2_util_zk_recht
 zakelijk recht met opgezocht aard recht en berekend aandeel
