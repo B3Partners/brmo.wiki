@@ -49,7 +49,9 @@ aan de java certificaten store; dat kan (bijvoorbeeld) als volgt:
 ```shell
 cd /tmp
 wget http://cert.pkioverheid.nl/RootCA-G2.cer
+wget http://cert.pkioverheid.nl/RootCA-G3.cer
 keytool -importcert -file RootCA-G2.cer -alias "Staat der Nederlanden Root CA G2" -keystore /usr/lib/jvm/java-8-oracle/jre/lib/security/cacerts
+keytool -importcert -file RootCA-G3.cer -alias "Staat der Nederlanden Root CA G3" -keystore /usr/lib/jvm/java-8-oracle/jre/lib/security/cacerts
 ```
 
 of
@@ -57,16 +59,12 @@ of
 ```powershell
 cd C:\TEMP
 Invoke-WebRequest -Uri "http://cert.pkioverheid.nl/RootCA-G2.cer" -OutFile "C:\TEMP\RootCA-G2.cer"
+Invoke-WebRequest -Uri "http://cert.pkioverheid.nl/RootCA-G3.cer" -OutFile "C:\TEMP\RootCA-G3.cer"
 keytool -importcert -file RootCA-G2.cer -alias "Staat der Nederlanden Root CA G2" -keystore "C:\Program Files\Oracle\Java\jre\lib\security\cacerts"
+keytool -importcert -file RootCA-G3.cer -alias "Staat der Nederlanden Root CA G3" -keystore "C:\Program Files\Oracle\Java\jre\lib\security\cacerts"
 ```
 
 Het wachtwoord van de java certificaten store is `changeit`. Optioneel kan ook get G3 certificaat worden geïnstalleerd:
-
-```shell
-cd /tmp
-wget http://cert.pkioverheid.nl/RootCA-G3.cer
-keytool -importcert -file RootCA-G3.cer -alias "Staat der Nederlanden Root CA G3" -keystore /usr/lib/jvm/java-8-oracle/jre/lib/security/cacerts
-```
 
 Zie verder: https://cert.pkioverheid.nl/ en https://zoek.officielebekendmakingen.nl/stcrt-2008-1885.html
 
