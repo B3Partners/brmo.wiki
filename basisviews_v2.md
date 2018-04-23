@@ -776,6 +776,7 @@ beschikbare kolommen:
 * objectid: uniek id bruikbaar voor arcgis,
 * identif: natuurlijke id van perceel of appartementsrecht      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
+* benoemdobj_identif: gekoppeld BAG-adres (niet altijd beschikbaar, zie ook wijzigingsvoorstel Trudy van Linden (Zeeland) 19-4-2018)
 * type: perceel of appartement,
 * sectie: geen beschrijving!,
 * perceelnummer: geen beschrijving!,
@@ -801,6 +802,7 @@ CREATE OR REPLACE VIEW
         objectid,
         identif,
         begin_geldigheid,
+        benoemdobj_identif,
         type,
         sectie,
         perceelnummer,
@@ -823,6 +825,7 @@ SELECT
     (row_number() OVER ())::INTEGER AS objectid,
     qry.identif,
     to_date(koz.dat_beg_geldh, 'YYYY-MM-DD'::text) AS begin_geldigheid,
+    bok.fk_nn_lh_tgo_identif as benoemdobj_identif,
     qry.type,
     qry.ka_sectie,
     qry.ka_perceelnummer,
@@ -886,7 +889,12 @@ JOIN
 ON
     (
         koz.kad_identif = qry.identif)
-JOIN
+LEFT JOIN
+    benoemd_obj_kad_onrrnd_zk bok
+ON
+    (
+        bok.fk_nn_rh_koz_kad_identif = qry.identif)
+LEFT JOIN
     (
         SELECT
             brondocument.ref_id,
