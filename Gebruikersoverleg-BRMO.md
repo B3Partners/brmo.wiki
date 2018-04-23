@@ -14,5 +14,7 @@
 
 Het volgende overleg vindt plaats op 29 mei 2018 bij BIJ12 van 10:30u tot 12:30u:
 * De agenda wordt later hier toegevoegd.
-* Onderdeel van de agenda wordt een nieuwe set aan basisviews. Het voorstel kan hier gevonden worden.
+* Onderdeel van de agenda wordt een nieuwe set aan basisviews. Het voorstel kan hier gevonden worden: [[basisviews_v2]] 
+
+
 
