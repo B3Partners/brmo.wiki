@@ -56,6 +56,7 @@ De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG
   * **[v2_util_app_re_kad_perceel](#view-v2_util_app_re_kad_perceel)**
   * app_re
   * kad_onrrnd_zk
+  * benoemd_obj_kad_onrrnd_zk
   * brondocument
 * **[v2_koz_rechth](#view-v2_koz_rechth)**
   * **[v2_zr_rechth](#view-v2_zr_rechth)**
