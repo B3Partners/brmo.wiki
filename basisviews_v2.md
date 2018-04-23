@@ -791,7 +791,7 @@ beschikbare kolommen:
 * koopjaar: geen beschrijving!,
 * meer_onroerendgoed: geen beschrijving!,
 * valutasoort: geen beschrijving!,
-* loc_omschr: adres buiten BAG om meegegeven,
+* loc_omschr: adres buiten BAG om meegegeven (zie ook wijzigingsvoorstel Trudy van Linden (Zeeland) 19-4-2018),
 * begrenzing_perceel: perceelvlak
 
 ```                
