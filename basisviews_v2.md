@@ -63,7 +63,7 @@ De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG
 * **[v2_avg_koz_rechth](#view-v2_avg_koz_rechth)**
   * **[v2_avg_zr_rechth](#view-v2_avg_zr_rechth)**
   * **[v2_kad_onrrnd_zk](#view-v2_kad_onrrnd_zk)**
-
+* **Archieftabellen zijn nog niet meegenomen, suggesties zijn welkom.**
 
 # VIEW v2_volledig_subject
 samenvoeging alle soorten subjecten: natuurlijk en niet-natuurlijk.
