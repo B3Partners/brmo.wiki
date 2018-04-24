@@ -618,6 +618,7 @@ FROM
 volledig subject (natuurlijk en niet natuurlijk) geschoond voor avg
 
 beschikbare kolommen:
+* objectid: uniek id bruikbaar voor geoserver/arcgis,
 * identif: natuurlijke id van subject      
 * soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
 * geslachtsnaam: NULL (avg)       
@@ -641,6 +642,7 @@ beschikbare kolommen:
 CREATE OR REPLACE VIEW
     v2_avg_volledig_subject
     (
+        objectid,
         identif,
         soort,
         geslachtsnaam,
@@ -661,6 +663,7 @@ CREATE OR REPLACE VIEW
         kvk_nummer
     ) AS
 SELECT
+    s.objectid,
     s.identif,
     s.soort,
     NULL::text         AS geslachtsnaam,
