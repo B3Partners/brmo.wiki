@@ -792,6 +792,8 @@ beschikbare kolommen:
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * benoemdobj_identif: gekoppeld BAG-adres (niet altijd beschikbaar, zie ook wijzigingsvoorstel Trudy van Linden (Zeeland) 19-4-2018)
 * type: perceel of appartement,
+* aanduiding: sectie perceelnummer,
+* aanduiding2: kadgem sectie perceelnummer appartementsindex,
 * sectie: geen beschrijving!,
 * perceelnummer: geen beschrijving!,
 * appartementsindex: geen beschrijving!,
@@ -825,6 +827,8 @@ CREATE OR REPLACE VIEW
         begin_geldigheid,
         benoemdobj_identif,
         type,
+        aanduiding,
+        aanduiding2,
         sectie,
         perceelnummer,
         appartementsindex,
@@ -855,6 +859,8 @@ SELECT
     to_date(koz.dat_beg_geldh, 'YYYY-MM-DD'::text) AS begin_geldigheid,
     bok.fk_nn_lh_tgo_identif as benoemdobj_identif,
     qry.type,
+    COALESCE(qry.ka_sectie, '') || ' ' || COALESCE(qry.ka_perceelnummer, '') AS aanduiding,
+    COALESCE(qry.ka_kad_gemeentecode, '') || ' ' || COALESCE(qry.ka_sectie, '') || ' ' || COALESCE(qry.ka_perceelnummer, '') || ' ' || COALESCE(qry.ka_appartementsindex, '') AS aanduiding2,
     qry.ka_sectie,
     qry.ka_perceelnummer,
     qry.ka_appartementsindex,
@@ -1000,6 +1006,7 @@ ON
 alle zakelijke rechten met rechthebbenden en referentie naar kadastraal onroerende zaak (perceel of appartementsrecht)
 
 beschikbare kolommen:
+* objectid: uniek id bruikbaar voor geoserver/arcgis,
 * identif: natuurlijke id van zakelijk recht (alleen rechten met een subject worden opgenomen in deze view, zie ook wijzigingsvoorstel Trudy van Linden (Zeeland) 19-4-2018)
 * subject_identif: natuurlijk id van subject (natuurlijk of niet natuurlijk) welke rechthebbende is,
 * koz_identif: natuurlijk id van kadastrale onroerende zaak (perceel of appratementsrecht) dat gekoppeld is,
@@ -1032,6 +1039,7 @@ beschikbare kolommen:
 CREATE OR REPLACE VIEW
     v2_zr_rechth
     (
+        objectid,
         identif,
         subject_identif,
         koz_identif,
@@ -1057,6 +1065,7 @@ CREATE OR REPLACE VIEW
         kvk_nummer
     ) AS
 SELECT
+    (row_number() OVER ())::INTEGER AS objectid,
     uzr.identif,
     uzr.subject_identif,
     uzr.koz_identif,
@@ -1092,6 +1101,7 @@ ON
 alle zakelijke rechten met voor avg geschoonde rechthebbenden en referentie naar kadastraal onroerende zaak (perceel of appartementsrecht)
 
 beschikbare kolommen:
+* objectid: uniek id bruikbaar voor geoserver/arcgis,
 * identif: natuurlijke id van zakelijk recht     
 * subject_identif: natuurlijk id van subject (natuurlijk of niet natuurlijk) welke rechthebbende is,
 * koz_identif: natuurlijk id van kadastrale onroerende zaak (perceel of appratementsrecht) dat gekoppeld is,
@@ -1120,6 +1130,7 @@ beschikbare kolommen:
 CREATE OR REPLACE VIEW
     v2_avg_zr_rechth
     (
+        objectid,
         identif,
         subject_identif,
         koz_identif,
@@ -1145,6 +1156,7 @@ CREATE OR REPLACE VIEW
         kvk_nummer
     ) AS
 SELECT
+    (row_number() OVER ())::INTEGER AS objectid,
     uzr.identif,
     uzr.subject_identif,
     uzr.koz_identif,
@@ -1184,6 +1196,8 @@ beschikbare kolommen:
 * identif: natuurlijke id van perceel of appartementsrecht      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * type: perceel of appartement,
+* aanduiding: sectie perceelnummer,
+* aanduiding2: kadgem sectie perceelnummer appartementsindex,
 * sectie: geen beschrijving!,
 * perceelnummer: geen beschrijving!,
 * appartementsindex: geen beschrijving!,
@@ -1241,6 +1255,8 @@ CREATE OR REPLACE VIEW
         identif,
         begin_geldigheid,
         type,
+        aanduiding,
+        aanduiding2,
         sectie,
         perceelnummer,
         appartementsindex,
@@ -1287,10 +1303,12 @@ CREATE OR REPLACE VIEW
         begrenzing_perceel
     ) AS
 SELECT
-    koz.objectid,
+    (row_number() OVER ())::INTEGER AS objectid,
     koz.identif,
     koz.begin_geldigheid,
     koz.type,
+    COALESCE(koz.sectie, '') || ' ' || COALESCE(koz.perceelnummer, '') AS aanduiding,
+    COALESCE(koz.gemeentecode, '') || ' ' || COALESCE(koz.sectie, '') || ' ' || COALESCE(koz.perceelnummer, '') || ' ' || COALESCE(koz.appartementsindex, '') AS aanduiding2,
     koz.sectie,
     koz.perceelnummer,
     koz.appartementsindex,
@@ -1351,6 +1369,8 @@ beschikbare kolommen:
 * identif: natuurlijke id van perceel of appartementsrecht      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * type: perceel of appartement,
+* aanduiding: sectie perceelnummer,
+* aanduiding2: kadgem sectie perceelnummer appartementsindex,
 * sectie: geen beschrijving!,
 * perceelnummer: geen beschrijving!,
 * appartementsindex: geen beschrijving!,
@@ -1404,6 +1424,8 @@ CREATE OR REPLACE VIEW
         identif,
         begin_geldigheid,
         type,
+        aanduiding,
+        aanduiding2,
         sectie,
         perceelnummer,
         appartementsindex,
@@ -1450,10 +1472,12 @@ CREATE OR REPLACE VIEW
         begrenzing_perceel
     ) AS
 SELECT
-    koz.objectid,
+    (row_number() OVER ())::INTEGER AS objectid,
     koz.identif,
     koz.begin_geldigheid,
     koz.type,
+    COALESCE(koz.sectie, '') || ' ' || COALESCE(koz.perceelnummer, '') AS aanduiding,
+    COALESCE(koz.gemeentecode, '') || ' ' || COALESCE(koz.sectie, '') || ' ' || COALESCE(koz.perceelnummer, '') || ' ' || COALESCE(koz.appartementsindex, '') AS aanduiding2,
     koz.sectie,
     koz.perceelnummer,
     koz.appartementsindex,
