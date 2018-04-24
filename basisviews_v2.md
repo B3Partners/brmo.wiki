@@ -72,8 +72,8 @@ Hiernaast zijn materialized views met indices gemaakt. De definitie komt exact o
 * m2_kad_onrrnd_zk_locatie_adres
 * m2_koz_rechth
 * m2_avg_koz_rechth
-* m2_avg_volledig_subject
 * m2_volledig_subject
+* m2_avg_volledig_subject
 * m2_zr_rechth
 * m2_avg_zr_rechth
 
