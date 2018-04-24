@@ -65,6 +65,19 @@ De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG
   * **[v2_avg_zr_rechth](#view-v2_avg_zr_rechth)**
   * **[v2_kad_onrrnd_zk_locatie_adres](#view-v2_kad_onrrnd_zk_locatie_adres)**
 
+Hiernaast zijn materialized views met indices gemaakt. De definitie komt exact overeen met de bijbehorende gewone view:
+* m2_pand;
+* m2_benoemd_obj_locatie_adres;
+* m2_volledig_adres;
+* m2_kad_onrrnd_zk_locatie_adres;
+* m2_koz_rechth;
+* m2_avg_koz_rechth;
+* m2_avg_volledig_subject;
+* m2_volledig_subject;
+* m2_zr_rechth;
+* m2_avg_zr_rechth;
+De views waarvoor geen materialized view variant bestaat kunnen beter niet worden gebruikt.
+
 Andere opmerkingen:
 * **Archieftabellen zijn nog niet meegenomen, suggesties zijn welkom.**
 * datumvelden in de v2 views zijn allemaal omgezet naar Date kolomtype.
