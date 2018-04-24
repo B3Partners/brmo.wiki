@@ -117,6 +117,7 @@ beschikbare kolommen:
 CREATE OR REPLACE VIEW
     v2_volledig_subject
     (
+        objectid,
         identif,
         soort,
         geslachtsnaam,
@@ -137,6 +138,7 @@ CREATE OR REPLACE VIEW
         kvk_nummer
     ) AS
 SELECT
+    (row_number() OVER ())::INTEGER AS objectid,
     s.identif,
     s.clazz                         AS soort,
     np.nm_geslachtsnaam             AS geslachtsnaam,
