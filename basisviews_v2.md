@@ -68,6 +68,7 @@ De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG
   * kad_perceel_archief
   * app_re_archief
   * kad_onrrnd_zk_archief
+  * kad_onrrnd_zk_his_rel
 
 
 Hiernaast zijn materialized views met indices gemaakt. De definitie komt exact overeen met de bijbehorende gewone view. De views waarvoor geen materialized view variant bestaat kunnen beter niet worden gebruikt:
