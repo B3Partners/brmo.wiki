@@ -64,6 +64,11 @@ De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG
 * **[v2_avg_koz_rechth](#view-v2_avg_koz_rechth)**
   * **[v2_avg_zr_rechth](#view-v2_avg_zr_rechth)**
   * **[v2_kad_onrrnd_zk_locatie_adres](#view-v2_kad_onrrnd_zk_locatie_adres)**
+* **[v2_kad_onrrnd_zk_archief](#view-v2_kad_onrrnd_zk_archief)**
+  * kad_perceel_archief
+  * app_re_archief
+  * kad_onrrnd_zk_archief
+
 
 Hiernaast zijn materialized views met indices gemaakt. De definitie komt exact overeen met de bijbehorende gewone view. De views waarvoor geen materialized view variant bestaat kunnen beter niet worden gebruikt:
 * m2_pand
@@ -78,7 +83,7 @@ Hiernaast zijn materialized views met indices gemaakt. De definitie komt exact o
 * m2_avg_zr_rechth
 
 Andere opmerkingen:
-* **Archieftabellen zijn nog niet meegenomen, suggesties zijn welkom.**
+* **Archieftabellen zijn beperkt meegenomen, suggesties zijn welkom.**
 * datumvelden in de v2 views zijn allemaal omgezet naar Date kolomtype.
 * BAG adres nu gekoppeld aan kadastrale onroerende zaak.
 * Kadastrale onroerende zaak aantekening kan direct aan v2_kad_onrrnd_zk_locatie_adres gekoppeld worden (datum van aantekening moet dan nog naar Date omgezet worden).
