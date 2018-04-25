@@ -1550,7 +1550,7 @@ ON
             zrr.koz_identif = koz.identif)));
 ```
 # VIEW v2_kad_onrrnd_zk_archief
-Nieuwste gearchiveerde versie van ieder kadastrale onroerende zaak (perceel en appartementsrecht) met objectid voor geoserver/arcgis
+Nieuwste gearchiveerde versie van ieder kadastrale onroerende zaak (perceel en appartementsrecht) met objectid voor geoserver/arcgis en historische relatie
 
 beschikbare kolommen:
 * objectid: uniek id bruikbaar voor geoserver/arcgis,
@@ -1574,6 +1574,7 @@ beschikbare kolommen:
 * meer_onroerendgoed: -,
 * valutasoort: -,
 * loc_omschr: adres buiten BAG om meegegeven,
+* overgegaan_in: natuurlijk id van kadastrale onroerende zaak waar dit object in is overgegaan,
 * begrenzing_perceel: perceelvlak
 ```
 CREATE OR REPLACE VIEW
@@ -1600,6 +1601,7 @@ CREATE OR REPLACE VIEW
         meer_onroerendgoed,
         valutasoort,
         loc_omschr,
+        overgegaan_in,
         begrenzing_perceel
     ) AS
 SELECT
@@ -1608,7 +1610,7 @@ SELECT
     to_date((koza.dat_beg_geldh)::text, 'YYYY-MM-DD'::text) AS begin_geldigheid,
     --hack vanwege foutieve formatering in archieftabel voor kadastrale onroerende zaak
     CASE
-        WHEN ("position"((koza.datum_einde_geldh)::text, '-'::text) = 5)
+        WHEN position('-' IN koza.datum_einde_geldh) = 5
         THEN to_date((koza.datum_einde_geldh)::text, 'YYYY-MM-DD'::text)
         ELSE to_date((koza.datum_einde_geldh)::text, 'DD-MM-YYYY'::text)
     END AS eind_geldigheid,
@@ -1633,9 +1635,9 @@ SELECT
     koza.ks_meer_onroerendgoed     AS meer_onroerendgoed,
     koza.ks_valutasoort            AS valutasoort,
     koza.lo_loc__omschr            AS loc_omschr,
+    kozhr.fk_sc_rh_koz_kad_identif AS overgegaan_in,
     qry.begrenzing_perceel
 FROM
-    ((
     (
         SELECT
             pa.sc_kad_identif   AS identif,
@@ -1665,32 +1667,33 @@ FROM
             NULL::NUMERIC(8,0)            AS grootte_perceel,
             NULL::CHARACTER VARYING(4)    AS ka_deelperceelnummer,
             NULL::CHARACTER VARYING(1120) AS omschr_deelperceel,
-            NULL::geometry                AS begrenzing_perceel
+            NULL                          AS begrenzing_perceel
         FROM
-            app_re_archief ara) qry
+            app_re_archief ara ) qry
 JOIN
     kad_onrrnd_zk_archief koza
 ON
-    (((
-                koza.kad_identif = qry.identif)
-        AND ((
-                    qry.dat_beg_geldh)::text = (koza.dat_beg_geldh)::text))))
+    koza.kad_identif = qry.identif
+AND qry.dat_beg_geldh = koza.dat_beg_geldh
 JOIN
     (
         SELECT
             ikoza.kad_identif,
-            MAX((ikoza.dat_beg_geldh)::text) AS bdate
+            MAX(ikoza.dat_beg_geldh) bdate
         FROM
             kad_onrrnd_zk_archief ikoza
         GROUP BY
-            ikoza.kad_identif) nqry
+            ikoza.kad_identif ) nqry
 ON
-    (((
-                nqry.kad_identif = koza.kad_identif)
-        AND (
-                nqry.bdate = (koza.dat_beg_geldh)::text))))
+    nqry.kad_identif = koza.kad_identif
+AND nqry.bdate = koza.dat_beg_geldh
+LEFT JOIN
+    kad_onrrnd_zk_his_rel kozhr
+ON
+    (
+        kozhr.fk_sc_lh_koz_kad_identif = koza.kad_identif)
 ORDER BY
-    nqry.bdate DESC;
+    bdate DESC ;
 ```
          
             
