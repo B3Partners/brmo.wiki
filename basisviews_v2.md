@@ -1552,7 +1552,6 @@ beschikbare kolommen:
 * identif: natuurlijke id van perceel of appartementsrecht      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * eind_geldigheid: datum wanneer dit object ongeldig geworden is,
-* benoemdobj_identif: koppeling met BAG object,
 * type: perceel of appartement,
 * sectie: -,
 * aanduiding: sectie perceelnummer,
@@ -1602,6 +1601,7 @@ SELECT
     (row_number() OVER ())::INTEGER AS objectid,
     qry.identif,
     to_date((koza.dat_beg_geldh)::text, 'YYYY-MM-DD'::text) AS begin_geldigheid,
+    --hack vanwege foutieve formatering in archieftabel voor kadastrale onroerende zaak
     CASE
         WHEN ("position"((koza.datum_einde_geldh)::text, '-'::text) = 5)
         THEN to_date((koza.datum_einde_geldh)::text, 'YYYY-MM-DD'::text)
