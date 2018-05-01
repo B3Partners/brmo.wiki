@@ -93,13 +93,13 @@ Andere opmerkingen:
 
 Opmerkingen van Trudy van Linden, Zeeland 30-4-2018:
 * Einddata van geldigheid perceel komt niet mee
-** De einddatum is te vinden in de nieuwe archiefview: v2_kad_onrrnd_zk_archief
+  * De einddatum is te vinden in de nieuwe archiefview: v2_kad_onrrnd_zk_archief
 * “Aard van bebouwd” komt niet mee, wel aard_cultuur_onbebouwd
-** Deze is, voor zover wij zien, nooit gevuld.
+  * Deze is, voor zover wij zien, nooit gevuld.
 * Begin- en einddata van rechten kan ik niet terugvinden
-** Dit is al sinds de start van de BRMO het geval, er is geen ruimte in het RSGB-model (verder uitzoeken, discussie)
+  * Dit is al sinds de start van de BRMO het geval, er is geen ruimte in het RSGB-model (verder uitzoeken, discussie)
 * Aantekeningen op rechten zijn geheel niet meegenomen (tabel ZAK_RECHT_AANT wordt in geen enkele view benaderd volgens de beschrijvingen in de gegeven link naar github)
-** Dit moet nog worden uitgebreid.
+  * Dit moet nog worden uitgebreid.
 
 # VIEW v2_volledig_subject
 samenvoeging alle soorten subjecten: natuurlijk en niet-natuurlijk.
