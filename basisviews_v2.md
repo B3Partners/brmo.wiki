@@ -82,6 +82,7 @@ Hiernaast zijn materialized views met indices gemaakt. De definitie komt exact o
 * m2_avg_volledig_subject
 * m2_zr_rechth
 * m2_avg_zr_rechth
+* m2_kad_onrrnd_zk_archief (moet nog aangemaakt worden)
 
 Andere opmerkingen:
 * **Archieftabellen zijn beperkt meegenomen, suggesties zijn welkom.**
