@@ -1,5 +1,15 @@
 BRMO gebruikt een public en een private key in unencrypted PEM formaat voor het benaderen van de GDS2 service.
 
+## (encypted) pfx omzetten
+
+Om een de private key uit een `.pfx` te halen:
+
+`openssl pkcs12 -in filename.pfx -nocerts -out key.pem`
+
+Om het certificaat uit een `.pfx` te halen:
+
+`openssl pkcs12 -in filename.pfx -clcerts -nokeys -out cert.pem`
+
 ## encrypted private key converteren
 
 Om een niet-versleutelde private key in PEM formaat van een secure RSA key te maken gebruik je de volgende commando's:
