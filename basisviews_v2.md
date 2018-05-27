@@ -102,6 +102,10 @@ Opmerkingen van Trudy van Linden, Zeeland 30-4-2018:
 * Aantekeningen op rechten zijn geheel niet meegenomen (tabel ZAK_RECHT_AANT wordt in geen enkele view benaderd volgens de beschrijvingen in de gegeven link naar github)
   * Dit moet nog worden uitgebreid.
 
+Opmerking van Edwin van Vugt (Waterschap De Dommel):
+* Adreshistorie van inwoners toevoegen
+
+
 # VIEW v2_volledig_subject
 samenvoeging alle soorten subjecten: natuurlijk en niet-natuurlijk.
 
