@@ -113,6 +113,7 @@ Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelder
 * Geometrie toevoegen aan adres view (tbv geocoding/adres services) 
   * [B3P] adres op zich kent geen locatie, komt pas via v2_benoemd_obj_locatie_adres, dit moet gebruikt worden voor services
 * Basis Views in eigen schema plaatsen, apart van public schema
+  * [B3P] geen probleem, maar wat is het voordeel?
 * Naast de hybride views (ozk-adres en bob)adres) ook niet-hybride views Onroerende Zaak en Benoemd Object (zonder N:N relaties erin) opnemen, dus zonder adres.
 * LKI en AKR opnemen in OZK gerelateerde views
 * Gemeente code en gemeente naam beiden toevoegen (Ben. Obj)
