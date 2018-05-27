@@ -109,6 +109,7 @@ Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelder
 * De V2 verwijderen uit de viewnamen.
   * [B3P] Het is voor applicaties vaak handig om te zien of het een tabel, view of materialized view is
 * Adres_totaal hernoemen naar gewoon ‘Adres’
+  * [B3P] Adres_totaal hoort niet bij de v2 views, wordt v2_volledig_adres bedoeld?
 * Geometrie toevoegen aan adres view (tbv geocoding/adres services) 
 * Basis Views in eigen schema plaatsen, apart van public schema
 * Naast de hybride views (ozk-adres en bob)adres) ook niet-hybride views Onroerende Zaak en Benoemd Object (zonder N:N relaties erin) opnemen, dus zonder adres.
