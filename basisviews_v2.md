@@ -94,6 +94,8 @@ Andere opmerkingen:
 * Stukken kunnen worden gekoppeld via de tabel brondocumenten.
 * Opmerkingen van Trudy van Linden (Zeeland) 19-4-2018 meegenomen
 
+#Te verwerken opmerkingen
+
 Opmerkingen van Trudy van Linden, Zeeland 30-4-2018:
 * Einddata van geldigheid perceel komt niet mee
   * De einddatum is te vinden in de nieuwe archiefview: v2_kad_onrrnd_zk_archief
