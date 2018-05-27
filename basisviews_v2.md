@@ -102,16 +102,8 @@ Andere opmerkingen:
 # Te verwerken/bespreken opmerkingen
 
 Opmerkingen van Trudy van Linden, Zeeland 30-4-2018:
-* Begin- en einddata van rechten kan ik niet terugvinden
-  * Dit is al sinds de start van de BRMO het geval, de informatie lijkt niet beschikbaar in de BRMO (verder uitzoeken, discussie)
 * Aantekeningen op rechten zijn geheel niet meegenomen (tabel ZAK_RECHT_AANT wordt in geen enkele view benaderd volgens de beschrijvingen in de gegeven link naar github)
   * Dit moet nog worden uitgebreid.
-
-Opmerking van Edwin van Vugt (Waterschap De Dommel):
-* Adreshistorie van inwoners toevoegen
-
-Opmerking van verschillende gebruikers:
-* historie van zakelijke rechten toevoegen
 
 Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelderland) 4-5-2018:
 * De V2 verwijderen uit de viewnamen.
@@ -130,6 +122,7 @@ Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelder
   * Identif van perceel /app_re opnemen
   * Etc.
 * Veldnamen baseren op RSGB logisch model, niet afwijken (linkid, aanduiding2?)
+  * dit zijn samengestelde velden die niet in RSGB voorkomen tbv zoekers of labels
 * Overgegaan in view nodig aanvullend nodig voor P8, evt integreren met VIEW v2_kad_onrrnd_zk_archief.
 
 # View Definities
