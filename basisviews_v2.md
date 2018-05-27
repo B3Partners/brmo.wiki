@@ -129,6 +129,8 @@ Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelder
 * Veldnamen baseren op RSGB logisch model, niet afwijken (linkid, aanduiding2?)
 * Overgegaan in view nodig aanvullend nodig voor P8, evt integreren met VIEW v2_kad_onrrnd_zk_archief.
 
+[[view_v2_definities]]
+
 # VIEW v2_volledig_subject
 samenvoeging alle soorten subjecten: natuurlijk en niet-natuurlijk.
 
