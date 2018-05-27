@@ -119,7 +119,7 @@ Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelder
 * LKI en AKR opnemen in OZK gerelateerde views
   * [B3P] wat wordt in dit verband met LKI en AKR bedoeld, dit zijn toch de oude datasets van Kadaster?
 * Gemeente code en gemeente naam beiden toevoegen (Ben. Obj)
-
+  * [B3P] benoemd object is BAG object en gemeente code is een BRK object, meerdere codes per gemeente, hoe te doen?
 * Kadastrale gemeente en gemeente naam beiden toevoegen (Ozk)
   * [B3P] moet toegevoegd worden, wordt nu niet gebruikt
 * Geometrie altijd gevuld indien mogelijk (halen waarvan mogelijk, app-re/pand/perceel/ben.obj). 
