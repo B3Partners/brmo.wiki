@@ -115,9 +115,13 @@ Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelder
 * Basis Views in eigen schema plaatsen, apart van public schema
   * [B3P] geen probleem, maar wat is het voordeel?
 * Naast de hybride views (ozk-adres en bob)adres) ook niet-hybride views Onroerende Zaak en Benoemd Object (zonder N:N relaties erin) opnemen, dus zonder adres.
+  * [B3P] geen probleem, zal dit echt zo veel gebruikt worden dat beheer de moeite waard is?
 * LKI en AKR opnemen in OZK gerelateerde views
+  * [B3P] wat wordt in dit verband met LKI en AKR bedoeld, dit zijn toch de oude datasets van Kadaster?
 * Gemeente code en gemeente naam beiden toevoegen (Ben. Obj)
+
 * Kadastrale gemeente en gemeente naam beiden toevoegen (Ozk)
+  * [B3P] moet toegevoegd worden, wordt nu niet gebruikt
 * Geometrie altijd gevuld indien mogelijk (halen waarvan mogelijk, app-re/pand/perceel/ben.obj). 
 * Altijd alle identif velden opnemen, altijd met prefix welk object ze vertegenwoordigen
   * vbo_identif in benoemd_obj_locatie_adres (het is niet de solo-sleutel hier!)
