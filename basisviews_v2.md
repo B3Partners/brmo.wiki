@@ -6,9 +6,9 @@ De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG
 
 [](#view-v2_volledig_subject)
 
-* **[v2_pand](#view-v2_pand)**
+* **[v2_pand](view_v2_definities#view-v2_pand)**
   * pand
-* **[v2_volledig_adres](#view-v2_volledig_adres)**
+* **[v2_volledig_adres](view_v2_definities/#view-v2_volledig_adres)**
   * nummeraand
   * addresseerb_obj_aand
   * gem_openb_rmte
