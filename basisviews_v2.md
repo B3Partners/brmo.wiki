@@ -95,18 +95,19 @@ Andere opmerkingen:
 * Opmerkingen van Trudy van Linden (Zeeland) 19-4-2018 meegenomen
 * Opmerkingen van Trudy van Linden (Zeeland) 30-4-2018 deels meegenomen
   * Einddata van geldigheid perceel komt niet mee
-    * De einddatum is te vinden in de nieuwe archiefview: v2_kad_onrrnd_zk_archief
+    * [B3P] De einddatum is te vinden in de nieuwe archiefview: v2_kad_onrrnd_zk_archief
   * “Aard van bebouwd” komt niet mee, wel aard_cultuur_onbebouwd
-    * Deze is, voor zover wij zien, nooit gevuld.
+    * [B3P] Deze is, voor zover wij zien, nooit gevuld.
 
 # Te verwerken/bespreken opmerkingen
 
 Opmerkingen van Trudy van Linden, Zeeland 30-4-2018:
 * Aantekeningen op rechten zijn geheel niet meegenomen (tabel ZAK_RECHT_AANT wordt in geen enkele view benaderd volgens de beschrijvingen in de gegeven link naar github)
-  * Dit moet nog worden uitgebreid.
+  * [B3P] Dit moet nog worden uitgebreid.
 
 Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelderland) 4-5-2018:
 * De V2 verwijderen uit de viewnamen.
+  * [B3P] Het is voor applicaties vaak handig om te zien of het een tabel, view of materialized view is
 * Adres_totaal hernoemen naar gewoon ‘Adres’
 * Geometrie toevoegen aan adres view (tbv geocoding/adres services) 
 * Basis Views in eigen schema plaatsen, apart van public schema
@@ -121,9 +122,11 @@ Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelder
   * Identif van persoon en nnp opnemen
   * Identif van perceel /app_re opnemen
   * Etc.
+    * [B3P] Moet aangevuld worden
 * Veldnamen baseren op RSGB logisch model, niet afwijken (linkid, aanduiding2?)
-  * dit zijn samengestelde velden die niet in RSGB voorkomen tbv zoekers of labels
+  * [B3P] dit zijn samengestelde velden die niet in RSGB voorkomen tbv zoekers of labels
 * Overgegaan in view nodig aanvullend nodig voor P8, evt integreren met VIEW v2_kad_onrrnd_zk_archief.
+  * [B3P] Niet duidelijk, want 'overgegaan in' staat in v2_kad_onrrnd_zk_archief?
 
 # View Definities
 De definities van de views staan nu op een aparte pagina: [[view_v2_definities]]
