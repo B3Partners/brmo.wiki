@@ -94,7 +94,7 @@ Andere opmerkingen:
 * Stukken kunnen worden gekoppeld via de tabel brondocumenten.
 * Opmerkingen van Trudy van Linden (Zeeland) 19-4-2018 meegenomen
 
-#Te verwerken opmerkingen
+# Te verwerken/bespreken opmerkingen
 
 Opmerkingen van Trudy van Linden, Zeeland 30-4-2018:
 * Einddata van geldigheid perceel komt niet mee
