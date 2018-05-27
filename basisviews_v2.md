@@ -105,6 +105,27 @@ Opmerkingen van Trudy van Linden, Zeeland 30-4-2018:
 Opmerking van Edwin van Vugt (Waterschap De Dommel):
 * Adreshistorie van inwoners toevoegen
 
+Opmerking van verschillende gebruikers:
+* historie van zakelijke rechten toevoegen
+
+Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelderland) 4-5-2018:
+* De V2 verwijderen uit de viewnamen.
+* Adres_totaal hernoemen naar gewoon ‘Adres’
+* Geometrie toevoegen aan adres view (tbv geocoding/adres services) 
+* Basis Views in eigen schema plaatsen, apart van public schema
+* Naast de hybride views (ozk-adres en bob)adres) ook niet-hybride views Onroerende Zaak en Benoemd Object (zonder N:N relaties erin) opnemen, dus zonder adres.
+* LKI en AKR opnemen in OZK gerelateerde views
+* Gemeente code en gemeente naam beiden toevoegen (Ben. Obj)
+* Kadastrale gemeente en gemeente naam beiden toevoegen (Ozk)
+* Geometrie altijd gevuld indien mogelijk (halen waarvan mogelijk, app-re/pand/perceel/ben.obj). 
+* Altijd alle identif velden opnemen, altijd met prefix welk object ze vertegenwoordigen
+  * vbo_identif in benoemd_obj_locatie_adres (het is niet de solo-sleutel hier!)
+  * ozk_identif in v2_kad_onrrnd_zk_locatie_adres
+  * Identif van persoon en nnp opnemen
+  * Identif van perceel /app_re opnemen
+  * Etc.
+* Veldnamen baseren op RSGB logisch model, niet afwijken (linkid, aanduiding2?)
+* Overgegaan in view nodig aanvullend nodig voor P8, evt integreren met VIEW v2_kad_onrrnd_zk_archief.
 
 # VIEW v2_volledig_subject
 samenvoeging alle soorten subjecten: natuurlijk en niet-natuurlijk.
