@@ -111,6 +111,7 @@ Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelder
 * Adres_totaal hernoemen naar gewoon ‘Adres’
   * [B3P] Adres_totaal hoort niet bij de v2 views, wordt v2_volledig_adres bedoeld?
 * Geometrie toevoegen aan adres view (tbv geocoding/adres services) 
+  * v2_benoemd_obj_locatie_adres
 * Basis Views in eigen schema plaatsen, apart van public schema
 * Naast de hybride views (ozk-adres en bob)adres) ook niet-hybride views Onroerende Zaak en Benoemd Object (zonder N:N relaties erin) opnemen, dus zonder adres.
 * LKI en AKR opnemen in OZK gerelateerde views
