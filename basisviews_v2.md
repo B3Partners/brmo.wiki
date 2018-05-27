@@ -93,14 +93,15 @@ Andere opmerkingen:
 * Kadastrale onroerende zaak aantekening kan direct aan v2_kad_onrrnd_zk_locatie_adres gekoppeld worden (datum van aantekening moet dan nog naar Date omgezet worden).
 * Stukken kunnen worden gekoppeld via de tabel brondocumenten.
 * Opmerkingen van Trudy van Linden (Zeeland) 19-4-2018 meegenomen
+* Opmerkingen van Trudy van Linden (Zeeland) 30-4-2018 deels meegenomen
+  * Einddata van geldigheid perceel komt niet mee
+    * De einddatum is te vinden in de nieuwe archiefview: v2_kad_onrrnd_zk_archief
+  * “Aard van bebouwd” komt niet mee, wel aard_cultuur_onbebouwd
+    * Deze is, voor zover wij zien, nooit gevuld.
 
 # Te verwerken/bespreken opmerkingen
 
 Opmerkingen van Trudy van Linden, Zeeland 30-4-2018:
-* Einddata van geldigheid perceel komt niet mee
-  * De einddatum is te vinden in de nieuwe archiefview: v2_kad_onrrnd_zk_archief
-* “Aard van bebouwd” komt niet mee, wel aard_cultuur_onbebouwd
-  * Deze is, voor zover wij zien, nooit gevuld.
 * Begin- en einddata van rechten kan ik niet terugvinden
   * Dit is al sinds de start van de BRMO het geval, de informatie lijkt niet beschikbaar in de BRMO (verder uitzoeken, discussie)
 * Aantekeningen op rechten zijn geheel niet meegenomen (tabel ZAK_RECHT_AANT wordt in geen enkele view benaderd volgens de beschrijvingen in de gegeven link naar github)
