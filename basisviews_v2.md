@@ -2,9 +2,8 @@ Bij het opstellen van een nieuwe set van views zijn ook wensen naar boven gekome
 
 De nieuwe set views is zo opgezet dat samenhangende tabellen eenmaal gekoppeld worden opgehaald. Deze gekoppelde informatie wordt vervolgens in andere views hergebruikt. In de oude views worden bv subjecten in elke view weer opnieuw opgebouwd. Dit maakt de views ondoorzichtig en lastig te onderhouden.
 
-De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG, BRK en hun samenhang zijn opgesteld. De andere basisregistraties zoals de NHR volgen binnenkort. De views zijn dikgedrukt, de andere items zijn tabellen.
-
-[](#view-v2_volledig_subject)
+De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG, BRK en hun samenhang zijn opgesteld. Een eerste view voor de NHR is toegevoegd; de rest volgt later. De views zijn dikgedrukt, de andere items zijn tabellen.
+https://github.com/B3Partners/brmo/wiki/view_v2_definities#view-v2_vestg_naam
 
 * **[v2_pand](view_v2_definities#view-v2_pand)**
   * pand
@@ -71,7 +70,13 @@ De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG
   * app_re_archief
   * kad_onrrnd_zk_archief
   * kad_onrrnd_zk_his_rel
-
+* **[v2_vestg_naam](view_v2_definities#view-v2_vestg_naam)**
+  * maatschapp_activiteit
+  * ondrnmng
+  * vestg
+  * vestg_naam
+  * vestg_activiteit
+  * sbi_activiteit
 
 Hiernaast zijn materialized views met indices gemaakt. De definitie komt exact overeen met de bijbehorende gewone view. De views waarvoor geen materialized view variant bestaat kunnen beter niet worden gebruikt:
 * m2_pand
@@ -85,6 +90,7 @@ Hiernaast zijn materialized views met indices gemaakt. De definitie komt exact o
 * m2_zr_rechth
 * m2_avg_zr_rechth
 * m2_kad_onrrnd_zk_archief (moet nog aangemaakt worden)
+* m2_vestg_naam (moet nog aangemaakt worden)
 
 Andere opmerkingen:
 * **Archieftabellen zijn beperkt meegenomen, suggesties zijn welkom.**
