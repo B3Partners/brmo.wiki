@@ -1603,6 +1603,92 @@ ON
 ORDER BY
     bdate DESC ;
 ```
-         
-            
+# VIEW v2_vestg_naam
+
+Lijst met vestigingen met namen (meerdere namen leiden tot meerdere regels)
+
+beschikbare kolommen:
+* naam: -,
+* kvk_nummer: -,
+* mac_datum_aanvang: -,
+* prs_identif: -,
+* ondrnmng_datum_aanvang: -,
+* vestg_identif: -,
+* activiteit_omschr: -,
+* vestg_datum_aanvang: -,
+* fulltime_werkzame_personen: -,
+* typering: commercieel of niet,
+* indicatie_hoofdactiviteit: altijd 1 want alleen hoofdactiviteit wordt getoond,
+* sbi_code: -,
+* sbi_omschr: -
+
+Deze view werkt pas nadat fk_17mac_kvk_nummer in vestg correct wordt gevuld.
+
+``` 
+-- Deze view werkt pas nadat
+-- fk_17mac_kvk_nummer in vestg correct wordt gevuld
+-- CvL 28-5-2018
+CREATE VIEW
+    v2_vestg_naam
+    (
+        naam,
+        kvk_nummer,
+        mac_datum_aanvang,
+        prs_identif,
+        ondrnmng_datum_aanvang,
+        sc_identif,
+        activiteit_omschr,
+        vestg_datum_aanvang,
+        fulltime_werkzame_personen,
+        typering,
+        indicatie_hoofdactiviteit,
+        sbi_code,
+        sbi_omschr
+    ) AS
+SELECT
+    vestg_naam.naam,
+    maatschapp_activiteit.kvk_nummer,
+    to_date((maatschapp_activiteit.datum_aanvang)::text, 'YYYYMMDDHH24MISSUS'::text) AS
+                                                mac_datum_aanvang,
+    maatschapp_activiteit.fk_4pes_sc_identif                            AS prs_identif,
+    to_date((ondrnmng.datum_aanvang)::text, 'YYYYMMDDHH24MISSUS'::text) AS ondrnmng_datum_aanvang,
+    vestg.sc_identif,
+    vestg.activiteit_omschr,
+    to_date((vestg.datum_aanvang)::text, 'YYYYMMDDHH24MISSUS'::text) AS vestg_datum_aanvang,
+    vestg.fulltime_werkzame_mannen                                   AS fulltime_werkzame_personen,
+    vestg.typering,
+    vestg_activiteit.indicatie_hoofdactiviteit,
+    vestg_activiteit.fk_sbi_activiteit_code AS sbi_code,
+    sbi_activiteit.omschr                   AS sbi_omschr
+FROM
+    (((((maatschapp_activiteit
+LEFT JOIN
+    ondrnmng
+ON
+    ((
+            ondrnmng.kvk_nummer = maatschapp_activiteit.fk_3ond_kvk_nummer)))
+JOIN
+    vestg
+ON
+    ((
+            maatschapp_activiteit.kvk_nummer = vestg.fk_17mac_kvk_nummer)))
+LEFT JOIN
+    vestg_naam
+ON
+    (((
+                vestg.sc_identif)::text = (vestg_naam.fk_ves_sc_identif)::text)))
+LEFT JOIN
+    vestg_activiteit
+ON
+    ((((
+                    vestg.sc_identif)::text = (vestg_activiteit.fk_vestg_nummer)::text)
+        AND (
+                vestg_activiteit.indicatie_hoofdactiviteit = (1)::NUMERIC))))
+JOIN
+    sbi_activiteit
+ON
+    (((
+                vestg_activiteit.fk_sbi_activiteit_code)::text = (sbi_activiteit.sbi_code)::text)))
+    ;        
+```             
                                                                                                                                                                            
