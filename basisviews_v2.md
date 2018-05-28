@@ -3,7 +3,6 @@ Bij het opstellen van een nieuwe set van views zijn ook wensen naar boven gekome
 De nieuwe set views is zo opgezet dat samenhangende tabellen eenmaal gekoppeld worden opgehaald. Deze gekoppelde informatie wordt vervolgens in andere views hergebruikt. In de oude views worden bv subjecten in elke view weer opnieuw opgebouwd. Dit maakt de views ondoorzichtig en lastig te onderhouden.
 
 De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG, BRK en hun samenhang zijn opgesteld. Een eerste view voor de NHR is toegevoegd; de rest volgt later. De views zijn dikgedrukt, de andere items zijn tabellen.
-https://github.com/B3Partners/brmo/wiki/view_v2_definities#view-v2_vestg_naam
 
 * **[v2_pand](view_v2_definities#view-v2_pand)**
   * pand
