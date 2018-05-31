@@ -44,4 +44,20 @@ Afwezig:
     * Jan Haasnoot (Provincie Overijssel)
     * Jacques Zeguers (Provincie Limburg)
     * Mario van Wanrooij (Veiligheidsregio Limburg-Noord)
-      
+ 
+1. Opening
+
+a. vaststellen agenda
+b. verslag vorig overleg
+
+2. Toelichting op wijzigingen BRMO/Kadaster (per juli 2018)
+
+3. Kennissessie AVG
+
+4. Bespreken en beoordelen nieuwe set views voor BAG en BRK
+
+5. Informatie over (aankomende) releases
+
+6. Voortgang/aandachtspunten implementatie
+
+7. Rondvraag     
