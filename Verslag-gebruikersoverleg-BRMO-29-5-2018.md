@@ -48,6 +48,7 @@ Afwezig:
 1. Opening
 
 a. vaststellen agenda
+
 b. verslag vorig overleg
 
 2. Toelichting op wijzigingen BRMO/Kadaster (per juli 2018)
