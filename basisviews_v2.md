@@ -140,6 +140,9 @@ Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelder
   * [B3P] dit zijn samengestelde velden die niet in RSGB voorkomen tbv zoekers of labels
 * Overgegaan in view nodig aanvullend nodig voor P8, evt integreren met VIEW v2_kad_onrrnd_zk_archief.
   * [B3P] Niet duidelijk, want 'overgegaan in' staat in v2_kad_onrrnd_zk_archief?
+*  RD stelsel naar X,Y GPS: 
+  *  ST_X(ST_Transform(st_setsrid(ST_Centroid(geometry_data), 28992), 4326) ), 
+  *  ST_Y(ST_Transform(st_setsrid(ST_Centroid(geometry_data), 28992), 4326) )
 
 ![Afbeelding](https://raw.githubusercontent.com/B3Partners/brmo/master/docs/images//v2_gld_opm_kozh.png)
 
