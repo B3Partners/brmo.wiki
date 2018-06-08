@@ -91,7 +91,7 @@ Hiernaast zijn materialized views met indices gemaakt. De definitie komt exact o
 * m2_kad_onrrnd_zk_archief (moet nog aangemaakt worden)
 * m2_vestg_naam (moet nog aangemaakt worden)
 
-Andere opmerkingen:
+Behandelde opmerkingen:
 * **Archieftabellen zijn beperkt meegenomen, suggesties zijn welkom.**
 * datumvelden in de v2 views zijn allemaal omgezet naar Date kolomtype.
 * BAG adres nu gekoppeld aan kadastrale onroerende zaak.
@@ -103,6 +103,12 @@ Andere opmerkingen:
     * [B3P] De einddatum is te vinden in de nieuwe archiefview: v2_kad_onrrnd_zk_archief
   * “Aard van bebouwd” komt niet mee, wel aard_cultuur_onbebouwd
     * [B3P] Deze is, voor zover wij zien, nooit gevuld.
+* De V2 verwijderen uit de viewnamen.
+  * [B3P] Het is voor applicaties vaak handig om te zien of het een tabel, view of materialized view is, nummer gaat wel weg
+* Basis Views in eigen schema plaatsen, apart van public schema
+  * [B3P] gedaan
+* Geometrie toevoegen aan adres view (tbv geocoding/adres services) 
+  * [B3P] adres op zich kent geen locatie, komt pas via v2_benoemd_obj_locatie_adres, dit moet gebruikt worden voor services
 
 # Te verwerken/bespreken opmerkingen
 
@@ -111,14 +117,8 @@ Opmerkingen van Trudy van Linden, Zeeland 30-4-2018:
   * [B3P] Dit moet nog worden uitgebreid.
 
 Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelderland) 4-5-2018:
-* De V2 verwijderen uit de viewnamen.
-  * [B3P] Het is voor applicaties vaak handig om te zien of het een tabel, view of materialized view is
 * Adres_totaal hernoemen naar gewoon ‘Adres’
   * [B3P] Adres_totaal hoort niet bij de v2 views, wordt v2_volledig_adres bedoeld?
-* Geometrie toevoegen aan adres view (tbv geocoding/adres services) 
-  * [B3P] adres op zich kent geen locatie, komt pas via v2_benoemd_obj_locatie_adres, dit moet gebruikt worden voor services
-* Basis Views in eigen schema plaatsen, apart van public schema
-  * [B3P] geen probleem, maar wat is het voordeel?
 * Naast de hybride views (ozk-adres en bob)adres) ook niet-hybride views Onroerende Zaak en Benoemd Object (zonder N:N relaties erin) opnemen, dus zonder adres.
   * [B3P] geen probleem, zal dit echt zo veel gebruikt worden dat beheer de moeite waard is?
 * LKI en AKR opnemen in OZK gerelateerde views
