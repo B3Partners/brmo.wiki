@@ -109,6 +109,8 @@ Behandelde opmerkingen:
   * [B3P] gedaan
 * Geometrie toevoegen aan adres view (tbv geocoding/adres services) 
   * [B3P] adres op zich kent geen locatie, komt pas via v2_benoemd_obj_locatie_adres, dit moet gebruikt worden voor services
+* Adres_totaal hernoemen naar gewoon ‘Adres’
+  * [B3P] namen voor adres en subject zijn vereenvoudigd
 
 # Te verwerken/bespreken opmerkingen
 
