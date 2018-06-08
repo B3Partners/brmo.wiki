@@ -111,6 +111,8 @@ Behandelde opmerkingen:
   * [B3P] adres op zich kent geen locatie, komt pas via v2_benoemd_obj_locatie_adres, dit moet gebruikt worden voor services
 * Adres_totaal hernoemen naar gewoon ‘Adres’
   * [B3P] namen voor adres en subject zijn vereenvoudigd
+* Naast de hybride views (ozk-adres en bob)adres) ook niet-hybride views Onroerende Zaak en Benoemd Object (zonder N:N relaties erin) opnemen, dus zonder adres.
+  * [B3P] afgesproken dit voorlopig niet te doen, kan ook later
 
 # Te verwerken/bespreken opmerkingen
 
@@ -119,10 +121,6 @@ Opmerkingen van Trudy van Linden, Zeeland 30-4-2018:
   * [B3P] Dit moet nog worden uitgebreid.
 
 Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelderland) 4-5-2018:
-* Adres_totaal hernoemen naar gewoon ‘Adres’
-  * [B3P] Adres_totaal hoort niet bij de v2 views, wordt v2_volledig_adres bedoeld?
-* Naast de hybride views (ozk-adres en bob)adres) ook niet-hybride views Onroerende Zaak en Benoemd Object (zonder N:N relaties erin) opnemen, dus zonder adres.
-  * [B3P] geen probleem, zal dit echt zo veel gebruikt worden dat beheer de moeite waard is?
 * LKI en AKR opnemen in OZK gerelateerde views
   * [B3P] wat wordt in dit verband met LKI en AKR bedoeld, dit zijn toch de oude datasets van Kadaster?
   * [MjH] LKI is berekende oppervlakte van het geometrie object.
