@@ -1,4 +1,4 @@
-# VIEW v2_volledig_subject
+# VIEW v_subject
 samenvoeging alle soorten subjecten: natuurlijk en niet-natuurlijk.
 
 beschikbare kolommen:
@@ -28,10 +28,10 @@ beschikbare kolommen:
 
 ```
 CREATE OR REPLACE VIEW
-    v2_volledig_subject
+    basis.v_subject
     (
         objectid,
-        identif,
+        subject_identif,
         soort,
         geslachtsnaam,
         voorvoegsel,
@@ -52,7 +52,7 @@ CREATE OR REPLACE VIEW
     ) AS
 SELECT
     (row_number() OVER ())::INTEGER AS objectid,
-    s.identif,
+    s.identif as subject_identif,
     s.clazz                         AS soort,
     np.nm_geslachtsnaam             AS geslachtsnaam,
     np.nm_voorvoegsel_geslachtsnaam AS voorvoegsel,
@@ -96,35 +96,35 @@ SELECT
     innp.rsin,
     s.kvk_nummer
 FROM
-    (((((subject s
+    (((((public.subject s
 LEFT JOIN
-    nat_prs np
+    public.nat_prs np
 ON
     (((
                 s.identif)::text = (np.sc_identif)::text)))
 LEFT JOIN
-    ingeschr_nat_prs inp
+    public.ingeschr_nat_prs inp
 ON
     (((
                 inp.sc_identif)::text = (np.sc_identif)::text)))
 LEFT JOIN
-    ander_nat_prs anp
+    public.ander_nat_prs anp
 ON
     (((
                 anp.sc_identif)::text = (np.sc_identif)::text)))
 LEFT JOIN
-    niet_nat_prs nnp
+    public.niet_nat_prs nnp
 ON
     (((
                 nnp.sc_identif)::text = (s.identif)::text)))
 LEFT JOIN
-    ingeschr_niet_nat_prs innp
+    public.ingeschr_niet_nat_prs innp
 ON
     (((
                 innp.sc_identif)::text = (nnp.sc_identif)::text)));
 
 ```
-# VIEW v2_volledig_adres
+# VIEW v_adres
 volledig adres zonder locatie
 
 beschikbare kolommen:
@@ -141,12 +141,11 @@ beschikbare kolommen:
 
 
 ```
---drop view v2_volledig_adres;
 CREATE OR REPLACE VIEW
-    v2_volledig_adres
+    basis.v_adres
     (
         objectid,
-        identif,
+        na_identif,
         begin_geldigheid,
         gemeente,
         woonplaats,
@@ -154,11 +153,14 @@ CREATE OR REPLACE VIEW
         huisnummer,
         huisletter,
         huisnummer_toev,
-        postcode
+        postcode,
+        geor_identif,
+        wpl_identif,
+        gem_code
     ) AS
 SELECT
     (row_number() OVER ())::INTEGER                            AS objectid,
-    na.sc_identif                                              AS identif,
+    na.sc_identif                                              AS na_identif,
     to_date(addrobj.dat_beg_geldh, 'YYYYMMDDHH24MISSUS'::text) AS begin_geldigheid,
     gem.naam                                                   AS gemeente,
     CASE
@@ -168,7 +170,7 @@ SELECT
                 SELECT
                     wnplts.naam
                 FROM
-                    wnplts
+                    public.wnplts
                 WHERE
                     ((wnplts.identif)::text = (addrobj.fk_6wpl_identif)::text))
         ELSE wp.naam
@@ -177,37 +179,40 @@ SELECT
     addrobj.huinummer    AS huisnummer,
     addrobj.huisletter,
     addrobj.huinummertoevoeging AS huisnummer_toev,
-    addrobj.postcode
+    addrobj.postcode,
+    geor.identifcode as geor_identif,
+    wp.identif as wpl_identif,
+    gem.code as gem_code
 FROM
-    (((((nummeraand na
+    (((((public.nummeraand na
 LEFT JOIN
-    addresseerb_obj_aand addrobj
+    public.addresseerb_obj_aand addrobj
 ON
     (((
                 addrobj.identif)::text = (na.sc_identif)::text)))
 JOIN
-    gem_openb_rmte geor
+    public.gem_openb_rmte geor
 ON
     (((
                 geor.identifcode)::text = (addrobj.fk_7opr_identifcode)::text)))
 LEFT JOIN
-    openb_rmte_wnplts orwp
+    public.openb_rmte_wnplts orwp
 ON
     (((
                 geor.identifcode)::text = (orwp.fk_nn_lh_opr_identifcode)::text)))
 LEFT JOIN
-    wnplts wp
+    public.wnplts wp
 ON
     (((
                 orwp.fk_nn_rh_wpl_identif)::text = (wp.identif)::text)))
 LEFT JOIN
-    gemeente gem
+    public.gemeente gem
 ON
     ((
             wp.fk_7gem_code = gem.code)));
             
 ```
-# VIEW v2_vbo_locatie_adres
+# VIEW v_vbo_adres
 vbo met adres, puntlocatie en referentie naar pand
 
 beschikbare kolommen:
@@ -226,11 +231,12 @@ beschikbare kolommen:
 
 ```            
 CREATE OR REPLACE VIEW
-    v2_vbo_locatie_adres
+    basis.v_vbo_adres
     (
-        identif,
+        vbo_identif,
         begin_geldigheid,
         pand_identif,
+        na_identif,
         gemeente,
         woonplaats,
         straatnaam,
@@ -242,9 +248,10 @@ CREATE OR REPLACE VIEW
         the_geom
     ) AS
 SELECT
-    vbo.sc_identif                                          AS identif,
+    vbo.sc_identif                                          AS vbo_identif,
     to_date(gobj.dat_beg_geldh, 'YYYYMMDDHH24MISSUS'::text) AS begin_geldigheid,
     fkpand.fk_nn_rh_pnd_identif                             AS pand_identif,
+    bva.na_identif 																					as na_identif,
     bva.gemeente,
     bva.woonplaats,
     bva.straatnaam,
@@ -255,34 +262,34 @@ SELECT
     vbo.status,
     gobj.puntgeom AS the_geom
 FROM
-    (((((verblijfsobj vbo
+    (((((public.verblijfsobj vbo
 JOIN
-    gebouwd_obj gobj
+    public.gebouwd_obj gobj
 ON
     (((
                 gobj.sc_identif)::text = (vbo.sc_identif)::text)))
 LEFT JOIN
-    verblijfsobj_pand fkpand
+    public.verblijfsobj_pand fkpand
 ON
     (((
                 fkpand.fk_nn_lh_vbo_sc_identif)::text = (vbo.sc_identif)::text)))
 LEFT JOIN
-    pand
+    public.pand
 ON
     (((
                 fkpand.fk_nn_rh_pnd_identif)::text = (pand.identif)::text)))
 LEFT JOIN
-    verblijfsobj_nummeraand vna
+    public.verblijfsobj_nummeraand vna
 ON
     (((
                 vna.fk_nn_lh_vbo_sc_identif)::text = (vbo.sc_identif)::text)))
 LEFT JOIN
-    v2_volledig_adres bva
+    basis.v_adres bva
 ON
     (((
-                vna.fk_nn_rh_nra_sc_identif)::text = (bva.identif)::text)));
+                vna.fk_nn_rh_nra_sc_identif)::text = (bva.na_identif)::text)));
 ```
-# VIEW v2_standplaats_locatie_adres
+# VIEW v_standplaats_adres
 standplaats met adres en puntlocatie
 
 beschikbare kolommen:
@@ -299,10 +306,11 @@ beschikbare kolommen:
 
 ```               
 CREATE OR REPLACE VIEW
-    v2_standplaats_locatie_adres
+    basis.v_standplaats_adres
     (
-        identif,
+        spl_identif,
         begin_geldigheid,
+        na_identif,
         gemeente,
         woonplaats,
         straatnaam,
@@ -314,8 +322,9 @@ CREATE OR REPLACE VIEW
         the_geom
     ) AS
 SELECT
-    spl.sc_identif                                            AS identif,
+    spl.sc_identif                                            AS spl_identif,
     to_date(benter.dat_beg_geldh, 'YYYYMMDDHH24MISSUS'::text) AS begin_geldigheid,
+    bva.na_identif 					      as na_identif,
     bva.gemeente,
     bva.woonplaats,
     bva.straatnaam,
@@ -324,26 +333,26 @@ SELECT
     bva.huisnummer_toev,
     bva.postcode,
     spl.status,
-    st_centroid(benter.geom) AS the_geom
+    public.st_centroid(benter.geom) AS the_geom
 FROM
-    (((standplaats spl
+    (((public.standplaats spl
 JOIN
-    benoemd_terrein benter
+    public.benoemd_terrein benter
 ON
     (((
                 benter.sc_identif)::text = (spl.sc_identif)::text)))
 LEFT JOIN
-    standplaats_nummeraand sna
+    public.standplaats_nummeraand sna
 ON
     (((
                 sna.fk_nn_lh_spl_sc_identif)::text = (spl.sc_identif)::text)))
 LEFT JOIN
-    v2_volledig_adres bva
+    basis.v_adres bva
 ON
     (((
-                sna.fk_nn_rh_nra_sc_identif)::text = (bva.identif)::text)));
+                sna.fk_nn_rh_nra_sc_identif)::text = (bva.na_identif)::text)));
 ```
-# VIEW v2_ligplaats_locatie_adres
+# VIEW v_ligplaats_adres
 ligplaats met adres en puntlocatie
 
 beschikbare kolommen:
@@ -361,10 +370,11 @@ beschikbare kolommen:
 
 ```                
 CREATE OR REPLACE VIEW
-    v2_ligplaats_locatie_adres
+    basis.v_ligplaats_adres
     (
-        identif,
+        lpl_identif,
         begin_geldigheid,
+        na_identif,
         gemeente,
         woonplaats,
         straatnaam,
@@ -376,8 +386,9 @@ CREATE OR REPLACE VIEW
         the_geom
     ) AS
 SELECT
-    lpa.sc_identif                                            AS identif,
+    lpa.sc_identif                                            AS lpl_identif,
     to_date(benter.dat_beg_geldh, 'YYYYMMDDHH24MISSUS'::text) AS begin_geldigheid,
+    bva.na_identif 				              as na_identif,
     bva.gemeente,
     bva.woonplaats,
     bva.straatnaam,
@@ -386,26 +397,26 @@ SELECT
     bva.huisnummer_toev,
     bva.postcode,
     lpa.status,
-    st_centroid(benter.geom) AS the_geom
+    public.st_centroid(benter.geom) AS the_geom
 FROM
-    (((ligplaats lpa
+    (((public.ligplaats lpa
 JOIN
-    benoemd_terrein benter
+    public.benoemd_terrein benter
 ON
     (((
                 benter.sc_identif)::text = (lpa.sc_identif)::text)))
 LEFT JOIN
-    ligplaats_nummeraand lna
+    public.ligplaats_nummeraand lna
 ON
     (((
                 lna.fk_nn_lh_lpl_sc_identif)::text = (lpa.sc_identif)::text)))
 LEFT JOIN
-    v2_volledig_adres bva
+    basis.v_adres bva
 ON
     (((
-                lna.fk_nn_rh_nra_sc_identif)::text = (bva.identif)::text)));
+                lna.fk_nn_rh_nra_sc_identif)::text = (bva.na_identif)::text)));
 ```
-# VIEW v2_pand
+# VIEW v_pand
 pand met datum veld voor begin geldigheid en objectid voor arcgis
 
 beschikbare kolommen:
@@ -418,10 +429,10 @@ beschikbare kolommen:
 
 ```                
 CREATE OR REPLACE VIEW
-    v2_pand
+    basis.v_pand
     (
         objectid,
-        identif,
+        pand_identif,
         begin_geldigheid,
         bouwjaar,
         status,
@@ -429,15 +440,15 @@ CREATE OR REPLACE VIEW
     ) AS
 SELECT
     (row_number() OVER ())::INTEGER AS objectid,
-    pand.identif,
+    pand.identif as pand_identif,
     to_date(pand.dat_beg_geldh, 'YYYYMMDDHH24MISSUS'::text) AS begin_geldigheid,
     pand.oorspronkelijk_bouwjaar                            AS bouwjaar,
     pand.status,
     pand.geom_bovenaanzicht AS the_geom
 FROM
-    pand;
+    public.pand;
 ```
-# VIEW v2_benoemd_obj_locatie_adres
+# VIEW v_benoemd_obj_adres
 alle benoemde objecten (vbo, standplaats en ligplaats) met adres, puntlocatie, objectid voor arcgis en bij vbo referentie naar pand
 
 beschikbare kolommen:
@@ -456,10 +467,11 @@ beschikbare kolommen:
 
 ```    
 CREATE OR REPLACE VIEW
-    v2_benoemd_obj_locatie_adres
+    basis.v_benoemd_obj_adres
     (
         objectid,
-        identif,
+        benoemdobj_identif,
+        na_identif,
         begin_geldigheid,
         pand_identif,
         soort,
@@ -475,7 +487,8 @@ CREATE OR REPLACE VIEW
     ) AS
 SELECT
     (row_number() OVER ())::INTEGER AS objectid,
-    qry.identif,
+    qry.benoemdobj_identif,
+    qry.na_identif,
     qry.begin_geldigheid,
     qry.pand_identif,
     qry.soort,
@@ -491,57 +504,61 @@ SELECT
 FROM
     (
         SELECT
-            v2_vbo_locatie_adres.identif,
-            v2_vbo_locatie_adres.begin_geldigheid,
-            v2_vbo_locatie_adres.pand_identif,
+            vvla.vbo_identif as benoemdobj_identif,
+            vvla.na_identif,
+            vvla.begin_geldigheid,
+            vvla.pand_identif,
             'VBO'::CHARACTER VARYING(50) AS soort,
-            v2_vbo_locatie_adres.gemeente,
-            v2_vbo_locatie_adres.woonplaats,
-            v2_vbo_locatie_adres.straatnaam,
-            v2_vbo_locatie_adres.huisnummer,
-            v2_vbo_locatie_adres.huisletter,
-            v2_vbo_locatie_adres.huisnummer_toev,
-            v2_vbo_locatie_adres.postcode,
-            v2_vbo_locatie_adres.status,
-            v2_vbo_locatie_adres.the_geom
+            vvla.gemeente,
+            vvla.woonplaats,
+            vvla.straatnaam,
+            vvla.huisnummer,
+            vvla.huisletter,
+            vvla.huisnummer_toev,
+            vvla.postcode,
+            vvla.status,
+            vvla.the_geom
         FROM
-            v2_vbo_locatie_adres
+            basis.v_vbo_adres vvla
         UNION ALL
         SELECT
-            v2_ligplaats_locatie_adres.identif,
-            v2_ligplaats_locatie_adres.begin_geldigheid,
+            vlla.lpl_identif as benoemdobj_identif,
+            vlla.na_identif,
+            vlla.begin_geldigheid,
             NULL::CHARACTER VARYING(16)        AS pand_identif,
             'LIGPLAATS'::CHARACTER VARYING(50) AS soort,
-            v2_ligplaats_locatie_adres.gemeente,
-            v2_ligplaats_locatie_adres.woonplaats,
-            v2_ligplaats_locatie_adres.straatnaam,
-            v2_ligplaats_locatie_adres.huisnummer,
-            v2_ligplaats_locatie_adres.huisletter,
-            v2_ligplaats_locatie_adres.huisnummer_toev,
-            v2_ligplaats_locatie_adres.postcode,
-            v2_ligplaats_locatie_adres.status,
-            v2_ligplaats_locatie_adres.the_geom
+            vlla.gemeente,
+            vlla.woonplaats,
+            vlla.straatnaam,
+            vlla.huisnummer,
+            vlla.huisletter,
+            vlla.huisnummer_toev,
+            vlla.postcode,
+            vlla.status,
+            vlla.the_geom
         FROM
-            v2_ligplaats_locatie_adres
+            basis.v_ligplaats_adres vlla
         UNION ALL
         SELECT
-            v2_standplaats_locatie_adres.identif,
-            v2_standplaats_locatie_adres.begin_geldigheid,
+            vsla.spl_identif as benoemdobj_identif,
+            vsla.na_identif,
+            vsla.begin_geldigheid,
             NULL::CHARACTER VARYING(16)          AS pand_identif,
             'STANDPLAATS'::CHARACTER VARYING(50) AS soort,
-            v2_standplaats_locatie_adres.gemeente,
-            v2_standplaats_locatie_adres.woonplaats,
-            v2_standplaats_locatie_adres.straatnaam,
-            v2_standplaats_locatie_adres.huisnummer,
-            v2_standplaats_locatie_adres.huisletter,
-            v2_standplaats_locatie_adres.huisnummer_toev,
-            v2_standplaats_locatie_adres.postcode,
-            v2_standplaats_locatie_adres.status,
-            v2_standplaats_locatie_adres.the_geom
+            vsla.gemeente,
+            vsla.woonplaats,
+            vsla.straatnaam,
+            vsla.huisnummer,
+            vsla.huisletter,
+            vsla.huisnummer_toev,
+            vsla.postcode,
+            vsla.status,
+            vsla.the_geom
         FROM
-            v2_standplaats_locatie_adres) qry;
+            basis.v_standplaats_adres vsla
+    ) qry;
 ```
-# VIEW v2_avg_volledig_subject
+# VIEW v_avg_subject
 volledig subject (natuurlijk en niet natuurlijk) geschoond voor avg
 
 beschikbare kolommen:
@@ -567,10 +584,10 @@ beschikbare kolommen:
 
 ```            
 CREATE OR REPLACE VIEW
-    v2_avg_volledig_subject
+    basis.v_avg_subject
     (
         objectid,
-        identif,
+        subject_identif,
         soort,
         geslachtsnaam,
         voorvoegsel,
@@ -591,7 +608,7 @@ CREATE OR REPLACE VIEW
     ) AS
 SELECT
     s.objectid,
-    s.identif,
+    s.subject_identif as subject_identif,
     s.soort,
     NULL::text         AS geslachtsnaam,
     NULL::text         AS voorvoegsel,
@@ -610,9 +627,9 @@ SELECT
     s.rsin,
     s.kvk_nummer
 FROM
-    v2_volledig_subject s;
+    basis.v_subject s;
 ```
-# VIEW v2_util_app_re_kad_perceel
+# VIEW v_util_app_re_kad_perceel
 utility view, niet bedoeld voor direct gebruik, met lijst van appartementsrechten met bijbehorend grondperceel
 
 beschikbare kolommen:
@@ -621,7 +638,7 @@ beschikbare kolommen:
 
 ```
 CREATE OR REPLACE VIEW
-    v2_util_app_re_kad_perceel
+    basis.v_util_app_re_kad_perceel
     (
         app_re_identif,
         perceel_identif
@@ -637,9 +654,9 @@ WITH
             b1.ref_id AS app_re_identif,
             b2.ref_id AS perceel_identif
         FROM
-            (brondocument b1
+            (public.brondocument b1
         JOIN
-            brondocument b2
+            public.brondocument b2
         ON
             (((
                         b2.identificatie)::text = (b1.identificatie)::text)))
@@ -668,9 +685,9 @@ WITH
                     b10.ref_id AS app_re_identif,
                     b20.ref_id AS parent_app_re_identif
                 FROM
-                    (brondocument b10
+                    (public.brondocument b10
                 JOIN
-                    brondocument b20
+                    public.brondocument b20
                 ON
                     (((
                                 b20.identificatie)::text = (b10.identificatie)::text)))
@@ -705,12 +722,12 @@ SELECT
 FROM
     (related_app_re rar
 LEFT JOIN
-    app_re
+    public.app_re
 ON
     (((
                 app_re.sc_kad_identif)::text = (rar.app_re_identif)::text)));
 ```
-# VIEW v2_kad_onrrnd_zk_locatie_adres
+# VIEW v_kad_onrrnd_zk_adres
 alle kadastrale onroerende zaken (perceel en appartementsrecht) met opgezochte verkoop datum, objectid voor arcgis en BAG adres
 
 beschikbare kolommen:
@@ -747,10 +764,10 @@ beschikbare kolommen:
 
 ```                
 CREATE OR REPLACE VIEW
-    v2_kad_onrrnd_zk_locatie_adres
+    basis.v_kad_onrrnd_zk_adres
     (
         objectid,
-        identif,
+        koz_identif,
         begin_geldigheid,
         benoemdobj_identif,
         type,
@@ -762,6 +779,7 @@ CREATE OR REPLACE VIEW
         gemeentecode,
         aand_soort_grootte,
         grootte_perceel,
+        oppervlakte_geom,
         deelperceelnummer,
         omschr_deelperceel,
         verkoop_datum,
@@ -778,13 +796,15 @@ CREATE OR REPLACE VIEW
         huisletter,
         huisnummer_toev,
         postcode,
+        lon,
+        lat,
         begrenzing_perceel
     ) AS
 SELECT
     (row_number() OVER ())::INTEGER AS objectid,
-    qry.identif,
+    qry.identif as koz_identif,
     to_date(koz.dat_beg_geldh, 'YYYY-MM-DD'::text) AS begin_geldigheid,
-    bok.fk_nn_lh_tgo_identif as benoemdobj_identif,
+    bok.fk_nn_lh_tgo_identif                       AS benoemdobj_identif,
     qry.type,
     COALESCE(qry.ka_sectie, '') || ' ' || COALESCE(qry.ka_perceelnummer, '') AS aanduiding,
     COALESCE(qry.ka_kad_gemeentecode, '') || ' ' || COALESCE(qry.ka_sectie, '') || ' ' || COALESCE(qry.ka_perceelnummer, '') || ' ' || COALESCE(qry.ka_appartementsindex, '') AS aanduiding2,
@@ -794,6 +814,7 @@ SELECT
     qry.ka_kad_gemeentecode,
     qry.aand_soort_grootte,
     qry.grootte_perceel,
+    public.st_area(begrenzing_perceel) as oppervlakte_geom,
     qry.ka_deelperceelnummer,
     qry.omschr_deelperceel,
     b.datum,
@@ -810,6 +831,8 @@ SELECT
     bola.huisletter,
     bola.huisnummer_toev,
     bola.postcode,
+    public.st_x(public.st_transform(public.st_setsrid(public.st_centroid(qry.begrenzing_perceel), 28992), 4326) ) as lon,
+    public.st_y(public.st_transform(public.st_setsrid(public.st_centroid(qry.begrenzing_perceel), 28992), 4326) ) as lat,
     qry.begrenzing_perceel
 FROM
     (
@@ -826,7 +849,7 @@ FROM
             p.omschr_deelperceel,
             p.begrenzing_perceel
         FROM
-            kad_perceel p
+            public.kad_perceel p
         UNION ALL
         SELECT
             ar.sc_kad_identif   AS identif,
@@ -841,38 +864,38 @@ FROM
             NULL::CHARACTER VARYING(1120) AS omschr_deelperceel,
             kp.begrenzing_perceel
         FROM
-            ((v2_util_app_re_kad_perceel v
+            ((basis.v_util_app_re_kad_perceel v
         JOIN
-            kad_perceel kp
+            public.kad_perceel kp
         ON
             (((
                         v.perceel_identif)::NUMERIC = kp.sc_kad_identif)))
         JOIN
-            app_re ar
+            public.app_re ar
         ON
             (((
                         v.app_re_identif)::NUMERIC = ar.sc_kad_identif)))) qry
 JOIN
-    kad_onrrnd_zk koz
+    public.kad_onrrnd_zk koz
 ON
     (
         koz.kad_identif = qry.identif)
 LEFT JOIN
-    benoemd_obj_kad_onrrnd_zk bok
+    public.benoemd_obj_kad_onrrnd_zk bok
 ON
     (
         bok.fk_nn_rh_koz_kad_identif = qry.identif)
 LEFT JOIN
-    v2_benoemd_obj_locatie_adres bola
+    basis.v_benoemd_obj_adres bola
 ON
-    bok.fk_nn_lh_tgo_identif = bola.identif
+    bok.fk_nn_lh_tgo_identif = bola.benoemdobj_identif
 LEFT JOIN
     (
         SELECT
             brondocument.ref_id,
             MAX(brondocument.datum) AS datum
         FROM
-            brondocument
+            public.brondocument
         WHERE
             ((
                     brondocument.omschrijving)::text = 'Akte van Koop en Verkoop'::text)
@@ -882,7 +905,7 @@ ON
     (
         koz.kad_identif::text = b.ref_id);  
 ```
-# VIEW v2_util_zk_recht
+# VIEW v_util_zk_recht
 zakelijk recht met opgezocht aard recht en berekend aandeel
 
 beschikbare kolommen:
@@ -898,9 +921,9 @@ beschikbare kolommen:
 
 ```       
 CREATE OR REPLACE VIEW
-    v2_util_zk_recht
+    basis.v_util_zk_recht
     (
-        identif,
+        zr_identif,
         aandeel,
         ar_teller,
         ar_noemer,
@@ -911,7 +934,7 @@ CREATE OR REPLACE VIEW
         fk_3avr_aand
     ) AS
 SELECT
-    zr.kadaster_identif AS identif,
+    zr.kadaster_identif AS zr_identif,
     ((COALESCE((zr.ar_teller)::text, ('0'::CHARACTER VARYING)::text) || ('/'::CHARACTER VARYING)::
     text) || COALESCE((zr.ar_noemer)::text, ('0'::CHARACTER VARYING)::text)) AS aandeel,
     zr.ar_teller,
@@ -922,14 +945,14 @@ SELECT
     avr.omschr_aard_verkregenr_recht,
     zr.fk_3avr_aand
 FROM
-    (zak_recht zr
+    (public.zak_recht zr
 JOIN
-    aard_verkregen_recht avr
+    public.aard_verkregen_recht avr
 ON
     (((
                 zr.fk_3avr_aand)::text = (avr.aand)::text)));
 ```
-# VIEW v2_zr_rechth
+# VIEW v_zr_rechth
 alle zakelijke rechten met rechthebbenden en referentie naar kadastraal onroerende zaak (perceel of appartementsrecht)
 
 beschikbare kolommen:
@@ -964,10 +987,10 @@ beschikbare kolommen:
 
 ```                
 CREATE OR REPLACE VIEW
-    v2_zr_rechth
+    basis.v_zr_rechth
     (
         objectid,
-        identif,
+        zr_identif,
         subject_identif,
         koz_identif,
         aandeel,
@@ -993,7 +1016,7 @@ CREATE OR REPLACE VIEW
     ) AS
 SELECT
     (row_number() OVER ())::INTEGER AS objectid,
-    uzr.identif,
+    uzr.zr_identif as zr_identif,
     uzr.subject_identif,
     uzr.koz_identif,
     uzr.aandeel,
@@ -1017,14 +1040,14 @@ SELECT
     vs.rsin,
     vs.kvk_nummer
 FROM
-    (v2_util_zk_recht uzr
+    (basis.v_util_zk_recht uzr
 JOIN
-    v2_volledig_subject vs
+    basis.v_subject vs
 ON
     (((
-                uzr.subject_identif)::text = (vs.identif)::text)));
+                uzr.subject_identif)::text = (vs.subject_identif)::text)));
 ```
-# VIEW v2_avg_zr_rechth
+# VIEW v_avg_zr_rechth
 alle zakelijke rechten met voor avg geschoonde rechthebbenden en referentie naar kadastraal onroerende zaak (perceel of appartementsrecht)
 
 beschikbare kolommen:
@@ -1055,10 +1078,10 @@ beschikbare kolommen:
 
 ```                
 CREATE OR REPLACE VIEW
-    v2_avg_zr_rechth
+    basis.v_avg_zr_rechth
     (
         objectid,
-        identif,
+        zr_identif,
         subject_identif,
         koz_identif,
         aandeel,
@@ -1084,7 +1107,7 @@ CREATE OR REPLACE VIEW
     ) AS
 SELECT
     (row_number() OVER ())::INTEGER AS objectid,
-    uzr.identif,
+    uzr.zr_identif as zr_identif,
     uzr.subject_identif,
     uzr.koz_identif,
     uzr.aandeel,
@@ -1108,14 +1131,14 @@ SELECT
     vs.rsin,
     vs.kvk_nummer
 FROM
-    (v2_util_zk_recht uzr
+    (basis.v_util_zk_recht uzr
 JOIN
-    v2_avg_volledig_subject vs
+    basis.v_avg_subject vs
 ON
     (((
-                uzr.subject_identif)::text = (vs.identif)::text)));
+                uzr.subject_identif)::text = (vs.subject_identif)::text)));
 ```
-# VIEW v2_koz_rechth
+# VIEW v_koz_rechth
 kadastrale percelen een appartementsrechten met rechten en rechthebbenden en objectid voor arcgis
 
 beschikbare kolommen:
@@ -1176,10 +1199,10 @@ beschikbare kolommen:
 
 ```                
 CREATE OR REPLACE VIEW
-    v2_koz_rechth
+    basis.v_koz_rechth
     (
         objectid,
-        identif,
+        koz_identif,
         begin_geldigheid,
         type,
         aanduiding,
@@ -1190,6 +1213,7 @@ CREATE OR REPLACE VIEW
         gemeentecode,
         aand_soort_grootte,
         grootte_perceel,
+        oppervlakte_geom,
         deelperceelnummer,
         omschr_deelperceel,
         verkoop_datum,
@@ -1199,6 +1223,7 @@ CREATE OR REPLACE VIEW
         meer_onroerendgoed,
         valutasoort,
         loc_omschr,
+        zr_identif,
         subject_identif,
         aandeel,
         omschr_aard_verkregenr_recht,
@@ -1227,11 +1252,13 @@ CREATE OR REPLACE VIEW
         huisletter,
         huisnummer_toev,
         postcode,
+        lon,
+        lat,
         begrenzing_perceel
     ) AS
 SELECT
     (row_number() OVER ())::INTEGER AS objectid,
-    koz.identif,
+    koz.koz_identif,
     koz.begin_geldigheid,
     koz.type,
     COALESCE(koz.sectie, '') || ' ' || COALESCE(koz.perceelnummer, '') AS aanduiding,
@@ -1242,6 +1269,7 @@ SELECT
     koz.gemeentecode,
     koz.aand_soort_grootte,
     koz.grootte_perceel,
+    koz.oppervlakte_geom as oppervlakte_geom,
     koz.deelperceelnummer,
     koz.omschr_deelperceel,
     koz.verkoop_datum,
@@ -1251,6 +1279,7 @@ SELECT
     koz.meer_onroerendgoed,
     koz.valutasoort,
     koz.loc_omschr,
+    zrr.zr_identif,
     zrr.subject_identif,
     zrr.aandeel,
     zrr.omschr_aard_verkregenr_recht,
@@ -1279,16 +1308,18 @@ SELECT
     koz.huisletter,
     koz.huisnummer_toev,
     koz.postcode,
+    koz.lon,
+    koz.lat,
     koz.begrenzing_perceel
 FROM
-    (v2_zr_rechth zrr
-right JOIN
-    v2_kad_onrrnd_zk_locatie_adres koz
+    (basis.v_zr_rechth zrr
+RIGHT JOIN
+    basis.v_kad_onrrnd_zk_adres koz
 ON
     ((
-            zrr.koz_identif = koz.identif)));
+            zrr.koz_identif = koz.koz_identif)));
 ```
-# VIEW v2_avg_koz_rechth
+# VIEW v_avg_koz_rechth
 kadastrale percelen een appartementsrechten met rechten en rechthebbenden geschoond voor avg en objectid voor arcgis
 
 beschikbare kolommen:
@@ -1345,10 +1376,10 @@ beschikbare kolommen:
 
 ```            
 CREATE OR REPLACE VIEW
-    v2_avg_koz_rechth
+    basis.v_avg_koz_rechth
     (
         objectid,
-        identif,
+        koz_identif,
         begin_geldigheid,
         type,
         aanduiding,
@@ -1359,6 +1390,7 @@ CREATE OR REPLACE VIEW
         gemeentecode,
         aand_soort_grootte,
         grootte_perceel,
+        oppervlakte_geom,
         deelperceelnummer,
         omschr_deelperceel,
         verkoop_datum,
@@ -1368,6 +1400,7 @@ CREATE OR REPLACE VIEW
         meer_onroerendgoed,
         valutasoort,
         loc_omschr,
+        zr_identif,
         subject_identif,
         aandeel,
         omschr_aard_verkregenr_recht,
@@ -1396,11 +1429,13 @@ CREATE OR REPLACE VIEW
         huisletter,
         huisnummer_toev,
         postcode,
+        lon,
+        lat,
         begrenzing_perceel
     ) AS
 SELECT
     (row_number() OVER ())::INTEGER AS objectid,
-    koz.identif,
+    koz.koz_identif as koz_identif,
     koz.begin_geldigheid,
     koz.type,
     COALESCE(koz.sectie, '') || ' ' || COALESCE(koz.perceelnummer, '') AS aanduiding,
@@ -1411,6 +1446,7 @@ SELECT
     koz.gemeentecode,
     koz.aand_soort_grootte,
     koz.grootte_perceel,
+    koz.oppervlakte_geom,
     koz.deelperceelnummer,
     koz.omschr_deelperceel,
     koz.verkoop_datum,
@@ -1420,6 +1456,7 @@ SELECT
     koz.meer_onroerendgoed,
     koz.valutasoort,
     koz.loc_omschr,
+    zrr.zr_identif,
     zrr.subject_identif,
     zrr.aandeel,
     zrr.omschr_aard_verkregenr_recht,
@@ -1448,16 +1485,18 @@ SELECT
     koz.huisletter,
     koz.huisnummer_toev,
     koz.postcode,
+    koz.lon,
+    koz.lat,
     koz.begrenzing_perceel
 FROM
-    (v2_avg_zr_rechth zrr
-right JOIN
-    v2_kad_onrrnd_zk_locatie_adres koz
+    (basis.v_avg_zr_rechth zrr
+RIGHT JOIN
+    basis.v_kad_onrrnd_zk_adres koz
 ON
     ((
-            zrr.koz_identif = koz.identif)));
+            zrr.koz_identif = koz.koz_identif)));
 ```
-# VIEW v2_kad_onrrnd_zk_archief
+# VIEW v_kad_onrrnd_zk_archief
 Nieuwste gearchiveerde versie van ieder kadastrale onroerende zaak (perceel en appartementsrecht) met objectid voor geoserver/arcgis en historische relatie
 
 beschikbare kolommen:
@@ -1486,10 +1525,10 @@ beschikbare kolommen:
 * begrenzing_perceel: perceelvlak
 ```
 CREATE OR REPLACE VIEW
-    v2_kad_onrrnd_zk_archief
+    basis.v_kad_onrrnd_zk_archief
     (
         objectid,
-        identif,
+        koz_identif,
         begin_geldigheid,
         eind_geldigheid,
         type,
@@ -1514,7 +1553,7 @@ CREATE OR REPLACE VIEW
     ) AS
 SELECT
     (row_number() OVER ())::INTEGER AS objectid,
-    qry.identif,
+    qry.identif as koz_identif,
     to_date((koza.dat_beg_geldh)::text, 'YYYY-MM-DD'::text) AS begin_geldigheid,
     --hack vanwege foutieve formatering in archieftabel voor kadastrale onroerende zaak
     CASE
@@ -1561,7 +1600,7 @@ FROM
             pa.omschr_deelperceel,
             pa.begrenzing_perceel
         FROM
-            kad_perceel_archief pa
+            public.kad_perceel_archief pa
         UNION ALL
         SELECT
             ara.sc_kad_identif   AS identif,
@@ -1577,9 +1616,9 @@ FROM
             NULL::CHARACTER VARYING(1120) AS omschr_deelperceel,
             NULL                          AS begrenzing_perceel
         FROM
-            app_re_archief ara ) qry
+            public.app_re_archief ara ) qry
 JOIN
-    kad_onrrnd_zk_archief koza
+    public.kad_onrrnd_zk_archief koza
 ON
     koza.kad_identif = qry.identif
 AND qry.dat_beg_geldh = koza.dat_beg_geldh
@@ -1589,21 +1628,21 @@ JOIN
             ikoza.kad_identif,
             MAX(ikoza.dat_beg_geldh) bdate
         FROM
-            kad_onrrnd_zk_archief ikoza
+            public.kad_onrrnd_zk_archief ikoza
         GROUP BY
             ikoza.kad_identif ) nqry
 ON
     nqry.kad_identif = koza.kad_identif
 AND nqry.bdate = koza.dat_beg_geldh
 LEFT JOIN
-    kad_onrrnd_zk_his_rel kozhr
+    public.kad_onrrnd_zk_his_rel kozhr
 ON
     (
         kozhr.fk_sc_lh_koz_kad_identif = koza.kad_identif)
 ORDER BY
     bdate DESC ;
 ```
-# VIEW v2_vestg_naam
+# VIEW v_vestg_naam
 
 Lijst met vestigingen met namen (meerdere namen leiden tot meerdere regels)
 
@@ -1629,7 +1668,7 @@ Deze view werkt pas nadat fk_17mac_kvk_nummer in vestg correct wordt gevuld.
 -- fk_17mac_kvk_nummer in vestg correct wordt gevuld
 -- CvL 28-5-2018
 CREATE VIEW
-    v2_vestg_naam
+    v_vestg_naam
     (
         naam,
         kvk_nummer,
