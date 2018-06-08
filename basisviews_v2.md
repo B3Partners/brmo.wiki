@@ -137,7 +137,7 @@ Behandelde opmerkingen:
 
 Opmerkingen van Trudy van Linden, Zeeland 30-4-2018:
 * Aantekeningen op rechten zijn geheel niet meegenomen (tabel ZAK_RECHT_AANT wordt in geen enkele view benaderd volgens de beschrijvingen in de gegeven link naar github)
-  * [B3P] Dit moet nog worden uitgebreid.
+  * [B3P] De tabellen kad_onrrnd_zk_aantek (via fk_4koz_kad_identif aan ) en zak_recht_aantek (via fk_5zkr_kadaster_identif) kunnen direct gekoppeld worden aan v_koz_rechth (via koz_identif en zr_identif), even laten liggen voor commentaar.
 
 Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelderland) 4-5-2018:
 * Gemeente code en gemeente naam beiden toevoegen (Ben. Obj)
