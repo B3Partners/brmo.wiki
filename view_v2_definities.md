@@ -3,7 +3,7 @@ samenvoeging alle soorten subjecten: natuurlijk en niet-natuurlijk.
 
 beschikbare kolommen:
 * objectid: uniek id bruikbaar voor arcgis,
-* identif: natuurlijke id van subject      
+* subject_identif: natuurlijke id van subject      
 * soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
 * geslachtsnaam: geen beschrijving!       
 * voorvoegsel: geen beschrijving!     
@@ -129,7 +129,7 @@ volledig adres zonder locatie
 
 beschikbare kolommen:
 * objectid: uniek id bruikbaar voor arcgis,
-* identif: natuurlijke id van adres      
+* na_identif: natuurlijke id van adres      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * gemeente: geen beschrijving!,
 * woonplaats: geen beschrijving!,
@@ -137,7 +137,10 @@ beschikbare kolommen:
 * huisnummer: geen beschrijving!,
 * huisletter: geen beschrijving!,
 * huisnummer_toev: geen beschrijving!,
-* postcode: geen beschrijving!
+* postcode: geen beschrijving!,
+* geor_identif: natuurlijk id van gemeentelijke openbare ruimte,
+* wpl_identif: natuurlijk id van woonplaats,
+* gem_code: gemeentecode
 
 
 ```
@@ -216,9 +219,10 @@ ON
 vbo met adres, puntlocatie en referentie naar pand
 
 beschikbare kolommen:
-* identif: natuurlijke id van vbo      
+* vbo_identif: natuurlijke id van vbo      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * pand_identif: natuurlijk id van pand dat aan dit vbo gekoppeld is,
+* na_identif: natuurlijk id van nummeraanduiding,
 * gemeente: geen beschrijving!,
 * woonplaats: geen beschrijving!,
 * straatnaam: geen beschrijving!,
@@ -293,7 +297,9 @@ ON
 standplaats met adres en puntlocatie
 
 beschikbare kolommen:
-* identif: natuurlijke id van standplaats      
+* lpl_identif: natuurlijke id van standplaats      
+* begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
+* na_identif: natuurlijk id van nummeraanduiding,
 * gemeente: geen beschrijving!,
 * woonplaats: geen beschrijving!,
 * straatnaam: geen beschrijving!,
@@ -356,8 +362,9 @@ ON
 ligplaats met adres en puntlocatie
 
 beschikbare kolommen:
-* identif: natuurlijke id van ligplaats      
+* lpl_identif: natuurlijke id van ligplaats      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
+* na_identif: natuurlijk id van nummeraanduiding,
 * gemeente: geen beschrijving!,
 * woonplaats: geen beschrijving!,
 * straatnaam: geen beschrijving!,
@@ -452,7 +459,8 @@ FROM
 alle benoemde objecten (vbo, standplaats en ligplaats) met adres, puntlocatie, objectid voor arcgis en bij vbo referentie naar pand
 
 beschikbare kolommen:
-* identif: natuurlijke id van benoemd object      
+* benoemdobj_identif: natuurlijke id van benoemd object      
+* na_identif: natuurlijke id van nummeraanduiding      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * pand_identif: natuurlijk id van pand dat aan dit object gekoppeld is (alleen vbo),
 * gemeente: geen beschrijving!,
@@ -563,7 +571,7 @@ volledig subject (natuurlijk en niet natuurlijk) geschoond voor avg
 
 beschikbare kolommen:
 * objectid: uniek id bruikbaar voor geoserver/arcgis,
-* identif: natuurlijke id van subject      
+* subject_identif: natuurlijke id van subject      
 * soort: soort subject zoals natuurlijk, niet-natuurlijk enz.  
 * geslachtsnaam: NULL (avg)       
 * voorvoegsel: NULL (avg)      
@@ -732,7 +740,7 @@ alle kadastrale onroerende zaken (perceel en appartementsrecht) met opgezochte v
 
 beschikbare kolommen:
 * objectid: uniek id bruikbaar voor arcgis,
-* identif: natuurlijke id van perceel of appartementsrecht      
+* koz_identif: natuurlijke id van perceel of appartementsrecht      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * benoemdobj_identif: gekoppeld BAG-adres (niet altijd beschikbaar, zie ook wijzigingsvoorstel Trudy van Linden (Zeeland) 19-4-2018)
 * type: perceel of appartement,
@@ -744,6 +752,7 @@ beschikbare kolommen:
 * gemeentecode: geen beschrijving!,
 * aand_soort_grootte: geen beschrijving!,
 * grootte_perceel: geen beschrijving!,
+* oppervlakte_geom: oppervlakte berekend uit geometrie, hoort gelijk te zijn aan grootte_perceel,
 * deelperceelnummer: geen beschrijving!,
 * omschr_deelperceel: geen beschrijving!,
 * verkoop_datum: laatste datum gevonden akten van verkoop,
@@ -760,6 +769,8 @@ beschikbare kolommen:
 * huisletter: -,
 * huisnummer_toev: -,
 * postcode: -,
+* lon: coordinaat als WSG84,
+* lon: coordinaat als WSG84,
 * begrenzing_perceel: perceelvlak
 
 ```                
@@ -909,7 +920,7 @@ ON
 zakelijk recht met opgezocht aard recht en berekend aandeel
 
 beschikbare kolommen:
-* identif: natuurlijke id van zakelijk recht     
+* zr_identif: natuurlijke id van zakelijk recht     
 * aandeel: samenvoeging van teller en noemer (1/2),
 * ar_teller: teller van aandeel,
 * ar_noemer: noemer van aandeel,
@@ -957,7 +968,7 @@ alle zakelijke rechten met rechthebbenden en referentie naar kadastraal onroeren
 
 beschikbare kolommen:
 * objectid: uniek id bruikbaar voor geoserver/arcgis,
-* identif: natuurlijke id van zakelijk recht (alleen rechten met een subject worden opgenomen in deze view, zie ook wijzigingsvoorstel Trudy van Linden (Zeeland) 19-4-2018)
+* zr_identif: natuurlijke id van zakelijk recht (alleen rechten met een subject worden opgenomen in deze view, zie ook wijzigingsvoorstel Trudy van Linden (Zeeland) 19-4-2018)
 * subject_identif: natuurlijk id van subject (natuurlijk of niet natuurlijk) welke rechthebbende is,
 * koz_identif: natuurlijk id van kadastrale onroerende zaak (perceel of appratementsrecht) dat gekoppeld is,
 * aandeel: samenvoeging van teller en noemer (1/2),
@@ -1052,7 +1063,7 @@ alle zakelijke rechten met voor avg geschoonde rechthebbenden en referentie naar
 
 beschikbare kolommen:
 * objectid: uniek id bruikbaar voor geoserver/arcgis,
-* identif: natuurlijke id van zakelijk recht     
+* zr_identif: natuurlijke id van zakelijk recht     
 * subject_identif: natuurlijk id van subject (natuurlijk of niet natuurlijk) welke rechthebbende is,
 * koz_identif: natuurlijk id van kadastrale onroerende zaak (perceel of appratementsrecht) dat gekoppeld is,
 * aandeel: samenvoeging van teller en noemer (1/2),
@@ -1143,7 +1154,7 @@ kadastrale percelen een appartementsrechten met rechten en rechthebbenden en obj
 
 beschikbare kolommen:
 * objectid: uniek id bruikbaar voor arcgis,
-* identif: natuurlijke id van perceel of appartementsrecht      
+* koz_identif: natuurlijke id van perceel of appartementsrecht      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * type: perceel of appartement,
 * aanduiding: sectie perceelnummer,
@@ -1154,6 +1165,7 @@ beschikbare kolommen:
 * gemeentecode: geen beschrijving!,
 * aand_soort_grootte: geen beschrijving!,
 * grootte_perceel: geen beschrijving!,
+* oppervlakte_geom: oppervlakte berekend uit geometrie, hoort gelijk te zijn aan grootte_perceel,
 * deelperceelnummer: geen beschrijving!,
 * omschr_deelperceel: geen beschrijving!,
 * verkoop_datum: laatste datum gevonden akten van verkoop,
@@ -1162,6 +1174,7 @@ beschikbare kolommen:
 * koopjaar: geen beschrijving!,
 * meer_onroerendgoed: geen beschrijving!,
 * valutasoort: geen beschrijving!,
+* zr_identif: natuurlijk id van zakelijk recht,
 * loc_omschr: adres buiten BAG om meegegeven,
 * subject_identif: natuurlijk id van rechthebbende,
 * aandeel: samenvoeging van teller en noemer (1/2),
@@ -1195,6 +1208,8 @@ beschikbare kolommen:
 * huisletter: -,
 * huisnummer_toev: -,
 * postcode: -,
+* lon: coordinaat als WSG84,
+* lon: coordinaat als WSG84,
 * begrenzing_perceel: perceelvlak
 
 ```                
@@ -1324,7 +1339,7 @@ kadastrale percelen een appartementsrechten met rechten en rechthebbenden gescho
 
 beschikbare kolommen:
 * objectid: uniek id bruikbaar voor arcgis,
-* identif: natuurlijke id van perceel of appartementsrecht      
+* koz_identif: natuurlijke id van perceel of appartementsrecht      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * type: perceel of appartement,
 * aanduiding: sectie perceelnummer,
@@ -1335,6 +1350,7 @@ beschikbare kolommen:
 * gemeentecode: geen beschrijving!,
 * aand_soort_grootte: geen beschrijving!,
 * grootte_perceel: geen beschrijving!,
+* oppervlakte_geom: oppervlakte berekend uit geometrie, hoort gelijk te zijn aan grootte_perceel,
 * deelperceelnummer: geen beschrijving!,
 * omschr_deelperceel: geen beschrijving!,
 * verkoop_datum: laatste datum gevonden akten van verkoop,
@@ -1344,6 +1360,7 @@ beschikbare kolommen:
 * meer_onroerendgoed: geen beschrijving!,
 * valutasoort: geen beschrijving!,
 * loc_omschr: adres buiten BAG om meegegeven,
+* zr_identif: natuurlijk id van zakelijk recht,
 * subject_identif: natuurlijk id van rechthebbende,
 * aandeel: samenvoeging van teller en noemer (1/2),
 * omschr_aard_verkregenr_recht: tekstuele omschrijving aard recht,
@@ -1372,6 +1389,8 @@ beschikbare kolommen:
 * huisletter: -,
 * huisnummer_toev: -,
 * postcode: -,
+* lon: coordinaat als WSG84,
+* lat: coordinaat als WSG84,
 * begrenzing_perceel: perceelvlak
 
 ```            
@@ -1501,7 +1520,7 @@ Nieuwste gearchiveerde versie van ieder kadastrale onroerende zaak (perceel en a
 
 beschikbare kolommen:
 * objectid: uniek id bruikbaar voor geoserver/arcgis,
-* identif: natuurlijke id van perceel of appartementsrecht      
+* koz_identif: natuurlijke id van perceel of appartementsrecht      
 * begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
 * eind_geldigheid: datum wanneer dit object ongeldig geworden is,
 * type: perceel of appartement,
