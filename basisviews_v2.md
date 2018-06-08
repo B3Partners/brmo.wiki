@@ -113,6 +113,18 @@ Behandelde opmerkingen:
   * [B3P] namen voor adres en subject zijn vereenvoudigd
 * Naast de hybride views (ozk-adres en bob)adres) ook niet-hybride views Onroerende Zaak en Benoemd Object (zonder N:N relaties erin) opnemen, dus zonder adres.
   * [B3P] afgesproken dit voorlopig niet te doen, kan ook later
+* LKI en AKR opnemen in OZK gerelateerde views
+  * [B3P] wat wordt in dit verband met LKI en AKR bedoeld, dit zijn toch de oude datasets van Kadaster?
+  * [MjH] LKI is berekende oppervlakte van het geometrie object.
+* Geometrie altijd gevuld indien mogelijk (halen waarvan mogelijk, app-re/pand/perceel/ben.obj). 
+  * [B3P] is al het geval
+* Veldnamen baseren op RSGB logisch model, niet afwijken (linkid, aanduiding2?)
+  * [B3P] dit zijn samengestelde velden die niet in RSGB voorkomen tbv zoekers of labels
+* RD stelsel naar X,Y GPS: 
+  * ST_X(ST_Transform(st_setsrid(ST_Centroid(geometry_data), 28992), 4326) ), 
+  * ST_Y(ST_Transform(st_setsrid(ST_Centroid(geometry_data), 28992), 4326) )
+* Overgegaan in view nodig aanvullend nodig voor P8, evt integreren met VIEW v2_kad_onrrnd_zk_archief.
+  * [B3P] Niet duidelijk, want 'overgegaan in' staat in v2_kad_onrrnd_zk_archief?
 
 # Te verwerken/bespreken opmerkingen
 
@@ -121,14 +133,10 @@ Opmerkingen van Trudy van Linden, Zeeland 30-4-2018:
   * [B3P] Dit moet nog worden uitgebreid.
 
 Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelderland) 4-5-2018:
-* LKI en AKR opnemen in OZK gerelateerde views
-  * [B3P] wat wordt in dit verband met LKI en AKR bedoeld, dit zijn toch de oude datasets van Kadaster?
-  * [MjH] LKI is berekende oppervlakte van het geometrie object.
 * Gemeente code en gemeente naam beiden toevoegen (Ben. Obj)
   * [B3P] benoemd object is BAG object en gemeente code is een BRK object, meerdere codes per gemeente, hoe te doen?
 * Kadastrale gemeente en gemeente naam beiden toevoegen (Ozk)
   * [B3P] moet toegevoegd worden, wordt nu niet gebruikt
-* Geometrie altijd gevuld indien mogelijk (halen waarvan mogelijk, app-re/pand/perceel/ben.obj). 
 * Altijd alle identif velden opnemen, altijd met prefix welk object ze vertegenwoordigen
   * vbo_identif in benoemd_obj_locatie_adres (het is niet de solo-sleutel hier!)
   * ozk_identif in v2_kad_onrrnd_zk_locatie_adres
@@ -136,13 +144,6 @@ Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelder
   * Identif van perceel /app_re opnemen
   * Etc.
     * [B3P] Moet aangevuld worden
-* Veldnamen baseren op RSGB logisch model, niet afwijken (linkid, aanduiding2?)
-  * [B3P] dit zijn samengestelde velden die niet in RSGB voorkomen tbv zoekers of labels
-* Overgegaan in view nodig aanvullend nodig voor P8, evt integreren met VIEW v2_kad_onrrnd_zk_archief.
-  * [B3P] Niet duidelijk, want 'overgegaan in' staat in v2_kad_onrrnd_zk_archief?
-* RD stelsel naar X,Y GPS: 
-  * ST_X(ST_Transform(st_setsrid(ST_Centroid(geometry_data), 28992), 4326) ), 
-  * ST_Y(ST_Transform(st_setsrid(ST_Centroid(geometry_data), 28992), 4326) )
 
 ![Afbeelding](https://raw.githubusercontent.com/B3Partners/brmo/master/docs/images//v2_gld_opm_kozh.png)
 
