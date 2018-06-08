@@ -4,72 +4,72 @@ De nieuwe set views is zo opgezet dat samenhangende tabellen eenmaal gekoppeld w
 
 De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG, BRK en hun samenhang zijn opgesteld. Een eerste view voor de NHR is toegevoegd; de rest volgt later. De views zijn dikgedrukt, de andere items zijn tabellen.
 
-* **[v2_pand](view_v2_definities#view-v2_pand)**
+* **[v_pand](view_v2_definities#view-v_pand)**
   * pand
-* **[v2_volledig_adres](view_v2_definities#view-v2_volledig_adres)**
+* **[v_adres](view_v2_definities#view-v_adres)**
   * nummeraand
   * addresseerb_obj_aand
   * gem_openb_rmte
   * openb_rmte_wnplts
   * wnplts
   * gemeente
-* **[v2_benoemd_obj_locatie_adres](view_v2_definities#view-v2_benoemd_obj_locatie_adres)**
-  * **[v2_ligplaats_locatie_adres](view_v2_definities#view-v2_ligplaats_locatie_adres)**
+* **[v_benoemd_obj_adres](view_v2_definities#view-v_benoemd_obj_adres)**
+  * **[v_ligplaats_adres](view_v2_definities#view-v_ligplaats_adres)**
     * ligplaats
     * benoemd_terrein
     * ligplaats_nummeraand
-    * **[v2_volledig_adres](view_v2_definities#view-v2_volledig_adres)**
-  * **[v2_standplaats_locatie_adres](view_v2_definities#view-v2_standplaats_locatie_adres)**
+    * **[v_adres](view_v2_definities#view-v_adres)**
+  * **[v_standplaats_adres](view_v2_definities#view-v_standplaats_adres)**
     * standplaats
     * benoemd_terrein
     * standplaats_nummeraand
-    * **[v2_volledig_adres](view_v2_definities#view-v2_volledig_adres)**
-  * **[v2_vbo_locatie_adres](view_v2_definities#view-v2_vbo_locatie_adres)**
+    * **[v_adres](view_v2_definities#view-v_adres)**
+  * **[v_vbo_adres](view_v2_definities#view-v_vbo_adres)**
     * verblijfsobj
     * gebouwd_obj
     * verblijfsobj_pand
     * pand
     * verblijfsobj_nummeraand
-    * **[v2_volledig_adres](view_v2_definities#view-v2_volledig_adres)**		
-* **[v2_util_app_re_kad_perceel](view_v2_definities#view-v2_util_app_re_kad_perceel)**
+    * **[v_adres](view_v2_definities#view-v_adres)**		
+* **[v_util_app_re_kad_perceel](view_v2_definities#view-v_util_app_re_kad_perceel)**
   * app_re
   * brondocument
-* **[v2_util_zk_recht](view_v2_definities#view-v2_util_zk_recht)**
+* **[v_util_zk_recht](view_v2_definities#view-v_util_zk_recht)**
   * zak_recht
   * aard_verkregen_recht
-* **[v2_avg_volledig_subject](view_v2_definities#view-v2_avg_volledig_subject)**
-  * **[v2_volledig_subject](view_v2_definities#view-v2_volledig_subject)**
+* **[v_avg_subject](view_v2_definities#view-v_avg_subject)**
+  * **[v_subject](view_v2_definities#view-v_subject)**
     * subject
     * nat_prs
     * ingeschr_nat_prs
     * ander_nat_prs
     * niet_nat_prs
     * ingeschr_niet_nat_prs
-* **[v2_avg_zr_rechth](view_v2_definities#view-v2_avg_zr_rechth)**
-  * **[v2_util_zk_recht](view_v2_definities#view-v2_util_zk_recht)**
-  * **[v2_avg_volledig_subject](view_v2_definities#view-v2_avg_volledig_subject)**
-* **[v2_zr_rechth](view_v2_definities#view-v2_zr_rechth)**
-  * **[v2_util_zk_recht](view_v2_definities#view-v2_util_zk_recht)**
-  * **[v2_volledig_subject](view_v2_definities#view-v2_volledig_subject)**
-* **[v2_kad_onrrnd_zk_locatie_adres](view_v2_definities#view-v2_kad_onrrnd_zk_locatie_adres)**
+* **[v_avg_zr_rechth](view_v2_definities#view-v_avg_zr_rechth)**
+  * **[v_util_zk_recht](view_v2_definities#view-v_util_zk_recht)**
+  * **[v_avg_subject](view_v2_definities#view-v_avg_subject)**
+* **[v_zr_rechth](view_v2_definities#view-v_zr_rechth)**
+  * **[v_util_zk_recht](view_v2_definities#view-v_util_zk_recht)**
+  * **[v_subject](view_v2_definities#view-v_subject)**
+* **[v_kad_onrrnd_zk_adres](view_v2_definities#view-v_kad_onrrnd_zk_adres)**
   * kad_perceel
-  * **[v2_util_app_re_kad_perceel](view_v2_definities#view-v2_util_app_re_kad_perceel)**
+  * **[v_util_app_re_kad_perceel](view_v2_definities#view-v_util_app_re_kad_perceel)**
   * app_re
   * kad_onrrnd_zk
   * benoemd_obj_kad_onrrnd_zk
   * brondocument
-* **[v2_koz_rechth](view_v2_definities#view-v2_koz_rechth)**
-  * **[v2_zr_rechth](view_v2_definities#view-v2_zr_rechth)**
-  * **[v2_kad_onrrnd_zk_locatie_adres](view_v2_definities#view-v2_kad_onrrnd_zk_locatie_adres)**
-* **[v2_avg_koz_rechth](view_v2_definities#view-v2_avg_koz_rechth)**
-  * **[v2_avg_zr_rechth](view_v2_definities#view-v2_avg_zr_rechth)**
-  * **[v2_kad_onrrnd_zk_locatie_adres](view_v2_definities#view-v2_kad_onrrnd_zk_locatie_adres)**
-* **[v2_kad_onrrnd_zk_archief](view_v2_definities#view-v2_kad_onrrnd_zk_archief)**
+* **[v_koz_rechth](view_v2_definities#view-v_koz_rechth)**
+  * **[v_zr_rechth](view_v2_definities#view-v_zr_rechth)**
+  * **[v_kad_onrrnd_zk_adres](view_v2_definities#view-v_kad_onrrnd_zk_adres)**
+* **[v_avg_koz_rechth](view_v2_definities#view-v_avg_koz_rechth)**
+  * **[v_avg_zr_rechth](view_v2_definities#view-v_avg_zr_rechth)**
+  * **[v_kad_onrrnd_zk_adres](view_v2_definities#view-v_kad_onrrnd_zk_adres)**
+* **[v_kad_onrrnd_zk_archief](view_v2_definities#view-v_kad_onrrnd_zk_archief)**
   * kad_perceel_archief
   * app_re_archief
   * kad_onrrnd_zk_archief
   * kad_onrrnd_zk_his_rel
-* **[v2_vestg_naam](view_v2_definities#view-v2_vestg_naam)**
+* **[v_vestg_naam](view_v2_definities#view-v_vestg_naam)**
   * maatschapp_activiteit
   * ondrnmng
   * vestg
@@ -78,29 +78,29 @@ De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG
   * sbi_activiteit
 
 Hiernaast zijn materialized views met indices gemaakt. De definitie komt exact overeen met de bijbehorende gewone view. De views waarvoor geen materialized view variant bestaat kunnen beter niet worden gebruikt:
-* m2_pand
-* m2_benoemd_obj_locatie_adres
-* m2_volledig_adres
-* m2_kad_onrrnd_zk_locatie_adres
-* m2_koz_rechth
-* m2_avg_koz_rechth
-* m2_volledig_subject
-* m2_avg_volledig_subject
-* m2_zr_rechth
-* m2_avg_zr_rechth
-* m2_kad_onrrnd_zk_archief (moet nog aangemaakt worden)
-* m2_vestg_naam (moet nog aangemaakt worden)
+* m_pand
+* m_benoemd_obj_adres
+* m_adres
+* m_kad_onrrnd_zk_adres
+* m_koz_rechth
+* m_avg_koz_rechth
+* m_subject
+* m_avg_subject
+* m_zr_rechth
+* m_avg_zr_rechth
+* m_kad_onrrnd_zk_archief (moet nog aangemaakt worden)
+* m_vestg_naam (moet nog aangemaakt worden)
 
 Behandelde opmerkingen:
 * **Archieftabellen zijn beperkt meegenomen, suggesties zijn welkom.**
 * datumvelden in de v2 views zijn allemaal omgezet naar Date kolomtype.
 * BAG adres nu gekoppeld aan kadastrale onroerende zaak.
-* Kadastrale onroerende zaak aantekening kan direct aan v2_kad_onrrnd_zk_locatie_adres gekoppeld worden (datum van aantekening moet dan nog naar Date omgezet worden).
+* Kadastrale onroerende zaak aantekening kan direct aan v_kad_onrrnd_zk_adres gekoppeld worden (datum van aantekening moet dan nog naar Date omgezet worden).
 * Stukken kunnen worden gekoppeld via de tabel brondocumenten.
 * Opmerkingen van Trudy van Linden (Zeeland) 19-4-2018 meegenomen
 * Opmerkingen van Trudy van Linden (Zeeland) 30-4-2018 deels meegenomen
   * Einddata van geldigheid perceel komt niet mee
-    * [B3P] De einddatum is te vinden in de nieuwe archiefview: v2_kad_onrrnd_zk_archief
+    * [B3P] De einddatum is te vinden in de nieuwe archiefview: v_kad_onrrnd_zk_archief
   * “Aard van bebouwd” komt niet mee, wel aard_cultuur_onbebouwd
     * [B3P] Deze is, voor zover wij zien, nooit gevuld.
 * De V2 verwijderen uit de viewnamen.
@@ -108,7 +108,7 @@ Behandelde opmerkingen:
 * Basis Views in eigen schema plaatsen, apart van public schema
   * [B3P] gedaan
 * Geometrie toevoegen aan adres view (tbv geocoding/adres services) 
-  * [B3P] adres op zich kent geen locatie, komt pas via v2_benoemd_obj_locatie_adres, dit moet gebruikt worden voor services
+  * [B3P] adres op zich kent geen locatie, komt pas via v_benoemd_obj_adres, dit moet gebruikt worden voor services
 * Adres_totaal hernoemen naar gewoon ‘Adres’
   * [B3P] namen voor adres en subject zijn vereenvoudigd
 * Naast de hybride views (ozk-adres en bob)adres) ook niet-hybride views Onroerende Zaak en Benoemd Object (zonder N:N relaties erin) opnemen, dus zonder adres.
@@ -123,11 +123,11 @@ Behandelde opmerkingen:
 * RD stelsel naar X,Y GPS: 
   * ST_X(ST_Transform(st_setsrid(ST_Centroid(geometry_data), 28992), 4326) ), 
   * ST_Y(ST_Transform(st_setsrid(ST_Centroid(geometry_data), 28992), 4326) )
-* Overgegaan in view nodig aanvullend nodig voor P8, evt integreren met VIEW v2_kad_onrrnd_zk_archief.
-  * [B3P] Niet duidelijk, want 'overgegaan in' staat in v2_kad_onrrnd_zk_archief?
+* Overgegaan in view nodig aanvullend nodig voor P8, evt integreren met VIEW v_kad_onrrnd_zk_archief.
+  * [B3P] Niet duidelijk, want 'overgegaan in' staat in v_kad_onrrnd_zk_archief?
 * Altijd alle identif velden opnemen, altijd met prefix welk object ze vertegenwoordigen
-  * vbo_identif in benoemd_obj_locatie_adres (het is niet de solo-sleutel hier!)
-  * ozk_identif in v2_kad_onrrnd_zk_locatie_adres
+  * vbo_identif in benoemd_obj_adres (het is niet de solo-sleutel hier!)
+  * ozk_identif in v_kad_onrrnd_zk_adres
   * Identif van persoon en nnp opnemen
   * Identif van perceel /app_re opnemen
   * Etc.
