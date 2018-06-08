@@ -125,6 +125,13 @@ Behandelde opmerkingen:
   * ST_Y(ST_Transform(st_setsrid(ST_Centroid(geometry_data), 28992), 4326) )
 * Overgegaan in view nodig aanvullend nodig voor P8, evt integreren met VIEW v2_kad_onrrnd_zk_archief.
   * [B3P] Niet duidelijk, want 'overgegaan in' staat in v2_kad_onrrnd_zk_archief?
+* Altijd alle identif velden opnemen, altijd met prefix welk object ze vertegenwoordigen
+  * vbo_identif in benoemd_obj_locatie_adres (het is niet de solo-sleutel hier!)
+  * ozk_identif in v2_kad_onrrnd_zk_locatie_adres
+  * Identif van persoon en nnp opnemen
+  * Identif van perceel /app_re opnemen
+  * Etc.
+    * [B3P] is nu gedaan, maar id's die vanwege abstractie het zelfde zijn, zijn niet toegevoegd
 
 # Te verwerken/bespreken opmerkingen
 
@@ -137,13 +144,6 @@ Opmerkingen van Rene Wassink, Martjan Hendriks, Karel van Buul (provincie Gelder
   * [B3P] benoemd object is BAG object en gemeente code is een BRK object, meerdere codes per gemeente, hoe te doen?
 * Kadastrale gemeente en gemeente naam beiden toevoegen (Ozk)
   * [B3P] moet toegevoegd worden, wordt nu niet gebruikt
-* Altijd alle identif velden opnemen, altijd met prefix welk object ze vertegenwoordigen
-  * vbo_identif in benoemd_obj_locatie_adres (het is niet de solo-sleutel hier!)
-  * ozk_identif in v2_kad_onrrnd_zk_locatie_adres
-  * Identif van persoon en nnp opnemen
-  * Identif van perceel /app_re opnemen
-  * Etc.
-    * [B3P] Moet aangevuld worden
 
 ![Afbeelding](https://raw.githubusercontent.com/B3Partners/brmo/master/docs/images//v2_gld_opm_kozh.png)
 
