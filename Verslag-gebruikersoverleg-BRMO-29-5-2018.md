@@ -117,7 +117,7 @@ planning? Versie 1.6 binnen een maand beschikbaar en versie 2.0 in oktober/novem
 
 P8 – mogelijk ook via B3P (ook beheer) tegen betaling
 
-#7. Rondvraag  
+# 7. Rondvraag  
 
 Applicatie van KVK-wordt gebruikt voor het exporteren naar excel, via ETL tool kunnen uit database dit soort lijsten gemaakt worden.
 Actie: schermapplicatie (losse admin applicatie) maken- waarmee je info uit BRMO kunt bevragen. Via Flamingo kan dit, maar niet bij iedereen wordt Flamingo gebruikt. 
