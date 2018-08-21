@@ -45,7 +45,7 @@ Afwezig:
     * Jacques Zeguers (Provincie Limburg)
     * Mario van Wanrooij (Veiligheidsregio Limburg-Noord)
  
-1. Opening
+# 1. Opening
 
 Chris opent de vergadering en heet de aanwezigen welkom. De opkomst is groot, waarschijnlijk vanwege de combinatie BRMO/Flamingo onderwerpen.
 
