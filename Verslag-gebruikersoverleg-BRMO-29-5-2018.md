@@ -46,8 +46,10 @@ Afwezig:
     * Mario van Wanrooij (Veiligheidsregio Limburg-Noord)
  
 1. Opening
+Chris opent de vergadering en heet de aanwezigen welkom. De opkomst is groot, waarschijnlijk vanwege de combinatie BRMO/Flamingo onderwerpen.
 
 a. vaststellen agenda
+De agenda wordt vastgesteld met toevoeging van het onderwerp “is er interesse om buiten een GIS viewer via zoeksleutel informatie te krijgen uit BRMO?”. Dit agendapunt heeft Waterschap De Dommel voorbereid  en wordt besproken bij  Rondvraag (punt 7).
 
 b. verslag vorig overleg
 
