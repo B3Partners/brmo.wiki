@@ -49,25 +49,81 @@ Afwezig:
 
 Chris opent de vergadering en heet de aanwezigen welkom. De opkomst is groot, waarschijnlijk vanwege de combinatie BRMO/Flamingo onderwerpen.
 
-#a. vaststellen agenda
+# a. vaststellen agenda
 
 De agenda wordt vastgesteld met toevoeging van het onderwerp “is er interesse om buiten een GIS viewer via zoeksleutel informatie te krijgen uit BRMO?”. Dit agendapunt heeft Waterschap De Dommel voorbereid  en wordt besproken bij  Rondvraag (punt 7).
 
-b. verslag vorig overleg
+# b. verslag vorig overleg
 
 Het verslag (zie wiki) wordt goedgekeurd.
 
 Actie B3Partners: graag een notificatie sturen wanneer een verslag geplaatst is op wiki. 
 
 
-2. Toelichting op wijzigingen BRMO/Kadaster (per juli 2018)
+# 2. Toelichting op wijzigingen BRMO/Kadaster (per juli 2018)
 
-3. Kennissessie AVG
+Kadaster is in de fase vernieuwingen. Chris heeft een lijst opgesteld met de belangrijkste wijzigingen (lijst toevoegen)
 
-4. Bespreken en beoordelen nieuwe set views voor BAG en BRK
+-gds2 – afgiftenummer – nummer opvragen van afgifte – wordt geïmplementeerd in versie 2. 
+Als er een berichtnummer ontbreekt waardoor het inladen stopt:hoe wordt dit opgelost?
+Zijn er ideeën hierover? Chris denkt dat het niet handig is om dit automatisch te laten herstellen. Als optie noemt hij :een bericht sturen voordat je verder kan.
+– (automatisch herstellen moet je terug kunnen zien in inlog).
+(Wat als dit via Yenlo loopt? Dan is dit de verantwoordelijkheid van Yenlo zelf.)
+B3Partners gaat hiervoor een ontwerp maken. = wordt geïmplementeerd in versie 2.
+Bij Provincie Limurg gaat dit via Yenlo Gds module- via beide koppelingen kunnen de berichten niet automatisch opgehaald worden. Volgens Chris zal dit opgelost kunnen worden met een plugin. Chris zal dit nog verder uitzoeken. 
+De verwachting is dat eind van het jaar versie 2 beschikbaar is.  (afgiftenummer wordt nu al meegestuurd vanuit Kadaster)
 
-5. Informatie over (aankomende) releases
+# 3. Kennissessie AVG
 
-6. Voortgang/aandachtspunten implementatie
+Jos Koper stelt zich voor. Hij werkt als functionaris gegevensbescherming bij  B3Partners. AVG (Algemene Verordening Gegevensbescherming) is een proces wat constant in ontwikkeling is. Jos geeft aan dat B3Partners voor ca. 90% klaar is en hoopt eind van het jaar ISO NEN27001 certificaat te kunnen behalen. 
+Vervolgens geeft hij presentatie (powerpoint toevoegen)
 
-7. Rondvraag     
+Een aantal zaken worden besproken:
+B3Partners als verwerker van data is een verantwoordelijke en daarom moet er een verwerkersovereenkomst met klant afgesloten worden. Met een aantal klanten heeft B3Partners inmiddels wel een verwerkersovereenkomst afgesloten. Maar nog lang niet met iedereen.
+
+Verzoek aan alle aanwezigen: graag binnen je organisatie nagaan wat er allemaal nodig is ivm overeenkomst. 
+
+Verwerker is verplicht datalek te melden aan de klant (eerst  moet de juiste/verantwoordelijke persoon gevonden worden (bellen/mailen) binnen de organisatie). Deze persoon is verantwoordelijk om dit binnen 72 uur te melden aan AP (Autoriteit Persoonsgegevens)
+
+Soms worden de testbestanden gebruikt (bijvoorbeeld van TNT). Hoe moet je hiermee omgaan? Antwoord Chris: deze bestanden moet je pseudonimiseren (tools zijn beschikbaar)
+
+Hoe wordt omgegaan met een testomgeving van een klant? Antwoord Chris: Alle testomgevingen worden bij B3P gepseudonimiseerd en ook alle data die nodig zijn voor verwerkingsproces. Dit wordt gedaan met een tool (xml wordt omgezet naar een ander soort xml) – deze toot is te vinden op github. 
+Actie B3Partners: email sturen waar precies deze tool te vinden is. 
+
+Soms wordt ETL gebruikt om data door te sturen naar B3P (wij kunnen niet alle data scannen), klant moet dit melden
+
+Heeft B3Partners een verwerkerovereenkomst met Kadaster? Antwoord Chris: B3P niet, wel de klanten zelf. Kadaster is verplicht een verwerkersoverenkomst af te sluiten met de verwerker (in dit geval Provincie/Gemeente/Waterschap...)
+
+# 4. Bespreken en beoordelen nieuwe set views voor BAG en BRK
+
+overleg Zeeland (zie feedback op github): document toevoegen
+
+Discussie over het verwijderen van letter of cijfer in “v2”. Besloten: versienummer wordt verwijder
+– koppeling tussen P8 en v2 – actie B3Partners
+– hybride en ook niet hybride?: besloten: alleen wanneer het noodzakelijk is
+– geometrie altijd gevuld- gebeurt al
+Graag nog binnen 2 weken commentaar leveren en B3P neemt daarna contact op met P8
+
+– data type en sleutel type komt niet overeen, soms komt id als nummer binnen en soms als tekst.
+– Maaike Bos: oracle ipv bytes char – voor puntjes
+– database nodig voor WOZ waarde – binnenkort beschikbaar – wordt aan gewerkt (ziet er ook historie bij?)
+
+# 5. Informatie over (aankomende) releases
+
+zie lijst (toevoegen)
+planning? Versie 1.6 binnen een maand beschikbaar en versie 2.0 in oktober/november
+
+# 6. Voortgang/aandachtspunten implementatie
+
+P8 – mogelijk ook via B3P (ook beheer) tegen betaling
+
+#7. Rondvraag  
+
+Applicatie van KVK-wordt gebruikt voor het exporteren naar excel, via ETL tool kunnen uit database dit soort lijsten gemaakt worden.
+Actie: schermapplicatie (losse admin applicatie) maken- waarmee je info uit BRMO kunt bevragen. Via Flamingo kan dit, maar niet bij iedereen wordt Flamingo gebruikt. 
+Behoefte! Raadpleegtool maken
+Waterschap Dommel zal op bezoek gaan bij Overijssel waar Flamingo gebruikt wordt om daar de mogelijkheden te verkennen.
+
+Actie Chris: verwerkerersovereenkomst aan Ali (PNB) sturen
+– Aart – budget voor Fla5
+– Hein – wens: in aparte schema wordt afgeschreven via geoserver   
