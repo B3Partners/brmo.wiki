@@ -227,8 +227,9 @@ Er wordt een bibliotheek met sets icoontjes aangemaakt; klant kan zelf kiezen
 
 – getrapte zoeker: in het simple filter komt de mogelijkheid dat het ene filter dient als opzoeklijst voor een ander filter.
 
-– chrome book- werkt niet goed → een chromebook heeft een touchscreen en een muis, Flamingo5 kan daar nog niet goed mee omgaan. Actie: B3Partners zoekt een oplossing.
-Wat voor soort apparaten(hoeveel pixels) moet je aanschaffen? Op github delen !
+– Meetcomponenten zullen kunnen gaan snappen naar objecten in de kaart
+
+– OpenLayers 4
 
 Er is behoefte aan een mooiere opmaak van de inlogpagina. Actie B3P: ontwerp hiervoor maken!
 
