@@ -183,16 +183,19 @@ Ab Tuyp is werkzaam bij B3Partners als databeheerder. Hij zal klanten benaderen 
 # 5. Nieuwe features in Flamingo5
 
 -1. Flamingo portal
+
 Het portal maakt het voor de klant mogelijk om zelf de landingspagina’s makkelijk te beheren. B3Partners levert standaard landingspagina’s bij de oplevering van Flamingo. Met het portal is het mogelijk om deze pagina aan te passen met nieuwe blokken, nieuwe pagina’s en teksten aan te passen. Er is ook nog de mogelijkheid om zelf CSS-code toe te voegen om de huisstijl van de pagina aan te passen. Deze code zal voorrang krijgen op de eerdere code die de landingspagina definieert, maar niet overschrijven. Het verwijderen van de nieuwe code in het portal zal dus de huisstijl herstellen zoals hij geleverd is door B3Partners.
 
 De code is af, de documentatie nog niet. 
 
 -2. Feature report
+
 Het feature report maakt het mogelijk om een rapportage uit te printen van de (gerelateerde) attributen van een object. Het rapport kan per viewer anders zijn (het is gebaseerd op een .xsl) en je moet per kaartlaag in het component FeatureReport aangeven dat je de eindgebruiker de mogelijkheid wilt bieden om een rapport te maken. 
 
 Verwachting: geïmplementeerd in 5.2
 
 -3. Print-functies
+
 – Op de print komt nu het accountnaam van de gebruiker te staan.
 – De objecten op de print maken nu gebruik van een flow-functie, wat de print reactief maakt op de inhoud: een lange legenda zal dus doorlopen op de volgende pagina.
 – De schaal kan toegevoegd worden en er kan geprint worden op een gedefinieerde schaal. Er zal wel per printer een afwijking zijn. Hier is niets aan te doen, omdat dit te maken heeft met instellingen van de printer zelf.
@@ -200,6 +203,7 @@ Verwachting: geïmplementeerd in 5.2
 
 
 -4. Ruimtelijk filter obv kaartlagen
+
 Het spatial filter is uitgebreid met de functie om een kaartlaag te gebruiken als filterbron voor een andere kaartlaag. Hiervoor is een handleiding gemaakt, deze wordt beschikbaar gesteld op https://github.com/flamingo-geocms/flamingo/wiki/Documentation
 Vraag: kunnen gerelateerde features in excel gedownload worden?
 Antw: gerelateerde features kunnen niet correct in een excel of csv worden gedownload, B3Partners gaat onderzoeken of het toch niet op een manier mogelijk is om dit voor elkaar te krijgen. 
@@ -210,14 +214,17 @@ Antw: nee, nog niet
 Een kaartlaag die met tekenen van een ruimtelijk filter is gefilterd als filterbron voor een andere laag gebruiken werkt niet goed. Lijkt deels afhankelijk van volgorde, niet intuïtief, wordt opgelost.
 
 -5. Extended Feature info
+
 Dit plaatst de feature info op een vaste plek en wanneer er meerdere objecten worden opgehaald komen die niet in een lijst terecht, maar op verschillende pagina’s in de Extended Feature info.
 
 -6. Icoontjes via sprite
+
 Icoontje moet beter opvallen = wordt aangepast
 (ieder icoontje achtergrond geven? Op deze manier is het opgelost bij Goeree-Overflakkee)
 Er wordt een bibliotheek met sets icoontjes aangemaakt; klant kan zelf kiezen
 
 -7. In ontwikkeling
+
 – vector laag: Verschillende componenten die gebruik maken van een vectorlaag (snapping, splitsen, samenvoegen, tekenen, spatial filter, etc.) gaan met dezelfde vectorlaag werken. Hierdoor wordt het bijvoorbeeld mogelijk om met het tekencomponent een object te tekenen en dit in het spatial filter te gebruiken. Het getekende object kan ook gedeeld worden met een ander, die het vervolgens ook als filter kan gebruiken.
 – getrapte zoeker: in het simple filter komt de mogelijkheid dat het ene filter dient als opzoeklijst voor een ander filter.
 – chrome book- werkt niet goed → een chromebook heeft een touchscreen en een muis, Flamingo5 kan daar nog niet goed mee omgaan. Actie: B3Partners zoekt een oplossing.
