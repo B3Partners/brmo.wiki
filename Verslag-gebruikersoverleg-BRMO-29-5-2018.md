@@ -208,8 +208,6 @@ Verwachting: geïmplementeerd in 5.2
 
 Het spatial filter is uitgebreid met de functie om een kaartlaag te gebruiken als filterbron voor een andere kaartlaag. Hiervoor is een handleiding gemaakt, deze wordt beschikbaar gesteld op https://github.com/flamingo-geocms/flamingo/wiki/Documentation
 
-Vraag: kunnen gerelateerde features in excel gedownload worden?
-Antw: gerelateerde features kunnen niet correct in een excel of csv worden gedownload, B3Partners gaat onderzoeken of er een manier is om dit voor elkaar te krijgen. 
 
 -5. Extended Feature info
 
