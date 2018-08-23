@@ -266,10 +266,12 @@ Vraag: Is het mogelijk om automatisch in te loggen? Antw: ja via SAML2 (met conf
 Reinder: tomcat 8 vereist. Extra security toevoegen (server moet veiliger zijn) – ww. In Flamingo database- internet.nl (test je website, verbinding…)
 
 2. Loggin
+
 Alleen de verzoeken die naar de back end gaan worden uitgebreid gelogd, andere ‘bulk’ verzoeken, zoals het verslepen van het kaartbeeld worden minimaal gelogd– wel gelockt (log file wordt gelockt) 
 Doel AVG – monitoren wie wat gedaan heeft, hoe lang moet bewaard worden
 
 3. Beveiligde services
+
            In nieuwere versies van Flamingo (4.8.1.7) wordt strenger omgegaan met beveiligde services.
            – Een service moet voorzien zijn van een username/ww
            – De gebruikersgroep van de gebruiker moet expliciet toestemming krijgen om de service te mogen bevragen (kaartlagen bekijken)
