@@ -208,12 +208,16 @@ Verwachting: geïmplementeerd in 5.2
 -4. Ruimtelijk filter obv kaartlagen
 
 Het spatial filter is uitgebreid met de functie om een kaartlaag te gebruiken als filterbron voor een andere kaartlaag. Hiervoor is een handleiding gemaakt, deze wordt beschikbaar gesteld op https://github.com/flamingo-geocms/flamingo/wiki/Documentation
+
 Vraag: kunnen gerelateerde features in excel gedownload worden?
 Antw: gerelateerde features kunnen niet correct in een excel of csv worden gedownload, B3Partners gaat onderzoeken of er een manier is om dit voor elkaar te krijgen. 
+
 Vraag: bug combineren met filter’s opgelost? 
 Antw: Ja (haakjes)
+
 Vraag:Is de bug in het spatial filter waarbij je meerdere keren op toepassen moet drukken voor hij werkt opgelost?
 Antw: nee, nog niet
+
 Een kaartlaag die met tekenen van een ruimtelijk filter is gefilterd als filterbron voor een andere laag gebruiken werkt niet goed. Lijkt deels afhankelijk van volgorde, niet intuïtief, wordt opgelost.
 
 -5. Extended Feature info
