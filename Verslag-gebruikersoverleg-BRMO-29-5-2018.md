@@ -101,10 +101,10 @@ Verwerker is verplicht datalek te melden aan de klant (eerst  moet de juiste/ver
 
 Soms worden de testbestanden gebruikt (bijvoorbeeld van TNT). Hoe moet je hiermee omgaan? Antwoord Chris: deze bestanden moet je pseudonimiseren (tools zijn beschikbaar)
 
-Hoe wordt omgegaan met een testomgeving van een klant? Antwoord Chris: Alle testomgevingen worden bij B3P gepseudonimiseerd en ook alle data die nodig zijn voor verwerkingsproces. Dit wordt gedaan met een tool (xml wordt omgezet naar een ander soort xml) – deze toot is te vinden op github. 
+Hoe wordt omgegaan met een testomgeving van een klant? Antwoord Chris: Alle testomgevingen worden bij B3P gepseudonimiseerd en ook alle data die nodig zijn voor verwerkingsproces. Dit wordt gedaan met een tool (xml wordt omgezet naar een ander soort xml) – deze tool is te vinden op github. 
 Actie B3Partners: email sturen waar precies deze tool te vinden is. 
 
-Soms wordt ETL gebruikt om data door te sturen naar B3P (wij kunnen niet alle data scannen), klant moet dit melden
+Soms wordt ETL gebruikt om privacygevoelige data door te sturen naar B3P (wij kunnen niet alle data scannen), klant moet dit melden omdat mogelijk de verwerkersovereenkomst aangepast moet worden.
 
 Heeft B3Partners een verwerkerovereenkomst met Kadaster? Antwoord Chris: B3P niet, wel de klanten zelf. Kadaster is verplicht een verwerkersoverenkomst af te sluiten met de verwerker (in dit geval Provincie/Gemeente/Waterschap...)
 
@@ -112,15 +112,15 @@ Heeft B3Partners een verwerkerovereenkomst met Kadaster? Antwoord Chris: B3P nie
 
 overleg Zeeland (zie feedback op github): document toevoegen
 
-Discussie over het verwijderen van letter of cijfer in “v2”. Besloten: versienummer wordt verwijder
+Discussie over het verwijderen van letter of cijfer in “v2”. Besloten: versienummer wordt verwijderd
 – koppeling tussen P8 en v2 – actie B3Partners
-– hybride en ook niet hybride?: besloten: alleen wanneer het noodzakelijk is
-– geometrie altijd gevuld- gebeurt al
+– hybride en ook niet hybride?: besloten: alleen wanneer het noodzakelijk is, voorlopig zo laten
+– geometrie altijd gevuld: gebeurt al
 Graag nog binnen 2 weken commentaar leveren en B3P neemt daarna contact op met P8
 
 – data type en sleutel type komt niet overeen, soms komt id als nummer binnen en soms als tekst.
 – Maaike Bos: oracle ipv bytes char – voor puntjes
-– database nodig voor WOZ waarde – binnenkort beschikbaar – wordt aan gewerkt (ziet er ook historie bij?)
+– database nodig voor WOZ waarde – binnenkort beschikbaar – wordt aan gewerkt (zit er ook historie bij?)
 
 # 5. Informatie over (aankomende) releases
 
