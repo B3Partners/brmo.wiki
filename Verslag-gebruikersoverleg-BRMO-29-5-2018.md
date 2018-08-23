@@ -274,7 +274,7 @@ Aanvulling na de vergadering: in 4.8.1.7 zit een bug mbt LDAP. Het door Flamingo
 
 # 7. Rondvraag
 
-Margot: realase notes zijn belangrijk! Ab Tuyp (B3Partners) gaat dit regelen
+Margot: release notes zijn belangrijk! Ab Tuyp (B3Partners) gaat dit regelen
 
 
 
