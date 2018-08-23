@@ -251,8 +251,6 @@ Tabel naam (binnenkomst oorspronkelijke databese) graag op alfabet. Volgorde! Bi
 
 Welke browser kun je het beste gebruiken? B3P ondersteund in principe alle browsers; als iets niet werkt op een bepaalde browser wordt het aangepast/opgelost
 
-styling toepassen – bij data filter (zoeken op een deel van woord= wens!)
-
 # 6. Beveiliging in Flamingo4
 
 1. AVG
