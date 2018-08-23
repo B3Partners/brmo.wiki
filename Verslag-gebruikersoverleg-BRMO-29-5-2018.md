@@ -234,11 +234,10 @@ Er wordt een bibliotheek met sets icoontjes aangemaakt; klant kan zelf kiezen
 
 – chrome book- werkt niet goed → een chromebook heeft een touchscreen en een muis, Flamingo5 kan daar nog niet goed mee omgaan. Actie: B3Partners zoekt een oplossing.
 Als apparaat minder pixels heeft =onzichtbaar. Wat voor soort apparaten moet je aanschaffen? Op github delen !
-Opmerking Ed- excel export (groepering?) – nog bedenken
 
 Er is behoefte aan een mooiere opmaak van de inlogpagina. Actie B3P: ontwerp hiervoor maken!
 
--tabel koptekst  (tabel naam gevoelig voor kleine letters, hoofdletters, leestekens)= bug.  graag de lijst (manuals) toevoegen op github enin de handleiding zetten!
+- tabel koptekst  (tabel naam gevoelig voor kleine letters, hoofdletters, leestekens)= bug.  graag de lijst (manuals) toevoegen op github en in de handleiding zetten!
 
 Vraag: Optie monitoring? (type gebruikers, hoeveelheid?) Antw: Nee, maar wel wat voor soort lagen, url, tijd inlog
 
