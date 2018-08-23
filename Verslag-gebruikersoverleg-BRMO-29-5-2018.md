@@ -229,7 +229,9 @@ Er wordt een bibliotheek met sets icoontjes aangemaakt; klant kan zelf kiezen
 -7. In ontwikkeling
 
 – vector laag: Verschillende componenten die gebruik maken van een vectorlaag (snapping, splitsen, samenvoegen, tekenen, spatial filter, etc.) gaan met dezelfde vectorlaag werken. Hierdoor wordt het bijvoorbeeld mogelijk om met het tekencomponent een object te tekenen en dit in het spatial filter te gebruiken. Het getekende object kan ook gedeeld worden met een ander, die het vervolgens ook als filter kan gebruiken.
+
 – getrapte zoeker: in het simple filter komt de mogelijkheid dat het ene filter dient als opzoeklijst voor een ander filter.
+
 – chrome book- werkt niet goed → een chromebook heeft een touchscreen en een muis, Flamingo5 kan daar nog niet goed mee omgaan. Actie: B3Partners zoekt een oplossing.
 Als apparaat minder pixels heeft =onzichtbaar. Wat voor soort apparaten moet je aanschaffen? Op github delen !
 Opmerking Ed- excel export (groepering?) – nog bedenken
