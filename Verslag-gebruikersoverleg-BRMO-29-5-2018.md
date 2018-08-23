@@ -255,10 +255,10 @@ LDAP  – user name en ww worden niet opgeslagen in de database van Flamingo, ma
 Vraag: Is het mogelijk om automatisch in te loggen? Antw: ja via SAML2 (met configuratie mogelijk)
 
 
-2. Loggin
+2. Loggen
 
-Alleen de verzoeken die naar de back end gaan worden uitgebreid gelogd, andere ‘bulk’ verzoeken, zoals het verslepen van het kaartbeeld worden minimaal gelogd– wel gelockt (log file wordt gelockt) 
-Doel AVG – monitoren wie wat gedaan heeft, hoe lang moet de data bewaard worden
+Alleen de verzoeken die naar de back end gaan worden uitgebreid gelogd, andere ‘bulk’ verzoeken, zoals het verslepen van het kaartbeeld worden minimaal gelogd 
+Doel AVG – monitoren wie wat gedaan heeft
 
 3. Beveiligde services
 
