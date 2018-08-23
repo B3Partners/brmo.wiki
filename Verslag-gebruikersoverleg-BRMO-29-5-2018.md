@@ -222,5 +222,68 @@ Opmerking Ed- excel export (groepering?) – nog bedenken
 
 In Flamingo 5 een inlog paginga? Pop up? Actie B3P: ontwerp hiervoor maken!
 
+Gouda- schaal niveau- resoluties- uitzoeken of dat werkt
+
+mogelijk om andere lagen toe te voegen? (zee lagen bijvoorbeeld)
+geen shapes in de browser wel wms? aanvullen
+
+-tabel koptekst  (tabel naam gevoelig voor kleine letters, hoofdletters, leestekens)= bug.  graag de lijst (manuals) toevoegen op github en en in de handleiding zetten!
+
+Vraag: Optie monitoring? (type gebruikers, hoeveelheid?) Antw: Nee, maar wel wat voor soort lagen, url, tijd inlog
+
+Vraag: zijn er nog ontwikkelingen in beheer omgeving? Antw: Nee, alleen die nodig zijn om te beheren
+
+Tabel naam (binnenkomst oorspronkelijke databese) graag op alfabet. Volgorde! Bij een update van de attribuutbron worden de featuretypes niet gesorteerd op alfabet, maar op volgorde van aanmaken: nieuw komt onderaan. Actie: B3Partners zoekt uit of dit kan.
+
+Datastorelinker (nog een paar ongemakken fixen) en daarna samen met Flamingo releasen
+
+Attributen lijst – mogelijk om onderaan het scherm vastzetten? – in footer slepen
+
+filter op gebied = kaart wordt grijs (venster aan de zijkant aanklikken). Dit gebeurd bij alle componenten: als je op de rand van het component klikt, wordt alles om dat component donkergrijs.
+
+Bug: highlight – B3P ermee bezig (nogal ingewikkeld) – nog verder uitzoeken
+
+– symbool zoek opdracht (3 varianten) – kan nog meer toegevoegd worden
+
+Welke browser kun je het beste gebruiken? B3P ondersteund in principe alle browsers; als iets niet werkt op een bepaalde browser; wordt aangepast/opgelost
+
+styling toepassen – bij data filter (zoeken op een deel van woord= wens!)
+
+# 6. Beveiliging in Flamingo4
+
+ 1.AVG
+In Flamingo5 worden in principe geen persoonsgegevens opgeslagen. Als iemand een account krijgt, hoeft er geen andere informatie meegegeven te worden dan een username/wachtwoord (alleen data bevragen). 
+
+Er voor zorgen dat diegenen die de persoonsgegevens raadplegen – dat deze getoond worden alleen in beveiligde kaartlagen (beveiligd met gebruikersnaam en ww)
+
+Wie welke gegevens mag zien? Ip bescherming van viewers/kaartlagen is niet meer voldoende.
+
+ldap  – user name en ww worden niet opgeslagen in de database van Flamingo, maar er wordt gebruik gemaakt van de LDAP-server van de klant.
+Vraag: Is het mogelijk om automatisch in te loggen? Antw: ja via SAML2 – met configuratie mogelijk
+
+Reinder: tomcat 8 vereist. Extra security toevoegen (server moet veiliger zijn) – ww. In Flamingo database- internet.nl (test je website, verbinding…)
+
+2. Loggin
+Alleen de verzoeken die naar de back end gaan worden uitgebreid gelogd, andere ‘bulk’ verzoeken, zoals het verslepen van het kaartbeeld worden minimaal gelogd– wel gelockt (log file wordt gelockt) 
+Doel AVG – monitoren wie wat gedaan heeft, hoe lang moet bewaard worden
+
+3. Beveiligde services
+           In nieuwere versies van Flamingo (4.8.1.7) wordt strenger omgegaan met beveiligde services.
+           – Een service moet voorzien zijn van een username/ww
+           – De gebruikersgroep van de gebruiker moet expliciet toestemming krijgen om de service te mogen bevragen (kaartlagen bekijken)
+           – Er moet ingesteld worden dat de eindgebruiker verplicht inlogt op de viewer.
+
+Aanvulling na de vergadering: in 4.8.1.7 zit een bug mbt LDAP. Het door Flamingo4 checken op gebruikersgroepen van de eindgebruiker in LDAP werkt niet, dit was in een latere Flamingo5 versie al opgelost. Is nu ook doorgevoerd in Flamingo4 versie 4.8.1.7.3.
+
+# 7. Rondvraag
+
+Margot: realase notes zijn belangrijk! Ab Tuyp (B3Partners) gaat dit regelen
+
+– catalog metadata van B3P – wordt deze ook door andere klanten gebruikt?
+Brabant: gebruikt GeoNetwork (ook open source)  50% goed geconfigureerd
+
+
+Andere manieren om metadata te benaderen?
+
 
 
