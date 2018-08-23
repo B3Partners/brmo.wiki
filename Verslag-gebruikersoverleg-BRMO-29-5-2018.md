@@ -234,12 +234,7 @@ Er wordt een bibliotheek met sets icoontjes aangemaakt; klant kan zelf kiezen
 Als apparaat minder pixels heeft =onzichtbaar. Wat voor soort apparaten moet je aanschaffen? Op github delen !
 Opmerking Ed- excel export (groepering?) – nog bedenken
 
-In Flamingo 5 een inlog paginga? Pop up? Actie B3P: ontwerp hiervoor maken!
-
-Gouda- schaal niveau- resoluties- uitzoeken of dat werkt
-
-mogelijk om andere lagen toe te voegen? (zee lagen bijvoorbeeld)
-geen shapes in de browser wel wms? aanvullen
+Er is behoefte aan een mooiere opmaak van de inlogpagina. Actie B3P: ontwerp hiervoor maken!
 
 -tabel koptekst  (tabel naam gevoelig voor kleine letters, hoofdletters, leestekens)= bug.  graag de lijst (manuals) toevoegen op github en en in de handleiding zetten!
 
