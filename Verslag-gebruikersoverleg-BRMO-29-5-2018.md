@@ -186,7 +186,6 @@ Ab Tuyp is werkzaam bij B3Partners als databeheerder. Hij zal klanten benaderen 
 
 Het portal maakt het voor de klant mogelijk om zelf de landingspagina’s makkelijk te beheren. B3Partners levert standaard landingspagina’s bij de oplevering van Flamingo. Met het portal is het mogelijk om deze pagina aan te passen met nieuwe blokken, nieuwe pagina’s en teksten aan te passen. Er is ook nog de mogelijkheid om zelf CSS-code toe te voegen om de huisstijl van de pagina aan te passen. Deze code zal voorrang krijgen op de eerdere code die de landingspagina definieert, maar niet overschrijven. Het verwijderen van de nieuwe code in het portal zal dus de huisstijl herstellen zoals hij geleverd is door B3Partners.
 
-De code is af, de documentatie nog niet. 
 
 -2. Feature report
 
@@ -212,14 +211,6 @@ Het spatial filter is uitgebreid met de functie om een kaartlaag te gebruiken al
 Vraag: kunnen gerelateerde features in excel gedownload worden?
 Antw: gerelateerde features kunnen niet correct in een excel of csv worden gedownload, B3Partners gaat onderzoeken of er een manier is om dit voor elkaar te krijgen. 
 
-Vraag: bug combineren met filter’s opgelost? 
-Antw: Ja (haakjes)
-
-Vraag: Is de bug in het spatial filter waarbij je meerdere keren op toepassen moet drukken voor hij werkt opgelost?
-Antw: nee, nog niet
-
-Een kaartlaag die met tekenen van een ruimtelijk filter is gefilterd als filterbron voor een andere laag gebruiken werkt niet goed. Lijkt deels afhankelijk van volgorde, niet intuïtief (wordt opgelost).
-
 -5. Extended Feature info
 
 Dit plaatst de feature info op een vaste plek en wanneer er meerdere objecten worden opgehaald komen die niet in een lijst terecht, maar op verschillende pagina’s in de Extended Feature info.
@@ -241,13 +232,9 @@ Wat voor soort apparaten(hoeveel pixels) moet je aanschaffen? Op github delen !
 
 Er is behoefte aan een mooiere opmaak van de inlogpagina. Actie B3P: ontwerp hiervoor maken!
 
-– tabel koptekst  (tabel naam gevoelig voor kleine letters, hoofdletters, leestekens)= bug.  graag de lijst (manuals) toevoegen op github en in de handleiding zetten!
-
 Vraag: Is er een  optie voor monitoring? (type gebruikers, hoeveelheid?) Antw: Nee, maar wel wat voor soort lagen, url, tijd inlog
 
 Vraag: zijn er nog ontwikkelingen in beheer omgeving? Antw: Nee, alleen die nodig zijn om te beheren
-
-Tabel naam (binnenkomst oorspronkelijke databese) graag op alfabet. Volgorde! Bij een update van de attribuutbron worden de featuretypes niet gesorteerd op alfabet, maar op volgorde van aanmaken: nieuw komt onderaan. Actie: B3Partners zoekt uit of dit kan.
 
 Welke browser kun je het beste gebruiken? B3P ondersteund in principe alle browsers; als iets niet werkt op een bepaalde browser wordt het aangepast/opgelost
 
@@ -268,7 +255,6 @@ Persoonsgegevens gebruiken in een viewer is een ander verhaal. Aantal tips/open 
 LDAP  – user name en ww worden niet opgeslagen in de database van Flamingo, maar er wordt gebruik gemaakt van de LDAP-server van de klant.
 Vraag: Is het mogelijk om automatisch in te loggen? Antw: ja via SAML2 (met configuratie mogelijk)
 
-Reinder: tomcat 8 vereist. Extra security toevoegen (server moet veiliger zijn) – ww. In Flamingo database- internet.nl (test je website, verbinding…)
 
 2. Loggin
 
