@@ -167,6 +167,7 @@ Nieuw versiebeleid: In het verlengde hiervan zijn we ook een beter versiebeheers
 Nummering van de versies wordt als volgt:
 
 even nummers : bijv.5.0, 5.2 = stabiele versie
+
 oneven: 5.1 = bugfixing + features
 
 Vraag: wat is bijvoorbeeld 5.2.1? Antwoord: bugfix van stabiele releases
