@@ -65,25 +65,27 @@ Actie B3Partners: graag een notificatie sturen wanneer een verslag geplaatst is 
 Kadaster is in de fase vernieuwingen. Kadaster heeft de volgende lijst gestuurd:
 
 1. Natuurlijke Personen (NP)
-a. Voor natuurlijke personen die geen koppeling met de Basisregistratie Personen (BRP) hebben gaan wij u alle mutaties leveren van de persoonsinformatie. Ook als er geen wijziging in de BRK aan ten grondslag ligt. Deze informatie kunt u alleen van het Kadaster ontvangen en is belangrijk voor de juiste belastingoplegging en andere processen waarvoor u BRK Levering gebruikt. 
-b. Van natuurlijke personen die wel een koppeling met de BRP hebben leveren wij bij iedere mutatie van het object de meest actuele informatie. Wijzigingen in de persoonsinformatie zoals een verhuizing of overlijden leveren wij niet. Voor gekoppelde personen kunt u deze informatie uit de BRP te halen.
+   * Voor natuurlijke personen die geen koppeling met de Basisregistratie Personen (BRP) hebben gaan wij u alle mutaties leveren van de persoonsinformatie. Ook als er geen wijziging in de BRK aan ten grondslag ligt. Deze informatie kunt u alleen van het Kadaster ontvangen en is belangrijk voor de juiste belastingoplegging en andere processen waarvoor u BRK Levering gebruikt. 
+   * Van natuurlijke personen die wel een koppeling met de BRP hebben leveren wij bij iedere mutatie van het object de meest actuele informatie. Wijzigingen in de persoonsinformatie zoals een verhuizing of overlijden leveren wij niet. Voor gekoppelde personen kunt u deze informatie uit de BRP te halen.
 2. Niet-Natuurlijke Personen (NNP)
-a. Als in de BRK de naam, zetel of rechtsvorm door middel van een ingeschreven akte wordt aangepast ontvangt u hier een mutatiebericht van. 
-b. Voor NNP’s die geen koppeling met het Handelsregister hebben sturen wij u ook wijzigingen in het bedrijfsadres. 
-c. Voor NNP’s die wel een koppeling met het Handelsregister kunt u de meest actuele situatie ophalen bij het Handelsregister.
+    * Als in de BRK de naam, zetel of rechtsvorm door middel van een ingeschreven akte wordt aangepast ontvangt u hier een mutatiebericht van. 
+    * Voor NNP’s die geen koppeling met het Handelsregister hebben sturen wij u ook wijzigingen in het bedrijfsadres. 
+    * Voor NNP’s die wel een koppeling met het Handelsregister kunt u de meest actuele situatie ophalen bij het Handelsregister.
 3. Adressen
 Alle wijzigingen in adressen krijgt u na deze aanpassing van ons als mutatie. U beschikt hiermee altijd over actuele adresinformatie van de kadastrale objecten waarop u geabonneerd bent.
 4. Aantal mutaties
 Door deze aanpassingen leveren wij meer mutaties. Om de levertijd te kunnen blijven waarborgen zal het maximale aantal mutaties dat wij dagelijks leveren verhoogd worden van 30.000 naar 50.000 mutaties.
+5. elke individuele afgifte kent nu ook een “klantAfgiftenummer” en (indien van toepassing) een “contractAfgiftenummer” 
+6. aan het verzoekbericht is het selectiecriterium “klantAfgiftenummer” toegevoegd. 
+7. het antwoordbericht is uitgebreid met: het klantAfgiftenummer per afgifte, (indien van toepassing) het contractAfgiftenummer per afgifte, het aantal in het bericht geleverde afgiftes en het hoogst beschikbare klantAfgiftenummer 
+8. de bestandsgegevens zijn uitgebreid met o.a. de waarde van de checksum volgens digikoppeling standaard versie 2 WUS standaard voor grote berichten.
+9. de URL is opgedeeld in “Base URL” en “Sender URL” (afgifte-id), om tot de complete download URL te komen moeten deze 2 delen samengevoegd worden.
 
--gds2 – afgiftenummer – nummer opvragen van afgifte – wordt geïmplementeerd in versie 2. 
-Als er een berichtnummer ontbreekt waardoor het inladen stopt: hoe wordt dit opgelost?
-Zijn er ideeën hierover? Chris denkt dat het niet handig is om dit automatisch te laten herstellen. Als optie noemt hij :een bericht sturen voordat je verder kan.
-– (automatisch herstellen moet je terug kunnen zien in inlog).
-(Wat als dit via Yenlo loopt? Dan is dit de verantwoordelijkheid van Yenlo zelf.)
-B3Partners gaat hiervoor een ontwerp maken. = wordt geïmplementeerd in versie 2.
-Bij Provincie Limburg gaat dit via Yenlo - via beide koppelingen kunnen de berichten niet automatisch opgehaald worden. Volgens Chris zal dit opgelost kunnen worden met een plugin. Chris zal dit nog verder uitzoeken. 
-De verwachting is dat eind van het jaar versie 2 beschikbaar is.  (afgiftenummer wordt nu al meegestuurd vanuit Kadaster)
+
+Het contractAfgiftenummer is een lang verwachte feature. B3Partners gaat dit in versie 2 van de BRMO implementeren. B3Partners gaat hiervoor een ontwerp maken. Een belangrijke vraag zal zijn: wat moet er gebeuren als er een berichtnummer ontbreekt. Moet het laden stoppen, hoe moet worden herstart, hoe wordt dit opgelost?
+Zijn er ideeën hierover? Chris denkt dat het niet handig is om dit automatisch te laten herstellen. Als optie noemt hij: een bericht sturen voordat je verder kan. Automatisch herstellen moet je terug kunnen zien in het log.
+
+Bij Provincie Limburg gaat dit via Yenlo - zij zullen zelf een oplossing hiervoor moeten maken. De verwachting is dat eind van het jaar versie 2 beschikbaar is.  (afgiftenummer wordt nu al meegestuurd vanuit Kadaster)
 
 # 3. Kennissessie AVG
 
