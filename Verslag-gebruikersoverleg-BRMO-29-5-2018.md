@@ -258,8 +258,11 @@ Welke browser kun je het beste gebruiken? B3P ondersteund in principe alle brows
 In Flamingo5 worden in principe geen persoonsgegevens opgeslagen. Als iemand een account krijgt, hoeft er geen andere informatie meegegeven te worden dan een username/wachtwoord (alleen data bevragen). 
 
 Persoonsgegevens gebruiken in een viewer is een ander verhaal. Aantal tips/open deuren:
+
 – Gebruik voor viewers waar persoonsgegevens van burgers in staan een afgeschermde viewer
+
 – Beperk toegang zoveel mogelijk, scheer niet alle medewerkers over één kam.
+
 – IP-afscherming is dus (eigenlijk) onvoldoende
 
 Ldap  – user name en ww worden niet opgeslagen in de database van Flamingo, maar er wordt gebruik gemaakt van de LDAP-server van de klant.
