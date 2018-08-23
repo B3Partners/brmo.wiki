@@ -97,7 +97,7 @@ Verwerker is verplicht datalek te melden aan de klant (eerst  moet de juiste/ver
 Soms worden de testbestanden gebruikt (bijvoorbeeld van TNT). Hoe moet je hiermee omgaan? Antwoord Chris: deze bestanden moet je pseudonimiseren (tools zijn beschikbaar)
 
 Hoe wordt omgegaan met een testomgeving van een klant? Antwoord Chris: Alle testomgevingen worden bij B3P gepseudonimiseerd en ook alle data die nodig zijn voor verwerkingsproces. Dit wordt gedaan met een tool (xml wordt omgezet naar een ander soort xml) – deze tool is te vinden op github. 
-Actie B3Partners: email sturen waar precies deze tool te vinden is. 
+Actie B3Partners: email sturen waar precies deze tool te vinden is: https://github.com/B3Partners/bericht-anonimizer
 
 Soms wordt ETL gebruikt om privacygevoelige data door te sturen naar B3P (wij kunnen niet alle data scannen), klant moet dit melden omdat mogelijk de verwerkersovereenkomst aangepast moet worden.
 
