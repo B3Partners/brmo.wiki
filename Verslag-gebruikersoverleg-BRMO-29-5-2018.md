@@ -41,7 +41,6 @@ Afwezig:
     * Maarten Berkhout (Gemeente Midden-Delfland)
     * Corné Hogerheijde (Provincie Drenthe)
     * Marieke de Jong (Provincie Flevoland)
-    * Jan Haasnoot (Provincie Overijssel)
     * Jacques Zeguers (Provincie Limburg)
     * Mario van Wanrooij (Veiligheidsregio Limburg-Noord)
  
