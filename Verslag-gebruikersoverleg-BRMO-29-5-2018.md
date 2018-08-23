@@ -238,7 +238,7 @@ Opmerking Ed- excel export (groepering?) – nog bedenken
 
 Er is behoefte aan een mooiere opmaak van de inlogpagina. Actie B3P: ontwerp hiervoor maken!
 
--tabel koptekst  (tabel naam gevoelig voor kleine letters, hoofdletters, leestekens)= bug.  graag de lijst (manuals) toevoegen op github en en in de handleiding zetten!
+-tabel koptekst  (tabel naam gevoelig voor kleine letters, hoofdletters, leestekens)= bug.  graag de lijst (manuals) toevoegen op github enin de handleiding zetten!
 
 Vraag: Optie monitoring? (type gebruikers, hoeveelheid?) Antw: Nee, maar wel wat voor soort lagen, url, tijd inlog
 
