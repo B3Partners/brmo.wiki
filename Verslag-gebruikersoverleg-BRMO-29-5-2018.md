@@ -233,7 +233,7 @@ Er wordt een bibliotheek met sets icoontjes aangemaakt; klant kan zelf kiezen
 – getrapte zoeker: in het simple filter komt de mogelijkheid dat het ene filter dient als opzoeklijst voor een ander filter.
 
 – chrome book- werkt niet goed → een chromebook heeft een touchscreen en een muis, Flamingo5 kan daar nog niet goed mee omgaan. Actie: B3Partners zoekt een oplossing.
-Als apparaat minder pixels heeft =onzichtbaar. Wat voor soort apparaten moet je aanschaffen? Op github delen !
+Wat voor soort apparaten(hoeveel pixels) moet je aanschaffen? Op github delen !
 
 Er is behoefte aan een mooiere opmaak van de inlogpagina. Actie B3P: ontwerp hiervoor maken!
 
@@ -245,17 +245,13 @@ Vraag: zijn er nog ontwikkelingen in beheer omgeving? Antw: Nee, alleen die nodi
 
 Tabel naam (binnenkomst oorspronkelijke databese) graag op alfabet. Volgorde! Bij een update van de attribuutbron worden de featuretypes niet gesorteerd op alfabet, maar op volgorde van aanmaken: nieuw komt onderaan. Actie: B3Partners zoekt uit of dit kan.
 
-Datastorelinker (nog een paar ongemakken fixen) en daarna samen met Flamingo releasen
-
-Attributen lijst – mogelijk om onderaan het scherm vastzetten? – in footer slepen
 
 filter op gebied = kaart wordt grijs (venster aan de zijkant aanklikken). Dit gebeurd bij alle componenten: als je op de rand van het component klikt, wordt alles om dat component donkergrijs.
 
 Bug: highlight – B3P ermee bezig (nogal ingewikkeld) – nog verder uitzoeken
 
-– symbool zoek opdracht (3 varianten) – kan nog meer toegevoegd worden
 
-Welke browser kun je het beste gebruiken? B3P ondersteund in principe alle browsers; als iets niet werkt op een bepaalde browser; wordt aangepast/opgelost
+Welke browser kun je het beste gebruiken? B3P ondersteund in principe alle browsers; als iets niet werkt op een bepaalde browser wordt het aangepast/opgelost
 
 styling toepassen – bij data filter (zoeken op een deel van woord= wens!)
 
@@ -269,7 +265,7 @@ Er voor zorgen dat diegenen die de persoonsgegevens raadplegen – dat deze geto
 Wie welke gegevens mag zien? Ip bescherming van viewers/kaartlagen is niet meer voldoende.
 
 ldap  – user name en ww worden niet opgeslagen in de database van Flamingo, maar er wordt gebruik gemaakt van de LDAP-server van de klant.
-Vraag: Is het mogelijk om automatisch in te loggen? Antw: ja via SAML2 – met configuratie mogelijk
+Vraag: Is het mogelijk om automatisch in te loggen? Antw: ja via SAML2 (met configuratie mogelijk)
 
 Reinder: tomcat 8 vereist. Extra security toevoegen (server moet veiliger zijn) – ww. In Flamingo database- internet.nl (test je website, verbinding…)
 
@@ -293,7 +289,7 @@ Margot: realase notes zijn belangrijk! Ab Tuyp (B3Partners) gaat dit regelen
 Brabant: gebruikt GeoNetwork (ook open source)  50% goed geconfigureerd
 
 
-Andere manieren om metadata te benaderen?
+
 
 
 
