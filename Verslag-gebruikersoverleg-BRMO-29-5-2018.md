@@ -215,10 +215,10 @@ Antw: gerelateerde features kunnen niet correct in een excel of csv worden gedow
 Vraag: bug combineren met filter’s opgelost? 
 Antw: Ja (haakjes)
 
-Vraag:Is de bug in het spatial filter waarbij je meerdere keren op toepassen moet drukken voor hij werkt opgelost?
+Vraag: Is de bug in het spatial filter waarbij je meerdere keren op toepassen moet drukken voor hij werkt opgelost?
 Antw: nee, nog niet
 
-Een kaartlaag die met tekenen van een ruimtelijk filter is gefilterd als filterbron voor een andere laag gebruiken werkt niet goed. Lijkt deels afhankelijk van volgorde, niet intuïtief, wordt opgelost.
+Een kaartlaag die met tekenen van een ruimtelijk filter is gefilterd als filterbron voor een andere laag gebruiken werkt niet goed. Lijkt deels afhankelijk van volgorde, niet intuïtief (wordt opgelost).
 
 -5. Extended Feature info
 
