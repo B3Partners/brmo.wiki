@@ -140,7 +140,10 @@ B3Partners neemt contact op met P8, zodat de koppeling gestroomlijnd kan worden 
 WS De Dommel heeft behoefte aan een schermapplicatie (losse admin applicatie) waarmee je info uit BRMO kunt bevragen. Via Flamingo kan dit, maar niet bij iedereen wordt Flamingo gebruikt. De Dommel zal op bezoek gaan bij Overijssel waar Flamingo gebruikt wordt om daar de mogelijkheden te verkennen.
 De mogelijkheden c.q. behoefte zullen worden onderzocht.
 
-## Deel II Flamingo overleg
+
+
+
+# Deel II Flamingo overleg
 
 #  1. Opening en vaststellen agenda
 
