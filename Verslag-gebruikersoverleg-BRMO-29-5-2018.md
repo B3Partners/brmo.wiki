@@ -129,12 +129,10 @@ planning? Versie 1.6 binnen een maand beschikbaar en versie 2.0 in oktober/novem
 
 # 6. Voortgang/aandachtspunten implementatie
 
-P8 – mogelijk ook via B3P (ook beheer) tegen betaling
+B3Partners neemt contact op met P8, zodat de koppeling gestroomlijnd kan worden – mogelijk via B3P (ook beheer) tegen betaling.
 
 # 7. Rondvraag  
 
-Applicatie van KVK-wordt gebruikt voor het exporteren naar excel, via ETL tool kunnen uit database dit soort lijsten gemaakt worden.
-Actie: schermapplicatie (losse admin applicatie) maken- waarmee je info uit BRMO kunt bevragen. Via Flamingo kan dit, maar niet bij iedereen wordt Flamingo gebruikt. 
-Behoefte! Raadpleegtool maken
-Waterschap Dommel zal op bezoek gaan bij Overijssel waar Flamingo gebruikt wordt om daar de mogelijkheden te verkennen.
+WS De Dommel heeft behoefte aan een schermapplicatie (losse admin applicatie) waarmee je info uit BRMO kunt bevragen. Via Flamingo kan dit, maar niet bij iedereen wordt Flamingo gebruikt. De Dommel zal op bezoek gaan bij Overijssel waar Flamingo gebruikt wordt om daar de mogelijkheden te verkennen.
+De mogelijkheden c.q. behoefte zullen worden onderzocht.
 
