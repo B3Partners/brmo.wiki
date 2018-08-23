@@ -277,6 +277,7 @@ Aanvulling na de vergadering: in 4.8.1.7 zit een bug mbt LDAP. Het door Flamingo
 Margot: release notes zijn belangrijk! Ab Tuyp (B3Partners) gaat dit regelen
 
 
+Van alle bugs/wensen/nog te onderzoeken issues die besproken zijn tijdens dit overleg zijn tickets aangemaakt in github.
 
 
 
