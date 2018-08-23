@@ -278,8 +278,11 @@ Doel AVG – monitoren wie wat gedaan heeft, hoe lang moet de data bewaard worde
 3. Beveiligde services
 
 In nieuwere versies van Flamingo (4.8.1.7) wordt strenger omgegaan met beveiligde services.
+
  – Een service moet voorzien zijn van een username/ww
+
  – De gebruikersgroep van de gebruiker moet expliciet toestemming krijgen om de service te mogen bevragen (kaartlagen bekijken)
+
  – Er moet ingesteld worden dat de eindgebruiker verplicht inlogt op de viewer.
 
 Aanvulling na de vergadering: in 4.8.1.7 zit een bug mbt LDAP. Het door Flamingo4 checken op gebruikersgroepen van de eindgebruiker in LDAP werkt niet, dit was in een latere Flamingo5 versie al opgelost. Is nu ook doorgevoerd in Flamingo4 versie 4.8.1.7.3.
