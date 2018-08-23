@@ -265,7 +265,7 @@ Persoonsgegevens gebruiken in een viewer is een ander verhaal. Aantal tips/open 
 
 – IP-afscherming is dus (eigenlijk) onvoldoende
 
-Ldap  – user name en ww worden niet opgeslagen in de database van Flamingo, maar er wordt gebruik gemaakt van de LDAP-server van de klant.
+LDAP  – user name en ww worden niet opgeslagen in de database van Flamingo, maar er wordt gebruik gemaakt van de LDAP-server van de klant.
 Vraag: Is het mogelijk om automatisch in te loggen? Antw: ja via SAML2 (met configuratie mogelijk)
 
 Reinder: tomcat 8 vereist. Extra security toevoegen (server moet veiliger zijn) – ww. In Flamingo database- internet.nl (test je website, verbinding…)
@@ -273,7 +273,7 @@ Reinder: tomcat 8 vereist. Extra security toevoegen (server moet veiliger zijn) 
 2. Loggin
 
 Alleen de verzoeken die naar de back end gaan worden uitgebreid gelogd, andere ‘bulk’ verzoeken, zoals het verslepen van het kaartbeeld worden minimaal gelogd– wel gelockt (log file wordt gelockt) 
-Doel AVG – monitoren wie wat gedaan heeft, hoe lang moet bewaard worden
+Doel AVG – monitoren wie wat gedaan heeft, hoe lang moet de data bewaard worden
 
 3. Beveiligde services
 
