@@ -197,8 +197,11 @@ Verwachting: geïmplementeerd in 5.2
 -3. Print-functies
 
 – Op de print komt nu het accountnaam van de gebruiker te staan.
+
 – De objecten op de print maken nu gebruik van een flow-functie, wat de print reactief maakt op de inhoud: een lange legenda zal dus doorlopen op de volgende pagina.
+
 – De schaal kan toegevoegd worden en er kan geprint worden op een gedefinieerde schaal. Er zal wel per printer een afwijking zijn. Hier is niets aan te doen, omdat dit te maken heeft met instellingen van de printer zelf.
+
 – Er kan bij een print ook een lijst van attributen van de objecten die op dat moment in beeld zijn worden geprint.
 
 
