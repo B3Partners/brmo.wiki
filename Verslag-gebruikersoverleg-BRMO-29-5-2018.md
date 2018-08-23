@@ -254,6 +254,7 @@ Welke browser kun je het beste gebruiken? B3P ondersteund in principe alle brows
 # 6. Beveiliging in Flamingo4
 
 1. AVG
+
 In Flamingo5 worden in principe geen persoonsgegevens opgeslagen. Als iemand een account krijgt, hoeft er geen andere informatie meegegeven te worden dan een username/wachtwoord (alleen data bevragen). 
 
 Er voor zorgen dat diegenen die de persoonsgegevens raadplegen – dat deze getoond worden alleen in beveiligde kaartlagen (beveiligd met gebruikersnaam en ww)
