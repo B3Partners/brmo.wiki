@@ -257,11 +257,12 @@ Welke browser kun je het beste gebruiken? B3P ondersteund in principe alle brows
 
 In Flamingo5 worden in principe geen persoonsgegevens opgeslagen. Als iemand een account krijgt, hoeft er geen andere informatie meegegeven te worden dan een username/wachtwoord (alleen data bevragen). 
 
-Er voor zorgen dat diegenen die de persoonsgegevens raadplegen – dat deze getoond worden alleen in beveiligde kaartlagen (beveiligd met gebruikersnaam en ww)
+Persoonsgegevens gebruiken in een viewer is een ander verhaal. Aantal tips/open deuren:
+– Gebruik voor viewers waar persoonsgegevens van burgers in staan een afgeschermde viewer
+– Beperk toegang zoveel mogelijk, scheer niet alle medewerkers over één kam.
+– IP-afscherming is dus (eigenlijk) onvoldoende
 
-Wie welke gegevens mag zien? Ip bescherming van viewers/kaartlagen is niet meer voldoende.
-
-ldap  – user name en ww worden niet opgeslagen in de database van Flamingo, maar er wordt gebruik gemaakt van de LDAP-server van de klant.
+Ldap  – user name en ww worden niet opgeslagen in de database van Flamingo, maar er wordt gebruik gemaakt van de LDAP-server van de klant.
 Vraag: Is het mogelijk om automatisch in te loggen? Antw: ja via SAML2 (met configuratie mogelijk)
 
 Reinder: tomcat 8 vereist. Extra security toevoegen (server moet veiliger zijn) – ww. In Flamingo database- internet.nl (test je website, verbinding…)
