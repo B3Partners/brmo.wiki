@@ -138,6 +138,3 @@ Actie: schermapplicatie (losse admin applicatie) maken- waarmee je info uit BRMO
 Behoefte! Raadpleegtool maken
 Waterschap Dommel zal op bezoek gaan bij Overijssel waar Flamingo gebruikt wordt om daar de mogelijkheden te verkennen.
 
-Actie Chris: verwerkerersovereenkomst aan Ali (PNB) sturen
-– Aart – budget voor Fla5
-– Hein – wens: in aparte schema wordt afgeschreven via geoserver   
