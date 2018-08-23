@@ -249,12 +249,6 @@ Vraag: zijn er nog ontwikkelingen in beheer omgeving? Antw: Nee, alleen die nodi
 
 Tabel naam (binnenkomst oorspronkelijke databese) graag op alfabet. Volgorde! Bij een update van de attribuutbron worden de featuretypes niet gesorteerd op alfabet, maar op volgorde van aanmaken: nieuw komt onderaan. Actie: B3Partners zoekt uit of dit kan.
 
-
-filter op gebied = kaart wordt grijs (venster aan de zijkant aanklikken). Dit gebeurd bij alle componenten: als je op de rand van het component klikt, wordt alles om dat component donkergrijs.
-
-Bug: highlight – B3P ermee bezig (nogal ingewikkeld) – nog verder uitzoeken
-
-
 Welke browser kun je het beste gebruiken? B3P ondersteund in principe alle browsers; als iets niet werkt op een bepaalde browser wordt het aangepast/opgelost
 
 styling toepassen – bij data filter (zoeken op een deel van woord= wens!)
