@@ -77,8 +77,7 @@ Kadaster is in de fase vernieuwingen. Kadaster heeft de volgende lijst gestuurd:
     * Geen grote invloed op BRMO
     * Implementatie na versie 2
 
-
-Het contractAfgiftenummer is een lang verwachte feature. B3Partners gaat dit in versie 2 van de BRMO implementeren. B3Partners gaat hiervoor een ontwerp maken. Een belangrijke vraag zal zijn: wat moet er gebeuren als er een berichtnummer ontbreekt. Moet het laden stoppen, hoe moet worden herstart, hoe wordt dit opgelost?
+Het afgiftenummer is een lang verwachte feature. B3Partners gaat dit in versie 2 van de BRMO implementeren. B3Partners gaat hiervoor een ontwerp maken. Een belangrijke vraag zal zijn: wat moet er gebeuren als er een berichtnummer ontbreekt. Moet het laden stoppen, hoe moet worden herstart, hoe wordt dit opgelost?
 Zijn er ideeën hierover? Chris denkt dat het niet handig is om dit automatisch te laten herstellen. Als optie noemt hij: een bericht sturen voordat je verder kan. Automatisch herstellen moet je terug kunnen zien in het log.
 
 Bij Provincie Limburg gaat dit via Yenlo - zij zullen zelf een oplossing hiervoor moeten maken. De verwachting is dat eind van het jaar versie 2 beschikbaar is.  (afgiftenummer wordt nu al meegestuurd vanuit Kadaster)
@@ -120,8 +119,17 @@ Graag nog binnen 2 weken commentaar leveren en B3P neemt daarna contact op met P
 
 # 5. Informatie over (aankomende) releases
 
-zie lijst (toevoegen)
-planning? Versie 1.6 binnen een maand beschikbaar en versie 2.0 in oktober/november
+1. Versie 1.6.0:
+    * verwerking van Stuf BG 2.04 en GBA-V Persoonslijst formaat berichten om BRP/GBA gegevens te laden in de brmo
+    * mogelijkheid om de applicatie logfile te bekijken/downloaden via de webinterface
+    * nieuwe views met appartementsrecht en onroerende zaak gekoppeld aan bag adres
+    * bugfixes, update stamtabellen (gemeente,buurt,wijk,nationaliteit), verbeterd afhandelen van duplicaat berichten op GDS2
+2. Versie 2.0:
+    * ondersteuning voor de nieuwe versie van het GDS2 koppelvlak 
+    * refactoring en vereenvoudiging van alle views
+    * WOZ via Stuf WOZ
+
+Planning: Versie 1.6 binnen een maand beschikbaar (is augustus geworden) en versie 2.0 in oktober/november (wordt einde jaar).
 
 # 6. Voortgang/aandachtspunten implementatie
 
