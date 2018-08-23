@@ -235,7 +235,7 @@ Vraag: Is er een  optie voor monitoring? (type gebruikers, hoeveelheid?) Antw: N
 
 Vraag: zijn er nog ontwikkelingen in beheer omgeving? Antw: Nee, alleen die nodig zijn om te beheren
 
-Welke browser kun je het beste gebruiken? B3P ondersteund in principe alle browsers; als iets niet werkt op een bepaalde browser wordt het aangepast/opgelost
+Welke browser kun je het beste gebruiken? B3P ondersteunt in principe alle nieuwere versies van de bekende browsers; als iets niet werkt op zo'n browser wordt het normaal gesproken aangepast/opgelost.
 
 # 6. Beveiliging in Flamingo4
 
