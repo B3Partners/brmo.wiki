@@ -291,8 +291,7 @@ Aanvulling na de vergadering: in 4.8.1.7 zit een bug mbt LDAP. Het door Flamingo
 
 Margot: realase notes zijn belangrijk! Ab Tuyp (B3Partners) gaat dit regelen
 
-– catalog metadata van B3P – wordt deze ook door andere klanten gebruikt?
-Brabant: gebruikt GeoNetwork (ook open source)  50% goed geconfigureerd
+
 
 
 
