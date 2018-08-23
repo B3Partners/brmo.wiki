@@ -43,7 +43,8 @@ Afwezig:
     * Marieke de Jong (Provincie Flevoland)
     * Jacques Zeguers (Provincie Limburg)
     * Mario van Wanrooij (Veiligheidsregio Limburg-Noord)
- 
+
+
 # 1. Opening
 
 Chris opent de vergadering en heet de aanwezigen welkom. De opkomst is groot, waarschijnlijk vanwege de combinatie BRMO/Flamingo onderwerpen.
@@ -138,4 +139,34 @@ B3Partners neemt contact op met P8, zodat de koppeling gestroomlijnd kan worden 
 
 WS De Dommel heeft behoefte aan een schermapplicatie (losse admin applicatie) waarmee je info uit BRMO kunt bevragen. Via Flamingo kan dit, maar niet bij iedereen wordt Flamingo gebruikt. De Dommel zal op bezoek gaan bij Overijssel waar Flamingo gebruikt wordt om daar de mogelijkheden te verkennen.
 De mogelijkheden c.q. behoefte zullen worden onderzocht.
+
+## Deel II Flamingo overleg
+
+#  1. Opening en vaststellen agenda
+
+Kees Jan Lammers (B3Partners) opent de vergadering. De agenda wordt vastgesteld.
+
+# 2. Introductie overleg en verwachtingen
+
+Naar aanleiding van het succes van de BRMO-gebruikersoverleggen is er gevraagd of dit ook wenselijk was voor Flamingo. Dit bleek het geval te zijn, vandaar dit eerste overleg. Kees Jan stelt zich voor. Hij werkt bij B3Partners als technisch supportmedewerker en is gespecialiseerd in Flamingo. 
+Doel van dit overleg: Verdere ontwikkeling Flamingo5 bespreken, ervaring gebruikers meenemen, toelichting geven van nieuwe features, bespreken van ontwikkelingen in het werkveld
+
+# 3. Nieuw release beleid Flamingo5
+
+Vraag: waar kun je zien welke versie Flamingo op je computer draait? Antwoord: Ga naar je viewer-admin, en zet achter die URL: /about.jsp. Het resultaat is dan: https://[DOMEINNAAM]/viewer-admin/about.jsp
+
+B3Partners heeft een nieuw beleid ingevoerd mbt releases van Flamingo5. 
+Maandelijks- bug fix release + nieuwe features. Een maand voor het maken van een stabiele release vindt er een feature freeze plaats: er worden geen nieuwe features toegevoegd. B3Partners gaat de laatste instabiele versie uitgebreid testen en er vinden bugfixes plaats. Na het releasen van de stabiele versie kunnen er in volgende instabiele versies weer nieuwe features toegevoegd worden. Twee- of driemaal per jaar worden stabiele versies gereleased.
+
+Vraag: hoe lang worden releases ondersteund? Antwoord: maximaal 1 jaar (of 2 releases terug), maar mocht het nodig zijn ook wat langer.
+
+Nieuw versiebeleid: In het verlengde hiervan zijn we ook een beter versiebeheersysteem aan het opzetten. Regelmatig zullen jullie (wanneer wij de applicatie hosten of onderhouden) van Ab Tuyp een berichtje ontvangen dat we een nieuwe versie van applicaties op een test-server willen zetten. Nadat deze door jullie doorgetest is, zal deze dan ook naar productie gaan. 
+Nummering van de versies wordt als volgt:
+
+even nummers : bijv.5.0, 5.2 = stabiele versie
+oneven: 5.1 = bugfixing + features
+
+Vraag: wat is bijvoorbeeld 5.2.1? Antwoord: bugfix van stabiele releases
+
+Vraag: Welke versie van Postgres en Tomcat wordt ondersteund? Antwoord: Postgres 10 & Tomcat 8.5
 
