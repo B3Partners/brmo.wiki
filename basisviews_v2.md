@@ -26,7 +26,15 @@ De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG
     * verblijfsobj
     * gebouwd_obj
     * verblijfsobj_pand
-    * **[vb_adres](view_v2_definities#view-v_adres)**		
+    * **[vb_adres](view_v2_definities#view-v_adres)**	
+* **[vb_ben_obj_nevenadres](view_v2_definities#view-vb_ben_obj_nevenadresl)**
+  * **[vb_adres](view_v2_definities#view-v_adres)**
+  * verblijfsobj_nummeraand
+  * verblijfsobj
+  * ligplaats_nummeraand
+  * ligplaats
+  * standplaats_nummeraand
+  * standplaats
 * **[v_util_app_re_kad_perceel](view_v2_definities#view-v_util_app_re_kad_perceel)**
   * app_re
   * brondocument
