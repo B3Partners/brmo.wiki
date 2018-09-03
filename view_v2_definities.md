@@ -1,4 +1,4 @@
-# VIEW v_subject
+# VIEW vb_subject
 samenvoeging alle soorten subjecten: natuurlijk en niet-natuurlijk.
 
 beschikbare kolommen:
@@ -28,7 +28,7 @@ beschikbare kolommen:
 
 ```
 CREATE OR REPLACE VIEW
-    basis.v_subject
+    vb_subject
     (
         objectid,
         subject_identif,
@@ -124,7 +124,7 @@ ON
                 innp.sc_identif)::text = (nnp.sc_identif)::text)));
 
 ```
-# VIEW v_adres
+# VIEW vb_adres
 volledig adres zonder locatie
 
 beschikbare kolommen:
@@ -145,7 +145,7 @@ beschikbare kolommen:
 
 ```
 CREATE OR REPLACE VIEW
-    basis.v_adres
+    vb_adres
     (
         objectid,
         na_identif,
@@ -215,7 +215,7 @@ ON
             wp.fk_7gem_code = gem.code)));
             
 ```
-# VIEW v_vbo_adres
+# VIEW vb_vbo_adres
 vbo met adres, puntlocatie en referentie naar pand
 
 beschikbare kolommen:
@@ -235,7 +235,7 @@ beschikbare kolommen:
 
 ```            
 CREATE OR REPLACE VIEW
-    basis.v_vbo_adres
+    vb_vbo_adres
     (
         vbo_identif,
         begin_geldigheid,
@@ -293,7 +293,7 @@ ON
     (((
                 vna.fk_nn_rh_nra_sc_identif)::text = (bva.na_identif)::text)));
 ```
-# VIEW v_standplaats_adres
+# VIEW vb_standplaats_adres
 standplaats met adres en puntlocatie
 
 beschikbare kolommen:
@@ -312,7 +312,7 @@ beschikbare kolommen:
 
 ```               
 CREATE OR REPLACE VIEW
-    basis.v_standplaats_adres
+    vb_standplaats_adres
     (
         spl_identif,
         begin_geldigheid,
@@ -358,7 +358,7 @@ ON
     (((
                 sna.fk_nn_rh_nra_sc_identif)::text = (bva.na_identif)::text)));
 ```
-# VIEW v_ligplaats_adres
+# VIEW vb_ligplaats_adres
 ligplaats met adres en puntlocatie
 
 beschikbare kolommen:
@@ -377,7 +377,7 @@ beschikbare kolommen:
 
 ```                
 CREATE OR REPLACE VIEW
-    basis.v_ligplaats_adres
+    vb_ligplaats_adres
     (
         lpl_identif,
         begin_geldigheid,
@@ -423,7 +423,7 @@ ON
     (((
                 lna.fk_nn_rh_nra_sc_identif)::text = (bva.na_identif)::text)));
 ```
-# VIEW v_pand
+# VIEW vb_pand
 pand met datum veld voor begin geldigheid en objectid voor arcgis
 
 beschikbare kolommen:
@@ -436,7 +436,7 @@ beschikbare kolommen:
 
 ```                
 CREATE OR REPLACE VIEW
-    basis.v_pand
+    vb_pand
     (
         objectid,
         pand_identif,
@@ -455,7 +455,7 @@ SELECT
 FROM
     public.pand;
 ```
-# VIEW v_benoemd_obj_adres
+# VIEW vb_benoemd_obj_adres
 alle benoemde objecten (vbo, standplaats en ligplaats) met adres, puntlocatie, objectid voor arcgis en bij vbo referentie naar pand
 
 beschikbare kolommen:
@@ -475,7 +475,7 @@ beschikbare kolommen:
 
 ```    
 CREATE OR REPLACE VIEW
-    basis.v_benoemd_obj_adres
+    vb_benoemd_obj_adres
     (
         objectid,
         benoemdobj_identif,
@@ -564,6 +564,148 @@ FROM
             vsla.the_geom
         FROM
             basis.v_standplaats_adres vsla
+    ) qry;
+```
+# VIEW vb_ben_obj_nevenadres
+alle nevenadressen van een benoemde object (vbo, standplaats en ligplaats)
+beschikbare kolommen:
+* benoemdobj_identif: natuurlijke id van benoemd object      
+* na_identif: natuurlijke id van nummeraanduiding      
+* begin_geldigheid: datum wanneer dit object geldig geworden is (ontstaat of bijgewerkt),
+* soort: vbo, ligplaats of standplaats
+* gemeente: nevenadres,
+* woonplaats: nevenadres,
+* straatnaam: nevenadres,
+* huisnummer: nevenadres,
+* huisletter: nevenadres,
+* huisnummer_toev: nevenadres,
+* postcode: nevenadres
+
+```    
+create or replace view
+    vb_ben_obj_nevenadres
+    (
+        benoemdobj_identif,
+        na_identif,
+        begin_geldigheid,
+        soort,
+        gemeente,
+        woonplaats,
+        straatnaam,
+        huisnummer,
+        huisletter,
+        huisnummer_toev,
+        postcode
+    ) as
+select
+    qry.benoemdobj_identif,
+    qry.na_identif,
+    qry.begin_geldigheid,
+    qry.soort,
+    qry.gemeente,
+    qry.woonplaats,
+    qry.straatnaam,
+    qry.huisnummer,
+    qry.huisletter,
+    qry.huisnummer_toev,
+    qry.postcode
+from
+    (
+						select
+						    vna.fk_nn_lh_vbo_sc_identif as benoemdobj_identif,
+						    vba.na_identif,
+						    (CASE
+						        WHEN position('-' IN vna.fk_nn_lh_vbo_sc_dat_beg_geldh) = 5
+						        THEN vna.fk_nn_lh_vbo_sc_dat_beg_geldh
+						        ELSE 
+						            substring(vna.fk_nn_lh_vbo_sc_dat_beg_geldh,1,4) || '-' ||
+						          	substring(vna.fk_nn_lh_vbo_sc_dat_beg_geldh,5,2) || '-' || 
+						          	substring(vna.fk_nn_lh_vbo_sc_dat_beg_geldh,7,2)       
+						    END)::CHARACTER VARYING(10) AS begin_geldigheid,
+						    'VBO'::CHARACTER VARYING(50) AS soort,
+						    vba.gemeente,
+						    vba.woonplaats,
+						    vba.straatnaam,
+						    vba.huisnummer,
+						    vba.huisletter,
+						    vba.huisnummer_toev,
+						    vba.postcode
+						from
+						    vb_adres vba
+						join
+						    verblijfsobj_nummeraand vna
+						on
+						    (vna.fk_nn_rh_nra_sc_identif = vba.na_identif)
+						join
+						    verblijfsobj vbo
+						on
+						    (vna.fk_nn_lh_vbo_sc_identif = vbo.sc_identif)
+						where 
+                vbo.fk_11nra_sc_identif <> vna.fk_nn_rh_nra_sc_identif
+            union all
+						select
+						    lpa.fk_nn_lh_lpl_sc_identif as benoemdobj_identif,
+						    vba.na_identif,
+						    (CASE
+						        WHEN position('-' IN lpa.fk_nn_lh_lpl_sc_dat_beg_geldh) = 5
+						        THEN lpa.fk_nn_lh_lpl_sc_dat_beg_geldh
+						        ELSE 
+						            substring(lpa.fk_nn_lh_lpl_sc_dat_beg_geldh,1,4) || '-' ||
+						          	substring(lpa.fk_nn_lh_lpl_sc_dat_beg_geldh,5,2) || '-' || 
+						          	substring(lpa.fk_nn_lh_lpl_sc_dat_beg_geldh,7,2)       
+						    END)::CHARACTER VARYING(10) AS begin_geldigheid,
+						    'ligplaats'::CHARACTER VARYING(50) AS soort,
+						    vba.gemeente,
+						    vba.woonplaats,
+						    vba.straatnaam,
+						    vba.huisnummer,
+						    vba.huisletter,
+						    vba.huisnummer_toev,
+						    vba.postcode
+						from
+						    vb_adres vba
+						join
+						    ligplaats_nummeraand lpa
+						on
+						    (lpa.fk_nn_rh_nra_sc_identif = vba.na_identif)
+						join
+						    ligplaats lpl
+						on
+						    (lpa.fk_nn_lh_lpl_sc_identif = lpl.sc_identif)
+						where 
+                lpl.fk_4nra_sc_identif <> lpa.fk_nn_rh_nra_sc_identif
+        union all
+						select
+						    spa.fk_nn_lh_spl_sc_identif as benoemdobj_identif,
+						    vba.na_identif,
+						    (CASE
+						        WHEN position('-' IN spa.fk_nn_lh_spl_sc_dat_beg_geldh) = 5
+						        THEN spa.fk_nn_lh_spl_sc_dat_beg_geldh
+						        ELSE 
+						            substring(spa.fk_nn_lh_spl_sc_dat_beg_geldh,1,4) || '-' ||
+						          	substring(spa.fk_nn_lh_spl_sc_dat_beg_geldh,5,2) || '-' || 
+						          	substring(spa.fk_nn_lh_spl_sc_dat_beg_geldh,7,2)       
+						    END)::CHARACTER VARYING(10) AS begin_geldigheid,
+						    'standplaats'::CHARACTER VARYING(50) AS soort,
+						    vba.gemeente,
+						    vba.woonplaats,
+						    vba.straatnaam,
+						    vba.huisnummer,
+						    vba.huisletter,
+						    vba.huisnummer_toev,
+						    vba.postcode
+						from
+						    vb_adres vba
+						join
+						    standplaats_nummeraand spa
+						on
+						    (spa.fk_nn_rh_nra_sc_identif = vba.na_identif)
+						join
+						    standplaats spl
+						on
+						    (spa.fk_nn_lh_spl_sc_identif = spl.sc_identif)
+						where 
+                spl.fk_4nra_sc_identif <> spa.fk_nn_rh_nra_sc_identif
     ) qry;
 ```
 # VIEW v_avg_subject
