@@ -779,6 +779,26 @@ SELECT
 FROM
     vb_subject s;
 ```
+# VIEW vb_util_app_re_splitsing
+utility view, niet bedoeld voor direct gebruik
+* child_identif:
+* parent_identif:
+# VIEW vb_util_app_re_parent_3
+utility view, niet bedoeld voor direct gebruik
+* app_re_identif:
+* parent_identif
+# VIEW vb_util_app_re_parent_2
+utility view, niet bedoeld voor direct gebruik
+* app_re_identif:
+* parent_identif
+# VIEW vb_util_app_re_parent
+utility view, niet bedoeld voor direct gebruik
+* app_re_identif:
+* parent_identif
+# VIEW vb_util_app_re_kad_perceel
+utility view, niet bedoeld voor direct gebruik
+* app_re_identif: appartement
+* kad_perceel_identif: grondperceel
 # VIEW v_util_app_re_kad_perceel
 utility view, niet bedoeld voor direct gebruik, met lijst van appartementsrechten met bijbehorend grondperceel
 
