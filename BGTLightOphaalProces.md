@@ -1,18 +1,17 @@
 Het BGTLightOphaalProces proces wordt gebruikt om [BGT GML Light downloads](https://www.pdok.nl/nl/producten/pdok-downloads/download-basisregistratie-grootschalige-topografie) 
 te downloaden naar een directory op het bestandsysteem en in de staging database te laden.
 
-**Helaas is PDOK gestopt met het publiceren van de grid als datafile, daardoor werkt laden met geometrie op dit moment niet en kan er alleen met gridIds worden opgehaald.**
+De in het verleden door PDOK gehoste grid datafile bestaat niet meer, een gereconstrueerde versie is beschikbaar op de url `http://files.b3p.nl/brmo/bgt/tileinfo.geojson`
 
 ## Configuratie
 Bij het aanmaken van een nieuw BGTLightOphaalProces proces in de BRMO dient de archief directory te worden ingevuld, 
 tevens is een (kommagescheiden) lijst van grid ids van aggregatie nivo 0 nodig of een geometrie van het op te halen gebied in [WKT formaat](https://en.wikipedia.org/wiki/Well-known_text). 
-De `basis URL` en de `tileinfo URL` zijn vooraf ingevuld en hoeven niet te worden aangepast.
 De geometrie wordt standaard gebufferd met 10 meter en per run van deze taak wordt de lijst met gridcellen bijgewerkt
 Verder kunnen (optioneel) een label en een [cron expressie](Geplande-taken-configuratie) worden gegeven.
 
 ![configuratie overzicht BGT GML Light ophaal proces](BGTLightOphaalProces.png)
 
-De standaard waarde voor `tileinfo URL` is: `https://www.pdok.nl/download/service/tileinfo.json?dataset=bgt&format=citygml`, de standaard waarde voor `basis URL` is: `https://downloads.pdok.nl/service/extract.zip?extractset=gmllight&tiles=%7B%22layers%22%3A%5B%7B%22aggregateLevel%22%3A0%2C%22codes%22%3A%5BGRID_ID%5D%7D%5D%7D&excludedtypes=plaatsbepalingspunt&history=true&enddate=ENDDATE`
+De standaard waarde voor `tileinfo URL` is: `http://files.b3p.nl/brmo/bgt/tileinfo.geojson`, de standaard waarde voor `basis URL` is: `https://downloads.pdok.nl/service/extract.zip?extractset=gmllight&tiles=%7B%22layers%22%3A%5B%7B%22aggregateLevel%22%3A0%2C%22codes%22%3A%5BGRID_ID%5D%7D%5D%7D&excludedtypes=plaatsbepalingspunt&history=true&enddate=ENDDATE`
 
 Een voorbeeld lijst met grid ids is: `38324, 38325, 38326, 38327, 38332, 38333, 38334, 38335, 38370, 38371, 38372, 38373, 38374, 38375, 38376, 38377, 38378, 38379, 38380, 38381, 38382, 38383, 38676, 38677, 38679, 38720, 38721, 38722, 38723, 38724, 38725, 38726, 38727`
 
