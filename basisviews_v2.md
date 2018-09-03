@@ -4,76 +4,76 @@ De nieuwe set views is zo opgezet dat samenhangende tabellen eenmaal gekoppeld w
 
 De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG, BRK en hun samenhang zijn opgesteld. Een eerste view voor de NHR is toegevoegd; de rest volgt later. De views zijn dikgedrukt, de andere items zijn tabellen.
 
-* **[vb_pand](view_v2_definities#view-v_pand)**
+* **[vb_pand](view_v2_definities#view-vb_pand)**
   * pand
-* **[vb_adres](view_v2_definities#view-v_adres)**
+* **[vb_adres](view_v2_definities#view-vb_adres)**
   * nummeraand
   * addresseerb_obj_aand
   * gem_openb_rmte
   * openb_rmte_wnplts
   * wnplts
   * gemeente
-* **[vb_benoemd_obj_adres](view_v2_definities#view-v_benoemd_obj_adres)**
-  * **[vb_ligplaats_adres](view_v2_definities#view-v_ligplaats_adres)**
+* **[vb_benoemd_obj_adres](view_v2_definities#view-vb_benoemd_obj_adres)**
+  * **[vb_ligplaats_adres](view_v2_definities#view-vb_ligplaats_adres)**
     * ligplaats
     * benoemd_terrein
-    * **[vb_adres](view_v2_definities#view-v_adres)**
-  * **[vb_standplaats_adres](view_v2_definities#view-v_standplaats_adres)**
+    * **[vb_adres](view_v2_definities#view-vb_adres)**
+  * **[vb_standplaats_adres](view_v2_definities#view-vb_standplaats_adres)**
     * standplaats
     * benoemd_terrein
-    * **[vb_adres](view_v2_definities#view-v_adres)**
-  * **[vb_vbo_adres](view_v2_definities#view-v_vbo_adres)**
+    * **[vb_adres](view_v2_definities#view-vb_adres)**
+  * **[vb_vbo_adres](view_v2_definities#view-vb_vbo_adres)**
     * verblijfsobj
     * gebouwd_obj
     * verblijfsobj_pand
-    * **[vb_adres](view_v2_definities#view-v_adres)**	
+    * **[vb_adres](view_v2_definities#view-vb_adres)**	
 * **[vb_ben_obj_nevenadres](view_v2_definities#view-vb_ben_obj_nevenadresl)**
-  * **[vb_adres](view_v2_definities#view-v_adres)**
+  * **[vb_adres](view_v2_definities#view-vb_adres)**
   * verblijfsobj_nummeraand
   * verblijfsobj
   * ligplaats_nummeraand
   * ligplaats
   * standplaats_nummeraand
   * standplaats
-* **[v_util_app_re_kad_perceel](view_v2_definities#view-v_util_app_re_kad_perceel)**
+* **[vb_util_app_re_kad_perceel](view_v2_definities#view-vb_util_app_re_kad_perceel)**
   * app_re
   * brondocument
-* **[v_util_zk_recht](view_v2_definities#view-v_util_zk_recht)**
+* **[vb_util_zk_recht](view_v2_definities#view-vb_util_zk_recht)**
   * zak_recht
   * aard_verkregen_recht
-* **[v_avg_subject](view_v2_definities#view-v_avg_subject)**
-  * **[v_subject](view_v2_definities#view-v_subject)**
+* **[vb_avg_subject](view_v2_definities#view-vb_avg_subject)**
+  * **[vb_subject](view_v2_definities#view-vb_subject)**
     * subject
     * nat_prs
     * ingeschr_nat_prs
     * ander_nat_prs
     * niet_nat_prs
     * ingeschr_niet_nat_prs
-* **[v_avg_zr_rechth](view_v2_definities#view-v_avg_zr_rechth)**
-  * **[v_util_zk_recht](view_v2_definities#view-v_util_zk_recht)**
-  * **[v_avg_subject](view_v2_definities#view-v_avg_subject)**
-* **[v_zr_rechth](view_v2_definities#view-v_zr_rechth)**
-  * **[v_util_zk_recht](view_v2_definities#view-v_util_zk_recht)**
-  * **[v_subject](view_v2_definities#view-v_subject)**
-* **[v_kad_onrrnd_zk_adres](view_v2_definities#view-v_kad_onrrnd_zk_adres)**
+* **[vb_avg_zr_rechth](view_v2_definities#view-vb_avg_zr_rechth)**
+  * **[vb_util_zk_recht](view_v2_definities#view-vb_util_zk_recht)**
+  * **[vb_avg_subject](view_v2_definities#view-vb_avg_subject)**
+* **[vb_zr_rechth](view_v2_definities#view-vb_zr_rechth)**
+  * **[vb_util_zk_recht](view_v2_definities#view-vb_util_zk_recht)**
+  * **[vb_subject](view_v2_definities#view-vb_subject)**
+* **[vb_kad_onrrnd_zk_adres](view_v2_definities#view-vb_kad_onrrnd_zk_adres)**
   * kad_perceel
-  * **[v_util_app_re_kad_perceel](view_v2_definities#view-v_util_app_re_kad_perceel)**
+  * **[vb_util_app_re_kad_perceel](view_v2_definities#view-vb_util_app_re_kad_perceel)**
   * app_re
   * kad_onrrnd_zk
   * benoemd_obj_kad_onrrnd_zk
   * brondocument
-* **[v_koz_rechth](view_v2_definities#view-v_koz_rechth)**
-  * **[v_zr_rechth](view_v2_definities#view-v_zr_rechth)**
-  * **[v_kad_onrrnd_zk_adres](view_v2_definities#view-v_kad_onrrnd_zk_adres)**
-* **[v_avg_koz_rechth](view_v2_definities#view-v_avg_koz_rechth)**
-  * **[v_avg_zr_rechth](view_v2_definities#view-v_avg_zr_rechth)**
-  * **[v_kad_onrrnd_zk_adres](view_v2_definities#view-v_kad_onrrnd_zk_adres)**
-* **[v_kad_onrrnd_zk_archief](view_v2_definities#view-v_kad_onrrnd_zk_archief)**
+* **[vb_koz_rechth](view_v2_definities#view-vb_koz_rechth)**
+  * **[vb_zr_rechth](view_v2_definities#view-vb_zr_rechth)**
+  * **[vb_kad_onrrnd_zk_adres](view_v2_definities#view-vb_kad_onrrnd_zk_adres)**
+* **[vb_avg_koz_rechth](view_v2_definities#view-vb_avg_koz_rechth)**
+  * **[vb_avg_zr_rechth](view_v2_definities#view-vb_avg_zr_rechth)**
+  * **[vb_kad_onrrnd_zk_adres](view_v2_definities#view-vb_kad_onrrnd_zk_adres)**
+* **[vb_kad_onrrnd_zk_archief](view_v2_definities#view-vb_kad_onrrnd_zk_archief)**
   * kad_perceel_archief
   * app_re_archief
   * kad_onrrnd_zk_archief
   * kad_onrrnd_zk_his_rel
-* **[v_vestg_naam](view_v2_definities#view-v_vestg_naam)**
+* **[vb_vestg_naam](view_v2_definities#view-vb_vestg_naam)**
   * maatschapp_activiteit
   * ondrnmng
   * vestg
