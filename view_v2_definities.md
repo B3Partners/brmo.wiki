@@ -195,7 +195,14 @@ CREATE OR REPLACE VIEW
 SELECT
     (row_number() OVER ())::INTEGER                            AS objectid,
     na.sc_identif                                              AS na_identif,
-    to_date(addrobj.dat_beg_geldh, 'YYYYMMDDHH24MISSUS'::text) AS begin_geldigheid,
+    (CASE
+        WHEN position('-' IN addrobj.dat_beg_geldh) = 5
+        THEN addrobj.dat_beg_geldh
+        ELSE 
+            substring(addrobj.dat_beg_geldh,1,4) || '-' ||
+          	substring(addrobj.dat_beg_geldh,5,2) || '-' || 
+          	substring(addrobj.dat_beg_geldh,7,2)       
+    END)::CHARACTER VARYING(10) AS begin_geldigheid,
     gem.naam                                                   AS gemeente,
     CASE
         WHEN (addrobj.fk_6wpl_identif IS NOT NULL)
@@ -243,8 +250,7 @@ LEFT JOIN
     gemeente gem
 ON
     ((
-            wp.fk_7gem_code = gem.code)));
-            
+            wp.fk_7gem_code = gem.code)));           
 ```
 # VIEW vb_vbo_adres
 vbo met adres, puntlocatie en referentie naar pand
