@@ -1014,7 +1014,7 @@ CREATE OR REPLACE VIEW
 SELECT
     (row_number() OVER ())::INTEGER AS objectid,
     qry.identif as koz_identif,
-    to_date(koz.dat_beg_geldh, 'YYYY-MM-DD'::text) AS begin_geldigheid,
+    koz.dat_beg_geldh AS begin_geldigheid,
     bok.fk_nn_lh_tgo_identif                       AS benoemdobj_identif,
     qry.type,
     COALESCE(qry.ka_sectie, '') || ' ' || COALESCE(qry.ka_perceelnummer, '') AS aanduiding,
@@ -1049,7 +1049,7 @@ FROM
     (
         SELECT
             p.sc_kad_identif AS identif,
-            'perceel'::text  AS type,
+            'perceel'::CHARACTER VARYING(11)  AS type,
             p.ka_sectie,
             p.ka_perceelnummer,
             NULL::CHARACTER VARYING(4) AS ka_appartementsindex,
@@ -1064,7 +1064,7 @@ FROM
         UNION ALL
         SELECT
             ar.sc_kad_identif   AS identif,
-            'appartement'::text AS type,
+            'appartement'::CHARACTER VARYING(11) AS type,
             ar.ka_sectie,
             ar.ka_perceelnummer,
             ar.ka_appartementsindex,
