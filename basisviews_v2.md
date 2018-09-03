@@ -36,15 +36,16 @@ De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG
   * standplaats_nummeraand
   * standplaats
 * **[vb_util_app_re_kad_perceel](view_v2_definities#view-vb_util_app_re_kad_perceel)**
-  * vb_util_app_re_parent
-    * vb_util_app_re_parent_2
-      * vb_util_app_re_parent_3
+  * **[vb_util_app_re_parent](view_v2_definities#view-vb_util_app_re_parent)**
+    * **[vb_util_app_re_parent_2](view_v2_definities#view-vb_util_app_re_parent_2)**
+      * **[vb_util_app_re_parent_3](view_v2_definities#view-vb_util_app_re_parent_3)**
         * app_re
-        * vb_util_app_re_splitsing
+        * **[vb_util_app_re_splitsing](view_v2_definities#view-vb_util_app_re_splitsing)**
           * brondocument
-      * vb_util_app_re_splitsing
+      * **[vb_util_app_re_splitsing](view_v2_definities#view-vb_util_app_re_splitsing)**
         * brondocument
-    * vb_util_app_re_splitsing
+    * **[vb_util_app_re_splitsing](view_v2_definities#view-vb_util_app_re_splitsing)**
+      * brondocument
   * kad_perceel  
 
 * **[vb_util_zk_recht](view_v2_definities#view-vb_util_zk_recht)**
