@@ -106,11 +106,10 @@ Hiernaast zijn materialized views met indices gemaakt. De definitie komt exact o
 * m_kad_onrrnd_zk_archief (moet nog aangemaakt worden)
 * m_vestg_naam (moet nog aangemaakt worden)
 
-
-
-
 # View Definities
 De definities van de views staan nu op een aparte pagina: [[view_v2_definities]]
+
+Uiteindelijk zijn er nog een aantal aanpassingen gedaan. Deze waren noodzakelijk omdat de views voor drie databases: PostgrSQL/PostGIS, Oracle en SQL server gemaakt worden. Het gebruik van een apart schema voor de basisviews bleek niet haalbaar vanwege Oracle en de moeilijkheden met een upgrade. Ook zijn de datumvelden niet als date-type aangemaakt, maar als geformateerde tekst: yyyy-mm-dd. Dit bleek nodig omdat soms onvolledige datums worden gebruikt zoals bv: 1900-00-00.
 
 # Verwerkt commentaar
 Tijdens het opstellen van de views hebben vele mensen commentaar geleverd. Hartelijk dank daarvoor. [Hier](https://github.com/B3Partners/brmo/wiki/basisviews_v2_commentaar) vindt u een overzicht.
