@@ -71,6 +71,7 @@ De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG
   * app_re
   * kad_onrrnd_zk
   * benoemd_obj_kad_onrrnd_zk
+  * **[vb_benoemd_obj_adres](view_v2_definities#view-vb_benoemd_obj_adres)**
   * brondocument
 * **[vb_koz_rechth](view_v2_definities#view-vb_koz_rechth)**
   * **[vb_zr_rechth](view_v2_definities#view-vb_zr_rechth)**
