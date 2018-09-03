@@ -486,7 +486,14 @@ CREATE OR REPLACE VIEW
 SELECT
     (row_number() OVER ())::INTEGER AS objectid,
     pand.identif as pand_identif,
-    to_date(pand.dat_beg_geldh, 'YYYYMMDDHH24MISSUS'::text) AS begin_geldigheid,
+    (CASE
+        WHEN position('-' IN pand.dat_beg_geldh) = 5
+        THEN pand.dat_beg_geldh
+        ELSE 
+            substring(pand.dat_beg_geldh,1,4) || '-' ||
+          	substring(pand.dat_beg_geldh,5,2) || '-' || 
+          	substring(pand.dat_beg_geldh,7,2)       
+    END)::CHARACTER VARYING(10) AS begin_geldigheid,
     pand.oorspronkelijk_bouwjaar                            AS bouwjaar,
     pand.status,
     pand.geom_bovenaanzicht AS the_geom
@@ -546,7 +553,7 @@ SELECT
     qry.huisnummer_toev,
     qry.postcode,
     qry.status,
-    qry.the_geom
+    qry.the_geom::geometry(POINT,28992)
 FROM
     (
         SELECT
