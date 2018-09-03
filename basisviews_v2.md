@@ -113,6 +113,6 @@ Hiernaast zijn materialized views met indices gemaakt. De definitie komt exact o
 De definities van de views staan nu op een aparte pagina: [[view_v2_definities]]
 
 # Verwerkt commentaar
-Tijdens het opstellen van de views hebben vele mensen commentaar geleverd. Hartelijk dank daarvoor. [Hier]() vindt u een overzicht.
+Tijdens het opstellen van de views hebben vele mensen commentaar geleverd. Hartelijk dank daarvoor. [Hier](https://github.com/B3Partners/brmo/wiki/basisviews_v2_commentaar) vindt u een overzicht.
            
                                                                                                                                                                            
