@@ -96,29 +96,29 @@ SELECT
     innp.rsin,
     s.kvk_nummer
 FROM
-    (((((public.subject s
+    (((((subject s
 LEFT JOIN
-    public.nat_prs np
+    nat_prs np
 ON
     (((
                 s.identif)::text = (np.sc_identif)::text)))
 LEFT JOIN
-    public.ingeschr_nat_prs inp
+    ingeschr_nat_prs inp
 ON
     (((
                 inp.sc_identif)::text = (np.sc_identif)::text)))
 LEFT JOIN
-    public.ander_nat_prs anp
+    ander_nat_prs anp
 ON
     (((
                 anp.sc_identif)::text = (np.sc_identif)::text)))
 LEFT JOIN
-    public.niet_nat_prs nnp
+    niet_nat_prs nnp
 ON
     (((
                 nnp.sc_identif)::text = (s.identif)::text)))
 LEFT JOIN
-    public.ingeschr_niet_nat_prs innp
+    ingeschr_niet_nat_prs innp
 ON
     (((
                 innp.sc_identif)::text = (nnp.sc_identif)::text)));
@@ -173,7 +173,7 @@ SELECT
                 SELECT
                     wnplts.naam
                 FROM
-                    public.wnplts
+                    wnplts
                 WHERE
                     ((wnplts.identif)::text = (addrobj.fk_6wpl_identif)::text))
         ELSE wp.naam
@@ -187,29 +187,29 @@ SELECT
     wp.identif as wpl_identif,
     gem.code as gem_code
 FROM
-    (((((public.nummeraand na
+    (((((nummeraand na
 LEFT JOIN
-    public.addresseerb_obj_aand addrobj
+    addresseerb_obj_aand addrobj
 ON
     (((
                 addrobj.identif)::text = (na.sc_identif)::text)))
 JOIN
-    public.gem_openb_rmte geor
+    gem_openb_rmte geor
 ON
     (((
                 geor.identifcode)::text = (addrobj.fk_7opr_identifcode)::text)))
 LEFT JOIN
-    public.openb_rmte_wnplts orwp
+    openb_rmte_wnplts orwp
 ON
     (((
                 geor.identifcode)::text = (orwp.fk_nn_lh_opr_identifcode)::text)))
 LEFT JOIN
-    public.wnplts wp
+    wnplts wp
 ON
     (((
                 orwp.fk_nn_rh_wpl_identif)::text = (wp.identif)::text)))
 LEFT JOIN
-    public.gemeente gem
+    gemeente gem
 ON
     ((
             wp.fk_7gem_code = gem.code)));
@@ -266,29 +266,29 @@ SELECT
     vbo.status,
     gobj.puntgeom AS the_geom
 FROM
-    (((((public.verblijfsobj vbo
+    (((((verblijfsobj vbo
 JOIN
-    public.gebouwd_obj gobj
+    gebouwd_obj gobj
 ON
     (((
                 gobj.sc_identif)::text = (vbo.sc_identif)::text)))
 LEFT JOIN
-    public.verblijfsobj_pand fkpand
+    verblijfsobj_pand fkpand
 ON
     (((
                 fkpand.fk_nn_lh_vbo_sc_identif)::text = (vbo.sc_identif)::text)))
 LEFT JOIN
-    public.pand
+    pand
 ON
     (((
                 fkpand.fk_nn_rh_pnd_identif)::text = (pand.identif)::text)))
 LEFT JOIN
-    public.verblijfsobj_nummeraand vna
+    verblijfsobj_nummeraand vna
 ON
     (((
                 vna.fk_nn_lh_vbo_sc_identif)::text = (vbo.sc_identif)::text)))
 LEFT JOIN
-    basis.v_adres bva
+    vb_adres bva
 ON
     (((
                 vna.fk_nn_rh_nra_sc_identif)::text = (bva.na_identif)::text)));
@@ -339,21 +339,21 @@ SELECT
     bva.huisnummer_toev,
     bva.postcode,
     spl.status,
-    public.st_centroid(benter.geom) AS the_geom
+    st_centroid(benter.geom) AS the_geom
 FROM
-    (((public.standplaats spl
+    (((standplaats spl
 JOIN
-    public.benoemd_terrein benter
+    benoemd_terrein benter
 ON
     (((
                 benter.sc_identif)::text = (spl.sc_identif)::text)))
 LEFT JOIN
-    public.standplaats_nummeraand sna
+    standplaats_nummeraand sna
 ON
     (((
                 sna.fk_nn_lh_spl_sc_identif)::text = (spl.sc_identif)::text)))
 LEFT JOIN
-    basis.v_adres bva
+    vb_adres bva
 ON
     (((
                 sna.fk_nn_rh_nra_sc_identif)::text = (bva.na_identif)::text)));
@@ -404,21 +404,21 @@ SELECT
     bva.huisnummer_toev,
     bva.postcode,
     lpa.status,
-    public.st_centroid(benter.geom) AS the_geom
+    st_centroid(benter.geom) AS the_geom
 FROM
-    (((public.ligplaats lpa
+    (((ligplaats lpa
 JOIN
-    public.benoemd_terrein benter
+    benoemd_terrein benter
 ON
     (((
                 benter.sc_identif)::text = (lpa.sc_identif)::text)))
 LEFT JOIN
-    public.ligplaats_nummeraand lna
+    ligplaats_nummeraand lna
 ON
     (((
                 lna.fk_nn_lh_lpl_sc_identif)::text = (lpa.sc_identif)::text)))
 LEFT JOIN
-    basis.v_adres bva
+    vb_adres bva
 ON
     (((
                 lna.fk_nn_rh_nra_sc_identif)::text = (bva.na_identif)::text)));
@@ -453,7 +453,7 @@ SELECT
     pand.status,
     pand.geom_bovenaanzicht AS the_geom
 FROM
-    public.pand;
+    pand;
 ```
 # VIEW vb_benoemd_obj_adres
 alle benoemde objecten (vbo, standplaats en ligplaats) met adres, puntlocatie, objectid voor arcgis en bij vbo referentie naar pand
@@ -527,7 +527,7 @@ FROM
             vvla.status,
             vvla.the_geom
         FROM
-            basis.v_vbo_adres vvla
+            vb_vbo_adres vvla
         UNION ALL
         SELECT
             vlla.lpl_identif as benoemdobj_identif,
@@ -545,7 +545,7 @@ FROM
             vlla.status,
             vlla.the_geom
         FROM
-            basis.v_ligplaats_adres vlla
+            vb_ligplaats_adres vlla
         UNION ALL
         SELECT
             vsla.spl_identif as benoemdobj_identif,
@@ -563,7 +563,7 @@ FROM
             vsla.status,
             vsla.the_geom
         FROM
-            basis.v_standplaats_adres vsla
+            vb_standplaats_adres vsla
     ) qry;
 ```
 # VIEW vb_ben_obj_nevenadres
@@ -734,7 +734,7 @@ beschikbare kolommen:
 
 ```            
 CREATE OR REPLACE VIEW
-    basis.v_avg_subject
+    vb_avg_subject
     (
         objectid,
         subject_identif,
@@ -777,7 +777,7 @@ SELECT
     s.rsin,
     s.kvk_nummer
 FROM
-    basis.v_subject s;
+    vb_subject s;
 ```
 # VIEW v_util_app_re_kad_perceel
 utility view, niet bedoeld voor direct gebruik, met lijst van appartementsrechten met bijbehorend grondperceel
@@ -788,7 +788,7 @@ beschikbare kolommen:
 
 ```
 CREATE OR REPLACE VIEW
-    basis.v_util_app_re_kad_perceel
+    vb_util_app_re_kad_perceel
     (
         app_re_identif,
         perceel_identif
@@ -804,9 +804,9 @@ WITH
             b1.ref_id AS app_re_identif,
             b2.ref_id AS perceel_identif
         FROM
-            (public.brondocument b1
+            (brondocument b1
         JOIN
-            public.brondocument b2
+            brondocument b2
         ON
             (((
                         b2.identificatie)::text = (b1.identificatie)::text)))
@@ -835,9 +835,9 @@ WITH
                     b10.ref_id AS app_re_identif,
                     b20.ref_id AS parent_app_re_identif
                 FROM
-                    (public.brondocument b10
+                    (brondocument b10
                 JOIN
-                    public.brondocument b20
+                    brondocument b20
                 ON
                     (((
                                 b20.identificatie)::text = (b10.identificatie)::text)))
@@ -872,7 +872,7 @@ SELECT
 FROM
     (related_app_re rar
 LEFT JOIN
-    public.app_re
+    app_re
 ON
     (((
                 app_re.sc_kad_identif)::text = (rar.app_re_identif)::text)));
@@ -917,7 +917,7 @@ beschikbare kolommen:
 
 ```                
 CREATE OR REPLACE VIEW
-    basis.v_kad_onrrnd_zk_adres
+    vb_kad_onrrnd_zk_adres
     (
         objectid,
         koz_identif,
@@ -967,7 +967,7 @@ SELECT
     qry.ka_kad_gemeentecode,
     qry.aand_soort_grootte,
     qry.grootte_perceel,
-    public.st_area(begrenzing_perceel) as oppervlakte_geom,
+    st_area(begrenzing_perceel) as oppervlakte_geom,
     qry.ka_deelperceelnummer,
     qry.omschr_deelperceel,
     b.datum,
@@ -984,8 +984,8 @@ SELECT
     bola.huisletter,
     bola.huisnummer_toev,
     bola.postcode,
-    public.st_x(public.st_transform(public.st_setsrid(public.st_centroid(qry.begrenzing_perceel), 28992), 4326) ) as lon,
-    public.st_y(public.st_transform(public.st_setsrid(public.st_centroid(qry.begrenzing_perceel), 28992), 4326) ) as lat,
+    st_x(st_transform(st_setsrid(st_centroid(qry.begrenzing_perceel), 28992), 4326) ) as lon,
+    st_y(st_transform(st_setsrid(st_centroid(qry.begrenzing_perceel), 28992), 4326) ) as lat,
     qry.begrenzing_perceel
 FROM
     (
@@ -1002,7 +1002,7 @@ FROM
             p.omschr_deelperceel,
             p.begrenzing_perceel
         FROM
-            public.kad_perceel p
+            kad_perceel p
         UNION ALL
         SELECT
             ar.sc_kad_identif   AS identif,
@@ -1017,29 +1017,29 @@ FROM
             NULL::CHARACTER VARYING(1120) AS omschr_deelperceel,
             kp.begrenzing_perceel
         FROM
-            ((basis.v_util_app_re_kad_perceel v
+            ((vb_util_app_re_kad_perceel v
         JOIN
-            public.kad_perceel kp
+            kad_perceel kp
         ON
             (((
                         v.perceel_identif)::NUMERIC = kp.sc_kad_identif)))
         JOIN
-            public.app_re ar
+            app_re ar
         ON
             (((
                         v.app_re_identif)::NUMERIC = ar.sc_kad_identif)))) qry
 JOIN
-    public.kad_onrrnd_zk koz
+    kad_onrrnd_zk koz
 ON
     (
         koz.kad_identif = qry.identif)
 LEFT JOIN
-    public.benoemd_obj_kad_onrrnd_zk bok
+    benoemd_obj_kad_onrrnd_zk bok
 ON
     (
         bok.fk_nn_rh_koz_kad_identif = qry.identif)
 LEFT JOIN
-    basis.v_benoemd_obj_adres bola
+    vb_benoemd_obj_adres bola
 ON
     bok.fk_nn_lh_tgo_identif = bola.benoemdobj_identif
 LEFT JOIN
@@ -1048,7 +1048,7 @@ LEFT JOIN
             brondocument.ref_id,
             MAX(brondocument.datum) AS datum
         FROM
-            public.brondocument
+            brondocument
         WHERE
             ((
                     brondocument.omschrijving)::text = 'Akte van Koop en Verkoop'::text)
@@ -1074,7 +1074,7 @@ beschikbare kolommen:
 
 ```       
 CREATE OR REPLACE VIEW
-    basis.v_util_zk_recht
+    vb_util_zk_recht
     (
         zr_identif,
         aandeel,
@@ -1098,9 +1098,9 @@ SELECT
     avr.omschr_aard_verkregenr_recht,
     zr.fk_3avr_aand
 FROM
-    (public.zak_recht zr
+    (zak_recht zr
 JOIN
-    public.aard_verkregen_recht avr
+    aard_verkregen_recht avr
 ON
     (((
                 zr.fk_3avr_aand)::text = (avr.aand)::text)));
@@ -1140,7 +1140,7 @@ beschikbare kolommen:
 
 ```                
 CREATE OR REPLACE VIEW
-    basis.v_zr_rechth
+    vb_zr_rechth
     (
         objectid,
         zr_identif,
@@ -1193,9 +1193,9 @@ SELECT
     vs.rsin,
     vs.kvk_nummer
 FROM
-    (basis.v_util_zk_recht uzr
+    (vb_util_zk_recht uzr
 JOIN
-    basis.v_subject vs
+    vb_subject vs
 ON
     (((
                 uzr.subject_identif)::text = (vs.subject_identif)::text)));
@@ -1231,7 +1231,7 @@ beschikbare kolommen:
 
 ```                
 CREATE OR REPLACE VIEW
-    basis.v_avg_zr_rechth
+    vb_avg_zr_rechth
     (
         objectid,
         zr_identif,
@@ -1284,9 +1284,9 @@ SELECT
     vs.rsin,
     vs.kvk_nummer
 FROM
-    (basis.v_util_zk_recht uzr
+    (vb_util_zk_recht uzr
 JOIN
-    basis.v_avg_subject vs
+    vb_avg_subject vs
 ON
     (((
                 uzr.subject_identif)::text = (vs.subject_identif)::text)));
@@ -1356,7 +1356,7 @@ beschikbare kolommen:
 
 ```                
 CREATE OR REPLACE VIEW
-    basis.v_koz_rechth
+    vb_koz_rechth
     (
         objectid,
         koz_identif,
@@ -1469,9 +1469,9 @@ SELECT
     koz.lat,
     koz.begrenzing_perceel
 FROM
-    (basis.v_zr_rechth zrr
+    (vb_zr_rechth zrr
 RIGHT JOIN
-    basis.v_kad_onrrnd_zk_adres koz
+    vb_kad_onrrnd_zk_adres koz
 ON
     ((
             zrr.koz_identif = koz.koz_identif)));
@@ -1537,7 +1537,7 @@ beschikbare kolommen:
 
 ```            
 CREATE OR REPLACE VIEW
-    basis.v_avg_koz_rechth
+    vb_avg_koz_rechth
     (
         objectid,
         koz_identif,
@@ -1650,9 +1650,9 @@ SELECT
     koz.lat,
     koz.begrenzing_perceel
 FROM
-    (basis.v_avg_zr_rechth zrr
+    (vb_avg_zr_rechth zrr
 RIGHT JOIN
-    basis.v_kad_onrrnd_zk_adres koz
+    vb_kad_onrrnd_zk_adres koz
 ON
     ((
             zrr.koz_identif = koz.koz_identif)));
@@ -1686,7 +1686,7 @@ beschikbare kolommen:
 * begrenzing_perceel: perceelvlak
 ```
 CREATE OR REPLACE VIEW
-    basis.v_kad_onrrnd_zk_archief
+    vb_kad_onrrnd_zk_archief
     (
         objectid,
         koz_identif,
@@ -1761,7 +1761,7 @@ FROM
             pa.omschr_deelperceel,
             pa.begrenzing_perceel
         FROM
-            public.kad_perceel_archief pa
+            kad_perceel_archief pa
         UNION ALL
         SELECT
             ara.sc_kad_identif   AS identif,
@@ -1777,9 +1777,9 @@ FROM
             NULL::CHARACTER VARYING(1120) AS omschr_deelperceel,
             NULL                          AS begrenzing_perceel
         FROM
-            public.app_re_archief ara ) qry
+            app_re_archief ara ) qry
 JOIN
-    public.kad_onrrnd_zk_archief koza
+    kad_onrrnd_zk_archief koza
 ON
     koza.kad_identif = qry.identif
 AND qry.dat_beg_geldh = koza.dat_beg_geldh
@@ -1789,14 +1789,14 @@ JOIN
             ikoza.kad_identif,
             MAX(ikoza.dat_beg_geldh) bdate
         FROM
-            public.kad_onrrnd_zk_archief ikoza
+            kad_onrrnd_zk_archief ikoza
         GROUP BY
             ikoza.kad_identif ) nqry
 ON
     nqry.kad_identif = koza.kad_identif
 AND nqry.bdate = koza.dat_beg_geldh
 LEFT JOIN
-    public.kad_onrrnd_zk_his_rel kozhr
+    kad_onrrnd_zk_his_rel kozhr
 ON
     (
         kozhr.fk_sc_lh_koz_kad_identif = koza.kad_identif)
