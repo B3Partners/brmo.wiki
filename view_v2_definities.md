@@ -1773,20 +1773,15 @@ CREATE OR REPLACE VIEW
 SELECT
     (row_number() OVER ())::INTEGER AS objectid,
     qry.identif as koz_identif,
-    to_date((koza.dat_beg_geldh)::text, 'YYYY-MM-DD'::text) AS begin_geldigheid,
-    --hack vanwege foutieve formatering in archieftabel voor kadastrale onroerende zaak
-    CASE
-        WHEN position('-' IN koza.datum_einde_geldh) = 5
-        THEN to_date((koza.datum_einde_geldh)::text, 'YYYY-MM-DD'::text)
-        ELSE to_date((koza.datum_einde_geldh)::text, 'DD-MM-YYYY'::text)
-    END AS eind_geldigheid,
+    koza.dat_beg_geldh AS begin_geldigheid,
+    koza.datum_einde_geldh AS eind_geldigheid,
     qry.type,
     (((COALESCE(qry.ka_sectie, ''::CHARACTER VARYING))::text || ' '::text) || (COALESCE
-    (qry.ka_perceelnummer, ''::CHARACTER VARYING))::text) AS aanduiding,
+    (qry.ka_perceelnummer, ''::CHARACTER VARYING))::CHARACTER VARYING(6)) AS aanduiding,
     (((((((COALESCE(qry.ka_kad_gemeentecode, ''::CHARACTER VARYING))::text || ' '::text) ||
     (COALESCE(qry.ka_sectie, ''::CHARACTER VARYING))::text) || ' '::text) || (COALESCE
     (qry.ka_perceelnummer, ''::CHARACTER VARYING))::text) || ' '::text) || (COALESCE
-    (qry.ka_appartementsindex, ''::CHARACTER VARYING))::text) AS aanduiding2,
+    (qry.ka_appartementsindex, ''::CHARACTER VARYING))::CHARACTER VARYING(20)) AS aanduiding2,
     qry.ka_sectie                                             AS sectie,
     qry.ka_perceelnummer                                      AS perceelnummer,
     qry.ka_appartementsindex                                  AS appartementsindex,
@@ -1802,13 +1797,13 @@ SELECT
     koza.ks_valutasoort            AS valutasoort,
     koza.lo_loc__omschr            AS loc_omschr,
     kozhr.fk_sc_rh_koz_kad_identif AS overgegaan_in,
-    qry.begrenzing_perceel
+    qry.begrenzing_perceel::geometry(MULTIPOLYGON,28992)
 FROM
     (
         SELECT
             pa.sc_kad_identif   AS identif,
             pa.sc_dat_beg_geldh AS dat_beg_geldh,
-            'perceel'::text     AS type,
+            'perceel'::CHARACTER VARYING(11)     AS type,
             pa.ka_sectie,
             pa.ka_perceelnummer,
             NULL::CHARACTER VARYING(4) AS ka_appartementsindex,
@@ -1824,7 +1819,7 @@ FROM
         SELECT
             ara.sc_kad_identif   AS identif,
             ara.sc_dat_beg_geldh AS dat_beg_geldh,
-            'appartement'::text  AS type,
+            'appartement'::CHARACTER VARYING(11)  AS type,
             ara.ka_sectie,
             ara.ka_perceelnummer,
             ara.ka_appartementsindex,
