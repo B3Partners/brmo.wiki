@@ -13,7 +13,7 @@
 * [Verslag gebruikersoverleg BRMO 1-7-2015](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-30-5-2017)
 
 
-Het volgende overleg vindt plaats op 29 mei 2018 bij BIJ12 van 10:30u tot 12:30u:
+Het volgende overleg vindt plaats op 4 september 2018 bij BIJ12 van 10:30u tot 15:00u:
 * De agenda wordt later hier toegevoegd.
 * Onderdeel van de agenda wordt een nieuwe set aan basisviews. Het voorstel kan hier gevonden worden: [[basisviews_v2]] 
 
