@@ -783,18 +783,91 @@ FROM
 utility view, niet bedoeld voor direct gebruik
 * child_identif:
 * parent_identif:
+```
+CREATE OR REPLACE VIEW
+    vb_util_app_re_splitsing AS
+SELECT
+    b1.ref_id AS child_identif,
+    b2.ref_id AS parent_identif
+FROM
+    brondocument b1
+JOIN
+    brondocument b2
+ON
+    b2.identificatie = b1.identificatie
+WHERE
+    (
+        b2.omschrijving = 'betrokkenBij Ondersplitsing'
+    OR  b2.omschrijving = 'betrokkenBij HoofdSplitsing')
+AND (
+        b1.omschrijving = 'ontstaanUit Ondersplitsing'
+    OR  b1.omschrijving = 'ontstaanUit HoofdSplitsing')
+GROUP BY
+    b1.ref_id,
+    b2.ref_id;
+```
 # VIEW vb_util_app_re_parent_3
 utility view, niet bedoeld voor direct gebruik
 * app_re_identif:
 * parent_identif
+```
+CREATE OR REPLACE VIEW
+    vb_util_app_re_parent_3 AS
+SELECT
+    re.sc_kad_identif::text AS app_re_identif,
+    sp.parent_identif
+FROM
+    app_re re
+LEFT JOIN
+    vb_util_app_re_splitsing sp
+ON
+    re.sc_kad_identif::text = sp.child_identif
+GROUP BY
+    re.sc_kad_identif::text,
+    sp.parent_identif;
+```
 # VIEW vb_util_app_re_parent_2
 utility view, niet bedoeld voor direct gebruik
 * app_re_identif:
 * parent_identif
+```
+CREATE OR REPLACE VIEW
+    vb_util_app_re_parent_2 AS
+SELECT
+    u1.app_re_identif,
+    CASE
+        WHEN sp.parent_identif IS NULL
+        THEN u1.parent_identif
+        ELSE sp.parent_identif
+    END AS parent_identif
+FROM
+    vb_util_app_re_parent_3 u1
+LEFT JOIN
+    vb_util_app_re_splitsing sp
+ON
+    u1.parent_identif = sp.child_identif;
+```
 # VIEW vb_util_app_re_parent
 utility view, niet bedoeld voor direct gebruik
 * app_re_identif:
 * parent_identif
+```
+CREATE OR REPLACE VIEW
+    vb_util_app_re_parent AS
+SELECT
+    u2.app_re_identif,
+    CASE
+        WHEN sp.parent_identif IS NULL
+        THEN u2.parent_identif
+        ELSE sp.parent_identif
+    END AS parent_identif
+FROM
+    vb_util_app_re_parent_2 u2
+LEFT JOIN
+    vb_util_app_re_splitsing sp
+ON
+    u2.parent_identif = sp.child_identif;
+```
 # VIEW vb_util_app_re_kad_perceel
 utility view, niet bedoeld voor direct gebruik, met lijst van appartementsrechten met bijbehorend grondperceel
 beschikbare kolommen:
