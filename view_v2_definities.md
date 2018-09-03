@@ -796,106 +796,26 @@ utility view, niet bedoeld voor direct gebruik
 * app_re_identif:
 * parent_identif
 # VIEW vb_util_app_re_kad_perceel
-utility view, niet bedoeld voor direct gebruik
-* app_re_identif: appartement
-* kad_perceel_identif: grondperceel
-# VIEW v_util_app_re_kad_perceel
 utility view, niet bedoeld voor direct gebruik, met lijst van appartementsrechten met bijbehorend grondperceel
-
 beschikbare kolommen:
-* app_re_identif: natuurlijk is van appartementsrecht,
+* app_re_identif: natuurlijk id van appartementsrecht,
 * perceel_identif: natuurlijk id van grondperceel
 
 ```
 CREATE OR REPLACE VIEW
-    vb_util_app_re_kad_perceel
-    (
-        app_re_identif,
-        perceel_identif
-    ) AS
-WITH
-    RECURSIVE related_app_re
-    (
-        app_re_identif,
-        perceel_identif
-    ) AS
-    (
-        SELECT
-            b1.ref_id AS app_re_identif,
-            b2.ref_id AS perceel_identif
-        FROM
-            (brondocument b1
-        JOIN
-            brondocument b2
-        ON
-            (((
-                        b2.identificatie)::text = (b1.identificatie)::text)))
-        WHERE
-            (((((
-                                b1.omschrijving)::text = 'betrokkenBij Ondersplitsing'::text)
-                    OR  ((
-                                b2.omschrijving)::text = 'betrokkenBij HoofdSplitsing'::text))
-                AND ((
-                            b1.omschrijving)::text = 'ontstaanUit Ondersplitsing'::text))
-            OR  (((
-                            b2.omschrijving)::text = 'betrokkenBij HoofdSplitsing'::text)
-                AND ((
-                            b1.omschrijving)::text = 'ontstaanUit HoofdSplitsing'::text)))
-        GROUP BY
-            b1.ref_id,
-            b2.ref_id
-        UNION
-        SELECT
-            vaa.app_re_identif,
-            vap.perceel_identif
-        FROM
-            (
-            (
-                SELECT
-                    b10.ref_id AS app_re_identif,
-                    b20.ref_id AS parent_app_re_identif
-                FROM
-                    (brondocument b10
-                JOIN
-                    brondocument b20
-                ON
-                    (((
-                                b20.identificatie)::text = (b10.identificatie)::text)))
-                WHERE
-                    (((((
-                                        b10.omschrijving)::text = 'betrokkenBij Ondersplitsing'::
-                                    text)
-                            OR  ((
-                                        b20.omschrijving)::text = 'betrokkenBij HoofdSplitsing'::
-                                    text))
-                        AND ((
-                                    b10.omschrijving)::text = 'ontstaanUit Ondersplitsing'::text))
-                    OR  (((
-                                    b20.omschrijving)::text = 'betrokkenBij HoofdSplitsing'::text)
-                        AND ((
-                                    b10.omschrijving)::text = 'ontstaanUit HoofdSplitsing'::text)))
-                GROUP BY
-                    b10.ref_id,
-                    b20.ref_id) vaa
-        JOIN
-            related_app_re vap
-        ON
-            (((
-                        vaa.parent_app_re_identif)::text = (vap.app_re_identif)::text)))
-        GROUP BY
-            vaa.app_re_identif,
-            vap.perceel_identif
-    )
+    vb_util_app_re_kad_perceel AS
 SELECT
-    (app_re.sc_kad_identif)::CHARACTER VARYING(50) AS app_re_identif,
-    rar.perceel_identif
+    u1.app_re_identif,
+    kp.sc_kad_identif AS perceel_identif
 FROM
-    (related_app_re rar
-LEFT JOIN
-    app_re
+    vb_util_app_re_parent u1
+JOIN
+    kad_perceel kp
 ON
-    (((
-                app_re.sc_kad_identif)::text = (rar.app_re_identif)::text)));
+    u1.parent_identif = kp.sc_kad_identif::text
+GROUP BY
+    u1.app_re_identif,
+    kp.sc_kad_identif;
 ```
 # VIEW v_kad_onrrnd_zk_adres
 alle kadastrale onroerende zaken (perceel en appartementsrecht) met opgezochte verkoop datum, objectid voor arcgis en BAG adres
