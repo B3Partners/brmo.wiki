@@ -1147,7 +1147,7 @@ CREATE OR REPLACE VIEW
 SELECT
     zr.kadaster_identif AS zr_identif,
     ((COALESCE((zr.ar_teller)::text, ('0'::CHARACTER VARYING)::text) || ('/'::CHARACTER VARYING)::
-    text) || COALESCE((zr.ar_noemer)::text, ('0'::CHARACTER VARYING)::text)) AS aandeel,
+    text) || COALESCE((zr.ar_noemer)::text, ('0'::CHARACTER VARYING)::text))::CHARACTER VARYING(20) AS aandeel,
     zr.ar_teller,
     zr.ar_noemer,
     zr.fk_8pes_sc_identif  AS subject_identif,
