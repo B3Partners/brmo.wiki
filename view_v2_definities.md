@@ -76,19 +76,51 @@ SELECT
     inp.va_loc_beschrijving AS woonadres,
     CASE
         WHEN ((s.clazz)::text = 'INGESCHREVEN NATUURLIJK PERSOON'::text)
-        THEN to_date(TO_CHAR(inp.gb_geboortedatum, '99999999'::text), 'YYYYMMDD'::text)
+            AND LENGTH(inp.gb_geboortedatum::text)=8
+        THEN (
+                SUBSTRING(TO_CHAR(inp.gb_geboortedatum,'99999999'),2,4) || '-' || 
+                SUBSTRING(TO_CHAR(inp.gb_geboortedatum,'99999999'),6,2) || '-' || 
+                SUBSTRING(TO_CHAR(inp.gb_geboortedatum,'99999999'),8,2) 
+              )::VARCHAR(10)
         WHEN ((s.clazz)::text = 'ANDER NATUURLIJK PERSOON'::text)
-        THEN to_date(TO_CHAR(anp.geboortedatum, '99999999'::text), 'YYYYMMDD'::text)
-        ELSE NULL::DATE
+            AND LENGTH(anp.geboortedatum::text)=8
+        THEN (
+                SUBSTRING(TO_CHAR(anp.geboortedatum, '99999999'),2,4) || '-' || 
+                SUBSTRING(TO_CHAR(anp.geboortedatum, '99999999'),6,2) || '-' || 
+                SUBSTRING(TO_CHAR(anp.geboortedatum, '99999999'),8,2)  
+              )::VARCHAR(10)
+        WHEN ((s.clazz)::text = 'INGESCHREVEN NATUURLIJK PERSOON'::text)
+           AND LENGTH(inp.gb_geboortedatum::text)=5
+        THEN '0001-01-01'::VARCHAR(10)
+        WHEN ((s.clazz)::text = 'ANDER NATUURLIJK PERSOON'::text)
+            AND LENGTH(anp.geboortedatum::text)=5
+        THEN '0001-01-01'::VARCHAR(10)
+        ELSE NULL::VARCHAR(10)
     END                   AS geboortedatum,
     inp.gb_geboorteplaats AS geboorteplaats,
     CASE
         WHEN ((s.clazz)::text = 'INGESCHREVEN NATUURLIJK PERSOON'::text)
-        THEN to_date(TO_CHAR(inp.ol_overlijdensdatum, '99999999'::text), 'YYYYMMDD'::text)
+            AND LENGTH(inp.ol_overlijdensdatum::text)=8
+        THEN (
+                SUBSTRING(TO_CHAR(inp.ol_overlijdensdatum,'99999999'),2,4) || '-' || 
+                SUBSTRING(TO_CHAR(inp.ol_overlijdensdatum,'99999999'),6,2) || '-' || 
+                SUBSTRING(TO_CHAR(inp.ol_overlijdensdatum,'99999999'),8,2) 
+              )::VARCHAR(10)
         WHEN ((s.clazz)::text = 'ANDER NATUURLIJK PERSOON'::text)
-        THEN to_date(TO_CHAR(anp.overlijdensdatum, '99999999'::text), 'YYYYMMDD'::text)
-        ELSE NULL::DATE
-    END AS overlijdensdatum,
+            AND LENGTH(anp.overlijdensdatum::text)=8
+        THEN (
+                SUBSTRING(TO_CHAR(anp.overlijdensdatum, '99999999'),2,4) || '-' || 
+                SUBSTRING(TO_CHAR(anp.overlijdensdatum, '99999999'),6,2) || '-' || 
+                SUBSTRING(TO_CHAR(anp.overlijdensdatum, '99999999'),8,2)  
+              )::VARCHAR(10)
+        WHEN ((s.clazz)::text = 'INGESCHREVEN NATUURLIJK PERSOON'::text)
+           AND LENGTH(inp.ol_overlijdensdatum::text)=5
+        THEN '0001-01-01'::VARCHAR(10)
+        WHEN ((s.clazz)::text = 'ANDER NATUURLIJK PERSOON'::text)
+            AND LENGTH(anp.overlijdensdatum::text)=5
+        THEN '0001-01-01'::VARCHAR(10)
+        ELSE NULL::VARCHAR(10)
+    END                   AS overlijdensdatum,
     inp.bsn,
     nnp.naam AS organisatie_naam,
     innp.rechtsvorm,
@@ -122,7 +154,6 @@ LEFT JOIN
 ON
     (((
                 innp.sc_identif)::text = (nnp.sc_identif)::text)));
-
 ```
 # VIEW vb_adres
 volledig adres zonder locatie
