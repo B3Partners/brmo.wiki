@@ -4,33 +4,29 @@ De nieuwe set views is zo opgezet dat samenhangende tabellen eenmaal gekoppeld w
 
 De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG, BRK en hun samenhang zijn opgesteld. Een eerste view voor de NHR is toegevoegd; de rest volgt later. De views zijn dikgedrukt, de andere items zijn tabellen.
 
-* **[v_pand](view_v2_definities#view-v_pand)**
+* **[vb_pand](view_v2_definities#view-v_pand)**
   * pand
-* **[v_adres](view_v2_definities#view-v_adres)**
+* **[vb_adres](view_v2_definities#view-v_adres)**
   * nummeraand
   * addresseerb_obj_aand
   * gem_openb_rmte
   * openb_rmte_wnplts
   * wnplts
   * gemeente
-* **[v_benoemd_obj_adres](view_v2_definities#view-v_benoemd_obj_adres)**
-  * **[v_ligplaats_adres](view_v2_definities#view-v_ligplaats_adres)**
+* **[vb_benoemd_obj_adres](view_v2_definities#view-v_benoemd_obj_adres)**
+  * **[vb_ligplaats_adres](view_v2_definities#view-v_ligplaats_adres)**
     * ligplaats
     * benoemd_terrein
-    * ligplaats_nummeraand
-    * **[v_adres](view_v2_definities#view-v_adres)**
-  * **[v_standplaats_adres](view_v2_definities#view-v_standplaats_adres)**
+    * **[vb_adres](view_v2_definities#view-v_adres)**
+  * **[vb_standplaats_adres](view_v2_definities#view-v_standplaats_adres)**
     * standplaats
     * benoemd_terrein
-    * standplaats_nummeraand
-    * **[v_adres](view_v2_definities#view-v_adres)**
-  * **[v_vbo_adres](view_v2_definities#view-v_vbo_adres)**
+    * **[vb_adres](view_v2_definities#view-v_adres)**
+  * **[vb_vbo_adres](view_v2_definities#view-v_vbo_adres)**
     * verblijfsobj
     * gebouwd_obj
     * verblijfsobj_pand
-    * pand
-    * verblijfsobj_nummeraand
-    * **[v_adres](view_v2_definities#view-v_adres)**		
+    * **[vb_adres](view_v2_definities#view-v_adres)**		
 * **[v_util_app_re_kad_perceel](view_v2_definities#view-v_util_app_re_kad_perceel)**
   * app_re
   * brondocument
