@@ -18,7 +18,9 @@
 # Agenda BRMO-gebruikersoverleg:
 
 1.  Opening
+
  a. vaststellen agenda
+
  b. verslag vorig overleg
 
 2. Terugkoppeling contact met P8
