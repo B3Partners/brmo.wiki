@@ -935,7 +935,7 @@ GROUP BY
     u1.app_re_identif,
     kp.sc_kad_identif;
 ```
-# VIEW v_kad_onrrnd_zk_adres
+# VIEW vb_kad_onrrnd_zk_adres
 alle kadastrale onroerende zaken (perceel en appartementsrecht) met opgezochte verkoop datum, objectid voor arcgis en BAG adres
 
 beschikbare kolommen:
@@ -1116,7 +1116,7 @@ ON
     (
         koz.kad_identif::text = b.ref_id);  
 ```
-# VIEW v_util_zk_recht
+# VIEW vb_util_zk_recht
 zakelijk recht met opgezocht aard recht en berekend aandeel
 
 beschikbare kolommen:
@@ -1163,7 +1163,7 @@ ON
     (((
                 zr.fk_3avr_aand)::text = (avr.aand)::text)));
 ```
-# VIEW v_zr_rechth
+# VIEW vb_zr_rechth
 alle zakelijke rechten met rechthebbenden en referentie naar kadastraal onroerende zaak (perceel of appartementsrecht)
 
 beschikbare kolommen:
@@ -1258,7 +1258,7 @@ ON
     (((
                 uzr.subject_identif)::text = (vs.subject_identif)::text)));
 ```
-# VIEW v_avg_zr_rechth
+# VIEW vb_avg_zr_rechth
 alle zakelijke rechten met voor avg geschoonde rechthebbenden en referentie naar kadastraal onroerende zaak (perceel of appartementsrecht)
 
 beschikbare kolommen:
@@ -1349,7 +1349,7 @@ ON
     (((
                 uzr.subject_identif)::text = (vs.subject_identif)::text)));
 ```
-# VIEW v_koz_rechth
+# VIEW vb_koz_rechth
 kadastrale percelen een appartementsrechten met rechten en rechthebbenden en objectid voor arcgis
 
 beschikbare kolommen:
@@ -1534,7 +1534,7 @@ ON
     ((
             zrr.koz_identif = koz.koz_identif)));
 ```
-# VIEW v_avg_koz_rechth
+# VIEW vb_avg_koz_rechth
 kadastrale percelen een appartementsrechten met rechten en rechthebbenden geschoond voor avg en objectid voor arcgis
 
 beschikbare kolommen:
@@ -1715,7 +1715,7 @@ ON
     ((
             zrr.koz_identif = koz.koz_identif)));
 ```
-# VIEW v_kad_onrrnd_zk_archief
+# VIEW vb_kad_onrrnd_zk_archief
 Nieuwste gearchiveerde versie van ieder kadastrale onroerende zaak (perceel en appartementsrecht) met objectid voor geoserver/arcgis en historische relatie
 
 beschikbare kolommen:
@@ -1856,7 +1856,7 @@ ON
 ORDER BY
     bdate DESC ;
 ```
-# VIEW v_vestg_naam
+# VIEW vb_vestg_naam
 
 Lijst met vestigingen met namen (meerdere namen leiden tot meerdere regels)
 
