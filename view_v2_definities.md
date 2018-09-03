@@ -290,7 +290,14 @@ CREATE OR REPLACE VIEW
     ) AS
 SELECT
     vbo.sc_identif                                          AS vbo_identif,
-    to_date(gobj.dat_beg_geldh, 'YYYYMMDDHH24MISSUS'::text) AS begin_geldigheid,
+    (CASE
+        WHEN position('-' IN gobj.dat_beg_geldh) = 5
+        THEN gobj.dat_beg_geldh
+        ELSE 
+            substring(gobj.dat_beg_geldh,1,4) || '-' ||
+          	substring(gobj.dat_beg_geldh,5,2) || '-' || 
+          	substring(gobj.dat_beg_geldh,7,2)       
+    END)::CHARACTER VARYING(10) AS begin_geldigheid,
     fkpand.fk_nn_rh_pnd_identif                             AS pand_identif,
     bva.na_identif 																					as na_identif,
     bva.gemeente,
@@ -303,7 +310,7 @@ SELECT
     vbo.status,
     gobj.puntgeom AS the_geom
 FROM
-    (((((verblijfsobj vbo
+    (((verblijfsobj vbo
 JOIN
     gebouwd_obj gobj
 ON
@@ -315,20 +322,10 @@ ON
     (((
                 fkpand.fk_nn_lh_vbo_sc_identif)::text = (vbo.sc_identif)::text)))
 LEFT JOIN
-    pand
-ON
-    (((
-                fkpand.fk_nn_rh_pnd_identif)::text = (pand.identif)::text)))
-LEFT JOIN
-    verblijfsobj_nummeraand vna
-ON
-    (((
-                vna.fk_nn_lh_vbo_sc_identif)::text = (vbo.sc_identif)::text)))
-LEFT JOIN
     vb_adres bva
 ON
     (((
-                vna.fk_nn_rh_nra_sc_identif)::text = (bva.na_identif)::text)));
+                vbo.fk_11nra_sc_identif)::text = (bva.na_identif)::text)));
 ```
 # VIEW vb_standplaats_adres
 standplaats met adres en puntlocatie
@@ -366,7 +363,14 @@ CREATE OR REPLACE VIEW
     ) AS
 SELECT
     spl.sc_identif                                            AS spl_identif,
-    to_date(benter.dat_beg_geldh, 'YYYYMMDDHH24MISSUS'::text) AS begin_geldigheid,
+    (CASE
+        WHEN position('-' IN benter.dat_beg_geldh) = 5
+        THEN benter.dat_beg_geldh
+        ELSE 
+            substring(benter.dat_beg_geldh,1,4) || '-' ||
+          	substring(benter.dat_beg_geldh,5,2) || '-' || 
+          	substring(benter.dat_beg_geldh,7,2)       
+    END)::CHARACTER VARYING(10) AS begin_geldigheid,
     bva.na_identif 					      as na_identif,
     bva.gemeente,
     bva.woonplaats,
@@ -376,24 +380,19 @@ SELECT
     bva.huisnummer_toev,
     bva.postcode,
     spl.status,
-    st_centroid(benter.geom) AS the_geom
+    st_centroid(benter.geom)::geometry(POINT,28992) AS the_geom
 FROM
-    (((standplaats spl
+    ((standplaats spl
 JOIN
     benoemd_terrein benter
 ON
     (((
                 benter.sc_identif)::text = (spl.sc_identif)::text)))
 LEFT JOIN
-    standplaats_nummeraand sna
-ON
-    (((
-                sna.fk_nn_lh_spl_sc_identif)::text = (spl.sc_identif)::text)))
-LEFT JOIN
     vb_adres bva
 ON
     (((
-                sna.fk_nn_rh_nra_sc_identif)::text = (bva.na_identif)::text)));
+                spl.fk_4nra_sc_identif)::text = (bva.na_identif)::text)));
 ```
 # VIEW vb_ligplaats_adres
 ligplaats met adres en puntlocatie
@@ -430,8 +429,15 @@ CREATE OR REPLACE VIEW
         the_geom
     ) AS
 SELECT
-    lpa.sc_identif                                            AS lpl_identif,
-    to_date(benter.dat_beg_geldh, 'YYYYMMDDHH24MISSUS'::text) AS begin_geldigheid,
+    lpl.sc_identif                                            AS lpl_identif,
+    (CASE
+        WHEN position('-' IN benter.dat_beg_geldh) = 5
+        THEN benter.dat_beg_geldh
+        ELSE 
+            substring(benter.dat_beg_geldh,1,4) || '-' ||
+          	substring(benter.dat_beg_geldh,5,2) || '-' || 
+          	substring(benter.dat_beg_geldh,7,2)       
+    END)::CHARACTER VARYING(10) AS begin_geldigheid,
     bva.na_identif 				              as na_identif,
     bva.gemeente,
     bva.woonplaats,
@@ -440,25 +446,20 @@ SELECT
     bva.huisletter,
     bva.huisnummer_toev,
     bva.postcode,
-    lpa.status,
-    st_centroid(benter.geom) AS the_geom
+    lpl.status,
+    st_centroid(benter.geom)::geometry(POINT,28992) AS the_geom
 FROM
-    (((ligplaats lpa
+    ((ligplaats lpl
 JOIN
     benoemd_terrein benter
 ON
     (((
-                benter.sc_identif)::text = (lpa.sc_identif)::text)))
-LEFT JOIN
-    ligplaats_nummeraand lna
-ON
-    (((
-                lna.fk_nn_lh_lpl_sc_identif)::text = (lpa.sc_identif)::text)))
+                benter.sc_identif)::text = (lpl.sc_identif)::text)))
 LEFT JOIN
     vb_adres bva
 ON
     (((
-                lna.fk_nn_rh_nra_sc_identif)::text = (bva.na_identif)::text)));
+                lpl.fk_4nra_sc_identif)::text = (bva.na_identif)::text)));
 ```
 # VIEW vb_pand
 pand met datum veld voor begin geldigheid en objectid voor arcgis
