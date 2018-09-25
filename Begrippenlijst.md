@@ -1,2 +1,2 @@
-### # Begrip1
+# Begrip1
 Tekst uitleg
