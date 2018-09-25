@@ -1,6 +1,6 @@
-#BRMO-SOAP
+# BRMO-SOAP
 
-##SOAP Algemeen
+## SOAP Algemeen
 Via de brmo-soap webapplicatie kan een SOAP request worden beantwoord. Een SOAP request wordt over het algemeen door een Enterprise Service Bus (ESB) opgesteld, waarna ook het SOAP response door de ESB wordt ontvangen en eventueel na conversie wordt doorgestuurd naar een andere applicatie. Bij SOAP is dus vrijwel altijd sprake van een machine-naar-machine verbinding.
 Een SOAP service wordt gedefinieerd door een WSDL. Via een WSDL kan een SOAP-client uitvinden hoe een vraag gesteld moet worden en hoe het antwoord geinterpreteerd moet worden. Voor de BRMO kan de WSDL worden opgevraagd via de volgende weblink: http://<hostnaam>/brmo-soap/GetBrkInfoImplService?wsdl. Een overzicht van alle endpoints is beschikbaar op de index pagina (http://<hostnaam>/brmo-soap/index.html).
 
@@ -10,10 +10,10 @@ De BRMO soap bevragingsservice kan in dezelfde servlet container worden geinstal
 ### Metro libraries
 De BRMO soap bevragingsservice maakt gebruik van een aantal webservice libraries die normaal wel in een JEE applicatie server beschikbaar zijn, maar waarin de veel gebruikte Tomcat server niet in voldoet. Hiertoe zit er in de release package een zipfile met de benodigde libaries welke in de tomcat shared classloader directory ( `<tomcat>/shared/lib/` of `<tomcat>/lib/`) geplaatst kunnen worden.
 
-##GetBrkInfoImplService
+## GetBrkInfoImplService
 De GetBrkInfoImplService levert BRK informatie (inclusief BAG adres en subjecten) op basis van een of meerdere zoektermen. 
 
-##SOAP request
+## SOAP request
 Het SOAP request bevat een aantal zoektermen welke allemaal optioneel zijn. Als meerdere termen worden ingevuld dan wordt gezocht op de combinatie van beide zoektermen, dus bv postcode plus huisnummer. Hiernaast kan aangegeven worden hoe compleet het antwoord moet zijn: wel of geen adressen, wel of geen subjecten en of gevoelige informatie geleverd moet worden (BSN nummer).
 
      <brk:getBrkInfo>
@@ -55,7 +55,7 @@ Het SOAP request bevat een aantal zoektermen welke allemaal optioneel zijn. Als 
 
 De meeste zoektermen spreken voor zich. In het veld Zoekgebied wordt WKT; dit is een tekstuele weergaven van een geografisch gebied. Voor een punt is het formaat: POINT(177753 576550). Er wordt uitgegaan van RD-coordinaten. Hiernaast kan een bufferlengte worden opgegeven. Hiermee wordt een cirkel met die straal om het punt berekend en alle BRK percelen binnen die cirkel worden opgezocht.
 
-##SOAP response
+## SOAP response
 
 De informatie in het SOAP response spreekt veelal voor zich. Indien een response gevoelige informatie bevat wordt dit in het bericht aangegeven. Een ESB kan bijvoorbeeld hierop controleren.
 
@@ -110,7 +110,7 @@ De informatie in het SOAP response spreekt veelal voor zich. Indien een response
          </return>
       </ns2:getBrkInfoResponse>
 
-##Authenticatie
+## Authenticatie
 
-De SOAP service gebruikt het zelfde authenticatiemechanisme als de brmo-service. De gebruikersnaam en wachtwoord gelden ook hiervoor. Standaard wordt de SOAP service met BASIC authentication en SSL toegepast. Encryptie en certificaten zijn ook mogelijk.
+De SOAP service gebruikt hetzelfde authenticatiemechanisme als de brmo-service. De gebruikersnaam en wachtwoord gelden ook hiervoor. Standaard wordt de SOAP service met BASIC authentication en SSL toegepast. Encryptie en certificaten zijn ook mogelijk.
 
