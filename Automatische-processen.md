@@ -1,17 +1,24 @@
 In de BRMO zijn de volgende automatische processen beschikbaar:
 
+## data laden
 * [BAGDirectoryScanner](BAGDirectoryScanner)
 * [BRKDirectoryScanner](BRKDirectoryScanner)
+* [GDS2OphalenProces](GDS2OphalenProces)
 * [BGTLightDirectoryScanner](BGTLightDirectoryScanner)
 * [BGTLightOphaalProces](BGTLightOphaalProces)
 * [WebMirrorBAGDirectoryScanner](WebMirrorBAGDirectoryScanner)
-* [GDS2OphalenProces](GDS2OphalenProces)
+* [TopNLScannerProces](TopNLScannerProces)
+
+## data verwerken
 * [BerichtDoorsturenProces](BerichtDoorsturenProces)
 * [BerichtTransformatieUitvoeren](BerichtTransformatieUitvoeren)
 * [LaadprocesTransformatieUitvoeren](LaadprocesTransformatieUitvoeren)
+
+## monitoring
 * [MailRapportage](MailRapportage)
-* [MaterializedViewRefresh](MaterializedViewRefresh)
 * [BerichtstatusRapport](BerichtstatusRapport)
-* [TopNLScannerProces](TopNLScannerProces)
+
+## andere beheer taken
+* [MaterializedViewRefresh](MaterializedViewRefresh)
 
 Alle processen kunnen (eenmalig) vanuit de GUI worden gestart dan wel via een [cron expressie](Geplande-taken-configuratie) worden ingepland.
