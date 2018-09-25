@@ -1,6 +1,7 @@
 * [Automatische processen](https://github.com/B3Partners/brmo/wiki/Automatische-processen)
 * [Architectuurplaat](https://github.com/B3Partners/brmo/wiki/Architectuurplaat)
 * [B3Partners BV](https://github.com/B3Partners/brmo/wiki/B3Partners-BV)
+* [Begrippenlijst](https://github.com/B3Partners/brmo/wiki/Begrippenlijst)
 * [BRMO](https://github.com/B3Partners/brmo/wiki)
 * [BRMO-componenten](https://github.com/B3Partners/brmo/wiki/BRMO-componenten)
 * [FAQ](https://github.com/B3Partners/brmo/wiki/FAQ-(veel-gestelde-vragen-en-bijzonderheden))
