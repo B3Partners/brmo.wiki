@@ -1,6 +1,6 @@
 Met het GDS2OphalenProces proces kunnen BRK en BAG mutaties worden opgehaald van het [GDS2 koppelvlak van Kadaster](https://www.kadaster.nl/schemas). Hiertoe dienen het publieke en private deel van het PKIOverheid certificaat worden opgegeven, zodat de verbinding met het Kadaster opgezet kan worden. Een contractnummer maakt het mogelijk meerdere contracten in aparte processen te definieren. Met het artikelnummer kunnen alleen bepaalde artikelnummers (bijvoorbeeld maandelijkse BAG Extract updates) opgehaald worden. Dagelijkse BAG mutaties moeten opgehaald worden met artikelnummer 2516.
 
-Voor dit proces kan een label (process ID) en een cron expressie te worden opgegeven. Via een cron expressie kan de periodiciteit worden opgegeven, zie: [[geplande taken configuratie]]
+Voor dit proces kan een label (process ID) en een cron expressie worden opgegeven. Via een cron expressie kan de frequentie worden opgegeven, zie: [[geplande taken configuratie]]
 
 Het is mogelijk om berichten van een bepaalde periode op te halen; er kan een `datum vanaf` en een `datum tot` worden ingevuld. Indien de waarde `nu` wordt gebruik voor `datum tot` dan is dat het tijdstip dat de job gestart wordt. Tevens is het mogelijk om van een aantal voorgaande dagen (maximaal 3) bericht op te halen; hiertoe wordt de waarde `-1`, `-2` of `-3` gebruikt om het aantal voorafgaande dagen aan te geven. **NB** `datum tot` is tot middernacht van de ingevulde datum, effectief dus "tot en met"
 
