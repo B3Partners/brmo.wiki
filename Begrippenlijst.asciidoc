@@ -1,2 +1,8 @@
-### Begrip1
-Tekst uitleg
+BGT
+basisregistratie grootschalige topografie
+
+ESB
+enterprise service bus 
+
+RSIN 
+Rechtspersonen en Samenwerkingsverbanden Informatienummer (RSIN)
