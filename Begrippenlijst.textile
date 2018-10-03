@@ -1,11 +1,9 @@
-BGT
-
+*BGT*
 basisregistratie grootschalige topografie
 
-***
-
-ESB
+*ESB*
 enterprise service bus 
 
-RSIN 
+*RSIN *
 Rechtspersonen en Samenwerkingsverbanden Informatienummer (RSIN)
+"Meer info...":https://www.kvk.nl/over-de-kvk/over-het-handelsregister/wat-staat-er-in-het-handelsregister/nummers-in-het-handelsregister/rsin-nummer/
