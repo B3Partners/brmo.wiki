@@ -1,4 +1,4 @@
-Het BAGDirectoryScanner proces wordt gebruikt om BAG berichten uit een directory op het bestandsysteem in de staging database te laden.
+Het BAGDirectoryScanner proces wordt gebruikt om BAG berichten uit een directory op het bestandsysteem in de staging database te laden. Dit proces kan gebruikt worden als BAG berichten met de hand zijn opgehaald en ergens zijn opgeslagen.
 
 
 ## Configuratie
