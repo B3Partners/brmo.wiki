@@ -1,6 +1,6 @@
-## bijwerken materialized views
+## bijwerken materialized views Oracle
 
-Het bijwerken van ruimtelijke indexen is erg traag in Oracle databases; het verdient de voorkeur om de index te droppen en opnieuw aan te maken. Dit gaat op voor zowel tabellen als materialized views; maar bulk updates in tabellen zijn zeldzaam in de brmo. Met behulp van de oracle scheduler kan de DBA een script in regelen om eea. periodiek uit te voeren, bijvoorbeeld:
+Het bijwerken van ruimtelijke indexen is erg traag in Oracle databases; het verdient de voorkeur om de index te droppen en opnieuw aan te maken. Dit gaat op voor zowel tabellen als materialized views; maar bulk updates in tabellen zijn zeldzaam in de BRMO. Met behulp van de oracle scheduler kan de DBA een script in regelen om eea. periodiek uit te voeren, bijvoorbeeld:
 
 ```sql
 DROP INDEX VM_KAD_EIGENARENKAART_PERC_IDX;
