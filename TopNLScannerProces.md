@@ -1,4 +1,4 @@
-Het TOpNLScannerProces is gemaakt om de BRT bestanden van het bestandssysteem in de database te kunnen laden.
+Het TopNLScannerProces is gemaakt om de BRT bestanden van het bestandssysteem in de database te kunnen laden.
 
 Om de bestanden in te laden, kunt u de .gml bestanden op het bestandssysteem plaatsen. Op dit moment staan de namen van de submappen vast:
 * TopNL  
@@ -7,14 +7,14 @@ Om de bestanden in te laden, kunt u de .gml bestanden op het bestandssysteem pla
   * Top100NL
   * Top250NL
 
-**NB** deze directorystructuur staat op de applicatie server, bijvoorbeeld onder `/mnt/data/Documents` met daaronder de `TopNL` directory en daaronder de verschillende schaal directories.
+**NB** deze directorystructuur staat op de applicatie server, bijvoorbeeld onder `/mnt/data/Documents` met daaronder de `TopNL` directory en daaronder de verschillende schaal directories, de namen zijn case-sensitive.
 
-Bij het aanmaken van een nieuw TopNLScannerProces proces in de BRMO dient de scan directory te worden ingevuld. (In geval van bovenstaande is dat `/mnt/data/Documents/TopNL`) 
+Bij het aanmaken van een nieuw TopNLScannerProces proces in de BRMO dient de scan directory te worden ingevuld. (In geval van bovenstaande voorbeeld is dat `/mnt/data/Documents/TopNL`) 
 Verder kunnen (optioneel) een label en een cron expressie worden gegeven.
 ![](TopNLScannerProces.png)
 
 ## download scripts
-Hieronder zijn en tweetal voorbeelden gegeven voor het downloaden van een set kaartbladen.
+Hieronder zijn en tweetal voorbeelden gegeven voor het downloaden van een set kaartbladen, een variant in `bash` de andere in `powershell`.
 
 ```bash
 #!/bin/bash
@@ -96,6 +96,5 @@ ForEach ($kaartblad in $kaartbladen) {
     Write-Host "uitpakken top50 blad $kaartblad..."
     & $ZIP $arg1 "$dest\Top50NL\TOP50NL_$kaartblad.zip" "-o$dest\Top50NL\" $arg3 $arg4
 }
-
 
 ```
