@@ -19,11 +19,11 @@ De WKT voor dat gebied is: `POLYGON ((142624.56693458979134448 491406.5964523282
 
 
 Aangezien het koppelvlak van het Kadaster vrij langzaam is kan het zinvol zijn om meerdere jobs the maken die 
-tegelijkertijd bestanden downloaden (verschillende verzameling grid ids), eea. afhankelijk de capaciteit van de server en bandbreedte. Om meerdere simultane download processen te starten is het nodig dat de context parameter `quartz.threadCount` te verhogen naar het aantal benodigde gelijktijdige jobs. Let daarbij op de beschrijving in de `web.xml` die bij deze parameter is opgenomen.
+tegelijkertijd bestanden downloaden (verschillende verzameling grid ids), eea. afhankelijk de capaciteit van de server en bandbreedte. Om meerdere simultane download processen te starten is het nodig dat de context parameter `quartz.threadCount` te verhogen naar het aantal benodigde gelijktijdige jobs. Let daarbij op de [beschrijving](https://github.com/B3Partners/brmo/blob/523ee5a982a036453b235eb9cf36fe9e34bc1518/brmo-service/src/main/webapp/WEB-INF/web.xml#L43-L49) in de `web.xml` die bij deze parameter is opgenomen.
 
 ## Grid ids bepalen met QGIS
 Met behulp van QGIS kunnen voor een gebied de grid id's worden bepaald.
-Laadt hiervoor de laag `https://www.pdok.nl/download/service/tileinfo.json?dataset=bgt&format=citygml` als geojson in QGIS, 
+Laadt hiervoor de laag `http://files.b3p.nl/brmo/bgt/tileinfo.geojson` als geojson in QGIS, 
 zorg dat de projectie op Rijksdriehoek (EPSG:28992) wordt ingesteld voor de laag.
 Maak vervolgens een selectie in deze laag met bijvoorbeeld een provincie begrenzing 
 (bijvoorbeeld met de Select by location tool) en exporteer de selectie aar CSV.
