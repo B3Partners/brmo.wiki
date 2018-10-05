@@ -1,3 +1,7 @@
+Automatische processen worden gebruikt om data op te halen, te laden en te verwerken in de BRMO. Hoewel "automatisch" impliceert dat een en ander vanzelf gaat dienen de processen aparte te worden ingeregeld. 
+
+Alle processen kunnen (eenmalig) vanuit de GUI worden gestart dan wel via een [cron expressie](Geplande-taken-configuratie) worden ingepland.
+
 In de BRMO zijn de volgende automatische processen beschikbaar:
 
 ## data laden
@@ -21,4 +25,5 @@ In de BRMO zijn de volgende automatische processen beschikbaar:
 ## andere beheer taken
 * [MaterializedViewRefresh](MaterializedViewRefresh)
 
-Alle processen kunnen (eenmalig) vanuit de GUI worden gestart dan wel via een [cron expressie](Geplande-taken-configuratie) worden ingepland.
+Zeer specifieke, incidentele beheer taken zoals datafixes en data beheer worden middels [[snelle updates]] en [[geavanceerde functies]] uitgevoerd.
+
