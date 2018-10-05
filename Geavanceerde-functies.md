@@ -1,3 +1,7 @@
+Middels onderstaande functies kunnen bepaald onderhouds taken uitgevoerd worden. 
+
+**Let op:** _Willekeurig gebruik kan leiden tot gegevens verlies._
+
 * [[Exporteren BRK mutaties]]
 * [[Repareren BRK mutaties]]
 * [[Repareren BAG mutaties]]
