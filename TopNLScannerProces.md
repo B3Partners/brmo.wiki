@@ -62,7 +62,7 @@ echo "klaar met uitpakken" >> topnl-download.log
 #  - pas de doel directory $dest aan
 #  - pas de kaartbladen aan
 #
-$dest        = "D:\brmo-service-data\Topnl"
+$dest        = "D:\brmo-service-data\TopNL"
 $kaartbladen = @("44W","44O","45W","45O","46W","50W","50O","51W","51O","52W","56O","57W","57O","58W")
 $ZIP  = 'D:\Program Files\7-Zip\7z'
 $arg1 = 'e'
