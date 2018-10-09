@@ -21,11 +21,14 @@ Stabiele resultaten zijn bereikt met:
   - **ojdbc8 versie 12.2.0.1**
   - **ojdbc6 versie 11.2.0.4**
 
-Oracle heeft een compatibiliteitsmatrix gepubliceerd op: http://www.oracle.com/technetwork/database/application-development/index-099369.html 
+Op dit moment draaien de testsuites met:
+  - **ojdbc8 versie 18.3.0.0**
+
+Oracle heeft een compatibiliteitsmatrix gepubliceerd op: https://www.oracle.com/technetwork/database/enterprise-edition/jdbc-faq-090281.html#01_02
 
 Aangezien de brmo-service Java 8 als vereiste heeft en de hierboven genoemde compatibiliteitsmatrix is onze aanbeveling om de laatste **ojdbc8** te gebruiken.
 
-De laatste drivers zijn te downloaden via: http://www.oracle.com/technetwork/database/features/jdbc/index-091264.html
+De laatste drivers zijn te downloaden via: https://www.oracle.com/technetwork/database/application-development/jdbc/downloads/index.html
 
 zie ook: 
   - https://github.com/B3Partners/brmo/issues/89 waar een driver testcase beschikbaar is om een probleem met prepared statements aan het licht te brengen
