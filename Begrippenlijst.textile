@@ -1,9 +1,19 @@
-*BGT*
-basisregistratie grootschalige topografie
+In de wiki worden veel afkortingen en acroniemen gebruikt, hieronder een overzicht.
 
-*ESB*
-enterprise service bus 
-
-*RSIN*
+- BAG := Basisregistratie Adressen en Gebouwen
+- BGT := 
+Basisregistratie Grootschalige Topografie
+"Meer info bij Geostandaarden":http://imgeo.geostandaarden.nl/toelichting =:
+- BRT := Basisregistratie Topografie. Dit zijn de kleinschalige topografische registraties zoals TOPNL/Top10, Top250 ed.
+- BRK := Basisregistratie Kadaster
+- ESB := Enterprise Service Bus 
+- RSGB := 
+Het Referentiemodel Stelsel van Gemeentelijke Basisgegevens
+"Meer info bij KING":https://www.gemmaonline.nl/index.php/Informatiemodel_Basis-_en_Kerngegevens_(RSGB) =:
+- RSIN := 
 Rechtspersonen en Samenwerkingsverbanden Informatienummer (RSIN)
-"Meer info...":https://www.kvk.nl/over-de-kvk/over-het-handelsregister/wat-staat-er-in-het-handelsregister/nummers-in-het-handelsregister/rsin-nummer/
+"Meer info bij KvK":https://www.kvk.nl/over-de-kvk/over-het-handelsregister/wat-staat-er-in-het-handelsregister/nummers-in-het-handelsregister/rsin-nummer/ =:
+- nHR := nieuwe HandelsRegister
+- TOPNL := 1:10000 topografische basisregistratie
+
+
