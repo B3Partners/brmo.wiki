@@ -46,7 +46,29 @@ Bij problemen wilt u kunnen zoeken naar oorzaken, onder de motorkap van het voer
 
 ## dagelijks beheer en troubleshooting
 
-- status checks
-- opmerkingen inspectie
-- logfiles
-- berichten opzoeken in de database
+Aangezien iedere configuratie anders is geven we hierslechts een paar generieke aanwijzingen. 
+De details zijn volkomen afhankelijk van de geladen basis registraties en mechanismes.
+
+### status checks
+De belangrijkste indicatie voor de gezondheid van het systeem is de status van de berichten. 
+Berichten zullen in eerste instantie binnenkomen met een STAGING_OK status waarna ze verder verwerkt worden. 
+Gebruik hiervoor het [[BerichtstatusRapport]], eventueel in combinatie met de [[MailRapportage]].
+
+Als er iets mis is dan zal het aantal xxxxx_NOK berichten sterk groeien.
+ 
+  voor de status RSGB_BAG_NOK is het groeien helaas niet ongebruikelijk, deze status wordt ingesteld als 
+  de referentiele integriteit niet kan worden opgebouwd, dat gebeurt regelmatig bij de BAG, 
+  bijvoorbeeld een woonplaats zit in een jonger bericht dan een object in de woonplaats)
+
+### logfiles
+bekijk regelmatig de logfile van de applicatie
+
+### opmerkingen inspectie
+Via de berichten en/of laadprocessen pagina kan per bericht/laadproces de log worden bekeken. 
+Initieel zal deze veelal de inhoud "undefined" hebben, het veld wordt gevuld tijdens verder verwerking.
+Het is mogelijk om de kolommen te filteren op soort en status, op zeker moment zal de database echter 
+dermate groot (en traag) worden dat er timeouts optreden, in dat geval moet je uitwijken naar een SQL tool. 
+
+### berichten opzoeken in de database
+Berichten worden geidentificeerd aan de hand van hun `object_ref` de natuurlijke sleutel van het object uit de basis registratie 
+Vanwege de AVG wordt BSN niet gebruikt als sleutel, daar wordt een hash van de natuurlijke sleutel gebruikt.

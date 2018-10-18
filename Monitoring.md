@@ -10,7 +10,7 @@ In deze log zijn foutmeldingen en samenvattingen van het specifieke proces.
 De applicatie log is te vinden op het betreffende tabblad in de beheer interface, deze toont de laatst paar honderd regels van de logfile, de hele (actuele) logfile kan ook worden gedownloaded.
 In deze logfile zijn vooral technische gegevens en foutmeldingen van de brmo-service te vinden.
 
-![Overzicht log file](Monitoring-2.png)
+![Overzicht log file](Monitoring-3.png)
 
 
 **NB** deze logfile wordt standaard geroteerd nadat deze 10MB groot is geworden, er worden dan maximaal 10 bestanden bijgehouden welke aan een volgnummer hekend kunnen worden. Het is op dit moment niet mogelijk om ook de geroteerde logbestanden vanuit de beheer interface op te halen. Deze logfile kan middels de `log4j.properties` worden geconfigureerd.
