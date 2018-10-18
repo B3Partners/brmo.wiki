@@ -12,24 +12,24 @@ Zeer specifieke, incidentele beheer taken zoals datafixes en data beheer worden 
 In de BRMO zijn de volgende automatische processen beschikbaar:
 
 ### data laden
-* [BAGDirectoryScanner](BAGDirectoryScanner)
-* [BRKDirectoryScanner](BRKDirectoryScanner)
-* [GDS2OphalenProces](GDS2OphalenProces)
-* [BGTLightDirectoryScanner](BGTLightDirectoryScanner)
-* [BGTLightOphaalProces](BGTLightOphaalProces)
-* [WebMirrorBAGDirectoryScanner](WebMirrorBAGDirectoryScanner)
-* [TopNLScannerProces](TopNLScannerProces)
+* [BAGDirectoryScanner](BAGDirectoryScanner) BAG berichten laden vanuit directory.
+* [BRKDirectoryScanner](BRKDirectoryScanner) BRK berichten laden vanuit directory
+* [GDS2OphalenProces](GDS2OphalenProces) BRK of BAG berichten laden vanaf GDS2 Kadaster service 
+* [BGTLightDirectoryScanner](BGTLightDirectoryScanner) BGT light bestanden laden vanuit directory
+* [BGTLightOphaalProces](BGTLightOphaalProces) BGT light bestanden laden vanaf PDOK service
+* [WebMirrorBAGDirectoryScanner](WebMirrorBAGDirectoryScanner) BAG berichten laden vanaf website
+* [TopNLScannerProces](TopNLScannerProces) BRT bestanden laden vanuit directory
 
 ### data verwerken
-* [BerichtDoorsturenProces](BerichtDoorsturenProces)
-* [BerichtTransformatieUitvoeren](BerichtTransformatieUitvoeren)
-* [LaadprocesTransformatieUitvoeren](LaadprocesTransformatieUitvoeren)
+* [BerichtDoorsturenProces](BerichtDoorsturenProces) Opgehaalde BRK berichten doorsturen naar ESB
+* [BerichtTransformatieUitvoeren](BerichtTransformatieUitvoeren) Berichten transformeren naar RSGB
+* [LaadprocesTransformatieUitvoeren](LaadprocesTransformatieUitvoeren) Bestanden transformeren naar RSGB
 
 ### monitoring
-* [MailRapportage](MailRapportage)
-* [BerichtstatusRapport](BerichtstatusRapport)
+* [MailRapportage](MailRapportage) Automatisch proces infromatie versturen
+* [BerichtstatusRapport](BerichtstatusRapport) Overzicht van aanwezige bericht status
 
 ### andere beheer taken
-* [MaterializedViewRefresh](MaterializedViewRefresh)
+* [MaterializedViewRefresh](MaterializedViewRefresh) Verversen van materialized view
 
 
