@@ -1882,7 +1882,7 @@ Deze view werkt pas nadat fk_17mac_kvk_nummer in vestg correct wordt gevuld.
 -- fk_17mac_kvk_nummer in vestg correct wordt gevuld
 -- CvL 28-5-2018
 CREATE VIEW
-    v_vestg_naam
+    vb_vestg_naam
     (
         naam,
         kvk_nummer,
