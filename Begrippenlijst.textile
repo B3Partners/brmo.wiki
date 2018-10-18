@@ -19,6 +19,7 @@ Het Referentiemodel Stelsel van Gemeentelijke Basisgegevens
 - RSIN := 
 Rechtspersonen en Samenwerkingsverbanden Informatienummer (RSIN)
 "Meer info bij KvK":https://www.kvk.nl/over-de-kvk/over-het-handelsregister/wat-staat-er-in-het-handelsregister/nummers-in-het-handelsregister/rsin-nummer/ =:
-- TOPNL := 1:10000 topografische basisregistratie
+- TOPNL := 1:10000 topografische basisregistratie bestand, zie BRT
+- TOP10 := 1:10000 topografische basisregistratie bestand, zie BRT
 - WOZ := Basisregistratie Waarde Onroerende Zaken. "Meer over WOZ bij Kadaster":https://www.kadaster.nl/woz
 
