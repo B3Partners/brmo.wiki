@@ -13,5 +13,6 @@ Verder kunnen (optioneel) een label en een [cron expressie](Geplande-taken-confi
 ### Opslaan downloads
 Optioneel kan een archief directory worden aangegeven om de `.zip` bestanden die gedownload zijn lokaal op te slaan. Als het veld leeg is worden de bestanden niet opgeslagen (wel worden de mutatie berichten in de staging database gezet).
 
+![configuratie overzicht web mirror BAG directory scanner](WebMirrorBAGDirectoryScanner-1.png)
 
 _[[⇤ terug naar automatische processen overzicht|Automatische-processen]]_
