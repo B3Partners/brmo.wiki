@@ -56,9 +56,7 @@ Gebruik hiervoor het [[BerichtstatusRapport]], eventueel in combinatie met de [[
 
 Als er iets mis is dan zal het aantal xxxxx_NOK berichten sterk groeien.
  
-  voor de status RSGB_BAG_NOK is het groeien helaas niet ongebruikelijk, deze status wordt ingesteld als 
-  de referentiele integriteit niet kan worden opgebouwd, dat gebeurt regelmatig bij de BAG, 
-  bijvoorbeeld een woonplaats zit in een jonger bericht dan een object in de woonplaats)
+> voor de status RSGB_BAG_NOK is het groeien helaas niet ongebruikelijk, deze status wordt ingesteld als de referentiele integriteit niet kan worden opgebouwd, dat gebeurt regelmatig bij de BAG, bijvoorbeeld een woonplaats zit in een jonger bericht dan een object in de woonplaats)
 
 ### logfiles
 bekijk regelmatig de logfile van de applicatie
@@ -72,3 +70,9 @@ dermate groot (en traag) worden dat er timeouts optreden, in dat geval moet je u
 ### berichten opzoeken in de database
 Berichten worden geidentificeerd aan de hand van hun `object_ref` de natuurlijke sleutel van het object uit de basis registratie 
 Vanwege de AVG wordt BSN niet gebruikt als sleutel, daar wordt een hash van de natuurlijke sleutel gebruikt.
+
+### opschonen staging database
+
+Middels de Geavanceerde functies kan er databeheer worden geplaagd op de staging database, over het algemeen is het zo dat 
+het onverstandig is om BRK berichten te beheren (dus BRK niet archiveren of opschonen) Voor de BAG is het voor de meeste 
+omgevingen wel zinvol.
