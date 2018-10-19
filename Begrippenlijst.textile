@@ -2,7 +2,8 @@ In de wiki worden veel afkortingen en acroniemen gebruikt, hieronder een overzic
 
 <!--Note van Mark: mogelijk moet dit bestand nog eens omgezet naar markdown, maar daat zitten geen definition lists in -->
 
-- BAG := Basisregistratie Adressen en Gebouwen. "Meer over BAG bij Kadaster":https://www.kadaster.nl/bag
+- BAG := Basisregistratie Adressen en Gebouwen. 
+"Meer over BAG bij Kadaster":https://www.kadaster.nl/bag
 - BGT := 
 Basisregistratie Grootschalige Topografie. "Meer over BGT bij Kadaster":https://www.kadaster.nl/bgt
 "Meer achtergrond info bij Geostandaarden":http://imgeo.geostandaarden.nl/toelichting =:
