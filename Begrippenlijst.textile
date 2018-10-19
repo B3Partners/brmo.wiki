@@ -8,13 +8,15 @@ In de wiki worden veel afkortingen en acroniemen gebruikt, hieronder een overzic
 Basisregistratie Grootschalige Topografie. 
 "Meer over BGT bij Kadaster":https://www.kadaster.nl/bgt
 "Meer achtergrond info bij Geostandaarden":http://imgeo.geostandaarden.nl/toelichting =:
-- BRK := Basisregistratie Kadaster. "Meer over BRK bij Kadaster":https://www.kadaster.nl/brk
+- BRK := Basisregistratie Kadaster. 
+"Meer over BRK bij Kadaster":https://www.kadaster.nl/brk
 - BRT := 
 Basisregistratie Topografie. Dit zijn de kleinschalige topografische registraties zoals TOPNL/Top10, Top250 ed. 
 "Meer over BRT bij Kadaster":https://www.kadaster.nl/brt =:
 - ESB := Enterprise Service Bus 
 - nHR := nieuwe HandelsRegister
-- PDOK := Publieke Dienstverlening Op de Kaart. "Meer over PDOK bij Kadaster":https://www.kadaster.nl/pdok
+- PDOK := Publieke Dienstverlening Op de Kaart. 
+"Meer over PDOK bij Kadaster":https://www.kadaster.nl/pdok
 - RSGB := 
 Het Referentiemodel Stelsel van Gemeentelijke Basisgegevens
 "Meer info bij KING":https://www.gemmaonline.nl/index.php/Informatiemodel_Basis-_en_Kerngegevens_(RSGB) =:
