@@ -5,7 +5,8 @@ In de wiki worden veel afkortingen en acroniemen gebruikt, hieronder een overzic
 - BAG := Basisregistratie Adressen en Gebouwen. 
 "Meer over BAG bij Kadaster":https://www.kadaster.nl/bag
 - BGT := 
-Basisregistratie Grootschalige Topografie. "Meer over BGT bij Kadaster":https://www.kadaster.nl/bgt
+Basisregistratie Grootschalige Topografie. 
+"Meer over BGT bij Kadaster":https://www.kadaster.nl/bgt
 "Meer achtergrond info bij Geostandaarden":http://imgeo.geostandaarden.nl/toelichting =:
 - BRK := Basisregistratie Kadaster. "Meer over BRK bij Kadaster":https://www.kadaster.nl/brk
 - BRT := 
