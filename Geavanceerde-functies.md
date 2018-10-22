@@ -10,3 +10,4 @@ Middels onderstaande functies kunnen bepaalde onderhouds taken uitgevoerd worden
 * [[Verwijderen van BRK berichten met status ARCHIVE]]
 * [[Verwijderen van BAG berichten met status ARCHIVE]]
 * [[Herhaal transformatie BRK verwijderberichten]]
+* [[Fix 'typering' en 'clazz' van nHR persoon]]
