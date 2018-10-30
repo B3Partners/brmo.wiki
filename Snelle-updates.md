@@ -9,4 +9,4 @@ Beschikbare snelle updates:
 * [[Bijwerken van onvolledig adres]]
 * [[Bijwerken rechthebbende VVE]]
 * [[Bijwerken gba:NietIngezetene]]
-
+* [[Bijwerken subject adres comfort data]]
