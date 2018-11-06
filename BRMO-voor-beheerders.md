@@ -25,13 +25,13 @@ BRMO-service heeft Automatische Processen welke in 4 categoriën onder te verdel
 
 ### geavanceerde functies
 
-Geavanceerde functies hebben betrekking op beheer van de staging database. (exporteren, repareren, archivereb/verwijderen)
+Geavanceerde functies hebben betrekking op beheer van de staging database. (exporteren, repareren, archiveren/verwijderen)
 
 [Overzicht geavanceerde functies](https://github.com/B3Partners/brmo/wiki/Geavanceerde-functies)
 
 ### snelle updates
 
-Te gebruiken bij fouten in datamodel of transformatie. Doel is om deel vd berichten nog eens te transformeren, veelal zal in de upgrade instructies vermeld worden als dit gedaan dient te worden..
+Te gebruiken bij fouten in data model of transformatie. Doel is om deel vd berichten nog eens te transformeren, veelal zal in de upgrade instructies vermeld worden als dit gedaan dient te worden..
 
 [Overzicht snelle updates](https://github.com/B3Partners/brmo/wiki/Snelle-updates)
 
@@ -56,7 +56,7 @@ Gebruik hiervoor het [[BerichtstatusRapport]], eventueel in combinatie met de [[
 
 Als er iets mis is dan zal het aantal xxxxx_NOK berichten sterk groeien.
  
-> voor de status RSGB_BAG_NOK is het groeien helaas niet ongebruikelijk, deze status wordt ingesteld als de referentiele integriteit niet kan worden opgebouwd, dat gebeurt regelmatig bij de BAG, bijvoorbeeld een woonplaats zit in een jonger bericht dan een object in de woonplaats)
+> voor de status RSGB_BAG_NOK is het groeien helaas niet ongebruikelijk, deze status wordt ingesteld als de referentiële integriteit niet kan worden opgebouwd, dat gebeurt regelmatig bij de BAG, bijvoorbeeld een woonplaats zit in een jonger bericht dan een object in de woonplaats)
 
 ### logfiles
 bekijk regelmatig de logfile van de applicatie
@@ -73,6 +73,7 @@ Vanwege de AVG wordt BSN niet gebruikt als sleutel, daar wordt een hash van de n
 
 ### opschonen staging database
 
-Middels de Geavanceerde functies kan er databeheer worden geplaagd op de staging database, over het algemeen is het zo dat 
-het onverstandig is om BRK berichten te beheren (dus BRK niet archiveren of opschonen) Voor de BAG is het voor de meeste 
-omgevingen wel zinvol.
+Middels de Geavanceerde functies kan er databeheer worden geplaagd op de staging database, over het algemeen is het zo dat het onverstandig is om BRK berichten te beheren (dus BRK niet archiveren of opschonen) Voor de BAG is het voor de meeste omgevingen wel zinvol.
+
+### bijwerken woonplaats/gemeente koppeling
+Gemeenten zijn geen onderdeel van de BAG daarom moet de woonplaats/gemeente koppeling met de hand worden bijgewerkt. Dit gaat met behulp van de sql procedure `201_update_wnplts_gemcode.sql` welke voor de verschillende database omgevingen te vinden is in: https://github.com/B3Partners/brmo/tree/master/datamodel/utility_scripts Het script wordt periodiek bijgewerkt aan de hand van de koppeltabel die Kadaster verstrekt (zie: https://www.kadaster.nl/bag-woonplaatscodes)
