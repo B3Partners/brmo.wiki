@@ -31,4 +31,5 @@ De volgorde van transformeren is wel belangrijk vanwege de relaties tussen de ve
 
 Dit kan door per (selectie/set van) laadprocessen te transformeren (let op per zipfile kunnen er meer dan 1 laadproces ontstaan omdat er meerdere xml bestanden met berichten in een zip zitten).
 
-Om woonplaatsen te koppelen aan gemeente kan het script `201_update_wnplts_gemcode.sql` in de [utility scripts directory](https://github.com/B3Partners/brmo/tree/master/datamodel/utility_scripts) worden gebruikt, dat kan direct na het transformeren van de WPL stand.
+## bijwerken woonplaats/gemeente koppeling
+Om woonplaatsen te koppelen aan gemeente kan het script `201_update_wnplts_gemcode.sql` in de [utility scripts directory](https://github.com/B3Partners/brmo/tree/master/datamodel/utility_scripts) worden gebruikt, dat kan direct na het transformeren van de WPL stand. Deze procedure dient periodiek herhaald te worden.
