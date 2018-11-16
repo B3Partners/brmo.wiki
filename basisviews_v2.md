@@ -114,12 +114,14 @@ Bij het verversen van de materialized views dient er vanaf versie 1.6.2 rekening
 
 1. mb_kad_onrrnd_zk_adres (put uit mb_util_app_re_kad_perceel)
 2. mb_avg_koz_rechth (put uit mb_kad_onrrnd_zk_adres)
+3. mb_koz_rechth (put uit mb_kad_onrrnd_zk_adres)
 
 Dat betekent dat de verversingsvolgorde moet zijn:
 
 1. mb_util_app_re_kad_perceel
 2. mb_kad_onrrnd_zk_adres
 3. mb_avg_koz_rechth
+4. mb_koz_rechth
 
 ## View Definities
 De definities van de views staan nu op een aparte pagina: [[view_v2_definities]]
