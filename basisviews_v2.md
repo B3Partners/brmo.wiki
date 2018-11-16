@@ -92,21 +92,36 @@ De volgende lijst beschrijft alle views met hun afhankelijkheden die voor de BAG
   * vestg_activiteit
   * sbi_activiteit
 
-Hiernaast zijn materialized views met indices gemaakt. De definitie komt exact overeen met de bijbehorende gewone view. De views waarvoor geen materialized view variant bestaat kunnen beter niet worden gebruikt:
-* m_pand
-* m_benoemd_obj_adres
-* m_adres
-* m_kad_onrrnd_zk_adres
-* m_koz_rechth
-* m_avg_koz_rechth
-* m_subject
-* m_avg_subject
-* m_zr_rechth
-* m_avg_zr_rechth
-* m_kad_onrrnd_zk_archief (moet nog aangemaakt worden)
-* m_vestg_naam (moet nog aangemaakt worden)
+## materialized views
 
-# View Definities
+Hiernaast zijn materialized views met indices gemaakt. De definitie komt exact overeen met de bijbehorende gewone view. De views waarvoor geen materialized view variant bestaat kunnen beter niet worden gebruikt:
+* mb_adres
+* mb_avg_koz_rechth
+* mb_avg_subject
+* mb_avg_zr_rechth
+* mb_ben_obj_nevenadres
+* mb_benoemd_obj_adres
+* mb_kad_onrrnd_zk_adres
+* mb_kad_onrrnd_zk_archief
+* mb_koz_rechth
+* mb_pand
+* mb_subject
+* mb_util_app_re_kad_perceel
+* mb_zr_rechth
+* mb_vestg_naam (moet nog aangemaakt worden)
+
+Bij het verversen van de materialized views dient er vanaf versie 1.6.2 rekening te worden gehouden met het feit dat een aantal views putten uit andere materialized views. Het gaat om de volgende:
+
+1. mb_kad_onrrnd_zk_adres (put uit mb_util_app_re_kad_perceel)
+2. mb_avg_koz_rechth (put uit mb_kad_onrrnd_zk_adres)
+
+Dat betekent dat de verversingsvolgorde moet zijn:
+
+1. mb_util_app_re_kad_perceel
+2. mb_kad_onrrnd_zk_adres
+3. mb_avg_koz_rechth
+
+## View Definities
 De definities van de views staan nu op een aparte pagina: [[view_v2_definities]]
 
 Uiteindelijk zijn er nog een aantal aanpassingen gedaan. Deze waren noodzakelijk omdat de views voor drie databases: PostgrSQL/PostGIS, Oracle en SQL server gemaakt worden. Het gebruik van een apart schema voor de basisviews bleek niet haalbaar vanwege Oracle en de moeilijkheden met een upgrade. Ook zijn de datumvelden niet als date-type aangemaakt, maar als geformateerde tekst: yyyy-mm-dd. Dit bleek nodig omdat soms onvolledige datums worden gebruikt zoals bv: 1900-00-00.
