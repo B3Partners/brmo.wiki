@@ -79,13 +79,9 @@ moeten  maken...
 Correctie:  Ook  bij  Zeeland  en  Overijssel?  gaat  dit  via  Yenlo
 
 # 2. Terugkoppeling contact met P8
-P8  is  een  webapplicatie  ontwikkeld  door  I-Real  (tbv  administratie  vastgoed  objecten)  en  wordt  gebruikt  bij  de  
+P8  is  een  webapplicatie  ontwikkeld  door  I-Real  (tbv  administratie  vastgoed  objecten)  en  wordt  gebruikt  bij  de  provincies.  B3Partners  heeft  views  gemaakt;  wensen  zijn  besproken  met  P8.  Koppelen  aan  BRMO  lukt  
 
-provincies.  B3Partners  heeft  views  gemaakt;  wensen  zijn  besproken  met  P8.  Koppelen  aan  BRMO  lukt  
-
-waarschijnlijk  wel  op  een  paar  punten  na  (er  zijn  bijvoorbeeld  percelen  zonder  rechten  ontdekt).  Zodra  er  een
-
-oplossing  komt  volgt  ontwerp.
+waarschijnlijk  wel  op  een  paar  punten  na  (er  zijn  bijvoorbeeld  percelen  zonder  rechten  ontdekt).  Zodra  er  een oplossing  komt  volgt  ontwerp.
 
 P8  gaat  zorgen  voor  paginering  op  WMS  –  >  WFS  (structuur  wordt  gelijk  aan  de  onderliggende  views)
 
@@ -96,7 +92,6 @@ Alle  oude  views  worden  geüpdatet.  Daarna  wordt  er  gewerkt  met  alleen 
 Vraag  van  Edwin  van  Vugt:  hoe  zit  het  met  de  beveiliging  P8  +SAAS?
 
 WFS  is  goed  beveiligd;  BRMO  bevat  gevoelige  info  –  oplossing:  AVG  views  in  een  aparte  database?  (P8  
-
 heeft  gevoelige  info  nodig)
 
 # 3. Release 1.6
