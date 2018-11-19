@@ -113,4 +113,61 @@ Alle  info  van  Kadaster  wordt  toegevoegd  aan  de  views.  Kadaster  levert 
 “date”  gekoppeld  worden  aan  views)
 
 en  veel  andere  verbeteringen
+
+# 4. Informatie over (aankomende) releases
+
+aankomende  release  2.0  krijgt  nieuwe  Kadaster  koppeling  en,  indien  mogelijk,  NHR  mutaties.
+
+Bij  de  provincies  is  het  problematisch  de  WOZ  data  te  verkrijgen  aangezien  ze  geen  belasting  taak  hebben.
+
+–  Waterschap  de  Dommel:    implementatie  van  de  BRP  (tbv  belasting  taak)  gaat  moeizaam.  Verwachting  is  
+
+dat  de  WOZ  data  niet  voor  het  eind  van  het  jaar  binnen  zijn.  Wat  zou  de  ideale  situatie  zijn?  GBA  in  bulk  
+
+naar  binnen  halen;  maar  dit  mag  niet  .  Aansluiten  via  ESB?  (optie:  maandelijks  de  actuele  sets  nul-stand  
+
+inladen,  en  dagelijks  alleen  de  verandering  mutaties  inladen.
+
+Nieuwe  handleiding  komt  in  versie  2.0.  
+
+Actie:  Bestand  “Rapport  Data  kwaliteit  Drenthe”  toevoegen!
+
+# 5. Voortgang/aandachtspunten implementatie
+
+Bijzonderheden  implementatie  BRMO:
+
+–  Limburg  (Youri):  ze  hebben  en  oplossing  bedacht  voor  klant  afgifte  nummer;  check  of  ze  alles  binnen  
+
+krijgen;  GDS  –  nummering  per  abonnement;  op  GDS  aansluiting  kun  je  zien  of  alles  binnen  is
+
+BRMO  koppeling  van  andere  gebruikers  is  meestal  rechtstreeks  op  GDS,  oplossing  van  Limburg  daar  niet  
+
+bruikbaar.
+
+BRMO  moet  transparant  zijn;  waar  verantwoordelijkheid  voor  het  check  nummer?  Dit  moet  goed  ontworpen  
+
+worden  in  v2  van  de  BRMO.
+
+B3P  geeft  aan  dat  maatwerkviews  vanaf  versie  2  niet  meer  standaard  ondersteund  worden.  Hiervoor  moeten
+
+expliciete  afspraken  gemaakt  worden.
+
+# 6. Rondvraag
+
+Ed:  is  het  mogelijk  om  
+
+aanpijlingsgegevens  in  de  BRMO  op  te  nemen  voor  het  maken  van  CAD  kaarten  (met
+
+perceelnummers  en  andere  gegevens).  
+
+Ed  zal  een  voorbeeldbestand  sturen  naar  Chris.
+
+Dennis  heeft  een  aanvullende  vraag  over  het  omzetten  van  objecten  naar  een  lijnen  bestand.  Als  dit  met  de  
+
+huidige  BRK  objecten  wordt  gedaan  dan  ontstaan  dubbele  lijnen,  waarvan  er  dan  1  weggegooid  moet  
+
+worden:  wat  wordt  nou  precies  weggegooid?  Voorlopige  grens  of  definitieve  grens?  Probleem  niet  geheel  
+
+duidelijk.  Dennis  zal  een  voorbeeldbestand  mailen  naar  Chris,  B3Partners  gaat  dit  onderzoeken
+
       
