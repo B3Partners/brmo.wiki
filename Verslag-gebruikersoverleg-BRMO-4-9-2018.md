@@ -137,9 +137,8 @@ BRMO  koppeling  van  andere  gebruikers  is  meestal  rechtstreeks  op  GDS,  o
 BRMO  moet  transparant  zijn;  waar  verantwoordelijkheid  voor  het  check  nummer?  
 Dit  moet  goed  ontworpen  worden  in  v2  van  de  BRMO.
 
-B3P  geeft  aan  dat  maatwerkviews  vanaf  versie  2  niet  meer  standaard  ondersteund  worden.  Hiervoor  moeten
-
-expliciete  afspraken  gemaakt  worden.
+B3P  geeft  aan  dat  maatwerkviews  vanaf  versie  2  niet  meer  standaard  ondersteund  worden.  
+Hiervoor  moeten expliciete  afspraken  gemaakt  worden.
 
 # 6. Rondvraag
 
