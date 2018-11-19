@@ -142,9 +142,7 @@ Hiervoor  moeten expliciete  afspraken  gemaakt  worden.
 
 # 6. Rondvraag
 
-Ed:  is  het  mogelijk  om  
-
-aanpijlingsgegevens  in  de  BRMO  op  te  nemen  voor  het  maken  van  CAD  kaarten  (met perceelnummers  en  andere  gegevens).  
+Ed:  is  het  mogelijk  om  aanpijlingsgegevens  in  de  BRMO  op  te  nemen  voor  het  maken  van  CAD  kaarten  (met perceelnummers  en  andere  gegevens).  
 
 Ed  zal  een  voorbeeldbestand  sturen  naar  Chris.
 
