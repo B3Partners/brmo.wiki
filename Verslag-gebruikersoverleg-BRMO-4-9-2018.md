@@ -108,9 +108,8 @@ Vraag:  Waar  zijn  views  te  vinden?  Antwoord:  op  wiki:  Handleidingen–> 
 
 (https://github.com/B3Partners/brmo/wiki/basisviews_v2)
 
-Alle  info  van  Kadaster  wordt  toegevoegd  aan  de  views.  Kadaster  levert  soms  onvolledige  data  (kan  geen  
-
-“date”  gekoppeld  worden  aan  views)
+Alle  info  van  Kadaster  wordt  toegevoegd  aan  de  views.  Kadaster  levert  soms  onvolledige  data  
+(kan  geen  “date”  gekoppeld  worden  aan  views)
 
 en  veel  andere  verbeteringen
 
