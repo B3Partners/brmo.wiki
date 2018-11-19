@@ -129,15 +129,13 @@ Actie:  Bestand  “Rapport  Data  kwaliteit  Drenthe”  toevoegen!
 
 Bijzonderheden  implementatie  BRMO:
 
-–  Limburg  (Youri):  ze  hebben  en  oplossing  bedacht  voor  klant  afgifte  nummer;  check  of  ze  alles  binnen  
-
-krijgen;  GDS  –  nummering  per  abonnement;  op  GDS  aansluiting  kun  je  zien  of  alles  binnen  is
+–  Limburg  (Youri):  ze  hebben  en  oplossing  bedacht  voor  klant  afgifte  nummer;  
+check  of  ze  alles  binnen  krijgen;  GDS  –  nummering  per  abonnement;  op  GDS  aansluiting  kun  je  zien  of  alles  binnen  is
 
 BRMO  koppeling  van  andere  gebruikers  is  meestal  rechtstreeks  op  GDS,  oplossing  van  Limburg  daar  niet  bruikbaar.
 
-BRMO  moet  transparant  zijn;  waar  verantwoordelijkheid  voor  het  check  nummer?  Dit  moet  goed  ontworpen  
-
-worden  in  v2  van  de  BRMO.
+BRMO  moet  transparant  zijn;  waar  verantwoordelijkheid  voor  het  check  nummer?  
+Dit  moet  goed  ontworpen  worden  in  v2  van  de  BRMO.
 
 B3P  geeft  aan  dat  maatwerkviews  vanaf  versie  2  niet  meer  standaard  ondersteund  worden.  Hiervoor  moeten
 
