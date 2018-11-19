@@ -77,4 +77,46 @@ Bij  Provincie  Limburg  gaat  dit  via  Yenlo  -  zij  zullen  zelf  een  oplos
 moeten  maken...  
 
 Correctie:  Ook  bij  Zeeland  en  Overijssel?  gaat  dit  via  Yenlo
+
+# 2. Terugkoppeling contact met P8
+P8  is  een  webapplicatie  ontwikkeld  door  I-Real  (tbv  administratie  vastgoed  objecten)  en  wordt  gebruikt  bij  de  
+
+provincies.  B3Partners  heeft  views  gemaakt;  wensen  zijn  besproken  met  P8.  Koppelen  aan  BRMO  lukt  
+
+waarschijnlijk  wel  op  een  paar  punten  na  (er  zijn  bijvoorbeeld  percelen  zonder  rechten  ontdekt).  Zodra  er  een
+
+oplossing  komt  volgt  ontwerp.
+
+P8  gaat  zorgen  voor  paginering  op  WMS  –  >  WFS  (structuur  wordt  gelijk  aan  de  onderliggende  views)
+
+P8  heeft  test  sets  van  B3P  ontvangen    (zij  hebben  toegang  tot  deze  views),  deze  gaan  ze  beoordelen.
+
+Alle  oude  views  worden  geüpdatet.  Daarna  wordt  er  gewerkt  met  alleen  de  nieuwe  views.
+
+Vraag  van  Edwin  van  Vugt:  hoe  zit  het  met  de  beveiliging  P8  +SAAS?
+
+WFS  is  goed  beveiligd;  BRMO  bevat  gevoelige  info  –  oplossing:  AVG  views  in  een  aparte  database?  (P8  
+
+heeft  gevoelige  info  nodig)
+
+# 3. Release 1.6
+NHR  3.0  ondersteuning  (NHR  stopt  met  vorige  versie)
+
+BGT  mutatie  service  is  geïmplementeerd  als  beta,  het  duurt  waarschijnlijk  nog  een  tijd  voordat  dit  bij  
+
+Kadaster  in  productie  gaat
+
+nieuwe  versie  views,  besluit:  hetzelfde  hoofdschema  wordt  gebruikt,  anders  te  veel  complicaties  bij  
+
+verschillende  databases
+
+Vraag:  Waar  zijn  views  te  vinden?  Antwoord:  op  wiki:  Handleidingen–>  Ontsluiting  van  de  data
+
+(https://github.com/B3Partners/brmo/wiki/basisviews_v2)
+
+Alle  info  van  Kadaster  wordt  toegevoegd  aan  de  views.  Kadaster  levert  soms  onvolledige  data  (kan  geen  
+
+“date”  gekoppeld  worden  aan  views)
+
+en  veel  andere  verbeteringen
       
