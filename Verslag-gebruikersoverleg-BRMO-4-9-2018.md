@@ -52,4 +52,29 @@ Afwezig:
     • Rika Rijnberg (Provincie Drenthe)
     • Jacques Zeguers (Provincie Limburg)
     • Mario van Wanrooij (Veiligheidsregio Limburg-Noord)
+
+# 1. Opening
+Chris  opent  de  vergadering  en  heet  de  aanwezigen  welkom.  
+
+Daniël  van  den  Berg  en  Edwin  van  Vugt  nemen  voor  het  eerst  deel  aan  dit  overleg.  Zij  stellen  zich  kort  voor:  
+
+Daniël  werkt  bij  de  Gemeente  Gouda  als  functioneel  beheerder  geo-informatie.  Edwin  werkt  bij  het  
+
+Waterschap  De  Dommel  als  informatie  analist  (projectleider  BRMO)
+
+# a. vaststellen agenda
+De  agenda  wordt  vastgesteld  met  de  toevoeging  van  de  volgende  onderwerpen:  
+
+–  aansluiten  op  de    LV  WOZ  (opmerking  Zeeland)  en
+
+–  BRMO  uitbreiding:  CAD  kaarten  (opmerking  Vlaardingen).
+
+# b. verslag vorig overleg
+Bij  punt  1.  staat:  
+
+Bij  Provincie  Limburg  gaat  dit  via  Yenlo  -  zij  zullen  zelf  een  oplossing  hiervoor  
+
+moeten  maken...  
+
+Correctie:  Ook  bij  Zeeland  en  Overijssel?  gaat  dit  via  Yenlo
       
