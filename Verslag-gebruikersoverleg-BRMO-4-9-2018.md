@@ -120,13 +120,7 @@ aankomende  release  2.0  krijgt  nieuwe  Kadaster  koppeling  en,  indien  moge
 
 Bij  de  provincies  is  het  problematisch  de  WOZ  data  te  verkrijgen  aangezien  ze  geen  belasting  taak  hebben.
 
-–  Waterschap  de  Dommel:    implementatie  van  de  BRP  (tbv  belasting  taak)  gaat  moeizaam.  Verwachting  is  
-
-dat  de  WOZ  data  niet  voor  het  eind  van  het  jaar  binnen  zijn.  Wat  zou  de  ideale  situatie  zijn?  GBA  in  bulk  
-
-naar  binnen  halen;  maar  dit  mag  niet  .  Aansluiten  via  ESB?  (optie:  maandelijks  de  actuele  sets  nul-stand  
-
-inladen,  en  dagelijks  alleen  de  verandering  mutaties  inladen.
+–  Waterschap  de  Dommel:    implementatie  van  de  BRP  (tbv  belasting  taak)  gaat  moeizaam.  Verwachting  is dat  de  WOZ  data  niet  voor  het  eind  van  het  jaar  binnen  zijn.  Wat  zou  de  ideale  situatie  zijn?  GBA  in  bulk naar  binnen  halen;  maar  dit  mag  niet  .  Aansluiten  via  ESB?  (optie:  maandelijks  de  actuele  sets  nul-stand inladen,  en  dagelijks  alleen  de  verandering  mutaties  inladen.
 
 Nieuwe  handleiding  komt  in  versie  2.0.  
 
@@ -156,15 +150,11 @@ expliciete  afspraken  gemaakt  worden.
 
 Ed:  is  het  mogelijk  om  
 
-aanpijlingsgegevens  in  de  BRMO  op  te  nemen  voor  het  maken  van  CAD  kaarten  (met
-
-perceelnummers  en  andere  gegevens).  
+aanpijlingsgegevens  in  de  BRMO  op  te  nemen  voor  het  maken  van  CAD  kaarten  (met perceelnummers  en  andere  gegevens).  
 
 Ed  zal  een  voorbeeldbestand  sturen  naar  Chris.
 
-Dennis  heeft  een  aanvullende  vraag  over  het  omzetten  van  objecten  naar  een  lijnen  bestand.  Als  dit  met  de  
-
-huidige  BRK  objecten  wordt  gedaan  dan  ontstaan  dubbele  lijnen,  waarvan  er  dan  1  weggegooid  moet  
+Dennis  heeft  een  aanvullende  vraag  over  het  omzetten  van  objecten  naar  een  lijnen  bestand.  Als  dit  met  de  huidige  BRK  objecten  wordt  gedaan  dan  ontstaan  dubbele  lijnen,  waarvan  er  dan  1  weggegooid  moet  
 
 worden:  wat  wordt  nou  precies  weggegooid?  Voorlopige  grens  of  definitieve  grens?  Probleem  niet  geheel  
 
