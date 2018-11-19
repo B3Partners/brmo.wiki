@@ -90,8 +90,8 @@ Alle  oude  views  worden  geüpdatet.  Daarna  wordt  er  gewerkt  met  alleen 
 
 Vraag  van  Edwin  van  Vugt:  hoe  zit  het  met  de  beveiliging  P8  +SAAS?
 
-WFS  is  goed  beveiligd;  BRMO  bevat  gevoelige  info  –  oplossing:  AVG  views  in  een  aparte  database?  (P8  
-heeft  gevoelige  info  nodig)
+WFS  is  goed  beveiligd;  BRMO  bevat  gevoelige  info  –  oplossing:  AVG  views  in  een  aparte  database?  
+(P8  heeft  gevoelige  info  nodig)
 
 # 3. Release 1.6
 NHR  3.0  ondersteuning  (NHR  stopt  met  vorige  versie)
