@@ -133,9 +133,7 @@ Bijzonderheden  implementatie  BRMO:
 
 krijgen;  GDS  –  nummering  per  abonnement;  op  GDS  aansluiting  kun  je  zien  of  alles  binnen  is
 
-BRMO  koppeling  van  andere  gebruikers  is  meestal  rechtstreeks  op  GDS,  oplossing  van  Limburg  daar  niet  
-
-bruikbaar.
+BRMO  koppeling  van  andere  gebruikers  is  meestal  rechtstreeks  op  GDS,  oplossing  van  Limburg  daar  niet  bruikbaar.
 
 BRMO  moet  transparant  zijn;  waar  verantwoordelijkheid  voor  het  check  nummer?  Dit  moet  goed  ontworpen  
 
