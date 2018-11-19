@@ -112,13 +112,15 @@ Hiernaast zijn materialized views met indices gemaakt. De definitie komt exact o
 
 Bij het verversen van de materialized views dient er vanaf versie 1.6.2 rekening te worden gehouden met het feit dat een aantal views putten uit andere materialized views. Het gaat om de volgende:
 
-1. mb_kad_onrrnd_zk_adres (put uit mb_util_app_re_kad_perceel)
-2. mb_avg_koz_rechth (put uit mb_kad_onrrnd_zk_adres)
+1. mb_benoemd_obj_adres
+1. mb_kad_onrrnd_zk_adres (put uit mb_util_app_re_kad_perceel en mb_benoemd_obj_adres)
+2. mb_avg_koz_rechth (put uit mb_kad_onrrnd_zk_adres en mb_benoemd_obj_adres)
 3. mb_koz_rechth (put uit mb_kad_onrrnd_zk_adres)
 
 Dat betekent dat de verversingsvolgorde moet zijn:
 
 1. mb_util_app_re_kad_perceel
+1. mb_benoemd_obj_adres
 2. mb_kad_onrrnd_zk_adres
 3. mb_avg_koz_rechth
 4. mb_koz_rechth
