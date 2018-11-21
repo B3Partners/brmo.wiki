@@ -286,18 +286,23 @@ Opties als bv.:
     • menuknop waarmee je TOC ‘oppupt’
 
 # 6. Actiepunten
-    • Onderzoek downl gerelateerde features in .cxv of .xlsx
-    • Bugs spatial filter 
-    • Touch screens en Flamingo 
+Onderzoek downl gerelateerde features in .cxv of .xlsx
+
+Bugs spatial filter 
+
+Touch screens en Flamingo 
 Probleempje met OpenLayers 2 – kan niet omgaan met gemixte signalen (muisklik / vingerklik)
-    • Highlight objectinformatie
+
+Highlight objectinformatie
 Als iemand dit graag wil, moet urenschatting worden gemaakt. 
 Was volgens Ed wel gemis. 
 
       Voorstel Dennis: ureninschatting met intekenlijst rondsturen. 
       
-    • Data filter – zoek op deel woord met wildcard
-        ◦ Lijkt bug, ticket aangemaakt in Github 
-    • Kaart grijs – naast component geklikt
-        ◦ Component bleef zichtbaar, kaart werd grijs. Is opgelost. 
+Data filter – zoek op deel woord met wildcard
+(Lijkt bug, ticket aangemaakt in Github)
+
+Kaart grijs – naast component geklikt
+(Component bleef zichtbaar, kaart werd grijs. Is opgelost.)
+
 # 7. Sluiting
