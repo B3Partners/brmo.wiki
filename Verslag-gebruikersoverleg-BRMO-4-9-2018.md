@@ -224,6 +224,7 @@ Applicatie herstart is dan noodzakelijk, dus even niet bereikbaar.
 # 4. Flamingo 5.3.x en nieuwe features
 
 - Mobiele app
+
 Behoefte voor mobiele applicatie – voor bv controles in het veld – was aanwezig. 
 KJ toont VRU_demo viewer. Met paaltje dat aangezet kan worden. Rechts in scherm tabs: Bewerk paaltjes, Legenda. Bedoeld voor gebruik in dagelijkse praktijk, lees: in de buitenlucht? 
 
