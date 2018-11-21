@@ -157,8 +157,66 @@ Probleem  niet  geheel duidelijk.  Dennis  zal  een  voorbeeldbestand  mailen  n
 
 
 # 1. Opening en vaststellen agenda 
+Foutje in agenda: in Fl 5.3.x zou getrapte zoeker zitten, maar die zit al in 5.2.0.
+Plaats goed, op Github of moet het op Flamingo?
+
 # 2. Verslag vorig overleg
+Kan presentatie van vorige keer alsnog geplaatst worden? Features etc. 
+
 # 3. Flamingo 5.2.0
+Eind juni uitgekomen. 
+Dit is nieuwe, geteste, stabiele versie. 
+Uit tests voortgekomen bugfixes zitten in v 5.2.1. 
+
+Interessante dingen bijgekomen:
+- lijst attributen bij kaart printen
+In stylesheets voor prints zijn nog wat probleempjes op te lossen.
+Voorstel mbt eigen logo: ? 
+Snelste manier = stylesheets aanpassen, ook met logo’s etc 
+
+Kees-Jan(KJ) toont beelden met buurtenlaag, feature report 
+Mogelijk: bij pand meerdere verblijfsobjecten opvragen, per applicatie kan apart stylesheet worden gemaakt (in aparte viewers te tonen). 
+Vraag Ed: is dat ook een component in Flamingo? KJ toont component FeatureReport. 
+Onder Configuratie (scroll down) > Filter : aangeven voor welke kaarten hij moet werken. 
+Vraag Ed: hoe zit XSL in elkaar? KJ toont op scherm een document vol tags. 
+Verzoek KJ: als je hier geen behoefte aan hebt, laat het ons weten, dan maken wij het voor elkaar.
+Kolommen in PDF (aangevinkt: related) hebben nog weleens de neiging ‘van papier’ te vallen. Hieraan wordt gewerkt. 
+Vraag Dennis: is staand/liggend een optie? Nee, dit geef je aan in XSL (width/heigth tags). 
+
+- Spatial filter
+    • KJ toont testviewer Vlaardingen, lagen Gemeente en Antenne register
+    • KJ toont middels rechthookicoon (spatial filter) hoe antenneregister in bepaald gebied kan worden getoond
+
+- Getrapte zoeker
+KJ toont demo Vlaardingen met kaarten Buurten, Gemeenten aangezet.
+In tab Filter kan bv gemeente ‘s Gravenhage, Archipelbuurt uitgefilterd worden. 
+    • Vragen/opmerkingen: 
+– tabblad Filter zou eigenlijk Zoeken moeten heten? 
+      
+– gebruiker ziet nergens dat er een Filter actief is. Kan in viewer zichtbaar gemaakt worden dat een filter geactiveerd staat met symbooltje o.i.d.?
+      
+– context icoontje ipv op naam klikken?
+      
+– Zijn labels importeerbaar van een voorgaand jaar? Nee. Of uit attributenlijst te halen? 
+      
+Verzoek: voorbeelden mailen aan support@b3partners.nl 
+      
+      – vraag mbt OGCSLD filtering
+
+- Measure component – halo
+Vragen/opmerkingen:
+
+– printformaten? A1 komt nog, A3, A4 beschikbaar. 
+(Halo = wit tekstveldje dat aan muiscursor geplakt zit en aantal vierkante meters toont tijdens het tekenen van polygonen of lijnen)
+
+– Hoe kan ik link ‘Meer...’ verwijderen? 
+Antwoord: ConfiguratieFeature Info > tab Configuratie
+
+
+– De gewone zoeker mist soms object, waardoor het niet lijkt te werken. 
+Timer die (in perioden naar keuze) data reset, kan aangezet worden. 
+Applicatie herstart is dan noodzakelijk, dus even niet bereikbaar. 
+      
 # 4. Flamingo 5.3.x en nieuwe features
 # 5. Viewers voor mobiele apparaten
 # 6. Actiepunten
