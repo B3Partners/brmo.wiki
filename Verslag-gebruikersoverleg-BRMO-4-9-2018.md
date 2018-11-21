@@ -149,4 +149,14 @@ Ed  zal  een  voorbeeldbestand  sturen  naar  Chris.
 Dennis  heeft  een  aanvullende  vraag  over  het  omzetten  van  objecten  naar  een  lijnen  bestand.  Als  dit  met  de  huidige  BRK  objecten  wordt  gedaan  dan  ontstaan  dubbele  lijnen,  waarvan  er  dan  1  weggegooid  moet  worden:  wat  wordt  nou  precies  weggegooid?  Voorlopige  grens  of  definitieve  grens?  
 Probleem  niet  geheel duidelijk.  Dennis  zal  een  voorbeeldbestand  mailen  naar  Chris,  B3Partners  gaat  dit  onderzoeken
 
-      
+
+
+_# Flamingo overleg_
+
+# 1. Opening en vaststellen agenda 
+# 2. Verslag vorig overleg
+# 3. Flamingo 5.2.0
+# 4. Flamingo 5.3.x en nieuwe features
+# 5. Viewers voor mobiele apparaten
+# 6. Actiepunten
+# 7. Sluiting
