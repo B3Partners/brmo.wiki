@@ -311,7 +311,7 @@ Soort Google maps-achtige functie om functionaliteiten te verbinden?
 
 Vraag Ed:
 Zouden autorisaties kaartlagen in Flamingo makkelijker kunnen? Graag...
-Nu aut toekennen in zowel gegevensregister als in ?
+Nu autorisatie toekennen in zowel gegevensregister als bij applicatie
 Wordt aan gewerkt, aldus KJ.
 
 
