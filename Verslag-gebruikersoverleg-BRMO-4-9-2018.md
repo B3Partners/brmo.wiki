@@ -152,6 +152,8 @@ Probleem  niet  geheel duidelijk.  Dennis  zal  een  voorbeeldbestand  mailen  n
 
 
 
+
+
 # Flamingo overleg
 
 
@@ -203,7 +205,6 @@ In tab Filter kan bv gemeente ‘s Gravenhage, Archipelbuurt uitgefilterd worden
       
 Verzoek: voorbeelden mailen aan support@b3partners.nl 
       
-      – vraag mbt OGCSLD filtering
 
 - Measure component – halo
 
@@ -221,6 +222,80 @@ Timer die (in perioden naar keuze) data reset, kan aangezet worden.
 Applicatie herstart is dan noodzakelijk, dus even niet bereikbaar. 
       
 # 4. Flamingo 5.3.x en nieuwe features
+
+- Mobiele app
+Behoefte voor mobiele applicatie – voor bv controles in het veld – was aanwezig. 
+KJ toont VRU_demo viewer. Met paaltje dat aangezet kan worden. Rechts in scherm tabs: Bewerk paaltjes, Legenda. Bedoeld voor gebruik in dagelijkse praktijk, lees: in de buitenlucht? 
+
+
+Kan er ook een foto worden geupload en wordt deze in database opgeslagen? 
+Er is een functionaliteit om bestand te uploaden; komt in Flamingo datadirectory terecht. 
+Is mogelijk instelbaar, maar nog niet getest. 
+
+
+Blijft de uploadkoppeling zichtbaar als historie?
+
+- Upload functionaliteit
+
+KJ toont kaart. 
+Je bent eigenlijk een component aan het bewerken in Edit mode. 
+Plaatje: ‘Buurten’ toont tv testbeeld. 
+
+Vragen/opmerkingen:
+
+Je kon kolommen en bestandsnamen toevoegen met linkje in apart tabblad. 
+Kan die ook in feature info worden ingesteld?
+
+KJ toont kaart Playadvisor waarop locaties speelplekken voor burgers zichtbaar zijn in een gemeente. 
+
+Komt upload in database?
+Nee, in database slechts linkje naar plaats waar img is opgeslagen. 
+
+
+In Geoserver zijn ook rechten op WMF en WMS toe te kennen, maar meeste gebeurt in Flamingo. Je kunt een extra groep maken, bv. ‘Editors’ die bv alleen de Edit groep mag zien. 
+Kunnen die dan gelijktijdig werken – geen tweede laag aanmaken nodig? Ja. 
+
+- Download WKT
+Wikipedia: Well-known text (WKT) is a text markup language for representing vector geometry objects on a map, spatial reference systems of spatial objects and transformations between spatial reference systems. 
+
+Specifiek component om WKT op te halen. Was ooit specifieke wens v/e klant. Discussie/behoeftepeiling om dit evt. generiek te gaan maken. Is dit voor meer klanten bruikbaar? 
+
+Je tekent een figuur, waarbij een popup schermpje volgt: 3 velden invullen: 
+    • Type Download 
+Bv: BRK
+    • Bestandsnaam
+Vrij invullen
+    • E-mailadres
+Hieraan wordt info gestuurd na knop Sla Op
+
+Vraag aan vergadering: is dit iets waar je behoefte aan zou kunnen hebben? 
+Geopperd: mogelijk bij een object waar je geen geometrie van hebt.
+
+- Tekencomponent
+Is nog in ontwikkeling en werkt momenteel niet optimaal, dus geen demo. 
+KJ toont scherm tekencomponent; figuren op de kaart kunnen worden getekend met stippellijntjes, lijntype, lijndikte, puntgrootte enz enz. 
+
 # 5. Viewers voor mobiele apparaten
+Instellingen in layout
+Flamingo is oorspronkelijk een desktop applicatie.
+Verschillende webpagina’s voor diverse systemen als Android etc. 
+Opties als bv.:
+    • attributenlijst tonen wanneer scherm groter is dan [nnn x nnn] pixels
+    • menuknop waarmee je TOC ‘oppupt’
+
 # 6. Actiepunten
+    • Onderzoek downl gerelateerde features in .cxv of .xlsx
+    • Bugs spatial filter 
+    • Touch screens en Flamingo 
+Probleempje met OpenLayers 2 – kan niet omgaan met gemixte signalen (muisklik / vingerklik)
+    • Highlight objectinformatie
+Als iemand dit graag wil, moet urenschatting worden gemaakt. 
+Was volgens Ed wel gemis. 
+
+      Voorstel Dennis: ureninschatting met intekenlijst rondsturen. 
+      
+    • Data filter – zoek op deel woord met wildcard
+        ◦ Lijkt bug, ticket aangemaakt in Github 
+    • Kaart grijs – naast component geklikt
+        ◦ Component bleef zichtbaar, kaart werd grijs. Is opgelost. 
 # 7. Sluiting
