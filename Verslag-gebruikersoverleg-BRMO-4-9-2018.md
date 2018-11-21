@@ -170,6 +170,7 @@ Uit tests voortgekomen bugfixes zitten in v 5.2.1.
 
 Interessante dingen bijgekomen:
 - lijst attributen bij kaart printen
+
 In stylesheets voor prints zijn nog wat probleempjes op te lossen.
 Voorstel mbt eigen logo: ? 
 Snelste manier = stylesheets aanpassen, ook met logo’s etc 
@@ -184,10 +185,12 @@ Kolommen in PDF (aangevinkt: related) hebben nog weleens de neiging ‘van papie
 Vraag Dennis: is staand/liggend een optie? Nee, dit geef je aan in XSL (width/heigth tags). 
 
 - Spatial filter
+
     • KJ toont testviewer Vlaardingen, lagen Gemeente en Antenne register
     • KJ toont middels rechthookicoon (spatial filter) hoe antenneregister in bepaald gebied kan worden getoond
 
 - Getrapte zoeker
+
 KJ toont demo Vlaardingen met kaarten Buurten, Gemeenten aangezet.
 In tab Filter kan bv gemeente ‘s Gravenhage, Archipelbuurt uitgefilterd worden. 
     • Vragen/opmerkingen: 
@@ -204,6 +207,7 @@ Verzoek: voorbeelden mailen aan support@b3partners.nl
       – vraag mbt OGCSLD filtering
 
 - Measure component – halo
+
 Vragen/opmerkingen:
 
 – printformaten? A1 komt nog, A3, A4 beschikbaar. 
