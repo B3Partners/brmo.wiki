@@ -305,4 +305,14 @@ Data filter – zoek op deel woord met wildcard
 Kaart grijs – naast component geklikt
 (Component bleef zichtbaar, kaart werd grijs. Is opgelost.)
 
+Vraag Dennis:
+Bushaltes en huurzaaltjes? 
+Soort Google maps-achtige functie om functionaliteiten te verbinden?
+
+Vraag Ed:
+Zouden autorisaties kaartlagen in Flamingo makkelijker kunnen? Graag...
+Nu aut toekennen in zowel gegevensregister als in ?
+Wordt aan gewerkt, aldus KJ.
+
+
 # 7. Sluiting
