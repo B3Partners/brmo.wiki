@@ -194,6 +194,7 @@ KJ toont testviewer Vlaardingen, lagen Gemeente en Antenne register. KJ toont mi
 
 KJ toont demo Vlaardingen met kaarten Buurten, Gemeenten aangezet.
 In tab Filter kan bv gemeente ‘s Gravenhage, Archipelbuurt uitgefilterd worden. 
+
     • Vragen/opmerkingen: 
 – tabblad Filter zou eigenlijk Zoeken moeten heten? 
       
