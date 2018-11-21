@@ -186,8 +186,7 @@ Vraag Dennis: is staand/liggend een optie? Nee, dit geef je aan in XSL (width/he
 
 - Spatial filter
 
-    • KJ toont testviewer Vlaardingen, lagen Gemeente en Antenne register
-    • KJ toont middels rechthookicoon (spatial filter) hoe antenneregister in bepaald gebied kan worden getoond
+KJ toont testviewer Vlaardingen, lagen Gemeente en Antenne register. KJ toont middels rechthookicoon (spatial filter) hoe antenneregister in bepaald gebied kan worden getoond
 
 - Getrapte zoeker
 
