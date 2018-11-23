@@ -2,14 +2,14 @@ In de wiki worden veel afkortingen en acroniemen gebruikt, hieronder een overzic
 
 <!--Note van Mark: mogelijk moet dit bestand nog eens omgezet naar markdown, maar daar zitten geen definition lists in -->
 
-- BAG := Basisregistratie Adressen en Gebouwen. 
-"Meer over BAG bij Kadaster":https://www.kadaster.nl/bag
+- BAG := Basisregistratie Adressen en Gebouwen
+"Meer info (Kadaster)":https://www.kadaster.nl/bag
 - BGT := 
 Basisregistratie Grootschalige Topografie 
-"Meer over BGT bij Kadaster":https://www.kadaster.nl/bgt
-"Meer achtergrond info bij Geostandaarden":http://imgeo.geostandaarden.nl/toelichting =:
+"Meer info (Kadaster)":https://www.kadaster.nl/bgt
+"Meer info (Geostandaarden)":http://imgeo.geostandaarden.nl/toelichting =:
 - BRK := Basisregistratie Kadaster
-"Meer over BRK bij Kadaster":https://www.kadaster.nl/brk
+"Meer info (Kadaster)":https://www.kadaster.nl/brk
 - BRT := 
 Basisregistratie Topografie
 Dit zijn de kleinschalige topografische registraties zoals TOPNL/Top10, Top250 ed. 
@@ -17,15 +17,15 @@ Dit zijn de kleinschalige topografische registraties zoals TOPNL/Top10, Top250 e
 - ESB := Enterprise Service Bus 
 - nHR := nieuwe HandelsRegister
 - PDOK := Publieke Dienstverlening Op de Kaart. 
-"Meer over PDOK bij Kadaster":https://www.kadaster.nl/pdok
+"Meer info (Kadaster)":https://www.kadaster.nl/pdok
 - RSGB := 
 Het Referentiemodel Stelsel van Gemeentelijke Basisgegevens
-"Meer info bij KING":https://www.gemmaonline.nl/index.php/Informatiemodel_Basis-_en_Kerngegevens_(RSGB) =:
+"Meer info (KING)":https://www.gemmaonline.nl/index.php/Informatiemodel_Basis-_en_Kerngegevens_(RSGB) =:
 - RSIN := 
 Rechtspersonen en Samenwerkingsverbanden Informatienummer (RSIN)
-"Meer info bij KvK":https://www.kvk.nl/over-de-kvk/over-het-handelsregister/wat-staat-er-in-het-handelsregister/nummers-in-het-handelsregister/rsin-nummer/ =:
+"Meer info (KvK)":https://www.kvk.nl/over-de-kvk/over-het-handelsregister/wat-staat-er-in-het-handelsregister/nummers-in-het-handelsregister/rsin-nummer/ =:
 - TOPNL := 1:10000 topografische basisregistratie bestand, zie BRT
 - TOP10 := 1:10000 topografische basisregistratie bestand, zie BRT
 - WOZ := Basisregistratie Waarde Onroerende Zaken. 
-"Meer over WOZ bij Kadaster":https://www.kadaster.nl/woz
+"Meer info (Kadaster)":https://www.kadaster.nl/woz
 
