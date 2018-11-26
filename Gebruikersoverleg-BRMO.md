@@ -14,25 +14,21 @@
 * [Verslag gebruikersoverleg BRMO 1-7-2015](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-30-5-2017)
 
 
-**Het volgende overleg vindt plaats op 4 september 2018 bij BIJ12 van 10:30u tot 15:00u:**
+**Het volgende overleg vindt plaats op 27 november 2018 bij BIJ12 van 10:30u tot 15:00u:**
 
 # Agenda BRMO-gebruikersoverleg:
 
 1.  Opening
-
  a. vaststellen agenda
-
  b. verslag vorig overleg
 
-2. Terugkoppeling contact met P8
+2. Data kwaliteit
 
-3. Release 1.6
-
-- NHR 3.0 ondersteuning
-- nieuwe versie views
-- en veel andere verbeteringen
-
- 
+3. Releases 1.6.1 en 1.6.2
+- Vullen van (comfort) adres gegevens uit BRK in subject tabel
+- Verbeteren/versnellen van de materialized views
+- Beter vullen van automatisch_proces in laadproces tabel
+- Ondersteuning voor het laden van "Stadsdeel" uit BGT light GML
 
 4. Informatie over (aankomende) releases
  
@@ -54,37 +50,13 @@ _Pauze (Lunch) 12.30 - 13.00 uur_
 
 1. Opening en vaststellen agenda
 
- 
-
 2. Verslag vorig overleg
 
- 
+3. Toekomst plannen Flamingo/Road map
 
-3. Flamingo 5.2.0
+4. Actiepunten
 
- 
-
-4. Flamingo 5.3.x en nieuwe features
-
-- Gekoppelde filters 
-
-- Extended Edit
-
-- Uploaden
-
-- Overig
-
-
-5. Viewers voor mobiele apparaten
-
- 
-
-6. Actiepunten
-
- 
-
-7. Sluiting
-
+5. Sluiting
 
 
 * Onderdeel van de agenda wordt een nieuwe set aan basisviews. Het voorstel kan hier gevonden worden: [[basisviews_v2]] 
