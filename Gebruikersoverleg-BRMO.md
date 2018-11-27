@@ -25,10 +25,6 @@
 2. Data kwaliteit
 
 3. Releases 1.6.1 en 1.6.2
-- Vullen van (comfort) adres gegevens uit BRK in subject tabel
-- Verbeteren/versnellen van de materialized views
-- Beter vullen van automatisch_proces in laadproces tabel
-- Ondersteuning voor het laden van "Stadsdeel" uit BGT light GML
 
 4. Informatie over (aankomende) releases
  
