@@ -59,7 +59,5 @@ _Pauze (Lunch) 12.30 - 13.00 uur_
 5. Sluiting
 
 
-* Onderdeel van de agenda wordt een nieuwe set aan basisviews. Het voorstel kan hier gevonden worden: [[basisviews_v2]] 
-
 
 
