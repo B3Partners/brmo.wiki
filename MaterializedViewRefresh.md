@@ -4,6 +4,16 @@ Het MaterializedViewRefresh proces kan gebruikt worden om materialized views in 
 Bij het aanmaken van een nieuw MaterializedViewRefresh proces kan een bepaalde materialized view uit de lijst worden gekozen. Verder kunnen (optioneel) een label en een [cron expressie](Geplande-taken-configuratie) worden gegeven.
 Indien er geen materialized views in de database beschikbaar zijn is er geen keuze lijst beschikbaar.
 
+## verversings volgorde
+Sommige materialized [[basis views|basisviews_v2#materialized-views]] zijn afhankelijk van andere, om ervoor te zorgen dat informatie consistent is moet er een bepaalde volgorde worden aangehouden in de verversing (voor niet genoemde views maakt het niet uit):
+
+1. mb_util_app_re_kad_perceel
+1. mb_benoemd_obj_adres
+1. mb_kad_onrrnd_zk_adres
+1. mb_avg_koz_rechth
+1. mb_koz_rechth
+
+De doorlooptijd is afhankelijk van de hoeveelheid data in de database, en indien een taakplanning wordt gebruikt zal daar dus even rekening mee moeten worden gehouden.
 
 _beschikbaar vanaf versie 1.4.2 voor databases die `materialized view` ondersteunen_
 
