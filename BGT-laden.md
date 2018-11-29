@@ -12,15 +12,12 @@ Er staat een [procedure beschreven](BGTLightOphaalProces#grid-ids-bepalen-met-qg
 **NB** de zipfiles dienen beschikbaar te blijven totdat ze getransformeerd zijn, in tegenstelling to de bericht georienteerde basisregistraties wordt deze data niet in de staging database gezet, er wordt alleen een laadproces record aangemaakt.
 
 ## transformeren
-Nadat een set zipfiles is geladen in de staging omgeving kunnen deze middels de **Laadprocessen** pagina worden getransformeerd naar het RSGBBGT schema. Om te transformeren wordt een aantal laadprocessen geselecteerd en vervolgens middels de knop "Selectie transformeren naar RSGB" of de knop "Selectie versneld transformeren naar RSGB (alleen stand)" getransformeerd.
+Nadat een set zipfiles is geladen in de staging omgeving kunnen deze middels de **Laadprocessen** pagina worden getransformeerd naar het RSGBBGT schema. Om te transformeren worden alle laadprocessen geselecteerd en vervolgens middels de knop "Selectie transformeren naar RSGB" of de knop "Selectie versneld transformeren naar RSGB (alleen stand)" getransformeerd.
 Het is ook mogelijk om een [[LaadprocesTransformatieUitvoeren]] in te regelen om dit te doen.
 
 ### Alleen stand of gewoon
-Zoals hierboven aangegeven kan transformeren van BGTlight op twee manieren:
+Zoals hierboven aangegeven kan transformeren van BGTlight op twee manieren er is in de huidige versie van de brmo geen verschil tussen deze methoden.
 
-1. De "alleen stand" optie gaat uit van een lege rsgbbgt database/schema; alle objecten uit de GML bestanden in de zipfiles worden in de betreffende tabellen ondergebracht (zonder dat daarbij duplicaten worden geladen
-Mocht deze manier tegen een gevulde database worden uitgevoerd dan worden reeds bestaande objecten geupdated en worden nieuwe toegevoegd, maar wordt er niets verwijderd.
+Voorafgaand aan de transformatie worden de tabellen in het rsgbbgt schema geleegd, dit om te garanderen dat er alleen actuele data in de database terecht komt.
 
-2. De andere optie probeert een delete van de verouderde data te doen nadat een bestand is geladen; dit gaat middels een overlay analyse met de omhullende van de gecombineerde -unioned- geometrie van de zojuist geladen, nieuwe data en gebruikt de verwerkingsdatum daarin als filter; dit is een vrij zware ruimtelijke operatie, voor sommige databases te zwaar, en kan erg lang duren. Een betere optie in dat geval is een truncate van de bgt tabellen en het laden als stand.
-
-**NB** het PDOK BGTlight is altijd een stand, er is geen update mechanisme voorzien in de levering.
+**NB** het PDOK BGTlight formaat is altijd een stand, er is vooralsnog geen update mechanisme voorzien in de levering door de bronhouder.
