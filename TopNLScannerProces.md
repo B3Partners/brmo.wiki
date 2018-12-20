@@ -1,13 +1,13 @@
 Het TopNLScannerProces is gemaakt om de BRT bestanden van het bestandssysteem in de database te kunnen laden.
 
-Om de bestanden in te laden, kunt u de .gml bestanden op het bestandssysteem plaatsen. Op dit moment staan de namen van de submappen vast:
+Om de bestanden in te laden, moet u de .gml bestanden op het bestandssysteem plaatsen. Op dit moment staan de namen van de submappen vast:
 * TopNL  
   * Top10NL
   * Top50NL
   * Top100NL
   * Top250NL
 
-**NB** deze directorystructuur staat op de applicatie server, bijvoorbeeld onder `/mnt/data/Documents` met daaronder de `TopNL` directory en daaronder de verschillende schaal directories, de namen zijn case-sensitive.
+**NB** deze directorystructuur moet op de applicatie server aangemaakt worden, bijvoorbeeld onder `/mnt/data/Documents` met daaronder de `TopNL` directory en daaronder de verschillende schaal directories, de namen zijn case-sensitive.
 
 Bij het aanmaken van een nieuw TopNLScannerProces proces in de BRMO dient de scan directory te worden ingevuld. (In geval van bovenstaande voorbeeld is dat `/mnt/data/Documents/TopNL`) 
 Verder kunnen (optioneel) een label en een cron expressie worden gegeven.
