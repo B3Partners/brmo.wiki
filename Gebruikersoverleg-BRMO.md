@@ -15,4 +15,4 @@
 * [Verslag gebruikersoverleg BRMO 1-7-2015](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-30-5-2017)
 
 
-**Het volgende overleg vindt plaats op 19-2-2019 bij BIJ12 van 10:30u tot 15:00u:**
+**Het volgende overleg vindt plaats op 19-2-2019 bij BIJ12 van 10:30u tot 15:00u**
