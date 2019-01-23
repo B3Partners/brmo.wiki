@@ -52,3 +52,19 @@ Afwezig:
 # 1. Opening
 Chris  opent  de  vergadering  en  heet  de  aanwezigen  welkom. 
 Cas Callaars neemt  voor het eerst deel aan het BRMO overleg. Hij stelt zich voor: Cas werkt bij de Provincie Noord-Brabant als ETL ontwikkelaar op de afdeling geo-informatie.
+
+# a. vaststellen agenda
+De agenda wordt vastgesteld met de toevoeging van het onderwerp ‘Verbetering van de basisviews in de applicatie’- bevindingen van Provincie Limburg.
+
+# b. verslag vorig overleg
+Het verslag van vorig keer wordt goedgekeurd.
+
+# 2. Data kwaliteit
+
+# 3. Release 1.6.1 en 1.6.2
+
+# 4. Informatie over (aankomende) releases
+
+# 5. Voortgang/aandachtspunten implementatie
+
+# 6. Rondvraag
