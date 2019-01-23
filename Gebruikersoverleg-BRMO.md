@@ -15,46 +15,4 @@
 * [Verslag gebruikersoverleg BRMO 1-7-2015](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-30-5-2017)
 
 
-**Het volgende overleg vindt plaats op 27 november 2018 bij BIJ12 van 10:30u tot 15:00u:**
-
-# Agenda BRMO-gebruikersoverleg:
-
-1.  Opening
- a. vaststellen agenda
- b. verslag vorig overleg
-
-2. Data kwaliteit
-
-3. Releases 1.6.1 en 1.6.2
-
-4. Informatie over (aankomende) releases
- 
-5. Voortgang/aandachtspunten implementatie
-
-6. Rondvraag
-
-
-
-_Pauze (Lunch) 12.30 - 13.00 uur_
-
- 
-
-
-
-# Agenda Flamingo-gebruikersoverleg:
-
- 
-
-1. Opening en vaststellen agenda
-
-2. Verslag vorig overleg
-
-3. Toekomst plannen Flamingo/Road map
-
-4. Actiepunten
-
-5. Sluiting
-
-
-
-
+**Het volgende overleg vindt plaats op 19-2-2019 bij BIJ12 van 10:30u tot 15:00u:**
