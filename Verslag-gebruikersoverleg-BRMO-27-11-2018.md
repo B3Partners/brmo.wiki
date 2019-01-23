@@ -48,3 +48,7 @@ Afwezig:
     • Edwin van Vugt (Waterschap De Dommel)
     • Mark Wolters (Veiligheidsregio Limburg-Noord)
     • Aart Allemekinders (Provincie Zeeland)
+
+# 1. Opening
+Chris  opent  de  vergadering  en  heet  de  aanwezigen  welkom. 
+Cas Callaars neemt  voor het eerst deel aan het BRMO overleg. Hij stelt zich voor: Cas werkt bij de Provincie Noord-Brabant als ETL ontwikkelaar op de afdeling geo-informatie.
