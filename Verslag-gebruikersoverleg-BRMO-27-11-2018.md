@@ -3,6 +3,7 @@ BRMO en Flamingo overleg, 27 november 2018
 Leidseveer 2, Utrecht (BIJ12)
 
 Aanwezig:
+
     • Margot Quist (Gemeente Gouda)
     • Reinier van den Anker (Provincie Overijssel)
     • Reinder Hoekstra (Provincie Overijssel)
@@ -23,6 +24,7 @@ Aanwezig:
     • Dianne van Eijndhoven (Waterschap De Dommel)
 
 Afwezig:
+
     • Wim Kosten (Provincie Zeeland)
     • Jos Backus (Waterschap De Dommel)
     • Jeroen Rijkse (Gemeente Gouda)
