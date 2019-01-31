@@ -1,6 +1,10 @@
 Middels onderstaande functies kunnen bepaalde onderhouds taken uitgevoerd worden. 
 
+Toegang tot deze functies gaat via de knop "Geavanceerde functies" op de berichten pagina.
+
 **Let op:** _Willekeurig gebruik kan leiden tot gegevensverlies._
+
+![overzicht Geavanceerde functies pagina](Geavanceerde-functies1.png)
 
 * [[Exporteren BRK mutaties]]
 * [[Repareren BRK mutaties]]
