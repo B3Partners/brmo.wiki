@@ -1,4 +1,4 @@
-Het BGTLightOphaalProces proces wordt gebruikt om [BGT GML Light downloads](https://www.pdok.nl/nl/producten/pdok-downloads/download-basisregistratie-grootschalige-topografie) 
+Het BGTLightOphaalProces proces wordt gebruikt om [BGT GML Light downloads](https://www.pdok.nl/downloads?articleid=1948972#7eedc55878c2562e833f17344aa78cf5) 
 te downloaden naar een directory op het bestandsysteem en in de staging database te laden.
 
 De in het verleden door PDOK gehoste grid datafile bestaat niet meer, een gereconstrueerde versie is beschikbaar op de url `http://files.b3p.nl/brmo/bgt/tileinfo.geojson`
