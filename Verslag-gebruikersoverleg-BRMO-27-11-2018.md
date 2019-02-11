@@ -157,3 +157,19 @@ Antwoord Kees-Jan: Ja,het is mogelijk, wordt teruggekoppeld
 Opties: geavanceerde opties- kaart selecteren die als bronkaart wordt gebruikt= deze optie toepassen
 
 Aangezien dit onderwerp te abstract is voor de aanwezigen, wordt een voorbeeld viewer getoond:
+
+https://flamingo4.b3p.nl/viewer/app/Solparc-BAG/v1
+
+stap 1 – kies kaartlaag. Gebruik de standaardopties om het ruimtelijk filter toe te passen op één kaartlaag (bijv. het tekenen van een vrije vorm). Daarnaast is er een knop ‘geavanceerde functies’, waarmee het mogelijk wordt om een gefilterde kaartlaag A te gebruiken om gegevens in kaartlaag B te filteren.
+
+Versimpelen heeft zeker toegevoegde waarde (op dit moment wordt deze niet gebruikt aangezien dit gebruikersonvriendelijk is). In de Flamingo gebruikers groep bespreken? En misschien gezamenlijk betalen? (oude gaat uit, alleen nieuwe makkelijke manier wordt gebruikt) Met afbeeldingen wordt dit bij het volgende overleg verder toegelicht.
+
+– Contextinformatie/filters
+
+Het is nu niet altijd duidelijk of er bij een kaartlaag contextinformatie getoond kan worden, of filters gebruikt kunnen worden. Voor het tonen van de opties bij een kaartlaag, zou er een algemeen icoon getoond kunnen worden (bijvoorbeeld om te verduidelijken dat er een legenda is, contextinformatie, Filters, Attributen, Transparantie). Ook zouden we kunnen proberen het filter tabblad op te laten lichten bij het activeren van een kaartlaag met filteropties.
+
+Andere besproken opties zijn:
+    • – klein dropdown achter plaatsen? (puntjes)
+    • – puntjes kleur geven? (om aan te geven of er iets in zit?), 2 stippen 2 kleuren (context aanwezig?)
+    • Een algemeen “i”-tje tonen bij een kaartlaag als er meer opties beschikbaar zijn
+    • Het huidige icoontje voor een legenda in de TOC aanpassen en bij openklappen in text de verschillende opties tonen. Het icoontje voor de legenda wordt dan standaard gebruikt, maar krijgt een toevoeging in de vorm van een “i”-tje als er meer informatie getoond kan worden
