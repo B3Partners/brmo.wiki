@@ -46,6 +46,7 @@ Opmerking Gouda: BRP kan gebruikt worden (bij de gemeentes) als aanvulling voor 
 Opmerking Limburg: wat is nu precies het probleem? Hoe actueel zijn de gegevens? (er is geen datum aan gekoppeld), de juistheid van de gegevens in BRMO is belangrijkst. B3P: principieel is het koppelen van datum niet mogelijk; is misschien metadata een optie? Basis view sets (met technische omschrijving volgens NL standaarden)
 Is datamodel te vinden op Github? Chris zal dit uitzoeken (metadata conform Geo Novum vind je hier niet in)
 Wat doet de Provincie Drenthe met het uitkomst van dit onderzoek (rapport)? Actie wordt uitgezet.
+
 Waarom heeft Drenthe dit onderzoek laten uitvoeren? Omdat ze de juistheid van de data willen weten, en wat de oorzaak is van de afwijkingen.
 Actie: standaard mechanisme (voor check) ontwerpen om controle te kunnen uitvoeren
 
