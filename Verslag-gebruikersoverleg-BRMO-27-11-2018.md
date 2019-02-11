@@ -90,6 +90,11 @@ Youri stuurt de gebruikte query’s naar Chris, hij zorgt voor de verspreiding
 
 # 3. Release 1.6.1 en 1.6.2
 
+- Vullen van (comfort) adres gegevens uit BRK in subject tabel 
+- Verbeteren/versnellen van de materialized views 
+- Beter vullen van automatisch_proces in laadproces tabel 
+- Ondersteuning voor het laden van "Stadsdeel" uit BGT light GML 
+
 # 4. Informatie over (aankomende) releases
 
 # 5. Voortgang/aandachtspunten implementatie
