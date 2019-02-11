@@ -141,3 +141,19 @@ Mogelijk: tabblad 1 bevat de hoofdfeatures, tabblad 2, 3, 4, etc. de related fea
 
 Openstaande vraag van Limburg: welke versie GML? (email hierover doorgestuurd naar B3P), hoeveel uur gaat dit kosten en  Is het mogelijk? 
 Antwoord Kees-Jan: Ja,het is mogelijk, wordt teruggekoppeld
+
+– Printstylesheets A1 en A2 komen in 5.4.x
+
+– Halo rond  waardes ‘meet oppervlakte’ en ‘meet lengte’ (bij het printer max.10 kolommen, andere aantallen (meer/minder) zijn pas zichtbaar op de print.
+
+– Attributen meeprinten: kolommen vallen niet meer van pagina af (nu: max 10 kolommen)
+
+– Spatial filter versimpelen
+    • Biedt 2 opties om te filteren aan, toon opties achter ‘filteren op basis van andere kaartlaag’ pas na expliciet selecteren. 
+    • Objecten uit de ‘bronkaartlaag’ worden geselecteerd/gedeselecteerd door te klikken.
+    • Significante aanpassing van het Spatial Filter, kost 24 uur. 
+    • Is hier animo voor?
+
+Opties: geavanceerde opties- kaart selecteren die als bronkaart wordt gebruikt= deze optie toepassen
+
+Aangezien dit onderwerp te abstract is voor de aanwezigen, wordt een voorbeeld viewer getoond:
