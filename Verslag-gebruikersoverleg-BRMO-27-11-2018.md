@@ -36,6 +36,8 @@ De agenda wordt vastgesteld met de toevoeging van het onderwerp ‘Verbetering v
 Het verslag van vorig keer wordt goedgekeurd.
 
 # 2. Data kwaliteit
+Provincie Drenthe heeft het bedrijf ITCG ingezet om de juistheid van de datasets te onderzoeken. ITCG heeft een speciale tooling hiervoor. Zij hebben samen met B3Partners (obv steekproef) afwijkingen in BR geconstateerd. De vraag is: hoe hiermee om te gaan?
+
 
 # 3. Release 1.6.1 en 1.6.2
 
