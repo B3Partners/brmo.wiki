@@ -121,3 +121,10 @@ Zeeland: lengte kolom – limiet stellen? Wel zin? (wel om aan te geven wat je v
 # 6. Rondvraag
 
 Rapport van Drenthe en de script’s van Youri wordt toegezonden naar de gebruikers.
+
+
+# FLAMINGO OVERLEG
+
+# 1.Opening en vaststellen agenda
+
+Kees- Jan opent de vergadering en heet de aanwezigen welkom. De agenda wordt ongewijzigd vastgesteld.
