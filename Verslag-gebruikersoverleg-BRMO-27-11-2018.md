@@ -97,6 +97,16 @@ Youri stuurt de gebruikte query’s naar Chris, hij zorgt voor de verspreiding
 
 # 4. Informatie over (aankomende) releases
 
+Versie 2.0:
+
+- ondersteuning voor de nieuwe versie van het GDS2 koppelvlak 
+- refactoring en vereenvoudiging van resterende views voor bv NHR
+- Update van de handleiding
+- Laatste verwerkingen van datakwaliteitsonderzoek Drenthe
+- Update voor gemeente indeling 2019
+
+WOZ komt er pas later in, eerst BRP
+
 # 5. Voortgang/aandachtspunten implementatie
 
 # 6. Rondvraag
