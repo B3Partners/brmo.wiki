@@ -119,3 +119,5 @@ Wetterskip Fryslan: heeft een email van Kadaster (Probleem mutatieberichten BRK 
 Zeeland: lengte kolom – limiet stellen? Wel zin? (wel om aan te geven wat je verwacht) ; onbeperkt zetten?B3P kreeg melding (nieuwe datamodel)- door testomgeving wordt gehaald- maar (lengte kolom) stond niet in de test dataset.
 
 # 6. Rondvraag
+
+Rapport van Drenthe en de script’s van Youri wordt toegezonden naar de gebruikers.
