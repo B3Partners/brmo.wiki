@@ -54,6 +54,26 @@ KvK heeft geen budget voor het uitzoeken beëindigde vestigingen NHR.
 Op dit moment heeft alleen Drenthe werkende NHR mutaties.
 NHR werkt pas al de KVK mutatie service toegevoegd is.
 
+Bevindingen Provincie Limburg 
+
+Youri heeft samen met zijn collega Else van Schaijk  het volgende lijstje samengesteld met bevindingen over de huidige basisviews in versie 1.6.1: 
+·         In MB_SUBJECT veld GESLACHTSAAND worden komen drie waarden voor; M, V en 3. Moet die 3 niet vervangen worden door X? Als we kijken naar de BRP dan is hier de categorie ‘Onbekend’ bijgekomen met een aanduiding X. 
+·         In MB_ZR_RECHTH zit een typefout in de kolomnaam OMSCHR_AARD_VERKREGENR_RECHT (er staat een R teveel).
+·         In MB_ZR_RECHTH moet nog gefilterd worden op de NL.KAD.Tenaamstelling (tenaamstelling is een verbijzondering van zakelijk recht, dus als je beide namespaces meeneemt krijg je dubbele noteringen).
+·         In MB_ZR_RECHTH ontbreekt het veld TYPE (perceel of appartementsrecht). Dit veld zou je willen kunnen gebruiken om op type onroerende zaak te filteren.
+·         In de BRMO-views zijn ook appartementsrechten opgenomen, terwijl wij met P8 hebben afgesproken om appartementsrechten niet mee te nemen.
+·         We missen een view waarin unieke onroerende zaken zitten (percelenkaart). Om een view met unieke percelen te genereren moeten we alsnog een view maken wat ten koste gaan van de performance (unieke identifiers voor KOZ of ZR eruit filteren en adresgegevens verbergen).
+·         De view MB_KAD_ONRRND_ZK_ADRES bevat dubbele voorkomens van adressen.
+·         In de view MB_KAD_ONRRND_ZK_ADRES ontbreken de velden LAND, BUITENLANDS_ADRES en POSTADRES.
+·         In de view MB_ZR_RECHTH ontbreken de velden DATUM_INGANG en DATUM_EIND
+·         In de view MB_SUBJECT ontbreekt het veld GEBOORTELAND
+·         Er is geen materialized view beschikbaar voor de kadastrale aantekeningen op een onroerende zaak of op een zakelijk recht.
+Niet alle punten worden besproken. Limburg mist vooral een basis set, kaart met alleen het hoofdadres (=open data) zonder personen die gekoppeld zijn aan de percelen. Oplossing:  B3P gaat kaart maken zonder deze gegevens.
+Ikv AVG rechten (alleen natuurlijk persoon) – B3P maakt splitsing
+Er ontstaat discussie: wanneer wel/niet rechten toekennen? Als je de eigenaren niet hebt ontvangen wat moet je doen? KvK bellen? (Kadaster online is verder/actueler dan BRK). Misschien is het een idee om gezamenlijk een eigenaren kaart af te nemen bij Kadaster (om te kunnen checken), de kosten hiervoor zijn ca. € 148. Reinier zal de eigenaren kaart sturen naar Chris. B3P kan vervolgens check inbouwen obv deze kaart.
+Youri stuurt de gebruikte query’s naar Chris, hij zorgt voor de verspreiding
+
+
 # 3. Release 1.6.1 en 1.6.2
 
 # 4. Informatie over (aankomende) releases
