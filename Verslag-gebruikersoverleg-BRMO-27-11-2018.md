@@ -112,4 +112,10 @@ WOZ komt er pas later in, eerst BRP
 - Upgrade naar versie 1.6 moet goed voorbereid worden vanwege het droppen van views, speciaal maatwerk views
 - Maatwerk views worden vanaf versie 2.0 niet meer ondersteund
 
+Waterschap de Dommel: kreeg een telefoontje van handelsregister met de vraag waarom de mutaties van 2.5 worden opgehaald? Graag de volgende keer blokkeren of weghalen (= actie B3P)
+
+Wetterskip Fryslan: heeft een email van Kadaster (Probleem mutatieberichten BRK Levering ) doorgestuurd. Wanneer B3P meer hierover weet wordt er teruggekoppeld
+
+Zeeland: lengte kolom – limiet stellen? Wel zin? (wel om aan te geven wat je verwacht) ; onbeperkt zetten?B3P kreeg melding (nieuwe datamodel)- door testomgeving wordt gehaald- maar (lengte kolom) stond niet in de test dataset.
+
 # 6. Rondvraag
