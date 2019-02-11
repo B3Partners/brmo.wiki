@@ -125,7 +125,7 @@ Rapport van Drenthe en de script’s van Youri wordt toegezonden naar de gebruik
 
 # FLAMINGO OVERLEG
 
-# 1.Opening en vaststellen agenda
+# 1. Opening en vaststellen agenda
 
 Kees- Jan opent de vergadering en heet de aanwezigen welkom. De agenda wordt ongewijzigd vastgesteld.
 
@@ -135,7 +135,7 @@ Lijst met de openstaande actiepunten wordt besproken:
 
 – Related features downloaden
 
-Mogelijk: tabblad 1 bevat de hoofdfeatures, tabblad 2, 3, 4, etc. de related features incl. sleutel (waarschijnlijk 20 uur) Er zijn  geen partijen die dit wilden financieren
+Mogelijk: tabblad 1 bevat de hoofdfeatures, tabblad 2, 3, 4, etc. de related features incl. sleutel (waarschijnlijk 20 uur) Er waren geen partijen die dit wilden financiëren
 
 – Highlight object: wordt gebouwd in het kader van een opdracht van een klant (komt nog niet in 5.4.x)
 
