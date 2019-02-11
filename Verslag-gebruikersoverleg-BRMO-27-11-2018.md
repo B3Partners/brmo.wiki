@@ -173,3 +173,34 @@ Andere besproken opties zijn:
     • – puntjes kleur geven? (om aan te geven of er iets in zit?), 2 stippen 2 kleuren (context aanwezig?)
     • Een algemeen “i”-tje tonen bij een kaartlaag als er meer opties beschikbaar zijn
     • Het huidige icoontje voor een legenda in de TOC aanpassen en bij openklappen in text de verschillende opties tonen. Het icoontje voor de legenda wordt dan standaard gebruikt, maar krijgt een toevoeging in de vorm van een “i”-tje als er meer informatie getoond kan worden
+
+# 3. Toekomst plannen Flamingo/Road map
+
+Tijdens het vorige overleg werden de tekenfuncties van Flamingo gepresenteerd (auto oppervlakte). B3P wil meer vrijheid krijgen in het ontwikkelen van Flamingo en daarnaast heeft B3P ook internationale ambitie hiermee. B3P heeft besloten om verder te gaan met het ontwikkelen, wel onder eigen naam/eigen jasje. 
+
+Het blijft open source (code blijft op github) maar er komt B3P release bij . B3Partners werkt momenteel aan de nieuwe website. Deze wordt samen met de nieuwe naam de volgende keer gepresenteerd.
+
+Voor de klanten veranderd er feitelijk niks. Maar hoe groter afwijking van ‘’standaard’’ hoe meer support/maatwerk geleverd moet worden; dit zijn dan extra kosten.
+
+Alles komt terug in open source variant voor klant onder B3P label.
+B3P is verantwoordelijk voor support en onderhoud; vergoeding blijft ongewijzigd. Alleen klantspecifieke releases worden in rekening gebracht o.b.v. de echte bouwuren.
+
+Mening/suggesties?: 
+De aanwezigen vinden de stap die B3P neemt logisch (B3P stopt nu veel tijd in community; heeft geen vrijheid…)
+
+–standaard B3P versie (krijgt niet alles, alleen nuttige functies)
+
+Bij de volgende vergadering wordt naam en website getoond.
+
+# 4. Actiepunten
+
+solr inladen met alle coördinaten?
+Grid? Bij handhaving- in zoeker intypen? Toevoegen tool = wens, B3P gaat dit uitzoeken 
+
+– mash up uithalen – actie Kees-Jan
+Reinder: post gres om Flamingo te beheren- onderscheid tabellen – database terugzetten
+Reinder stuurt email naar Chris- wordt uitgezocht en uitkomst op wiki geplaatst
+
+Ruimtelijke plannen- foutmelding, komma scheiding – B3P heeft een oplossing hiervoor, maar is nog niet geïmplementeerd omdat er geen partijen hebben aangegeven dit te willen financieren.
+
+# 5. Sluiting
