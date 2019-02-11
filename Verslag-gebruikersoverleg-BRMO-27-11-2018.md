@@ -190,7 +190,7 @@ De aanwezigen vinden de stap die B3P neemt logisch (B3P stopt nu veel tijd in co
 
 –standaard B3P versie (krijgt niet alles, alleen nuttige functies)
 
-Bij de volgende vergadering wordt naam en website getoond.
+Bij de volgende vergadering wordt de naam/website getoond.
 
 # 4. Actiepunten
 
