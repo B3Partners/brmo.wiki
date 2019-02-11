@@ -54,7 +54,7 @@ KvK heeft geen budget voor het uitzoeken beëindigde vestigingen NHR.
 Op dit moment heeft alleen Drenthe werkende NHR mutaties.
 NHR werkt pas al de KVK mutatie service toegevoegd is.
 
-Bevindingen Provincie Limburg 
+# Bevindingen Provincie Limburg 
 
 Youri heeft samen met zijn collega Else van Schaijk  het volgende lijstje samengesteld met bevindingen over de huidige basisviews in versie 1.6.1: 
 ·         In MB_SUBJECT veld GESLACHTSAAND worden komen drie waarden voor; M, V en 3. Moet die 3 niet vervangen worden door X? Als we kijken naar de BRP dan is hier de categorie ‘Onbekend’ bijgekomen met een aanduiding X. 
