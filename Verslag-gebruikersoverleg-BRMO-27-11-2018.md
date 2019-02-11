@@ -109,4 +109,7 @@ WOZ komt er pas later in, eerst BRP
 
 # 5. Voortgang/aandachtspunten implementatie
 
+- Upgrade naar versie 1.6 moet goed voorbereid worden vanwege het droppen van views, speciaal maatwerk views
+- Maatwerk views worden vanaf versie 2.0 niet meer ondersteund
+
 # 6. Rondvraag
