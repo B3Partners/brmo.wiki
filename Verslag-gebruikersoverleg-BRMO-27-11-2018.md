@@ -198,6 +198,7 @@ solr inladen met alle coördinaten?
 Grid? Bij handhaving- in zoeker intypen? Toevoegen tool = wens, B3P gaat dit uitzoeken 
 
 – mash up uithalen – actie Kees-Jan
+
 Reinder: post gres om Flamingo te beheren- onderscheid tabellen – database terugzetten
 Reinder stuurt email naar Chris- wordt uitgezocht en uitkomst op wiki geplaatst
 
