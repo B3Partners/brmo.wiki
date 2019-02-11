@@ -23,31 +23,7 @@ Aanwezig:
     • Dennis Flikweert (Gemeente Goeree-Overflakkee)
     • Dianne van Eijndhoven (Waterschap De Dommel)
 
-Afwezig:
 
-    • Wim Kosten (Provincie Zeeland)
-    • Jos Backus (Waterschap De Dommel)
-    • Jeroen Rijkse (Gemeente Gouda)
-    • Rinny van der Meulen (Provincie Overijssel)
-    • Marco van Antwerpen (Provincie Zeeland)
-    • Guust Vriends (Provincie Noord-Brabant)
-    • Boudewijn de Hoop (Omgevingsdienst Rivierenland)
-    • Ed van der Linden (Gemeente Vlaardingen)
-    • Karel van Buul (Provincie Gelderland)
-    • Maaike Bos (Provincie Drenthe)
-    • Ali Raziei (Provincie Noord-Brabant)
-    • Herbert van Hulten (Gemeente Vlaardingen)
-    • André Weijmer (Provincie Overijssel)
-    • Carel Stortelder (Provincie Gelderland)
-    • Maarten Berkhout (Gemeente Midden-Delfland)
-    • Corné Hogerheijde (Provincie Drenthe)
-    • Marieke de Jong (Provincie Flevoland)
-    • Rika Rijnberg (Provincie Drenthe)
-    • Jacques Zeguers (Provincie Limburg)
-    • Mario van Wanrooij (Veiligheidsregio Limburg-Noord)
-    • Edwin van Vugt (Waterschap De Dommel)
-    • Mark Wolters (Veiligheidsregio Limburg-Noord)
-    • Aart Allemekinders (Provincie Zeeland)
 
 # 1. Opening
 Chris  opent  de  vergadering  en  heet  de  aanwezigen  welkom. 
