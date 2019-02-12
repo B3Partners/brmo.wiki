@@ -39,6 +39,7 @@ Het verslag van vorig keer wordt goedgekeurd.
 Provincie Drenthe heeft het bedrijf ITCG ingezet om de juistheid van de datasets te onderzoeken. ITCG heeft een speciale tooling hiervoor. Zij hebben samen met B3Partners (obv steekproef) afwijkingen in BR geconstateerd. De vraag is: hoe hiermee om te gaan?
 
 Rapport Drenthe: zie presentatie als bijlage
+[bijlage](http://files.b3p.nl/BRMO-overleg-27-11-2018.pdf)
 
 Vragen/Antwoorden: 
 Is het gebruik van de authentieke/niet authentieke gegevens meegenomen in dit onderzoek? Nee, want provincie Drenthe beschikt niet over deze gegevens. Er wordt waarschijnlijk nog een keer onderzoek gedaan waarin deze data wel wordt meegenomen. 
