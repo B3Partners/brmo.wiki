@@ -9,10 +9,10 @@ beschikbare kolommen:
 * voorvoegsel: -     
 * voornamen: -     
 * aand_naamgebruik:        
-- E (= Eigen geslachtsnaam)        
-- N (=Geslachtsnaam echtgenoot/geregistreerd partner na eigen geslachtsnaam)        
-- P (= Geslachtsnaam echtgenoot/geregistreerd partner)        
-- V (= Geslachtsnaam evhtgenoot/geregistreerd partner voor eigen geslachtsnaam)        
+  - E (= Eigen geslachtsnaam)        
+  - N (=Geslachtsnaam echtgenoot/geregistreerd partner na eigen geslachtsnaam)        
+  - P (= Geslachtsnaam echtgenoot/geregistreerd partner)        
+  - V (= Geslachtsnaam evhtgenoot/geregistreerd partner voor eigen geslachtsnaam)        
 * geslachtsaand: M/V/X  
 * naam: samengestelde naam bruikbaar voor natuurlijke en niet-natuurlijke subjecten
 * woonadres: meegeleverd adres buiten BAG koppeling om      
