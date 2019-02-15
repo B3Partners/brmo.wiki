@@ -63,6 +63,8 @@ SELECT
         THEN 'M'::CHARACTER VARYING(1)
         WHEN ((np.geslachtsaand)::text = '2'::text)
         THEN 'V'::CHARACTER VARYING(1)
+        WHEN ((np.geslachtsaand)::text = '3'::text)
+        THEN 'X'::CHARACTER VARYING(1)
         ELSE np.geslachtsaand
     END AS geslachtsaand,
     CASE
@@ -121,12 +123,12 @@ SELECT
         THEN '0001-01-01'::VARCHAR(10)
         ELSE NULL::VARCHAR(10)
     END                   AS overlijdensdatum,
-    inp.bsn,
+    inp.bsn::INTEGER,
     nnp.naam AS organisatie_naam,
     innp.rechtsvorm,
     innp.statutaire_zetel,
-    innp.rsin,
-    s.kvk_nummer
+    innp.rsin::INTEGER,
+    s.kvk_nummer::INTEGER
 FROM
     (((((subject s
 LEFT JOIN
