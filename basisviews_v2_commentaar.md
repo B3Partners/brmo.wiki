@@ -1,3 +1,6 @@
+Ten bate van versie 2.1 is het commentaar verwerkt dat in ticket #615 wordt beschreven.
+https://github.com/B3Partners/brmo/issues/615
+
 Behandelde opmerkingen:
 * **Archieftabellen zijn beperkt meegenomen, suggesties zijn welkom.**
 * datumvelden in de v2 views zijn allemaal omgezet naar Date kolomtype.
