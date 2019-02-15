@@ -182,7 +182,9 @@ CREATE OR REPLACE VIEW
     (
         objectid,
         na_identif,
+        na_status,
         begin_geldigheid,
+        begin_geldigheid_datum,
         gemeente,
         woonplaats,
         straatnaam,
@@ -197,6 +199,7 @@ CREATE OR REPLACE VIEW
 SELECT
     (row_number() OVER ())::INTEGER                            AS objectid,
     na.sc_identif                                              AS na_identif,
+    na.status                                             		 AS na_status,
     (CASE
         WHEN position('-' IN addrobj.dat_beg_geldh) = 5
         THEN addrobj.dat_beg_geldh
@@ -205,6 +208,11 @@ SELECT
           	substring(addrobj.dat_beg_geldh,5,2) || '-' || 
           	substring(addrobj.dat_beg_geldh,7,2)       
     END)::CHARACTER VARYING(10) AS begin_geldigheid,
+    CASE
+        WHEN position('-' IN addrobj.dat_beg_geldh) = 5
+        THEN to_date(addrobj.dat_beg_geldh, 'YYYY-MM-DD'::text)
+        ELSE to_date(addrobj.dat_beg_geldh, 'YYYYMMDDHH24MISSUS'::text)
+    END AS begin_geldigheid_datum,
     gem.naam                                                   AS gemeente,
     CASE
         WHEN (addrobj.fk_6wpl_identif IS NOT NULL)
@@ -219,13 +227,13 @@ SELECT
         ELSE wp.naam
     END                  AS woonplaats,
     geor.naam_openb_rmte AS straatnaam,
-    addrobj.huinummer    AS huisnummer,
+    addrobj.huinummer::INTEGER    AS huisnummer,
     addrobj.huisletter,
     addrobj.huinummertoevoeging AS huisnummer_toev,
     addrobj.postcode,
     geor.identifcode as geor_identif,
     wp.identif as wpl_identif,
-    gem.code as gem_code
+    gem.code::INTEGER  as gem_code
 FROM
     (((((nummeraand na
 LEFT JOIN
