@@ -110,6 +110,9 @@ Hiernaast zijn materialized views met indices gemaakt. De definitie komt exact o
 * mb_zr_rechth
 * mb_vestg_naam (moet nog aangemaakt worden)
 
+Hiernaast bestaat een materialized view welke geen bijbehorende gewone view heeft. Dit is de percelkaart: 
+* mb_percelenkaart
+
 Bij het verversen van de materialized views dient er vanaf versie 1.6.2 rekening te worden gehouden met het feit dat een aantal views putten uit andere materialized views. Het gaat om de volgende:
 
 1. mb_benoemd_obj_adres
