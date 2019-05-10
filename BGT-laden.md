@@ -29,7 +29,22 @@ Dir "D:\brmo-service-data\bgtlight" -r -include @("*.zip") | % { & $7z t $_ -r}
 ```
 
 ### ophaal scripts
-**TODO**
+
+```ps1
+#
+# powershell script om kaartbladen op te halen bij pdok.
+#  - pas de doel directory $dest aan
+#  - pas de kaartbladen aan
+#
+$dest        = "/tmp/BGT"
+$kaartbladen = @(27264, 14028)
+
+
+ForEach ($kaartblad in $kaartbladen) {
+    Write-Host "ophalen bgt light blad $kaartblad"
+    Invoke-WebRequest -Uri "https://downloads.pdok.nl/service/extract.zip?extractname=bgt&extractset=gmllight&excludedtypes=plaatsbepalingspunt&history=true&tiles=%7B%22layers%22%3A%5B%7B%22aggregateLevel%22%3A0%2C%22codes%22%3A%5B$kaartblad%5D%7D%5D%7D" -OutFile "$dest/BGTlight-$kaartblad.zip" -TimeoutSec 60 -UserAgent "bgt-client"
+}
+```
 
 ## transformeren
 Nadat een set zipfiles is geladen in de staging omgeving kunnen deze middels de **Laadprocessen** pagina worden getransformeerd naar het RSGBBGT schema. Om te transformeren worden alle laadprocessen geselecteerd en vervolgens middels de knop "Selectie transformeren naar RSGB" of de knop "Selectie versneld transformeren naar RSGB (alleen stand)" getransformeerd.
