@@ -37,8 +37,10 @@ Dir "D:\brmo-service-data\bgtlight" -r -include @("*.zip") | % { & $7z t $_ -r}
 #  - pas de kaartbladen aan
 #
 $dest        = "/tmp/BGT"
-$kaartbladen = @(27264, 14028)
+$kaartbladen = @(27264, 14028, 14029)
 
+Write-Host "Aanmaken doel directory structuur"
+New-Item -Force -ItemType "Directory" -Path "$dest"
 
 ForEach ($kaartblad in $kaartbladen) {
     Write-Host "ophalen bgt light blad $kaartblad"
