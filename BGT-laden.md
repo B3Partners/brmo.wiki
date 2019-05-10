@@ -11,6 +11,26 @@ Er staat een [procedure beschreven](BGTLightOphaalProces#grid-ids-bepalen-met-qg
 
 **NB** de zipfiles dienen beschikbaar te blijven totdat ze getransformeerd zijn, in tegenstelling to de bericht georienteerde basisregistraties wordt deze data niet in de staging database gezet, er wordt alleen een laadproces record aangemaakt.
 
+### zipfiles valideren
+De download site van PDOk is niet erg robuust, er komt nog wel eens een gemangelde zipfile uit. Om zipefile te valideren kun je onderstaande scripts gebruiken.
+
+met bash:
+```bash
+#/bin/bash
+find /mnt/tera1/klant-data/bgtlight -type f -iname '*.zip' -exec zip -T {} \;
+find /mnt/tera1/klant-data/bgtlight -type f -iname '*.zip' -exec unzip -t {} \;
+```
+
+Powershell+7zip
+
+```ps1
+$7z = "D:\Program Files\7-Zip\7z"
+Dir "D:\brmo-service-data\bgtlight" -r -include @("*.zip") | % { & $7z t $_ -r}
+```
+
+### ophaal scripts
+**TODO**
+
 ## transformeren
 Nadat een set zipfiles is geladen in de staging omgeving kunnen deze middels de **Laadprocessen** pagina worden getransformeerd naar het RSGBBGT schema. Om te transformeren worden alle laadprocessen geselecteerd en vervolgens middels de knop "Selectie transformeren naar RSGB" of de knop "Selectie versneld transformeren naar RSGB (alleen stand)" getransformeerd.
 Het is ook mogelijk om een [[LaadprocesTransformatieUitvoeren]] in te regelen om dit te doen.
