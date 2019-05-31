@@ -1,3 +1,5 @@
+* [Nieuwsbrief BRMO 31-05-2019](https://github.com/B3Partners/brmo/wiki/Nieuwsbrief-BRMO-31-05-2019)
+* [Verslag gebruikersoverleg BRMO 19-02-2019](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-19-02-2019)
 * [Verslag gebruikersoverleg BRMO 27-11-2018](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-27-11-2018)
 * [Verslag gebruikersoverleg BRMO 4-9-2018](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-4-9-2018)
 * [Verslag gebruikersoverleg BRMO 29-5-2018](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-29-5-2018)
@@ -15,4 +17,4 @@
 * [Verslag gebruikersoverleg BRMO 1-7-2015](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-30-5-2017)
 
 
-**Het volgende overleg vindt plaats op 19-2-2019 bij BIJ12 van 10:30u tot 15:00u**
+**Het volgende overleg vindt plaats op 3-9-2019 bij BIJ12 van 10:30u tot 15:00u**
