@@ -46,12 +46,12 @@ Bij problemen wilt u kunnen zoeken naar oorzaken, onder de motorkap van het voer
 
 ## dagelijks beheer en troubleshooting
 
-Aangezien iedere configuratie anders is geven we hierslechts een paar generieke aanwijzingen. 
-De details zijn volkomen afhankelijk van de geladen basis registraties en mechanismes.
+Aangezien iedere configuratie anders is geven we hier slechts een paar generieke aanwijzingen. 
+De details zijn volkomen afhankelijk van de geladen basis registraties en mechanismes waarmee dat is gedaan.
 
 ### status checks
 De belangrijkste indicatie voor de gezondheid van het systeem is de status van de berichten. 
-Berichten zullen in eerste instantie binnenkomen met een STAGING_OK status waarna ze verder verwerkt worden. 
+Berichten zullen in eerste instantie binnenkomen met een `STAGING_OK` status waarna ze verder verwerkt worden. 
 Gebruik hiervoor het [[BerichtstatusRapport]], eventueel in combinatie met de [[MailRapportage]].
 
 Als er iets mis is dan zal het aantal xxxxx_NOK berichten sterk groeien.
@@ -65,7 +65,7 @@ bekijk regelmatig de logfile van de applicatie
 Via de berichten en/of laadprocessen pagina kan per bericht/laadproces de log worden bekeken. 
 Initieel zal deze veelal de inhoud "undefined" hebben, het veld wordt gevuld tijdens verder verwerking.
 Het is mogelijk om de kolommen te filteren op soort en status, op zeker moment zal de database echter 
-dermate groot (en traag) worden dat er timeouts optreden, in dat geval moet je uitwijken naar een SQL tool. 
+dermate groot (en traag) worden dat er timeouts optreden, in dat geval is het zaak uit te wijken naar een SQL tool. 
 
 ### berichten opzoeken in de database
 Berichten worden geidentificeerd aan de hand van hun `object_ref` de natuurlijke sleutel van het object uit de basis registratie 
@@ -73,7 +73,7 @@ Vanwege de AVG wordt BSN niet gebruikt als sleutel, daar wordt een hash van de n
 
 ### opschonen staging database
 
-Middels de Geavanceerde functies kan er databeheer worden geplaagd op de staging database, over het algemeen is het zo dat het onverstandig is om BRK berichten te beheren (dus BRK niet archiveren of opschonen) Voor de BAG is het voor de meeste omgevingen wel zinvol.
+Middels de Geavanceerde functies kan er databeheer worden gepleegd op de staging database, over het algemeen is het zo dat het onverstandig is om BRK berichten te beheren met deze processen (dus BRK niet archiveren of opschonen) Voor de BAG is het voor de meeste omgevingen wel zinvol.
 
 ### bijwerken woonplaats/gemeente koppeling
-Gemeenten zijn geen onderdeel van de BAG daarom moet de woonplaats/gemeente koppeling met de hand worden bijgewerkt. Dit gaat met behulp van de sql procedure `201_update_wnplts_gemcode.sql` welke voor de verschillende database omgevingen te vinden is in: https://github.com/B3Partners/brmo/tree/master/datamodel/utility_scripts Het script wordt periodiek bijgewerkt aan de hand van de koppeltabel die Kadaster verstrekt (zie: https://www.kadaster.nl/bag-woonplaatscodes)
+Gemeenten zijn geen onderdeel van de BAG daarom moet de woonplaats/gemeente koppeling met de hand worden bijgewerkt. Dit gaat met behulp van de sql procedure `201_update_wnplts_gemcode.sql` welke voor de verschillende database omgevingen te vinden is in: https://github.com/B3Partners/brmo/tree/master/datamodel/utility_scripts Het script wordt periodiek bijgewerkt aan de hand van de koppeltabel die Kadaster verstrekt (zie: https://www.kadaster.nl/bag-woonplaatscodes) deze wordt tenmiste eenmaal per jaar bijgewerkt.
