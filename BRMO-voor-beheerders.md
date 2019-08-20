@@ -31,7 +31,7 @@ Geavanceerde functies hebben betrekking op beheer van de staging database. (expo
 
 ### snelle updates
 
-Te gebruiken bij fouten in data model of transformatie. Doel is om deel vd berichten nog eens te transformeren, veelal zal in de upgrade instructies vermeld worden als dit gedaan dient te worden..
+Te gebruiken bij aanpassingen van het data model of transformatie, bijvoorbeeld als onderdeel van een versie upgrade. Doel is om een deel van de berichten nog eens te transformeren, veelal zal in de upgrade instructies vermeld worden als dit gedaan dient te worden.
 
 [Overzicht snelle updates](https://github.com/B3Partners/brmo/wiki/Snelle-updates)
 
