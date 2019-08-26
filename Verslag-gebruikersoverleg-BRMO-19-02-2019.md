@@ -28,3 +28,31 @@ Aanwezig:
     • Josje Nijenhuis(Omgevingsdienst Rivierenland)
     • Ali Akdag (Agel)
     • Anton Vissers (Agel)
+# Agenda BRMO-gebruikersoverleg:
+
+# 1. Opening
+
+# 2. Aanpassingen basisviews obv feedback
+
+# 3. Kansen voor gezamenlijke ontwikkeling
+
+# 4. Informatie over (aankomnde) releases
+
+# 5. Actiepunten
+
+# Agenda Flamingo-gebruikersoverleg:
+
+# 1. Opening en vaststellen agenda
+
+# 2. Verslag vorig overleg
+
+# 3. Lancering en uitleg Tailormap
+
+# 4. Technische informatie
+
+# 5. Informatie over (aankomende) releases
+
+# 6. Actiepunten
+
+# 7. Sluiting
+
