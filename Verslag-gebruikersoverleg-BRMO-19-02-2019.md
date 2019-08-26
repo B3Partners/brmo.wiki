@@ -31,6 +31,16 @@ Aanwezig:
 # Agenda BRMO-gebruikersoverleg:
 
 # 1. Opening
+Chris opent de vergadering en heet de aanwezigen welkom. 
+Josje Nijenhuis en Rika Rijnberg nemen voor het eerst deel aan het BRMO overleg. Zij stellen zich voor: Josje werkt bij de Omgevingsdienst Rivierenland als functioneel applicatiebeheerder. Rika werkt bij de Provincie Drenthe als GIS-analist.
+
+ a. vaststellen agenda 
+
+De agenda wordt vastgesteld met de toevoeging van het onderwerp ‘status P8’ (dit wordt besproken bij punt 5, Actiepunten)
+
+ b. verslag vorig overleg 
+
+Het verslag van vorig keer wordt goedgekeurd.
 
 # 2. Aanpassingen basisviews obv feedback
 
