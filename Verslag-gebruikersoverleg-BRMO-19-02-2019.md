@@ -260,6 +260,7 @@ Tailormap is de voortzetting van Flamingo= product op basis van Flamingo.
 2 belangrijkste verschillen tussen Flamingo en Tailormap:
 
 – Tailormap is internationaal
+
 – Tailormap is altijd met onderhoud
 
 (Verbeterde testen en documentatie, introductie van nieuwe onderdelen/functies)
