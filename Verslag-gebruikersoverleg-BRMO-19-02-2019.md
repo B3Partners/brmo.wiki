@@ -258,6 +258,7 @@ De demo op de nieuwe website www.tailormap.nl wordt gedemonstreerd.
 Tailormap is de voortzetting van Flamingo= product op basis van Flamingo.
 
 2 belangrijkste verschillen tussen Flamingo en Tailormap:
+
 – Tailormap is internationaal
 – Tailormap is altijd met onderhoud
 
@@ -270,9 +271,13 @@ Vraag Gouda: waar staat het woord “Tailor” voor in de naam? Tailor betekent 
 Er zijn 3 verschillende versies:
 
 ● Tailormap On-premise Edition
+
 ● Tailormap SaaS Edition
+
 ● Tailormap Enterprise Edition
-+ ● Community Edition Flamingo GeoCMS (zoals bestaand)
+
+
+plus ● Community Edition Flamingo GeoCMS (zoals bestaand)
 
 zie ook presentatie 
 
@@ -290,9 +295,53 @@ Veranderingen (extra functionaliteiten) in Tailormap worden ook aan Flamingo toe
 
 # 4. Technische informatie
 
+a. verbeterde tekencomponent
+
+Vanaf 15 februari zit in 5.3.10
+deze heeft meer mogelijkheden (lijn diktes, lijn type, punt object)
+Momenteel zijn we bezig met versie 5.4 (stabiele versie). Alle extra functionaliteit zit er in.
+
+b. uitrol print stylesheets
+
+– structuur vereenvoudigd.
+
+Schaal komt in de kaart zelf. Bij GGO is al in productie – kader in de viewer tonen zou handig zijn.
+Grootte van de kaart wordt pas in de printer…
+-schaal in de preview matcht niet met print
+GGO – A4 voldoet minder aan verwachting; A3- schaal instellen – redelijk
+Kader uitsneden (eerst formaat papier kiezen) kader tonen op de kaart-→ wordt uitgezocht
+
+GGO wil graag naar testomgeving (5.3.12) om te kunnen testen
+
 # 5. Informatie over (aankomende) releases
+
+De verwachting is dat versie 5.4 begin maart gereed is. Ab (B3P) neemt contact op met de klanten als de nieuwe versie beschikbaar is (wanneer kan update plaats vinden?)
+
+De gebruikers vinden het vooral moeilijk om te bepalen wanneer door te laten gaan naar Productie?
+
+Kan B3P ergens mee helpen? Ja, om aan te geven wat er precies getest moet worden?
+En release note’s meesturen
+
+Chris zal aan Mark (B3P) vragen of hij een lijst zou kunnen maken (relese sheet), waar je kan zien wat er getest moet worden.
+
+Kan er misschien een duidelijke test periode gesteld worden? Chris vind dit moeilijk. (het kan soms tegenvallen, waardoor het langer duurt…)
 
 # 6. Actiepunten
 
+Vraag Vlaardingen- spatial filter- makkelijker maken (= geen budget voor).  
+
+Is er tenminste een handleiding beschikbaar? Ja, Chris zal deze sturen. 
+
+Vlaardingen kan op de website van Overijssel kijken (om de functionaliteit van de knoppen beter te begrijpen): ga naar: www.atlasvanoverijssel.nl. (uitleg functieknoppen)
+
+Reinder – open Java – JDK 11- test
+
+Dennis- selecties – getrapte filter- zit deze er in? En is deze getest? Op dit moment wordt deze gebruikt bij Agel (voor IMRO plannen – filteren obv 1 IMRO code→ 1 plan in beeld). Agel vindt dat dit goed werkt.
+
+Anton (Agel) laat hun website zien: ygis.nl (wordt Flamingo gebruikt)
+
 # 7. Sluiting
+
+Flamingo ook in 3D? De vraag is: hoe toepassen? Wat wil je mogelijk maken?
+Op dit moment nog niet, maar zeker iets voor in de toekomst
 
