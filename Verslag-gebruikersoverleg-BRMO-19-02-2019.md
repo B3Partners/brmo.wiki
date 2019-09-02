@@ -25,7 +25,8 @@ Aanwezig:
 * Josje Nijenhuis(Omgevingsdienst Rivierenland)
 * Ali Akdag (Agel)
 * Anton Vissers (Agel)
-# Agenda BRMO-gebruikersoverleg:
+
+# Verslag BRMO-gebruikersoverleg:
 
 # 1. Opening
 Chris opent de vergadering en heet de aanwezigen welkom. 
@@ -173,6 +174,9 @@ Actie Chris: deze week een voorstel maken en mailen naar de BRMO gebruikers [CvL
 
 ● Wanneer is P8 beschikbaar op de testomgeving? 
 * Er zijn nog ca. 2-3 weken nodig om de views compleet te krijgen; daarna maakt B3P een afspraak met P8 –> in totaal ca.1 maand. [CvL: staat nog open]
+
+# 6 Sluiting
+Overleg wordt gesloten, tijd voor de lunch.
 
 # Agenda Flamingo-gebruikersoverleg:
 
