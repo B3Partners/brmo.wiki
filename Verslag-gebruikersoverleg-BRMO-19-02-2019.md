@@ -95,18 +95,12 @@ Dit veld zou je willen kunnen gebruiken om op type onroerende zaak te filteren.
   * in deze view staan alleen rechten die een subject gekoppeld hebben, als er zakelijke
 rechten in staan voor een subject, dan bestaat er (waarschijnlijk) geen tenaamstelling, in
 ieder geval niet eenduidig te filteren
-
-Dit komt weinig voor, ca. 10x voorgekomen (bij Vlaardingen)
-AKR 1, AKR2 = precies hetzelfde; kan dit gefilterd worden? 
-
-In RSGB zakelijke rechten (tenaamstelling) – met Else (PLIM) contact hierover opnemen
-
-● In de BRMO-views zijn ook appartementsrechten opgenomen, terwijl wij met P8
+  * Dit komt weinig voor, ca. 10x voorgekomen (bij Vlaardingen) AKR 1, AKR2 = precies hetzelfde; we weten niet hoe te filteren? 
+  * In RSGB zakelijke rechten (tenaamstelling) – met Else (PLIM) contact hierover opnemen
+* In de BRMO-views zijn ook appartementsrechten opgenomen, terwijl wij met P8
 hebben afgesproken om appartementsrechten niet mee te nemen.
-– Deze views worden ook voor andere toepassingen gebruikt; het is eenvoudig, na
-koppeling, om te filteren op percelen
-
-appartementen filteren; geen grondpercelen in? = actie Chris: Met P8 afstemmen hoe hiermee om te gaan?
+  * Deze views worden ook voor andere toepassingen gebruikt; het is eenvoudig, na
+koppeling, om te filteren op percelen zonder appartementen (moeten er geen grondpercelen in? actie Chris: Met P8 afstemmen hoe hiermee om te gaan?
 
 Appartement krijgt grondperceel als geometrie – geheel grondperceel
 Voorbeeld GGO – vakantieparken – wordt gebruikt voor handhaving- aantekeningsveld  (tekst veld zit er in)
