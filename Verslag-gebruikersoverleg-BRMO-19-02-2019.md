@@ -82,7 +82,7 @@ views (want ook in de tabellen) staat.
 * Naast datum als tekst ook datum als Date toegevoegd, testen met Oracle nodig [CvL: gedaan]
 
 Alternatief? Toch numerieke methode toepassen? Verschillende tabellen, numeriek veld (sleutel)= verhaal Martjan
-* Chris zal contact opnemen met Martjan hierover 
+* Chris zal contact opnemen met Martjan hierover [CvL: is nog niet gebeurd]
 
 Al  deze aanpassingen komen in versie 2.1 
 
@@ -101,33 +101,19 @@ ieder geval niet eenduidig te filteren
 hebben afgesproken om appartementsrechten niet mee te nemen.
   * Deze views worden ook voor andere toepassingen gebruikt; het is eenvoudig, na
 koppeling, om te filteren op percelen zonder appartementen (moeten er geen grondpercelen in? actie Chris: Met P8 afstemmen hoe hiermee om te gaan?
-
-Appartement krijgt grondperceel als geometrie – geheel grondperceel
-Voorbeeld GGO – vakantieparken – wordt gebruikt voor handhaving- aantekeningsveld  (tekst veld zit er in)
-Landpercelen liggen aan de weg – tekstveld? Als kadaster dat levert-wel; de vraag is alleen is dit hetzelfde? Dennis stuurt een voorbeeld naar B3P (incomplete adres omzetten naar tekst?)
-
-● In de view MB_ZR_RECHTH ontbreken de velden DATUM_INGANG en
-DATUM_EIND
-– deze velden ontbreken al vanaf de start vanwege een ontwerpbeslissing en het
+* Appartement krijgt grondperceel als geometrie – geheel grondperceel
+  * Voorbeeld GGO – vakantieparken – wordt gebruikt voor handhaving- aantekeningsveld  (tekst veld zit er in)
+  * Landpercelen liggen aan de weg – adresveld? Als kadaster dat levert dan zit het in BRMO; de vraag is alleen is dit hetzelfde adres als gemeente gebruikt? Dennis stuurt een voorbeeld naar B3P (incomplete adres omzetten naar tekst?)
+* In de view MB_ZR_RECHTH ontbreken de velden DATUM_INGANG en DATUM_EIND
+  * deze velden ontbreken al vanaf de start vanwege een ontwerpbeslissing en het
 ontbreken van goede data in de BR
-– bij versie 2.0 wordt dit nogmaals onder de loep genomen
-
-Margot: subjecten- overlijdingsdatum bij? Ja, (=comfortdata)
-
--belastingplicht – niet opgenomen bij kadaster; Bij Dommel wordt dit in een aparte tabel bijgehouden.
-
-Martjan: gemeente koppeling (gemeentes die samengevoegd worden)- fout in model- welke gemeente code hoort er bij? 
-
-Handmatig script laten draaien? Martjan heeft ook een email (lees hieronder) hierover gestuurd:
-
-_Begin januari zijn diverse woonplaats update berichten gestuurd door het Kadaster in de BRK levering._
-_Omdat in de digilevering koppeling berichte van het Kadaster de koppeling met de gemeente niet aanwezig is, raakt de BRMO vervolgens ‘corrupt’. _
-_De gemeente waarin de woonplaats ligt is erna namelijk leeggemaakt, zelfs als die niet gewijzigd zou zijn._
-
-B3P gaat dit uitzoeken.
-
-Volgnummer – BRK = wordt in 2.0 geïmplementeerd
-
+  * bij versie 2.0 wordt dit nogmaals onder de loep genomen [CvL: niet aan veranderd]
+* Margot: subjecten overleidingsdatum toevoegen? Ja, als meegeleverd (=comfortdata)
+* belastingplichtige wordt niet langer geleverd door kadaster; Bij Dommel wordt dit in een aparte tabel bijgehouden.
+* Martjan: gemeente koppeling (gemeentes die samengevoegd worden)- fout in model- welke gemeente code hoort er bij? 
+  * BRMO levert Handmatig script
+  * Martjan heeft ook een email hierover gestuurd aan Kadaster, door verkeerde volgorde van aanleveren ontstaat die corrupte koppeling.
+    * Volgnummer – BRK wordt in 2.0 geïmplementeerd zou oplossing moeten geven
 
 # 3. Kansen voor gezamenlijke ontwikkeling
 
