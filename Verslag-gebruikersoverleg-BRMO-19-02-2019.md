@@ -119,35 +119,24 @@ ontbreken van goede data in de BR
 
 3 a. Controlemodule obv Kadaster leveringssheet
 
-_– Periodiek bij Kadaster spreadsheet opvragen met alle_
-_beschikbaargestelde en geleverde mutaties_
-_– Module leest spreadsheet en levert een rapport als PDF_
-_– Er wordt gecontroleerd of alle mutaties bekend zijn_
-_binnen de BRMO en er wordt gecontroleerd of deze zijn_
-_getransformeerd naar de database_
-_– Op basis van afwijkingen kunnen naleveringen worden_
-_opgevraag_
-_– Rapport kan gearchiveerd worden ikv vastlegging van_
-_de kwaliteit_
+Korte beschrijving van de module:
+* Periodiek bij Kadaster spreadsheet opvragen met alle beschikbaargestelde en geleverde mutaties
+* Module leest spreadsheet en levert een rapport als PDF
+* Er wordt gecontroleerd of alle mutaties bekend zijn binnen de BRMO en er wordt gecontroleerd of deze zijn getransformeerd naar de database
+* Op basis van afwijkingen kunnen naleveringen worden opgevraagd
+* Rapport kan gearchiveerd worden ikv vastlegging van de kwaliteit
 
-
-Verzoek voor het maken van een controlemodulen kwam binnen via Zeeland. De BRMO beheerders willen  kunnen bewijzen dat ze alle mutaties hebben ontvangen. Controlemodule zou hierbij moeten helpen. Elke 2-3 maanden (of wanneer nodig) wordt een controlelijst in de vorm van een excelsheet bij Kadaster opgevraagd. Deze wordt (handmatig) ingelezen in de BRMO database. Je kan binnen 3 maanden kosteloos mutaties opvragen bij Kadaster.
-
-Krijg je een overzicht met de niet matchende berichten te zien? aanvullen
+Verzoek voor het maken van een controlemodulen kwam binnen via Zeeland. De BRMO beheerders willen  kunnen bewijzen dat ze alle mutaties hebben ontvangen. Controlemodule zou hierbij moeten helpen. Elke 2-3 maanden (of wanneer nodig) wordt een controlelijst in de vorm van een excelsheet bij Kadaster opgevraagd. Deze wordt (handmatig) ingelezen in de BRMO database. Je kan binnen 3 maanden kosteloos mutaties opvragen bij Kadaster. Je krijgt een overzicht met de niet matchende berichten te zien.
 
 Het maken van een controlemodule kost 40 uur. Heeft iemand interesse om mee te betalen? 
+* Overijssel vraagt of dit misschien via hun strippenkaart kan? aanvullen
+* Wie interesse heeft graag een email sturen (tot eind februari) naar B3P + cc. naar Aart Allemerkinders (Zeeland).
+* Zeeland: periodiek overleg met Kadaster – hoe check uitvoeren. Via GDS koppeling? 
+* Op deze manier is het mogelijk om ook juridisch te kunnen bewijzen wat er geleverd is. 
 
-Overijssel vraagt of dit misschien via hun strippenkaart kan? aanvullen
+Actie Chris: deze week een voorstel maken en mailen naar de BRMO gebruikers [CvL: dit is gebeurt, module is gemaakt en wordt gepresenteerd]
 
-Wie interesse heeft graag een email sturen (tot eind februari) naar B3P + cc. naar Aart Allemerkinders (Zeeland).
-
-Zeeland: periodiek overleg met Kadaster – hoe check uitvoeren. Via GDS koppeling? 
-
-Op deze manier is het mogelijk om ook juridisch te kunnen bewijzen wat er geleverd is. 
-
-Actie Chris: deze week een voorstel maken en mailen naar de BRMO gebruikers
-
-# 4. Informatie over (aankomnde) releases
+# 4. Informatie over (aankomende) releases
 
 ● Versie 1.6.3:
 – Opslaan van originele nHR SOAP bericht bij eerste
