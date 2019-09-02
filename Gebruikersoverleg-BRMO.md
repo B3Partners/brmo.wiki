@@ -19,7 +19,7 @@
 
 **Het volgende overleg vindt plaats op 3-9-2019 bij BIJ12 van 10:30u tot 15:00u**
 
-Agenda BRMO-gebruikersoverleg:
+**Agenda BRMO-gebruikersoverleg:**
 
 
 1.  Opening
@@ -40,12 +40,17 @@ Agenda BRMO-gebruikersoverleg:
 
 6. Informatie over  release 2.0
 
-    nieuwe/verbeterde basis views
-    verbeterde GBA (stuf bg 204) lader welke ook mutaties kan verwerken (voorheen alleen toevoegingsberichten)
-    controle module voor brk berichten
-    upgrade van de koppeling met GDS2 naar r.20170401
-    ondersteuning voor Apache Tomcat 9.0.x
-    ondersteuning voor Java 11
+   -  nieuwe/verbeterde basis views
+
+    - verbeterde GBA (stuf bg 204) lader welke ook mutaties kan verwerken (voorheen alleen toevoegingsberichten)
+
+    - controle module voor brk berichten
+
+    - upgrade van de koppeling met GDS2 naar r.20170401
+
+    - ondersteuning voor Apache Tomcat 9.0.x
+
+    - ondersteuning voor Java 11
 
  
 
@@ -68,7 +73,7 @@ Pauze (Lunch) 12.30 - 13.00 uur
  
 
 
-Agenda Flamingo/Tailormap-gebruikersoverleg:
+**Agenda Flamingo/Tailormap-gebruikersoverleg:**
 
  
 
@@ -83,24 +88,29 @@ Agenda Flamingo/Tailormap-gebruikersoverleg:
 
 3. Discussie Tailormap structuurverbetering
 
-    koppeling kaartlagen en attributen
-    startkaartbeeld
-    configuratie lay-out met beschikbare componenten
-    werkbank
+    - koppeling kaartlagen en attributen
+
+    - startkaartbeeld
+
+    - configuratie lay-out met beschikbare componenten
+
+    - werkbank
 
  
 
 4. Flamingo 5.6.0
 
-    OpenLayers5 in 5.6.0
-    PDOK locatieserver versie 3 ondersteuning (o.a. zoeken op kadastrale percelen)
-    multi-edit
+    - OpenLayers5 in 5.6.0
 
-    Kleine zaken:
+    - PDOK locatieserver versie 3 ondersteuning (o.a. zoeken op kadastrale percelen)
 
-        Cirkel tekenen bij het editten
-        Coördinaat component kan op een andere plek gezet worden
-        andere fixes
+    - multi-edit
+
+    - Kleine zaken:
+
+        - Cirkel tekenen bij het editten
+        - Coördinaat component kan op een andere plek gezet worden
+        - andere fixes
 
 5. Sluiting
 
