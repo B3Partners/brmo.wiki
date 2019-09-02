@@ -139,53 +139,40 @@ Actie Chris: deze week een voorstel maken en mailen naar de BRMO gebruikers [CvL
 # 4. Informatie over (aankomende) releases
 
 ● Versie 1.6.3:
-– Opslaan van originele nHR SOAP bericht bij eerste
-"staging" nHR bericht dat uit het SOAP bericht komt
-
-– Verwerking van Top50NL versie 1.1.1 (Kadaster
-heeft het GML formaat recent aangepast)
-
-– Verschillende kleine bugfixes (details in de release
-notes op github)
-
-– Logviewer voor de brmo-stufbg204 module
-
-– Update van een aantal gebruikte libraries
-
-– Update van de gemeente tabel voor 2019
+* Opslaan van originele nHR SOAP bericht bij eerste "staging" nHR bericht dat uit het SOAP bericht komt
+* Verwerking van Top50NL versie 1.1.1 (Kadaster heeft het GML formaat recent aangepast)
+* Verschillende kleine bugfixes (details in de release notes op github)
+* Logviewer voor de brmo-stufbg204 module
+* Update van een aantal gebruikte libraries
+* Update van de gemeente tabel voor 2019
 
 ● Versie 2.0:
-– Aansluiten op nieuwe GDS2 versie
-
-– Java 11 compatibiliteit
-
-– verbeteringen in de stufbg204 ondersteuning
+* Aansluiten op nieuwe GDS2 versie (met volgnummer)
+* Java 11 compatibiliteit
+* verbeteringen in de stufbg204 ondersteuning
 
 
 # 5. Actiepunten
 
 ● Metadata basisviews
-– Oude metadata documenten
-● v_bd_app_re_and_kad_perceel
-● v_bd_app_re_bij_perceel
-● v_bd_kad_perceel_met_app_vlak
-● v_kad_eigenarenkaart
-● v_kad_perceel_eenvoudig
-● v_kad_perceel_in_eigendom
-● v_kad_perceel_zr_adressen
-● v_map_kad_perceel
+* De volgende oude views hebben (oude) metadata documenten
+  * v_bd_app_re_and_kad_perceel
+  * v_bd_app_re_bij_perceel
+  * v_bd_kad_perceel_met_app_vlak
+  * v_kad_eigenarenkaart
+  * v_kad_perceel_eenvoudig
+  * v_kad_perceel_in_eigendom
+  * v_kad_perceel_zr_adressen
+  * v_map_kad_perceel
 
-– Nieuwe metadata documenten zullen worden opgesteld zodra er consensus is over de nieuwe views
+* Nieuwe metadata documenten zullen worden opgesteld zodra er consensus is over de nieuwe views
 
-● Standaard mechanisme ontwerpen om controle te
-kunnen uitvoeren
-– Deels ingevuld door eerder besproken controle via
-spreadsheet
-– Volgordenummer leveringen is nog een uitdaging
+● Standaard mechanisme ontwerpen om controle te kunnen uitvoeren [CvL: zit allemaal in de nieuwe controlemodule]
+* Deels ingevuld door eerder besproken controle via spreadsheet
+* Volgordenummer leveringen is nog een uitdaging
 
-Wanneer is P8 beschikbaar op de testomgeving? 
-
-Er zijn nog ca. 2-3 weken nodig om de views compleet te krijgen; daarna maakt B3P een afspraak met P8 –> in totaal ca.1 maand.
+● Wanneer is P8 beschikbaar op de testomgeving? 
+* Er zijn nog ca. 2-3 weken nodig om de views compleet te krijgen; daarna maakt B3P een afspraak met P8 –> in totaal ca.1 maand. [CvL: staat nog open]
 
 # Agenda Flamingo-gebruikersoverleg:
 
