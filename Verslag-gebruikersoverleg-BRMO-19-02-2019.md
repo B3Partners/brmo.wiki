@@ -79,23 +79,20 @@ Graag testen of we alles gevonden hebben en of het bij ESRI werkt.
 Datums in de views niet alleen als tekst, opzoeken van historische (brk)
 gegevens is nu erg langzaam omdat datum geldigheid als tekst in de
 views (want ook in de tabellen) staat.
-– Naast datum als tekst ook datum als Date toegevoegd, testen met Oracle nodig [CvL: gedaan]
+* Naast datum als tekst ook datum als Date toegevoegd, testen met Oracle nodig [CvL: gedaan]
 
 Alternatief? Toch numerieke methode toepassen? Verschillende tabellen, numeriek veld (sleutel)= verhaal Martjan
--Chris zal contact opnemen met Martjan hierover 
+* Chris zal contact opnemen met Martjan hierover 
 
 Al  deze aanpassingen komen in versie 2.1 
 
 Openstaande verzoeken
 
-● In MB_ZR_RECHTH ontbreekt het veld TYPE (perceel of appartementsrecht).
+* In MB_ZR_RECHTH ontbreekt het veld TYPE (perceel of appartementsrecht).
 Dit veld zou je willen kunnen gebruiken om op type onroerende zaak te filteren.
-– type wordt pas bekend bij koppelen met onroerende zaak, daar is type wel beschikbaar
-
-● In MB_ZR_RECHTH moet nog gefilterd worden op de NL.KAD.Tenaamstelling
-(tenaamstelling is een verbijzondering van zakelijk recht, dus als je beide
-namespaces meeneemt krijg je dubbele noteringen).
-– in deze view staan alleen rechten die een subject gekoppeld hebben, als er zakelijke
+  * type wordt pas bekend bij koppelen met onroerende zaak, daar is type wel beschikbaar
+* In MB_ZR_RECHTH moet nog gefilterd worden op de NL.KAD.Tenaamstelling (tenaamstelling is een verbijzondering van zakelijk recht, dus als je beide namespaces meeneemt krijg je dubbele noteringen).
+  * in deze view staan alleen rechten die een subject gekoppeld hebben, als er zakelijke
 rechten in staan voor een subject, dan bestaat er (waarschijnlijk) geen tenaamstelling, in
 ieder geval niet eenduidig te filteren
 
