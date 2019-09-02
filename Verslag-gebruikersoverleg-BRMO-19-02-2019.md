@@ -1,33 +1,30 @@
 BRMO en Flamingo overleg 19 februari 2019
 Leidseveer 2, Utrecht (BIJ12)
 
-Aanwezig:
-
-
-      
-    • Margot Quist (Gemeente Gouda)
-    • Reinier van den Anker (Provincie Overijssel)
-    • Reinder Hoekstra (Provincie Overijssel)
-    • Hein Peeters (Provincie Zeeland)
-    • Chris van Lith (B3Partners)
-    • Daniël van den Berg (Gemeente Gouda)
-    • Martjan Hendriks (Provincie Gelderland)
-    • André Weijmer (Provincie Overijssel)
-    • Youri Soemers (Provincie Limburg)
-    • Herbert van Hulten (Gemeente Vlaardingen)
-    • René Wassink (Provincie Gelderland)
-    • Arne Peters (Gemeente Tynaarlo)
-    • Cas Callaars (Provincie Noord Brabant)
-    • Dennis Flikweert (Gemeente Goeree-Overflakkee)
-    • Rika Rijnberg (Provincie Drenthe)
-    • Aart Allemekinders (Provincie Zeeland)
-    • Maaike Bos (Provincie Drenthe)
-    • Mark Wolters (Veiligheidsregio Limburg-Noord)
-    • Karel van Buul (Provincie Gelderland)
-    • Boudewijn de Hoop (Omgevingsdienst Rivierenland)
-    • Josje Nijenhuis(Omgevingsdienst Rivierenland)
-    • Ali Akdag (Agel)
-    • Anton Vissers (Agel)
+Aanwezig:     
+* Margot Quist (Gemeente Gouda)
+* Reinier van den Anker (Provincie Overijssel)
+* Reinder Hoekstra (Provincie Overijssel)
+* Hein Peeters (Provincie Zeeland)
+* Chris van Lith (B3Partners)
+* Daniël van den Berg (Gemeente Gouda)
+* Martjan Hendriks (Provincie Gelderland)
+* André Weijmer (Provincie Overijssel)
+* Youri Soemers (Provincie Limburg)
+* Herbert van Hulten (Gemeente Vlaardingen)
+* René Wassink (Provincie Gelderland)
+* Arne Peters (Gemeente Tynaarlo)
+* Cas Callaars (Provincie Noord Brabant)
+* Dennis Flikweert (Gemeente Goeree-Overflakkee)
+* Rika Rijnberg (Provincie Drenthe)
+* Aart Allemekinders (Provincie Zeeland)
+* Maaike Bos (Provincie Drenthe)
+* Mark Wolters (Veiligheidsregio Limburg-Noord)
+* Karel van Buul (Provincie Gelderland)
+* Boudewijn de Hoop (Omgevingsdienst Rivierenland)
+* Josje Nijenhuis(Omgevingsdienst Rivierenland)
+* Ali Akdag (Agel)
+* Anton Vissers (Agel)
 # Agenda BRMO-gebruikersoverleg:
 
 # 1. Opening
@@ -44,29 +41,22 @@ Het verslag van vorig keer wordt goedgekeurd.
 
 # 2. Aanpassingen basisviews obv feedback
 
-Aanpassingen basisviews (1) Zie powerpoint Chris (link toevoegen)
+Aanpassingen basisviews -> [views 2.1](https://github.com/B3Partners/brmo/tree/basisviews_v2_1/datamodel/extra_scripts)
 
 ● Er ontbreekt view waarin unieke onroerende zaken zitten (percelenkaart)
 
-– Nieuwe view gemaakt
-
-– objectid, koz_identif, begin_geldigheid, begin_geldigheid_datum, type, aanduiding,
+– Nieuwe view gemaakt met objectid, koz_identif, begin_geldigheid, begin_geldigheid_datum, type, aanduiding,
 aanduiding2, sectie, perceelnummer, appartementsindex, gemeentecode,
 aand_soort_grootte, grootte_perceel, oppervlakte_geom, deelperceelnummer,
 omschr_deelperceel, verkoop_datum, aard_cultuur_onbebouwd, bedrag, koopjaar,
 meer_onroerendgoed, valutasoort, aantekeningen, lon, lat, begrenzing_perceel
 
-Percelenkaart; wat moet er precies in? Het moet een gemeente dekkende kaart zijn – 1 perceel (info minimaal; geen info over de appartementen)) = 1 vakje
+Percelenkaart is een gemeentedekkende kaart zijn, geen overlappende percelen, per perceel info minimaal en geen info over de appartementen
 
-Plaatslocatie (nooit gevuld?) – waar vind je het nummer?
-
-Wat moet er nog meer toegevoegd worden? - graag RD coördinaat toevoegen
-
-Extra Informatie (adres zoeker)
-
-Limburg: onroerende zaak- generieke gegevens van percelen behouden!
-
-Kaart zonder gaten- geen dubbele kaarten percelenkaart
+* Graag RD coördinaat toevoegen
+* Extra Informatie (adres zoeker)
+* Limburg: onroerende zaak- generieke gegevens van percelen behouden!
+* Kaart zonder gaten- geen dubbele kaarten percelenkaart
 
 Alles wordt gekoppeld; zelf aanzetten wat je wel/niet wilt gebruiken, de rest negeren
 
