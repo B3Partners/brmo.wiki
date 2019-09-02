@@ -23,7 +23,9 @@
 
 
 1.  Opening
+
  a. vaststellen agenda
+
  b. verslag vorig overleg
 
 2. Impact en transitiepad naar de nieuwe BRK levering
