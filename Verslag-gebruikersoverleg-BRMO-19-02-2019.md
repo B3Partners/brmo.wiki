@@ -60,22 +60,18 @@ Percelenkaart is een gemeentedekkende kaart zijn, geen overlappende percelen, pe
 
 Alles wordt gekoppeld; zelf aanzetten wat je wel/niet wilt gebruiken, de rest negeren
 
-
 Graag z.s.m. reacties naar B3P mailen.
 
 ● Er is geen materialized view beschikbaar voor de kadastrale
 aantekeningen op een onroerende zaak of op een zakelijk recht.
 
-tekstueel zoeken in het veld (geen aparte kolommen)
-Is hier behoefte aan? Wordt binnen de organisaties nagevraagd.
+Aantekeningen worden samengevoegd in een kolom gezet, tekstueel zoeken in dat veld mogelijk.
+Er zijn geen aparte kolommen Is hier behoefte aan? Wordt binnen de organisaties nagevraagd.
 
 Generieke koppeling naar P8 is belangrijk.
 
-Niels (P8) vraagt: waar zijn de aantekeningen?
-
-Tabel nogmaals als view beschikbaar stellen
-
-Aanpassingen basisviews (2) Zie powerpoint Chris:
+Er is behoefte om de tabel met aantekeningen nogmaals als view ter beschikking te stellen.
+[CvL: Dit is niet gedaan, tabel zelf kan gebruikt worden.]
 
 Een van de bevindingen daarbij is dat Postgres velden die numeric zijn
 en kleiner dan 10 digits niet goed worden weergeven in Arcgis (laat 0
