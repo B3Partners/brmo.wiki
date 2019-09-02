@@ -67,23 +67,19 @@ aantekeningen op een onroerende zaak of op een zakelijk recht.
 
 Aantekeningen worden samengevoegd in een kolom gezet, tekstueel zoeken in dat veld mogelijk.
 Er zijn geen aparte kolommen Is hier behoefte aan? Wordt binnen de organisaties nagevraagd.
-
-Generieke koppeling naar P8 is belangrijk.
-
 Er is behoefte om de tabel met aantekeningen nogmaals als view ter beschikking te stellen.
 [CvL: Dit is niet gedaan, tabel zelf kan gebruikt worden.]
 
-Een van de bevindingen daarbij is dat Postgres velden die numeric zijn
+Een van de bevindingen daarbij is dat in Postgresql velden die numeric zijn
 en kleiner dan 10 digits niet goed worden weergeven in Arcgis (laat 0
-ziet ipv waarde). Dit is een known issue bij 10.4.
-– dit is op bijna 50 plaatsen aangepast naar INTEGER, 
-
-graag testen of we alles gevonden hebben en of het bij ESRI werkt
+ziet ipv waarde). Dit is een known issue bij arcgis 10.4.
+BRMO is op bijna 50 plaatsen aangepast naar INTEGER als work-around voor bug arcgis.
+Graag testen of we alles gevonden hebben en of het bij ESRI werkt.
 
 Datums in de views niet alleen als tekst, opzoeken van historische (brk)
-gegevens is nu erg langzaam omdat datum geldigheid als text in de
+gegevens is nu erg langzaam omdat datum geldigheid als tekst in de
 views (want ook in de tabellen) staat.
-– Naast datum als tekst ook datum als Date toegevoegd, testen met Oracle nodig
+– Naast datum als tekst ook datum als Date toegevoegd, testen met Oracle nodig [CvL: gedaan]
 
 Alternatief? Toch numerieke methode toepassen? Verschillende tabellen, numeriek veld (sleutel)= verhaal Martjan
 -Chris zal contact opnemen met Martjan hierover 
