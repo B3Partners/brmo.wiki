@@ -190,7 +190,7 @@ Printcomponent- Status gelijktrekken printvoorbeeld en daadwerkelijk printje? Wo
 Edit - velden die niet gewijzigd mogen worden graag duidelijker (met kleur) aangeven. Nu zijn deze te licht grijs.
 
 
-Bug gecontstateerd?: zoeken door services in boomstructuur met kaarten- uitzoeken
+Bug geconstateerd?: zoeken door services in boomstructuur met kaarten- uitzoeken
 
 * werkbank
 
