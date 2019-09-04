@@ -136,7 +136,7 @@ Pauze (Lunch) 12.00 - 13.00 uur
  
 
 
-# Agenda Flamingo/Tailormap-gebruikersoverleg:
+# Verslag Flamingo/Tailormap-gebruikersoverleg:
 
  
 
