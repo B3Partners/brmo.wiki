@@ -33,7 +33,21 @@ Chris opent de vergadering en heet de aanwezigen welkom.
 
  a. vaststellen agenda
 
+Aan de agenda worden de volgende punten toegevoegd:
+
+– LV_WOZ
+
+– Postcodekaart
+
+– proef BGF
+
+– mailinglijst Gebruikersoverleg aanpassen (no replay)?
+
+Deze punten worden besproken bij punt 7. De agenda wordt daarna vastgesteld.
+
  b. verslag vorig overleg
+
+Het verslag is goedgekeurd.
 
  
 # 2. Impact en transitiepad naar de nieuwe BRK levering
