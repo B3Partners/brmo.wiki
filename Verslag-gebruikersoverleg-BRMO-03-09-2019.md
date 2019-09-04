@@ -168,7 +168,7 @@ bij mash-up boomstructuur met kaartlagen weg halen indien mogelijk
 
 Configuratie van simple filter toegankelijk maken bij de kaartlagen in de boomstructuur met kaarten.
 
-Actiepunt: Opslaan en Sluiten knop maken in de configuratie schermen van componenten om om die manier het configuratie scherm gelijk kunnen afsluiten. Daarnaast is het wenselijk om met de opslaan knoppen in de configuratieschermen ook gelijk de lay out op te slaan.
+Actiepunt: Opslaan en Sluiten knop maken in de configuratie schermen van componenten om op die manier het configuratie scherm gelijk kunnen afsluiten. Daarnaast is het wenselijk om met de opslaan knoppen in de configuratieschermen ook gelijk de lay out op te slaan.
 
 * Componenten
 
