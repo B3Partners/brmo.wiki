@@ -20,7 +20,7 @@ Aanwezig:
 * Boudewijn de Hoop (Omgevingsdienst Rivierenland)
 * Josje Nijenhuis(Omgevingsdienst Rivierenland)
 * Anton Vissers (Agel)
-* Menno van de Bussen (Provincie Noord-Brabant)
+* Menno van der Busse (Provincie Noord-Brabant)
 * Daan van de Veen (Provincie Overijssel)
 * Martin Robesin (Veiligheidsregio Zeeland)
 * Jos Backus (Waterschap de Dommel)
