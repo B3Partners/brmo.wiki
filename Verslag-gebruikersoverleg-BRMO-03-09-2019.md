@@ -185,6 +185,8 @@ het is wenselijk dat je de knoppen krijgt om zoek ingangen te maken op basis van
 Transparancy
 onderzoeken of het mogelijk is om de configuratie van sliders te versimpelen of optimaliseren (dit probleem doet zich voornamelijk voor als er meerdere sliders geconfigureerd zijn)
 
+Printcomponent- Status gelijktrekken printvoorbeeld en daadwerkelijk printje? Wordt uitgezocht en teruggekoppeld.
+
 Bug gecontstateerd?: zoeken door services in boomstructuur met kaarten- uitzoeken
 
 * werkbank
