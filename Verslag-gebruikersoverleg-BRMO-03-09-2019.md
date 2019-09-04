@@ -57,19 +57,86 @@ Chris opent de vergadering en heet de aanwezigen welkom.
 
  
 
-7. Actiepunten 
+
 
  
+# 2. Impact en transitiepad naar de nieuwe BRK levering
+* Evolutie, geen revolutie
+* XML blijft grotendeels hetzelfde
+* Velden worden toegevoegd of krijgen ander type
+* Aantal stukken wordt verminderd, nog geen overeenstemming over methode
+* Appartement recht krijgt directe relatie met grondperceel
+* Views sneller!
+* Subjecten welke geheim moeten blijven krijgen allemaal hetzelfde ID
+* Mogelijk functionele impact
+* Planning is losgelaten
+* Nieuwe planning nog niet bekend 
+# 3. Controlemodule
+* Controle obv Kadaster leveringssheet
+  * Periodiek bij Kadaster spreadsheet opvragen met alle beschikbaargestelde en geleverde mutaties
+  * Module leest spreadsheet en levert een rapport als PDF
+  * Er wordt gecontroleerd of alle mutaties bekend zijn binnen de BRMO en er wordt gecontroleerd of deze zijn getransformeerd naar de database
+  * Op basis van afwijkingen kunnen naleveringen worden opgevraagd
+  * Rapport kan gearchiveerd worden ikv vastlegging van de kwaliteit
+  * Gereed en wordt nu getest
+* GDS2 met volgnummer
+  * Nieuwe GDS2 ondersteunen door opslaan volgnummer bij laadproces
+  * Monitoringsproces dat automatische gescheduled kan worden na een ophaalproces bij Kadaster
+  * Dit monitoringproces controleert of per contract een opvolgende nummerreeks is binnengekomen, indien een fout dan
+    * stuurt dit proces een email naar de beheerder en
+    * zet een vlaggetje gezet bij het record met het niet-opvolgende nummer.
+  * Transformatieprocessen werken niet voor dit contractnummer zolang dit vlaggetje er staat
+    * Optie om transformatie toch door te laten gaan
+  * De beheerder moet nu actie te ondernemen
+    * het ontbrekende bericht op te halen of 
+    * het vlaggetje zelf weg te halen. 
+  * Automatische transformatieproces start weer
+  * Handmatig transformeren blijft altijd mogelijk
+  * Wordt nu gebouwd
+# 4. Aanpassen RSGB om nationaliteit en landen codelijsten te gebruiken
+* In het rsgb model is de land tabel beschikbaar om landen onder te brengen deze is (op dit moment) niet gevuld bij gebrek aan een eenduidige bron die alle waarden kan leveren, voor nationaliteit (tabel nation) geldt hetzelfde een beetje.
+  * tabel subject heeft een FK naar land voor verblijfsadres 
+    * daarin moet de iso code worden gevuld
+  * ingeschr_nat_prs heeft ook FK's naar land voor geboorte/sterf land
+    * ook daar iso code en niet BRP code
+* die koppeling op iso code komt op meer plaatsen voor
+* mogelijk een ontwerpfout van VNG/KING is die niet triviaal te fixen is
+* BRP gebruikt de iso code niet
+  * een eigen code lijst (https://publicaties.rvig.nl/)
 
-8. Rondvraag
+`<GbaPersoon:geboorteland>`
+  `<Typen:code xmlns:Typen="./imkad-typen/v20120201">6030</Typen:code>`
+  `<Typen:waarde xmlns:Typen="./imkad-typen/v20120201">Nederland</Typen:waarde>`
+`</GbaPersoon:geboorteland>`
 
+* kadaster gebruikt de iso code ook niet
+
+`<Persoon:woonlocatie ...>`
+  `<Adres:KADBuitenlandsAdres ...>`
+    `<Adres:land>Sint Maarten</Adres:land>`
+  `</Adres:KADBuitenlandsAdres>`
+`</Persoon:woonlocatie>`
+
+# 5. Voortgang P8
+* P8 heeft service klaar waarmee externe service getest kan worden
+* B3Partners heeft service klaar welke door P8 gebruikt kan worden
+* Koppeling door P8 met onze service heeft nog niet plaatsgevonden
+* Voor release van BRMO 2.0 wordt deze test gedaan en bugs geplet
+
+# 6. Informatie over  release 2.0
+* Metadata voor nieuwe/verbeterde basis views
+* Verbeterde GBA (stuf bg 204) lader welke ook mutaties kan verwerken (voorheen alleen toevoegingsberichten)
+* Controle module voor brk berichten
+* Upgrade van de koppeling met GDS2 naar r.20170401
+* Ondersteuning voor Apache Tomcat 9.0.x
+* Ondersteuning voor Java 11
+ 
+# 7. Actiepunten
+# 8. Rondvraag
+# 9. Sluiting
  
 
- 
-
- 
-
-Pauze (Lunch) 12.30 - 13.00 uur
+Pauze (Lunch) 12.00 - 13.00 uur
 
  
 
