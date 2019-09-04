@@ -104,24 +104,26 @@ Chris opent de vergadering en heet de aanwezigen welkom.
 * BRP gebruikt de iso code niet
   * een eigen code lijst (https://publicaties.rvig.nl/)
 
-`<GbaPersoon:geboorteland>`
-  `<Typen:code xmlns:Typen="./imkad-typen/v20120201">6030</Typen:code>`
-  `<Typen:waarde xmlns:Typen="./imkad-typen/v20120201">Nederland</Typen:waarde>`
-`</GbaPersoon:geboorteland>`
+`<GbaPersoon:geboorteland>
+  <Typen:code xmlns:Typen="./imkad-typen/v20120201">6030</Typen:code>
+  <Typen:waarde xmlns:Typen="./imkad-typen/v20120201">Nederland</Typen:waarde>
+</GbaPersoon:geboorteland>`
 
 * kadaster gebruikt de iso code ook niet
 
-`<Persoon:woonlocatie ...>`
-  `<Adres:KADBuitenlandsAdres ...>`
-    `<Adres:land>Sint Maarten</Adres:land>`
-  `</Adres:KADBuitenlandsAdres>`
-`</Persoon:woonlocatie>`
+`<Persoon:woonlocatie ...>
+  <Adres:KADBuitenlandsAdres ...>
+    <Adres:land>Sint Maarten</Adres:land>
+  </Adres:KADBuitenlandsAdres>
+</Persoon:woonlocatie>`
 
 # 5. Voortgang P8
 * P8 heeft service klaar waarmee externe service getest kan worden
 * B3Partners heeft service klaar welke door P8 gebruikt kan worden
 * Koppeling door P8 met onze service heeft nog niet plaatsgevonden
 * Voor release van BRMO 2.0 wordt deze test gedaan en bugs geplet
+
+# demo van de nieuwe basisviews: link volgt
 
 # 6. Informatie over  release 2.0
 * Metadata voor nieuwe/verbeterde basis views
