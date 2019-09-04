@@ -1,7 +1,29 @@
-**Agenda BRMO-gebruikersoverleg:**
+BRMO en Flamingo overleg 3 september 2019
+Leidseveer 2, Utrecht (BIJ12)
 
+Aanwezig:     
+* Margot Quist (Gemeente Gouda)
+* Reinier van den Anker (Provincie Overijssel)
+* Hein Peeters (Provincie Zeeland)
+* Chris van Lith (B3Partners)
+* Daniël van den Berg (Gemeente Gouda)
+* Martjan Hendriks (Provincie Gelderland)
+* Youri Soemers (Provincie Limburg)
+* Herbert van Hulten (Gemeente Vlaardingen)
+* René Wassink (Provincie Gelderland)
+* Arne Peters (Gemeente Tynaarlo)
+* Dennis Flikweert (Gemeente Goeree-Overflakkee)
+* Maaike Bos (Provincie Drenthe)
+* Mark Wolters (Veiligheidsregio Limburg-Noord)
+* Karel van Buul (Provincie Gelderland)
+* Boudewijn de Hoop (Omgevingsdienst Rivierenland)
+* Josje Nijenhuis(Omgevingsdienst Rivierenland)
+* Anton Vissers (Agel)
 
-1.  Opening
+# Verslag BRMO-gebruikersoverleg:
+
+# 1. Opening
+Chris opent de vergadering en heet de aanwezigen welkom. 
 
  a. vaststellen agenda
 
