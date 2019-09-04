@@ -166,17 +166,24 @@ bij mash-up boomstructuur met kaartlagen weg halen indien mogelijk
 
 * configuratie lay-out met beschikbare componenten
 
-Configuratie van simple filter toegankelijk maken bij de kaartlagen in de boomstructuur met kaarten
+Configuratie van simple filter toegankelijk maken bij de kaartlagen in de boomstructuur met kaarten.
+
+Actiepunt: Opslaan en Sluiten knop maken in de configuratie schermen van componenten om om die manier het configuratie scherm gelijk kunnen afsluiten. Daarnaast is het wenselijk om met de opslaan knoppen in de configuratieschermen ook gelijk de lay out op te slaan.
 
 * Componenten
 
 Simple filter:
 Actiepunt: radiobuttons en vinkjes automatisch waarde ophalen uit database
 
+Optioneel getrapte zoekers onzichtbaar maken.
+
 In TOC zoeker toevoegen om in de viewer door kaartboom kunnen zoeken 
  
 Search component: 
 het is wenselijk dat je de knoppen krijgt om zoek ingangen te maken op basis van type zoekingang
+
+Transparancy
+onderzoeken of het mogelijk is om de configuratie van sliders te versimpelen of optimaliseren (dit probleem doet zich voornamelijk voor als er meerdere sliders geconfigureerd zijn)
 
 Bug gecontstateerd?: zoeken door services in boomstructuur met kaarten- uitzoeken
 
