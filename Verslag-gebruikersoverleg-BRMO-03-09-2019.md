@@ -143,7 +143,7 @@ Pauze (Lunch) 12.00 - 13.00 uur
 
 # 1. Opening en vaststellen agenda
 
- 
+Kees-Jan opent de vergadering en heet de aanwezigen welkom. Martin Robesin neemt voor het eerst deel aan het Flamingo/Tailormap overleg. Martin werkt bij Veiligheidsregio Zeeland als functioneel beheerder. 
 
 # 2. Verslag vorig overleg 
 
