@@ -136,20 +136,20 @@ Pauze (Lunch) 12.00 - 13.00 uur
  
 
 
-**Agenda Flamingo/Tailormap-gebruikersoverleg:**
+# Agenda Flamingo/Tailormap-gebruikersoverleg:
 
  
 
 
-1. Opening en vaststellen agenda
+# 1. Opening en vaststellen agenda
 
  
 
-2. Verslag vorig overleg 
+# 2. Verslag vorig overleg 
 
  
 
-3. Discussie Tailormap structuurverbetering
+# 3. Discussie Tailormap structuurverbetering
 
     - koppeling kaartlagen en attributen
 
@@ -161,7 +161,7 @@ Pauze (Lunch) 12.00 - 13.00 uur
 
  
 
-4. Flamingo 5.6.0
+# 4. Flamingo 5.6.0
 
     - OpenLayers5 in 5.6.0
 
@@ -175,5 +175,5 @@ Pauze (Lunch) 12.00 - 13.00 uur
         - Coördinaat component kan op een andere plek gezet worden
         - andere fixes
 
-5. Sluiting
+# 5. Sluiting
 
