@@ -18,7 +18,7 @@ Aanwezig:
 * Mark Wolters (Veiligheidsregio Limburg-Noord)
 * Karel van Buul (Provincie Gelderland)
 * Boudewijn de Hoop (Omgevingsdienst Rivierenland)
-* Josje Nijenhuis(Omgevingsdienst Rivierenland)
+* Josje Nijenhuis (Omgevingsdienst Rivierenland)
 * Anton Vissers (Agel)
 * Menno van der Busse (Provincie Noord-Brabant)
 * Daan van de Veen (Provincie Overijssel)
@@ -147,7 +147,7 @@ Kees-Jan opent de vergadering en heet de aanwezigen welkom. Martin Robesin neemt
 
 # 2. Verslag vorig overleg 
 
- Vanwege een landelijke staking NS geen overleg; wel een Nieuwsbrief. Geen opmerkingen hierover. 
+ Vanwege een landelijke staking NS geen overleg op 28 mei; wel een Nieuwsbrief. Geen opmerkingen hierover. 
 
 # 3. Discussie Tailormap structuurverbetering
 
