@@ -40,7 +40,7 @@ De agenda wordt vastgestel met de toevoeging van de volgende onderwerpen:
 
  * Postcodekaart
 
- * proef BGT
+ * proef BGT mutaties
 
  * mailinglijst Gebruikersoverleg aanpassen (no replay)?
 
