@@ -152,6 +152,11 @@ Kees-Jan opent de vergadering en heet de aanwezigen welkom. Martin Robesin neemt
 # 3. Discussie Tailormap structuurverbetering
 
     - koppeling kaartlagen en attributen
+      Actiepunten: 
+
+      – B3P gaat uitzoeken of het mogelijk is om op serviceniveau lijst van attribuut bronnen te genereren en aan te geven of deze geupdate moeten worden (bv via vinkvlakken)
+
+      –handleiding met geavanceerde functies opstellen
 
     - startkaartbeeld
 
