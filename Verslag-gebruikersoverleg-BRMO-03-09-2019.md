@@ -147,7 +147,7 @@ Kees-Jan opent de vergadering en heet de aanwezigen welkom. Martin Robesin neemt
 
 # 2. Verslag vorig overleg 
 
- 
+ Vanwege een landelijke staking NS geen overleg; wel een Nieuwsbrief. Geen opmerkingen hierover. 
 
 # 3. Discussie Tailormap structuurverbetering
 
