@@ -155,18 +155,30 @@ Kees-Jan opent de vergadering en heet de aanwezigen welkom. Martin Robesin neemt
 
 Actiepunten:
  
-- B3P gaat uitzoeken of het mogelijk is om op serviceniveau lijst van attribuut bronnen te genereren en aan te geven of deze geupdate moeten worden (bv via vinkvlakken).
+B3P gaat uitzoeken of het mogelijk is om op serviceniveau lijst van attribuut bronnen te genereren en aan te geven of deze geupdate moeten worden (bv via vinkvlakken).
 
-- Handleiding met geavanceerde functies opstellen.
+Handleiding met geavanceerde functies opstellen.
 
 * startkaartbeeld
 
 Actiepunten:
-- bij mash-up boomstructuur met kaartlagen weg halen indien mogelijk
+bij mash-up boomstructuur met kaartlagen weg halen indien mogelijk
 
 * configuratie lay-out met beschikbare componenten
 
+Configuratie van simple filter toegankelijk maken bij de kaartlagen in de boomstructuur met kaarten
+
 * Componenten
+
+Simple filter:
+Actiepunt: radiobuttons en vinkjes automatisch waarde ophalen uit database
+
+In TOC zoeker toevoegen om in de viewer door kaartboom kunnen zoeken 
+ 
+Search component: 
+het is wenselijk dat je de knoppen krijgt om zoek ingangen te maken op basis van type zoekingang
+
+Bug gecontstateerd?: zoeken door services in boomstructuur met kaarten- uitzoeken
 
 * werkbank
 
