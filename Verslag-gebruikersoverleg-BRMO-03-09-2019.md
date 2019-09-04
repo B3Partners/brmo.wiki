@@ -6,6 +6,7 @@ Aanwezig:
 * Reinier van den Anker (Provincie Overijssel)
 * Hein Peeters (Provincie Zeeland)
 * Chris van Lith (B3Partners)
+* Kees-Jan Lammers (B3Partners)
 * Daniël van den Berg (Gemeente Gouda)
 * Martjan Hendriks (Provincie Gelderland)
 * Youri Soemers (Provincie Limburg)
