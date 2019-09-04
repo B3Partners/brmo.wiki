@@ -190,7 +190,7 @@ Deze versie is (waarschijnlijk) beschikbaar in oktober.
 
 * OpenLayers5 in 5.6.0
 
-maakt gebruik op mobiele apparaten beter mogelijk, techniek is toekomst bestendiger, voorlopig blijft openlayers 2 beschikbaar naast openlayers 5
+OpenLayers5 maakt gebruik op mobiele apparaten beter mogelijk, techniek is toekomst bestendiger, voorlopig blijft OpenLayers2 beschikbaar naast OpenLayers5.
 
 * PDOK locatieserver versie 3 ondersteuning (o.a. zoeken op kadastrale percelen)
 
