@@ -44,7 +44,7 @@ De agenda wordt vastgestel met de toevoeging van volgende onderwerpen:
 
  * mailinglijst Gebruikersoverleg aanpassen (no replay)?
 
-Deze punten worden besproken bij punt 7. 
+Deze onderwerpen worden besproken bij punt 7. 
 
  b. verslag vorig overleg
 
