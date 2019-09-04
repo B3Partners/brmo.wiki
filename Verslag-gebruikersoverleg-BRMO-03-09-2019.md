@@ -48,7 +48,7 @@ Deze punten worden besproken bij punt 7.
 
  b. verslag vorig overleg
 
-Het verslag van vorigen keer wordt goedgekeurd.
+Het verslag van vorige keer (19 februari 2019) wordt goedgekeurd.
 
  
 # 2. Impact en transitiepad naar de nieuwe BRK levering
