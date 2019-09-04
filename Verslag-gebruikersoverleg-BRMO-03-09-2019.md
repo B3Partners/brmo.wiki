@@ -187,6 +187,9 @@ onderzoeken of het mogelijk is om de configuratie van sliders te versimpelen of 
 
 Printcomponent- Status gelijktrekken printvoorbeeld en daadwerkelijk printje? Wordt uitgezocht en teruggekoppeld.
 
+Edit - velden die niet gewijzigd mogen worden graag duidelijker (met kleur) aangeven. Nu is deze te licht grijs.
+
+
 Bug gecontstateerd?: zoeken door services in boomstructuur met kaarten- uitzoeken
 
 * werkbank
@@ -211,5 +214,9 @@ OpenLayers5 maakt gebruik op mobiele apparaten beter mogelijk, techniek is toeko
         * Coördinaat component kan op een andere plek gezet worden
         * andere fixes
 
-# 5. Sluiting
+* Highlighten object 
 
+* Keuze mogelijkheid aanbieden aan eindgebruikers mbt styling van kaartlagen
+
+# 5. Sluiting
+Nog uit te zoeken: Table of content; met een tekentje, 'i" oid aangeven dat filters, legenda's, transparancy sliders aanwezig zijn
