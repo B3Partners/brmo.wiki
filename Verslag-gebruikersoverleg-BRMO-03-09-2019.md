@@ -24,7 +24,7 @@ Aanwezig:
 * Daan van de Veen (Provincie Overijssel)
 * Martin Robesin (Veiligheidsregio Zeeland)
 * Jos Backus (Waterschap de Dommel)
-* Guust Vriends (Provincie Noord Brabant)
+* Guust Vriends (Provincie Noord-Brabant)
 * Edwin van Vugt (Waterschap de Dommel)
 
 # Verslag BRMO-gebruikersoverleg:
