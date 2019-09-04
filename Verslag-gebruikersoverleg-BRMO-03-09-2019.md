@@ -36,13 +36,13 @@ Chris opent de vergadering en heet de aanwezigen welkom.
 
 De agenda wordt vastgestel met de toevoeging van de volgende onderwerpen:
 
-– LV_WOZ
+ * LV_WOZ
 
-– Postcodekaart
+ * Postcodekaart
 
-– proef BGT
+ * proef BGT
 
-– mailinglijst Gebruikersoverleg aanpassen (no replay)?
+ * mailinglijst Gebruikersoverleg aanpassen (no replay)?
 
 Deze punten worden besproken bij punt 7. 
 
@@ -151,34 +151,40 @@ Kees-Jan opent de vergadering en heet de aanwezigen welkom. Martin Robesin neemt
 
 # 3. Discussie Tailormap structuurverbetering
 
-    - koppeling kaartlagen en attributen
-      Actiepunten: 
+* koppeling kaartlagen en attributen
 
-      – B3P gaat uitzoeken of het mogelijk is om op serviceniveau lijst van attribuut bronnen te genereren en aan te geven of deze geupdate moeten worden (bv via vinkvlakken)
+Actiepunten:
+ 
+- B3P gaat uitzoeken of het mogelijk is om op serviceniveau lijst van attribuut bronnen te genereren en aan te geven of deze geupdate moeten worden (bv via vinkvlakken).
 
-      –handleiding met geavanceerde functies opstellen
+- Handleiding met geavanceerde functies opstellen.
 
-    - startkaartbeeld
+* startkaartbeeld
 
-    - configuratie lay-out met beschikbare componenten
+Actiepunten:
+- bij mash-up boomstructuur met kaartlagen weg halen indien mogelijk
 
-    - werkbank
+* configuratie lay-out met beschikbare componenten
+
+* Componenten
+
+* werkbank
 
  
 
 # 4. Flamingo 5.6.0
 
-    - OpenLayers5 in 5.6.0
+* OpenLayers5 in 5.6.0
 
-    - PDOK locatieserver versie 3 ondersteuning (o.a. zoeken op kadastrale percelen)
+* PDOK locatieserver versie 3 ondersteuning (o.a. zoeken op kadastrale percelen)
 
-    - multi-edit
+* multi-edit
 
-    - Kleine zaken:
+* Kleine zaken:
 
-        - Cirkel tekenen bij het editten
-        - Coördinaat component kan op een andere plek gezet worden
-        - andere fixes
+        * Cirkel tekenen bij het editten
+        * Coördinaat component kan op een andere plek gezet worden
+        * andere fixes
 
 # 5. Sluiting
 
