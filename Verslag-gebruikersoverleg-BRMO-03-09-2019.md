@@ -34,7 +34,7 @@ Chris opent de vergadering en heet de aanwezigen welkom.
 
  a. vaststellen agenda
 
-De agenda wordt vastgestel met de toevoeging van de volgende onderwerpen:
+De agenda wordt vastgestel met de toevoeging van volgende onderwerpen:
 
  * LV_WOZ
 
