@@ -187,7 +187,7 @@ onderzoeken of het mogelijk is om de configuratie van sliders te versimpelen of 
 
 Printcomponent- Status gelijktrekken printvoorbeeld en daadwerkelijk printje? Wordt uitgezocht en teruggekoppeld.
 
-Edit - velden die niet gewijzigd mogen worden graag duidelijker (met kleur) aangeven. Nu is deze te licht grijs.
+Edit - velden die niet gewijzigd mogen worden graag duidelijker (met kleur) aangeven. Nu zijn deze te licht grijs.
 
 
 Bug gecontstateerd?: zoeken door services in boomstructuur met kaarten- uitzoeken
