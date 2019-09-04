@@ -206,6 +206,8 @@ OpenLayers5 maakt gebruik op mobiele apparaten beter mogelijk, techniek is toeko
 
 * PDOK locatieserver versie 3 ondersteuning (o.a. zoeken op kadastrale percelen)
 
+[github url naar locatieserver api](https://github.com/PDOK/locatieserver/wiki/API-Locatieserver#21matchen-van-straat--en-plaatsnamen)
+
 * multi-edit
 
 * Kleine zaken:
