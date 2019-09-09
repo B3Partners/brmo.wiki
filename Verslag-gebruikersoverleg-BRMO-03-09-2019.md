@@ -42,7 +42,7 @@ De agenda wordt vastgestel met de toevoeging van volgende onderwerpen:
 
  * proef BGT mutaties
 
- * mailinglijst Gebruikersoverleg aanpassen (no replay)?
+ * mailinglijst Gebruikersoverleg aanpassen?
 
 Deze onderwerpen worden besproken bij punt 7. 
 
