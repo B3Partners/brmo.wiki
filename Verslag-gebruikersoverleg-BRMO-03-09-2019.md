@@ -34,7 +34,7 @@ Chris opent de vergadering en heet de aanwezigen welkom.
 
  a. vaststellen agenda
 
-De agenda wordt vastgestel met de toevoeging van volgende onderwerpen:
+De agenda wordt vastgesteld met de toevoeging van volgende onderwerpen:
 
  * LV_WOZ
 
@@ -59,6 +59,8 @@ Het verslag van vorige keer (19 februari 2019) wordt goedgekeurd.
 * Appartement recht krijgt directe relatie met grondperceel
 * Views sneller!
 * Subjecten welke geheim moeten blijven krijgen allemaal hetzelfde ID
+  * Voorlopig akkoord van de aanwezigen
+  * De BRMO-gebruikers gaan intern na of dit een probleem gaat opleveren, feedback via de lijst.
 * Mogelijk functionele impact
 * Planning is losgelaten
 * Nieuwe planning nog niet bekend 
@@ -83,7 +85,8 @@ Het verslag van vorige keer (19 februari 2019) wordt goedgekeurd.
     * het vlaggetje zelf weg te halen. 
   * Automatische transformatieproces start weer
   * Handmatig transformeren blijft altijd mogelijk
-  * Wordt nu gebouwd
+  * Wordt nu gebouwd (binnen ca. 2 weken klaar)
+* Gelderland is nu aan het testen, Zeeland start komende week
 # 4. Aanpassen RSGB om nationaliteit en landen codelijsten te gebruiken
 * In het rsgb model is de land tabel beschikbaar om landen onder te brengen deze is (op dit moment) niet gevuld bij gebrek aan een eenduidige bron die alle waarden kan leveren, voor nationaliteit (tabel nation) geldt hetzelfde een beetje.
   * tabel subject heeft een FK naar land voor verblijfsadres 
@@ -108,12 +111,16 @@ Het verslag van vorige keer (19 februari 2019) wordt goedgekeurd.
   </Adres:KADBuitenlandsAdres>
 </Persoon:woonlocatie>`
 
+* Aanwezigen zien geen probleem in de huidige situatie, omdat het niet over meerdere registraties overstijgend wordt gebruikt.
+  * De BRMO-gebruikers gaan intern na of dit zo kan blijven, feedback via de lijst.
+
 # 5. Voortgang P8
 * P8 heeft service klaar waarmee externe service getest kan worden
 * B3Partners heeft service klaar welke door P8 gebruikt kan worden
 * Koppeling door P8 met onze service heeft nog niet plaatsgevonden
 * Voor release van BRMO 2.0 wordt deze test gedaan en bugs geplet
 
+* Mededeling EvV: Waterschappen hebben P8 opdracht gegeven om een Stuf-BG-3.10 koppelvlak te maken
 # demo van de nieuwe basisviews: link volgt
 
 # 6. Informatie over  release 2.0
