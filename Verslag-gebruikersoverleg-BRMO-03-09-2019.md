@@ -42,7 +42,7 @@ De agenda wordt vastgesteld met de toevoeging van volgende onderwerpen:
 
  * proef BGT mutaties
 
- * mailinglijst Gebruikersoverleg aanpassen?
+ * Gebruik mailinglijst Gebruikersoverleg aanpassen?
 
 Deze onderwerpen worden besproken bij punt 7. 
 
@@ -130,7 +130,12 @@ Het verslag van vorige keer (19 februari 2019) wordt goedgekeurd.
 * Upgrade van de koppeling met GDS2 naar r.20170401
 * Ondersteuning voor Apache Tomcat 9.0.x
 * Ondersteuning voor Java 11
- 
+
+* opmerkingen
+  * Percelenkaart: zo simpel mogelijk (vlak dekkend en zonder dubbelen)
+  * Neven adressen tabel(bestaat wel als een aparte view)
+  * Bij Drenthe NHR views beschikbaar. Graag doorsturen naar B3P - kan worden vergeleken of toegevoegd
+
 # 7. Actiepunten
 # 8. Rondvraag
 # 9. Sluiting
