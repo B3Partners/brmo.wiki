@@ -137,7 +137,23 @@ Het verslag van vorige keer (19 februari 2019) wordt goedgekeurd.
   * Bij Drenthe NHR views beschikbaar. Graag doorsturen naar B3P - kan worden vergeleken of toegevoegd
 
 # 7. Actiepunten
+
+* LV_WOZ 
+ Planning? Expertise van Kadaster gebruiken? A.s. vrijdag telefonische afsprak. Dit onderwerp komt op de agenda in onderling overleg tussen Dommel en B3p.
+* Proef BGT mutaties
+Beta versie ok, maar nog niet op productie bij PDOK, ook nog geen planning. Er is wel behoefte, maar B3P kan helaas verder niks doen
+* Postcodekaart
+Behoefte bij Zeeland. Geodan heeft wel een maar dit is closed source. Is er wel een opdendata versie beschikbaar? Wel om te downloaden maar is geen officiële obv BAG postcodekaart genereren. Zijn er wel bedrijven die mee willen financieren? Het bedrag is ca. € 4.000. Actie: Chris zal een email hierover sturen
+
+– Mailinglijst BRMO/Flamingo gebruikersoverleg aanpassen?
+Sommige mensen vinden het niet handig dat deze lijst gebruikt wordt voor het versturen van de uitnodigingen/agenda’s voor overleg (ze zien alle aan- en afmeldingen)
+Deze lijst wordt ook gebruikt als een discussieplatform en ieder lid mag een bericht plaatsen.
 # 8. Rondvraag
+
+* Maaike Bos: volgorde nieuwe mutaties/ standlevering klopt niet
+  * Wordt als stand (geen datum) of mutatie (kijkt naar datum) ingelezen? Maaike stuurt een email hierover (er wordt een ticket aangemaakt bij  B3P)
+* Martjan: combinatie ArcGis en PostGIS geeft problemen, hebben anderen ook problemen, nee maar er wordt meestal een kopie gemaakt.
+
 # 9. Sluiting
  
 
