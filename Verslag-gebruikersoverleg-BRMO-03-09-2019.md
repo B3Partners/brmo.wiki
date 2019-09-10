@@ -145,9 +145,9 @@ Beta versie ok, maar nog niet op productie bij PDOK, ook nog geen planning. Er i
 * Postcodekaart
 Behoefte bij Zeeland. Geodan heeft wel een maar dit is closed source. Is er wel een opdendata versie beschikbaar? Wel om te downloaden maar is geen officiële obv BAG postcodekaart genereren. Zijn er wel bedrijven die mee willen financieren? Het bedrag is ca. € 4.000. Actie: Chris zal een email hierover sturen
 
-– Mailinglijst BRMO/Flamingo gebruikersoverleg aanpassen?
-Sommige mensen vinden het niet handig dat deze lijst gebruikt wordt voor het versturen van de uitnodigingen/agenda’s voor overleg (ze zien alle aan- en afmeldingen)
-Deze lijst wordt ook gebruikt als een discussieplatform en ieder lid mag een bericht plaatsen.
+* Gebruik mailinglijst BRMO/Flamingo gebruikersoverleg aanpassen? Sommige mensen vinden het niet handig dat deze lijst gebruikt wordt voor het versturen van de uitnodigingen/agenda’s voor overleg (ze zien alle aan- en afmeldingen)
+Deze lijst wordt ook gebruikt als een discussieplatform en ieder lid mag een bericht plaatsen. B3P onderzoekt mogelijkheden.
+
 # 8. Rondvraag
 
 * Maaike Bos: volgorde nieuwe mutaties/ standlevering klopt niet
