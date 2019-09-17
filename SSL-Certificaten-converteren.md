@@ -1,4 +1,6 @@
-BRMO gebruikt een public en een private key in unencrypted PEM formaat voor het benaderen van de GDS2 service.
+BRMO gebruikt een public en een private key in unencrypted PEM formaat voor het benaderen van de GDS2 service. 
+
+> _OpenSSL is op de meeste besturingssystemen al beschikbaar, Windows is een uitzondering. Installatie voor Windows is beschreven op bijvoorbeeld: https://www.sslcertificaten.nl/support/OpenSSL/OpenSSL_-_Installatie_onder_Windows_
 
 ## (encypted) pfx omzetten
 
