@@ -1,4 +1,4 @@
-Vanaf versie [1.3.2](https://github.com/B3Partners/brmo/releases/tag/brmo-1.3.2) biedt de BRMO service ondersteuning voor het laden van BGT data in de vorm van BGT GML Light, zoals [aangeboden door PDOK](https://www.pdok.nl/nl/producten/pdok-downloads/download-basisregistratie-grootschalige-topografie)
+Vanaf versie [1.3.2](https://github.com/B3Partners/brmo/releases/tag/brmo-1.3.2) biedt de BRMO service ondersteuning voor het laden van BGT data in de vorm van BGT GML Light, zoals [aangeboden door PDOK](https://www.pdok.nl/introductie/-/article/basisregistratie-grootschalige-topografie-bgt-)
 De data komt beschikbaar in een apart aan te maken schema; de oorzaak hiervan zit in de gekozen versie van het geimplementeerde RSGB schema (voor BGT is gekozen om versie 3 te gaan gebruiken).
 
 ## laden
