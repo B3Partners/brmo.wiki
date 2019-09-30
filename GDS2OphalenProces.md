@@ -18,6 +18,7 @@ zie ook:
 * [BAG Levertermijnen](BAG-levertermijnen.pdf)
 
 _BAG Extract download is beschikbaar vanaf versie 1.4.5_
+
 _Klantafgiftenummer selectie is beschikbaar vanaf versie 2.0.0_
 
 _[[⇤ terug naar automatische processen overzicht|Automatische-processen]]_
