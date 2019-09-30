@@ -2,7 +2,11 @@ Met het GDS2OphalenProces proces kunnen BRK en BAG mutaties worden opgehaald van
 
 Voor dit proces kan een label (process ID) en een cron expressie worden opgegeven. Via een cron expressie kan de frequentie worden opgegeven, zie: [[geplande taken configuratie]]
 
-Het is mogelijk om berichten van een bepaalde periode op te halen; er kan een `datum vanaf` en een `datum tot` worden ingevuld. Indien de waarde `nu` wordt gebruik voor `datum tot` dan is dat het tijdstip dat de job gestart wordt. Tevens is het mogelijk om van een aantal voorgaande dagen (maximaal 3) bericht op te halen; hiertoe wordt de waarde `-1`, `-2` of `-3` gebruikt om het aantal voorafgaande dagen aan te geven. **NB** `datum tot` is tot middernacht van de ingevulde datum, effectief dus "tot en met"
+Het is mogelijk om berichten van een bepaalde periode op te halen; er kan een `datum vanaf` en een `datum tot en met` worden ingevuld. Indien de waarde `nu` wordt gebruikt voor `datum tot en met` dan is dat het tijdstip dat de job gestart wordt. Tevens is het mogelijk om van een aantal voorgaande dagen (maximaal 3) berichten op te halen; hiertoe wordt de waarde `-1`, `-2` of `-3` gebruikt om het aantal voorafgaande dagen aan te geven. **NB** `datum tot en met` is tot middernacht van de ingevulde datum
+
+Het is mogelijk om berichten met bepaalde klantafgiftenummers op te halen; er kan een `vanaf` en optioneel een `tot en met` klantafgiftenummer worden opgegeven. Het "Hoogste klantafgiftenummer" op het formulier wordt bijgewerkt na het uitvoeren van het proces, het is dus het laatst opgehaalde "hoogste klantafgiftenummer".
+
+**NB** Het is niet mogelijk om zowel een periode en een klantafgiftenummer range te gebruiken als selectie criteria, dit wordt niet ondersteund door Kadaster.
 
 ![configuratie overzicht GDS2 Ophalen proces](GDS2OphalenProces.png)
 
@@ -14,5 +18,6 @@ zie ook:
 * [BAG Levertermijnen](BAG-levertermijnen.pdf)
 
 _BAG Extract download is beschikbaar vanaf versie 1.4.5_
+_Klantafgiftenummer selectie is beschikbaar vanaf versie 2.0.0_
 
 _[[⇤ terug naar automatische processen overzicht|Automatische-processen]]_
