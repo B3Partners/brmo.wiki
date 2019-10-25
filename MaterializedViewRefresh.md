@@ -15,6 +15,35 @@ Sommige materialized [[basis views|basisviews_v2#materialized-views]] zijn afhan
 
 De doorlooptijd is afhankelijk van de hoeveelheid data in de database, en indien een taakplanning wordt gebruikt zal daar dus even rekening mee moeten worden gehouden.
 
+Vanaf versie 2.0.0 is de volgorde voor verversen van de materialized views
+
+1. `mb_adres`, `mb_pand`, `mb_subject`, `mb_percelenkaart` en `mb_kad_onrrnd_zk_archief`
+1. `mb_benoemd_obj_adres`, `mb_ben_obj_nevenadres`, `mb_avg_subject` en `mb_zr_rechth`
+1. `mb_avg_zr_rechth`
+1. `mb_util_app_re_kad_perceel`
+1. `mb_kad_onrrnd_zk_adres` 
+1. `mb_koz_rechth` en `mb_avg_koz_rechth`
+
+Voor PostgreSQL:
+
+```sql
+REFRESH MATERIALIZED VIEW mb_adres;
+REFRESH MATERIALIZED VIEW mb_pand;
+REFRESH MATERIALIZED VIEW mb_subject;
+REFRESH MATERIALIZED VIEW mb_percelenkaart;
+REFRESH MATERIALIZED VIEW mb_kad_onrrnd_zk_archief;
+REFRESH MATERIALIZED VIEW mb_benoemd_obj_adres;
+REFRESH MATERIALIZED VIEW mb_ben_obj_nevenadres;
+REFRESH MATERIALIZED VIEW mb_avg_subject;
+REFRESH MATERIALIZED VIEW mb_zr_rechth;
+REFRESH MATERIALIZED VIEW mb_avg_zr_rechth;
+REFRESH MATERIALIZED VIEW mb_util_app_re_kad_perceel;
+REFRESH MATERIALIZED VIEW mb_kad_onrrnd_zk_adres;
+REFRESH MATERIALIZED VIEW mb_avg_koz_rechth;
+REFRESH MATERIALIZED VIEW mb_koz_rechth;
+```
+
+
 _beschikbaar vanaf versie 1.4.2 voor databases die `materialized view` ondersteunen_
 
 
