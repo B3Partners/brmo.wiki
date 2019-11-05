@@ -17,3 +17,4 @@ Toegang tot deze functies gaat via de knop "Geavanceerde functies" op de bericht
 * [[Verwijderen van nHR berichten met status ARCHIVE]]
 * [[Herhaal transformatie BRK verwijderberichten]]
 * [[Fix 'typering' en 'clazz' van nHR persoon]]
+* [[Vul de 'herstelde bestandsnaam' van BRK laadprocessen]]
