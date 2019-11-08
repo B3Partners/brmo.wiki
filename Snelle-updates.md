@@ -10,3 +10,4 @@ Beschikbare snelle updates:
 * [[Bijwerken rechthebbende VVE]]
 * [[Bijwerken gba:NietIngezetene]]
 * [[Bijwerken subject adres comfort data]]
+* [[Bijwerken ingangsdatum_recht zakelijk recht]]
