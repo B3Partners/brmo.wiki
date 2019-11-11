@@ -15,7 +15,7 @@ Sommige materialized [[basis views|basisviews_v2#materialized-views]] zijn afhan
 
 De doorlooptijd is afhankelijk van de hoeveelheid data in de database, en indien een taakplanning wordt gebruikt zal daar dus even rekening mee moeten worden gehouden.
 
-Vanaf versie 2.0.0 is de volgorde voor verversen van de materialized views
+Vanaf versie 2.0.0 is de volgorde voor verversen van de materialized views (de procedures per regel item kunnen parallel draaien als daarvoor voldoende resources beschikbaar zijn, dwz alle van regel 1. tegelijk, alle van regel 2. tegelijk enz.)
 
 1. `mb_adres`, `mb_pand`, `mb_subject`, `mb_percelenkaart` en `mb_kad_onrrnd_zk_archief`
 1. `mb_benoemd_obj_adres`, `mb_ben_obj_nevenadres`, `mb_avg_subject` en `mb_zr_rechth`
