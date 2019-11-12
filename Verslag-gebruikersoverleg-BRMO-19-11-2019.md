@@ -3,9 +3,9 @@
 
 1.  Opening
 
- a. vaststellen agenda
+  a. vaststellen agenda
 
- b. verslag vorig overleg
+  b. verslag vorig overleg
 
 2. BRMO 2.0
 
@@ -13,13 +13,11 @@
 
 4. StUF BG
 
-5. Informatie over  release 2.?
+5. LV_WOZ Planning
 
-6. LV_WOZ Planning
+6. Actiepunten 
 
-7. Actiepunten 
-
-8. Rondvraag
+7. Rondvraag
 
 
 
