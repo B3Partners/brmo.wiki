@@ -2,22 +2,22 @@
 
 
 1.  Opening
+
  a. vaststellen agenda
+
  b. verslag vorig overleg
 
-2.
+2. BRMO 2.0
 
-3. 
-4. 
- 
-5. 
+3. P8-koppeling
 
-6. Informatie over  release 2.?
+4. StUF BG
 
+5. Informatie over  release 2.?
 
-7. Actiepunten 
+6. Actiepunten 
 
-8. Rondvraag
+7. Rondvraag
 
 
 
