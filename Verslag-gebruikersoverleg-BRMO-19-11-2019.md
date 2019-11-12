@@ -15,9 +15,11 @@
 
 5. Informatie over  release 2.?
 
-6. Actiepunten 
+6. LV_WOZ Planning
 
-7. Rondvraag
+7. Actiepunten 
+
+8. Rondvraag
 
 
 
