@@ -23,7 +23,7 @@
 
 
 
-Pauze (Lunch) 12.30 - 13.00 uur
+_Pauze (Lunch) 12.30 - 13.00 uur_
 
 
 
