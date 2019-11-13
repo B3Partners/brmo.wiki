@@ -25,14 +25,14 @@ _Pauze (Lunch) 12.30 - 13.00 uur_
 
 
 
-# Agenda Flamingo-gebruikersoverleg:
+# Agenda Tailormap-gebruikersoverleg:
 
 
 1. Opening 
 
 2. Vaststellen agenda en verslag vorig overleg
 
-3. Flamingo 5.6.0.
+3. Tailormap 5.6.0.
 
 4. Solr bug
 
