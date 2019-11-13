@@ -19,6 +19,8 @@
 
 7. Rondvraag
 
+8. Sluiting
+
 
 
 _Pauze (Lunch) 12.30 - 13.00 uur_
@@ -28,14 +30,21 @@ _Pauze (Lunch) 12.30 - 13.00 uur_
 # Agenda Flamingo-gebruikersoverleg:
 
 
-1. Opening en vaststellen agenda
+1. Opening 
 
-2. Verslag vorig overleg 
+2. Vaststellen agenda
 
-3. 
+3. Flamingo 5.6.0.
 
-4. 
+4. Solr bug
+
+5. Geoserverexplorer plugin Qgis
+
+6. Actiepunten
+
+7. Vragen
+
+8. Sluiting
 
    
 
-5. Sluiting
