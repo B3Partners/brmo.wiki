@@ -13,13 +13,11 @@
 
 4. StUF BG
 
-5. LV_WOZ Planning
+5. Actiepunten 
 
-6. Actiepunten 
+6. Rondvraag
 
-7. Rondvraag
-
-8. Sluiting
+7. Sluiting
 
 
 
