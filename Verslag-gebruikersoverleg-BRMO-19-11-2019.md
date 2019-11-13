@@ -32,7 +32,7 @@ _Pauze (Lunch) 12.30 - 13.00 uur_
 
 1. Opening 
 
-2. Vaststellen agenda
+2. Vaststellen agenda en verslag vorig overleg
 
 3. Flamingo 5.6.0.
 
