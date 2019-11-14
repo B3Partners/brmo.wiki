@@ -11,7 +11,7 @@ Daartoe de `ojdbc7.jar` driver library in de 'lib' directory neerzetten en de al
 Maak een configuratiebestand aan aan de hand van het meegeleverde voorbeeld `/conf/commandline-example.properties`
 
 ## Gebruik
-De basis commandoregel is: `java -jar ./brmo-commandline.jar` deze geeft output met de gebruiksinfo als onderstaand:
+De basis commandoregel is: `java -jar ./bin/brmo-commandline.jar` deze geeft output met de gebruiksinfo als onderstaand:
 
 ```
 usage: java -jar brmo-commandline.jar --<actie> --dbprops <db-props>
@@ -44,15 +44,24 @@ Acties:
                                                              xml-files in de opgegeven directory.
                                                              Dit zijn alleen BRK mutaties van GDS2
                                                              processen.
+  -al,--afgiftelijst <afgiftelijst> <uitvoerbestand>         Controleer of de berichten in de
+                                                             opgegeven afgiftelijst in de staging
+                                                             staan.
 Configuratie:
   -db,--dbprops <bestand>  database properties file
 
 
 ```
 De `[format]` optie is optioneel en kan de waarde "json" hebben, de default is tekst output.
-De `[archief-directory]` optie is optioneel en kan gebruikt worden om betsanden na laden in een archief directory te plaatsen.
+
+De `[archief-directory]` optie is optioneel en kan gebruikt worden om bestanden na laden in een archief 
+directory te plaatsen.
+
 De `[error-state]` is optioneel, default is "ignore".
+
 De `[loadingUpdate]` optie is optioneel met een default waarde van "false".
+
+_De `--afgiftelijst` functie is beschikbaar vanaf versie 2.0.0_
 
 De transformatie naar rsgb wordt normaal met de "ignore" `error-state` optie gestart om te voorkomen dat het proces afbreekt als er een transformatie fout optreed bij de verwerking van een bericht, om dit te voorkomen kan er een andere waarde worden opgegeven, bijvoorbeeld "false".
 Na afloop van een transformatie kan de status van de berichten worden gecontroleerd met de `--berichtstatus` optie.
@@ -68,9 +77,9 @@ Onderstaand een aantal voorbeelden.
      output:  
      
      ```
-     staging versie: 1.4.2-SNAPSHOT  
-     rsgb    versie: 1.4.2-SNAPSHOT  
-     rsgbbgt versie: 1.4.2-SNAPSHOT  
+     staging versie: 1.6.0
+     rsgb    versie: 1.6.0
+     rsgbbgt versie: 1.6.0  
      ```
      
   - `java -jar ./bin/brmo-commandline.jar -db conf/commandline-example.properties --load /home/mark/dev/projects/brmo/brmo-loader/src/test/resources/GH-275/OPR-1884300000000464.xml bag`
