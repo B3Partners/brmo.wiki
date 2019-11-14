@@ -13,6 +13,7 @@ U vindt een globale beschrijving van de views [hier](https://github.com/B3Partne
 ## processen en configuratie in de brmo-service
 
 * [[Automatische processen]] voor reguliere, geautomatiseerde processen zoals het laden en verwerken van berichten
+* [[Controle module]] om afgiftelijsten van Kadaster te vergelijken met de laadprocessen in de staging database
 * [[Snelle updates]] voor het uitvoeren van data fixes
 * [[Geavanceerde-functies]] voor het uitvoeren van archivering acties en datafixes
 * [[Commandline interface]] voor het gescript uitvoeren van een beperkt aantal taken
