@@ -26,7 +26,7 @@ In de BRMO zijn de volgende automatische processen beschikbaar:
 * [LaadprocesTransformatieUitvoeren](LaadprocesTransformatieUitvoeren) Bestanden transformeren naar RSGB
 
 ### monitoring
-* [MailRapportage](MailRapportage) Automatisch proces infromatie versturen
+* [MailRapportage](MailRapportage) Automatisch proces informatie versturen
 * [BerichtstatusRapport](BerichtstatusRapport) Overzicht van aanwezige bericht status
 * [AfgifteNummerScannerProces](AfgifteNummerScannerProces) Afgiftenummer reeks controle
 
