@@ -5,6 +5,8 @@ Voor dit proces kan een label (process ID) en een cron expressie worden opgegeve
 
 ![configuratie overzicht afgiftenummer controle proces](AfgifteNummerScannerProces.png)
 
+Het rapport van dit proces is bij het proces als log te lezen. Zoals voor de meeste automatische processen kan het log automatisch verstuurd worden via het [[MailRapportage]] worden verstuurd aan de beheerder.
+
 Voor ontbrekende klantafgiftenummers kan een nieuwe ophaalpoging worden ingeregeld via het [[GDS2OphalenProces]] door een klantafgiftenummer range op te geven.
 
 _Afgiftenummercontrole is beschikbaar vanaf versie 2.0.0_
