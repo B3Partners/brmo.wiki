@@ -35,6 +35,12 @@ De agenda wordt vastgesteld met de toevoeging van het onderwerp Haal Centraal (a
 
   b. verslag vorig overleg
 
+Youri heeft opmerking over punt 2:
+
+_Impact en transitiepad naar de nieuwe BRK levering_
+_Subjecten welke geheim moeten blijven krijgen allemaal hetzelfde ID _
+    _• Voorlopig akkoord van de aanwezigen_
+
 # 2. BRMO 2.0
 
 
