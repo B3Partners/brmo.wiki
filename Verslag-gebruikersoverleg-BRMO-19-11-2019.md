@@ -27,7 +27,11 @@ Aanwezig:
 
 # 1.  Opening
 
+Chris opent de vergadering en heet de aanwezigen welkom. Dit is de laatste vergadering in 2019 (overzicht vergaderdata 2020 volgt).
+
   a. vaststellen agenda
+
+De agenda wordt vastgesteld met de toevoeging van het onderwerp Haal Centraal (alternatief voor StUF) (bij punt 4)
 
   b. verslag vorig overleg
 
