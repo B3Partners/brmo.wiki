@@ -48,6 +48,13 @@ Aanwezig:
 
 # 3. P8-koppeling
 
+- Nieuwe basis views zijn basis voor koppeling P8
+- Toegevoegd: integratietest P8
+
+  - Geautomatiseerde aanroep door P8 van onze basis views met resultaat
+  - Test is succesvol
+
+
 # 4. StUF BG
 
 # 5. Actiepunten 
