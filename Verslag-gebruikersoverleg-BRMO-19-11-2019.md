@@ -94,6 +94,14 @@ Aanwezig:
 
   - Verwijderberichten niet beschikbaar
 
+# Toekomstige BRMO 2.1
+
+- Release begin januari 2020, om snel ontbrekende functies uit te leveren
+
+  - "ontbrekende" afgiftenummers in laadproces tabel zetten met een MISSING status
+
+  - Automatisch transformeren van berichten (kunnen) blokkeren als er afgiftenummers ontbreken
+
 # 5. Actiepunten 
 
 # 6. Rondvraag
