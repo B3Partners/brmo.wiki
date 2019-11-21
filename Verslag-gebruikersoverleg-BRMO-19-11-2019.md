@@ -64,7 +64,7 @@ _Pauze (Lunch) 12.30 - 13.00 uur_
 
 # 6. Actiepunten
 
-#7. Vragen
+# 7. Vragen
 
 # 8. Sluiting
 
