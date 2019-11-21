@@ -33,6 +33,18 @@ Aanwezig:
 
 # 2. BRMO 2.0
 
+
+   -  Nieuwe basisviews obv. gebruikersopmerkingen
+   -  Ondersteuning voor Java 11
+    - Update IMKAD waardelijsten
+   -  Gebruik van GDS2 versie 20170401
+    - Verwerking van klasse "waterschap" uit BGT GML light
+    - Verbeteringen in de verwerking van StUF-BG 2.04 BRP berichten
+    - Archief tabel voor zakelijk rechten
+    - Controle module en GDS2 afgiftenummer scanner om BRK afgiftes te controleren
+
+
+
 # 3. P8-koppeling
 
 # 4. StUF BG
