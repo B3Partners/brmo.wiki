@@ -59,6 +59,13 @@ Aanwezig:
   - Test dataset heeft slechts beperkt aantal mutaties en dus historie
   - Timestamp issue bij resultaat P8
 
+# Controlemodule GDS2 afgifte
+
+- Met de controlemodule kan een GDS2 afgifteoverzicht van Kadaster (in Excel formaat) worden gecontroleerd. Het resultaat wordt als PDF-bestand geleverd.
+
+
+- Voor organisaties die een broker gebruiken die de originele bestandsnaam aanpassen dient de snelle update “Vul de herstelde bestandsnaam van BRK laadprocessen” worden gebruikt.
+
 # 4. StUF BG
 
 # 5. Actiepunten 
