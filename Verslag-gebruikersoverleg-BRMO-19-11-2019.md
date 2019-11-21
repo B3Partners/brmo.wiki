@@ -1,4 +1,4 @@
-# Agenda BRMO-gebruikersoverleg:
+# BRMO-gebruikersoverleg:
 
 
 1.  Opening
@@ -25,7 +25,7 @@ _Pauze (Lunch) 12.30 - 13.00 uur_
 
 
 
-# Agenda Tailormap-gebruikersoverleg:
+# Tailormap-gebruikersoverleg:
 
 
 1. Opening 
