@@ -74,6 +74,16 @@ Aanwezig:
 
 - Voor ontbrekende klantafgiftenummers kan een nieuwe ophaalpoging worden ingeregeld via het GDS2OphalenProces door een klantafgiftenummer range op te geven.
 
+# Zakelijk recht archief
+
+- Niet beschikbaar in RSGB, nu toch toegevoegd in BRMO
+
+- Startdatum recht wordt opgehaald uit gekoppelde aantekeningen
+
+- Archief wordt vanaf nieuwe versie opgebouwd (niet terugwerkende kracht)
+
+- snelle update "Bijwerken ingangsdatum_recht zakelijk recht" voor bestaande rechten
+
 # 4. StUF BG
 
 # 5. Actiepunten 
