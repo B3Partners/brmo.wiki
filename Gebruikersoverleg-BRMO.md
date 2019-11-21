@@ -1,4 +1,4 @@
-* [Agenda gebruikersoverleg BRMO 19-11-2019](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-19-11-2019)
+* [Verslag gebruikersoverleg BRMO 19-11-2019](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-19-11-2019)
 * [Verslag gebruikersoverleg BRMO 3-9-2019](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-03-09-2019)
 * [Nieuwsbrief BRMO 31-05-2019](https://github.com/B3Partners/brmo/wiki/Nieuwsbrief-BRMO-31-05-2019)
 * [Verslag gebruikersoverleg BRMO 19-02-2019](https://github.com/B3Partners/brmo/wiki/Verslag-gebruikersoverleg-BRMO-19-02-2019)
