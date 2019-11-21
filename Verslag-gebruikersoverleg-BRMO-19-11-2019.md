@@ -102,6 +102,10 @@ Aanwezig:
 
   - Automatisch transformeren van berichten (kunnen) blokkeren als er afgiftenummers ontbreken
 
+# Ingevoegde onderwerpen:
+
+ - Haal Centraal (alternatief voor StUF)
+
 # 5. Actiepunten 
 
 # 6. Rondvraag
