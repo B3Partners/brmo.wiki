@@ -86,6 +86,14 @@ Aanwezig:
 
 # 4. StUF BG
 
+- Naast kennisgevingen worden nu ook mutaties ondersteund
+
+  - Principiele aanpassing in de basis van de BRMO omdat StUF BG alleen de wijzigingen doorgeeft van een entiteit
+
+- StUF BG koppeling getest met een redelijk aantal soorten berichten, maar dus niet allemaal!
+
+  - Verwijderberichten niet beschikbaar
+
 # 5. Actiepunten 
 
 # 6. Rondvraag
