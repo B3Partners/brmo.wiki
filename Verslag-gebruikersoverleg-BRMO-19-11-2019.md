@@ -42,6 +42,7 @@ Aanwezig:
    - Verbeteringen in de verwerking van StUF-BG 2.04 BRP berichten
    - Archief tabel voor zakelijk rechten
    - Controle module en GDS2 afgiftenummer scanner om BRK afgiftes te controleren
+   - Tal van library updates
 
 
 
