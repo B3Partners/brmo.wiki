@@ -66,6 +66,14 @@ Aanwezig:
 
 - Voor organisaties die een broker gebruiken die de originele bestandsnaam aanpassen dient de snelle update “Vul de herstelde bestandsnaam van BRK laadprocessen” worden gebruikt.
 
+# Afgiftenummer Scannerproces
+
+- Met deze controle kan bepaald worden of de range van contract- of klantafgiftenummers voor een bepaald GDS2 contractnummer volledig is
+
+- Het log kan automatisch verstuurd worden via het MailRapportage aan de beheerder.
+
+- Voor ontbrekende klantafgiftenummers kan een nieuwe ophaalpoging worden ingeregeld via het GDS2OphalenProces door een klantafgiftenummer range op te geven.
+
 # 4. StUF BG
 
 # 5. Actiepunten 
