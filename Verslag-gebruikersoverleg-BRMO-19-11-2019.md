@@ -54,6 +54,10 @@ Aanwezig:
   - Geautomatiseerde aanroep door P8 van onze basis views met resultaat
   - Test is succesvol
 
+- Openstaande issues:
+
+  - Test dataset heeft slechts beperkt aantal mutaties en dus historie
+  - Timestamp issue bij resultaat P8
 
 # 4. StUF BG
 
