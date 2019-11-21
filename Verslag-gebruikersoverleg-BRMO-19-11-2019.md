@@ -118,6 +118,18 @@ _Subjecten welke geheim moeten blijven krijgen allemaal hetzelfde ID _
 
 # 5. Actiepunten 
 
+- De BRMO-gebruikers gaan intern na of het niet vullen van de Land tabel een probleem is, feedback via de lijst niet ontvangen. = OK
+
+- Views voor NHR toevoegen, Drenthe stuurt voorbeelden ter bepaling van de behoefte = Nog niet gestuurd
+
+- LV_WOZ Planning: proef met De Dommel via JNet = plan concreet
+
+- Proef BGT mutaties zijn op kosten Drenthe uitgevoerd, Overijssel heeft nu opdracht gegeven om deze service zelf te bouwen. = wordt ook aan anderen gevraagd
+
+- Postcodekaart is behoefte bij Zeeland. Zijn er wel organisaties die mee willen financieren? Het bedrag is ca. € 4.000. Actie: Chris heeft een email gestuurd. Aart moet beslissen.
+
+- Gebruik mailinglijst BRMO/Flamingo voor gebruikersoverleg aanpassen? Expliciet info@b3partners.nl genoemd in uitnodiging.
+
 # 6. Rondvraag
 
 # 7. Sluiting
