@@ -118,7 +118,7 @@ _Subjecten welke geheim moeten blijven krijgen allemaal hetzelfde ID _
 
 # 5. Actiepunten 
 
-- De BRMO-gebruikers gaan intern na of het niet vullen van de Land tabel een probleem is, feedback via de lijst niet ontvangen. = OK
+- De BRMO-gebruikers gaan intern na of het niet vullen van de Land tabel een probleem is, feedback via de lijst niet ontvangen. 
 
 - Views voor NHR toevoegen, Drenthe stuurt voorbeelden ter bepaling van de behoefte = Nog niet gestuurd
 
