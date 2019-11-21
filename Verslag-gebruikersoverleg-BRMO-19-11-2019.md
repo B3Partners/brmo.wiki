@@ -1,3 +1,27 @@
+BRMO en Tailormap overleg 19 november 2019
+Leidseveer 2, Utrecht (BIJ12)
+
+Aanwezig:  
+
+    • Reinder Hoekstra (Provincie Overijssel)
+    • Hein Peeters (Provincie Zeeland)
+    • Chris van Lith (B3Partners)
+    • Kees-Jan Lammers (B3Partners)
+    • Daan van der Veen (Provincie Overijssel)
+    • Daniël van den Berg (Gemeente Gouda)
+    • Martjan Hendriks (Provincie Gelderland)
+    • Clémence Janssen-Verjans
+    • Youri Soemers (Provincie Limburg)
+    • Paul Dekker (Gemeente Vlaardingen)
+    • René Wassink (Provincie Gelderland)
+    • Dennis Flikweert (Gemeente Goeree-Overflakkee)
+    • Maaike Bos (Provincie Drenthe)
+    • Mark Wolters (Veiligheidsregio Limburg-Noord)
+    • Anton Vissers (Agel)
+    • Cas Callaars (Provincie Noord Brabant)
+    • Sjoerd Harmsen (Veiligheids-en Gezondheidsregio Gelderland-Midden) 
+
+
 # BRMO-gebruikersoverleg:
 
 
