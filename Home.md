@@ -10,7 +10,7 @@ BRMO bestaat uit niet meer dan een database waarin de informatie wordt opgeslage
 * via een landelijke voorziening of
 * via een laadproces vanuit een backofficeapplicatie
 
-BRMO heeft op dit moment laders voor de landelijke voorziening van BAG, BRK, BAG, BRT, BGT en nHR. Afhankelijk van de registratie zijn dat stand- of stand- en mutatiebericht verwerkende laders. GBA/BRP wordt binnekort verwacht. Berichten die via een ESB binnenkomen worden op dezelfde manier verwerkt. Historie wordt opgebouwd vanaf het laden van een stand op datum. Via een klantspecifieke koppeling komt de historie van vóór deze datum beschikbaar. 
+BRMO heeft op dit moment laders voor de landelijke voorziening van BAG, BRK, BRT, BGT, GBA/BRP en nHR. Afhankelijk van de registratie zijn dat stand- of stand- en mutatiebericht verwerkende laders. Berichten die via een ESB binnenkomen worden op dezelfde manier verwerkt. Historie wordt opgebouwd vanaf het laden van een stand op datum. Via een klantspecifieke koppeling komt de historie van vóór deze datum beschikbaar. 
 
 Basisregistraties waarvan de gemeente bronhouder is, zoals BAG en BGT, kunnen ook via een laadproces vanuit de backoffice worden geladen. Dit proces wordt klantspecifiek geconfigureerd. 
 
