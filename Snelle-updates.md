@@ -3,6 +3,7 @@ Snelle updates worden gebruikt om data fixes uit te voeren, meestal na een upgra
 _snelle updates verwerken (een deel van) de bron berichten opnieuw_
 
 Beschikbare snelle updates:
+
 * [[Toevoegen BSN aan ingeschreven natuurlijk persoon]]
 * [[Toevoegen RSIN aan ingeschreven niet-natuurlijk persoon]]
 * [[Bijwerken van omschrijving, datum en ref_id in brondocument]]
