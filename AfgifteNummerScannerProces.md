@@ -1,7 +1,7 @@
 Met deze controle kan bepaald worden of de range van contract- of klantafgiftenummers voor een bepaald GDS2 contractnummer volledig is, dwz. geen ontbrekende nummers heeft.
 Er wordt een keuzelijst aangeboden van beschikbare GDS2 contractnummers en de optie om klantafgiftenummers of contractafgiftenummers te controleren.
 
-Voor dit proces kan een label (process ID) en een cron expressie worden opgegeven. Via een cron expressie kan de frequentie worden opgegeven. Zie: [[geplande taken configuratie]]
+Voor dit proces kan een label (process ID) en een cron expressie worden opgegeven. Via een cron expressie kan de frequentie worden opgegeven. Zie: [[Geplande taken configuratie]]
 
 ![configuratie overzicht afgiftenummer controle proces](AfgifteNummerScannerProces.png)
 

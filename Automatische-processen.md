@@ -6,12 +6,14 @@ Alle processen kunnen (eenmalig) vanuit de GUI worden gestart dan wel via een [c
 
 In bepaalde situaties kan het zinvol zijn om meerdere geplande taken tegelijkertijd te kunnen laten lopen, eea. afhankelijk de capaciteit van de server en bandbreedte. Om meerdere simultane processen te starten is het nodig dat de context parameter `quartz.threadCount` te verhogen naar het aantal benodigde gelijktijdige jobs. Let daarbij op de [beschrijving](https://github.com/B3Partners/brmo/blob/523ee5a982a036453b235eb9cf36fe9e34bc1518/brmo-service/src/main/webapp/WEB-INF/web.xml#L43-L49) in de `web.xml` die bij deze parameter is opgenomen.
 
-Zeer specifieke, incidentele beheer taken zoals datafixes en data beheer worden middels [[snelle updates]] en [[geavanceerde functies]] uitgevoerd.
+Zeer specifieke, incidentele beheer taken zoals datafixes en data beheer worden middels zogenaamde [snelle updates](Snelle-updates) en [geavanceerde functies](Geavanceerde functies) uitgevoerd.
 
 ## Beschikbare processen
+
 In de BRMO zijn de volgende automatische processen beschikbaar:
 
 ### data laden
+
 * [BAGDirectoryScanner](BAGDirectoryScanner) BAG berichten laden vanuit directory.
 * [BRKDirectoryScanner](BRKDirectoryScanner) BRK berichten laden vanuit directory
 * [GDS2OphalenProces](GDS2OphalenProces) BRK of BAG berichten laden vanaf GDS2 Kadaster service 
@@ -21,16 +23,19 @@ In de BRMO zijn de volgende automatische processen beschikbaar:
 * [TopNLScannerProces](TopNLScannerProces) BRT bestanden laden vanuit directory
 
 ### data verwerken
+
 * [BerichtDoorsturenProces](BerichtDoorsturenProces) Opgehaalde BRK berichten doorsturen naar ESB
 * [BerichtTransformatieUitvoeren](BerichtTransformatieUitvoeren) Berichten transformeren naar RSGB
 * [LaadprocesTransformatieUitvoeren](LaadprocesTransformatieUitvoeren) Bestanden transformeren naar RSGB
 
 ### monitoring
+
 * [MailRapportage](MailRapportage) Automatisch proces informatie versturen
 * [BerichtstatusRapport](BerichtstatusRapport) Overzicht van aanwezige bericht status
 * [AfgifteNummerScannerProces](AfgifteNummerScannerProces) Afgiftenummer reeks controle
 
 ### andere beheer taken
+
 * [MaterializedViewRefresh](MaterializedViewRefresh) Verversen van materialized views
 
 
