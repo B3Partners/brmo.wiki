@@ -3,7 +3,7 @@
 ## SOAP Algemeen
 
 Via de brmo-soap webapplicatie kan een SOAP request worden beantwoord. Een SOAP request wordt over het algemeen door een Enterprise Service Bus (ESB) opgesteld, waarna ook het SOAP response door de ESB wordt ontvangen en eventueel na conversie wordt doorgestuurd naar een andere applicatie. Bij SOAP is dus vrijwel altijd sprake van een machine-naar-machine verbinding.
-Een SOAP service wordt gedefinieerd door een WSDL. Via een WSDL kan een SOAP-client uitvinden hoe een vraag gesteld moet worden en hoe het antwoord geinterpreteerd moet worden. Voor de BRMO kan de WSDL worden opgevraagd via de volgende weblink: http://<hostnaam>/brmo-soap/GetBrkInfoImplService?wsdl. Een overzicht van alle endpoints is beschikbaar op de index pagina (`http://<hostnaam>/brmo-soap/index.html`).
+Een SOAP service wordt gedefinieerd door een WSDL. Via een WSDL kan een SOAP-client uitvinden hoe een vraag gesteld moet worden en hoe het antwoord geinterpreteerd moet worden. Voor de BRMO kan de WSDL worden opgevraagd via de volgende weblink: `http://<hostnaam>/brmo-soap/GetBrkInfoImplService?wsdl`. Een overzicht van alle endpoints is beschikbaar op de index pagina (`http://<hostnaam>/brmo-soap/index.html`).
 
 ## Installatie
 
