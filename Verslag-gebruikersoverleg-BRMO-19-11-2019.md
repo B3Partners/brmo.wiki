@@ -204,13 +204,16 @@ zie lijst (linkje toevoegen)
 extra actiepunten:
 
 – om de grootte van de configuratie schermen van de componenten aan te passen 
-Urenschatting wordt gemaakt
+
+(Urenschatting wordt gemaakt)
 
 – het zoeken door de kaartlagen heen bij het configureren van het simel filter
-Urenschatting volgt
+
+(Urenschatting volgt)
 
 – versimpelen Spatial filtercomponenten
-uren schatting maken
+
+(Urenschatting maken)
 
 Er moet een offerte opgesteld worden met alle actiepunten (voor beheer kant en eindgebruikers kant) waarop verschillende partijen kunnen inschrijven. Bij volgend overleg wordt besloten
 
