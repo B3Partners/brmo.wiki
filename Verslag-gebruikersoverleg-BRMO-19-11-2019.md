@@ -181,7 +181,7 @@ Solr installaties zijn nog eens nagelopen
 
 Boundless plugin om lagen en stijlen naar Geoserver te pushen
 
-- Verbeteringen door B3
+- Verbeteringen door B3P
 
 Voor Qgis 3 bruikbaar
 
@@ -195,7 +195,7 @@ Soms goed opletten waar wat ingesteld moet worden
 
 ExternalGraphics worden niet opgepakt
 
-(B3P heeft de bestaande Geoserver plugin doorontwikkeld voor Qgis3 en bugs gefixd; bij interesse email sturen naar b3p, zijn zorgen voor de levering)
+(B3P heeft de bestaande Geoserver plugin doorontwikkeld voor Qgis3 en bugs gefixd; bij interesse email sturen naar B3p, zijn zorgen voor de levering)
 
 # 6. Actiepunten
 
