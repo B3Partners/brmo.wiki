@@ -220,6 +220,9 @@ Er moet een offerte opgesteld worden met alle actiepunten (voor beheer kant en e
 
 # 7. Vragen
 
+Soms duurt het lang om de configuratie van een component op te halen… 
+Uitzoeken of dit versneld kan worden. 
+
 # 8. Sluiting
 
    
