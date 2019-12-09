@@ -155,6 +155,8 @@ Het verslag wordt goedgekeurd.
 
 # 3. Tailormap 5.6.0.
 
+Eerste testronde is bezig. Nieuwe verwachting releasedatum is 1 januari 2020
+
 Er worden bij het upgraden van 5.4.x naar 5.6.0. geen problemen verwacht.
 
 Opmerking PLIM: graag xy zoeker in 5.6.0 opnemen
