@@ -145,9 +145,23 @@ _Pauze (Lunch) 12.30 - 13.00 uur_
 
 # 1. Opening 
 
+Kees-Jan opent de vergadering en heet de aanwezigen welkom. Sjoerd Harmsen neemt voor het eerst deel aan het gebruikersoverleg. Hij stelt zich voor: Sjoerd werkt bij Veiligheids- en Gezondheidsregio Gelderland- Midden (VGGM) als functioneel applicatiebeheerder. 
+
 # 2. Vaststellen agenda en verslag vorig overleg
 
+De agenda wordt vastgesteld met de toevoeging van het onderwerp: Verbeteren van de printfunctie
+
+Het verslag wordt goedgekeurd.
+
 # 3. Tailormap 5.6.0.
+
+Er worden bij het upgraden van 5.4.x naar 5.6.0. geen problemen verwacht.
+
+Opmerking PLIM: graag xy zoeker in 5.6.0 opnemen
+
+Opmerking GGO: bug simpel filter (in 5.6.0. opgelost? → wordt op dit moment getest – nog uitzoeken
+
+Opmerking VGGM: wordt WFS 2.0 ondersteund in Tailormap 5.6.0 ivm GEO4OOV. Antwoord: Nee, er zijn nog niet genoeg belanghebbenden die dit willen financieren.
 
 # 4. Solr bug
 
