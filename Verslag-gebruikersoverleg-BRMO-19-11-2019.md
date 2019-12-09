@@ -195,6 +195,8 @@ Soms goed opletten waar wat ingesteld moet worden
 
 ExternalGraphics worden niet opgepakt
 
+(B3P heeft de bestaande Geoserver plugin doorontwikkeld voor Qgis3 en bugs gefixd; bij interesse email sturen naar b3p, zijn zorgen voor de levering)
+
 # 6. Actiepunten
 
 # 7. Vragen
