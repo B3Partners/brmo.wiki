@@ -167,6 +167,16 @@ Opmerking VGGM: wordt WFS 2.0 ondersteund in Tailormap 5.6.0 ivm GEO4OOV. Antwoo
 
 # 4. Solr bug
 
+Potentieel lek gevonden.
+Zoeken op een karakter zorgde ervoor dat de eerste 250 zoekresultaten uit de zoekbron werden getoond
+
+Probleem bij privacy gevoelige data
+Er konden geen specifieke gegevens gezocht worden op deze manier
+
+Opgelost in versie 5.4.6
+
+Solr installaties zijn nog eens nagelopen
+
 # 5. Geoserverexplorer plugin Qgis
 
 # 6. Actiepunten
