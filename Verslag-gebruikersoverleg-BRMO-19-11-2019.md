@@ -179,6 +179,18 @@ Solr installaties zijn nog eens nagelopen
 
 # 5. Geoserverexplorer plugin Qgis
 
+Boundless plugin om lagen en stijlen naar Geoserver te pushen
+
+- Verbeteringen door B3
+Voor Qgis 3 bruikbaar
+- Bugfixes
+
+Geoserver lagen openen en stijlen bewerken
+
+- Nadelen:
+Soms goed opletten waar wat ingesteld moet worden
+ExternalGraphics worden niet opgepakt
+
 # 6. Actiepunten
 
 # 7. Vragen
