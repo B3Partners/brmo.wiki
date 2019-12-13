@@ -2,6 +2,8 @@ Met deze functie kan de "herstelde bestandsnaam" van BRK laadprocessen worden ge
 
 Voor deze functie is het van belang dat in de **berichttabel** van de staging database de kolommen "br_xml" (en voor zgn. verwijderberichten de kolom "br_origineel_xml") zijn gevuld. Op basis van deze gegevens wordt de originele bestandsnaam gereconstrueerd.
 
+### Alleen via GDS2 opgehaald?
+
 Indien er allen BRK mutaties via het GDS2 koppelvlak (dus met een [[GDS2OphalenProces]]) worden opgehaald is het sneller om de `bestand_naam_hersteld` te vulen met een SQL update die een substring van `bestand_naam` in `bestand_naam_hersteld` zet, dat kan met onderstaande queries.
 
 Voor PostgreSQL:
