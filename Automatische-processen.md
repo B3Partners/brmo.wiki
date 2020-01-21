@@ -32,6 +32,7 @@ In de BRMO zijn de volgende automatische processen beschikbaar:
 
 * [MailRapportage](MailRapportage) Automatisch proces informatie versturen
 * [BerichtstatusRapport](BerichtstatusRapport) Overzicht van aanwezige bericht status
+* [LaadprocesStatusRapport](LaadprocesStatusRapport) Overzicht van aanwezige laadproces status
 * [AfgifteNummerScannerProces](AfgifteNummerScannerProces) Afgiftenummer reeks controle
 
 ### andere beheer taken
