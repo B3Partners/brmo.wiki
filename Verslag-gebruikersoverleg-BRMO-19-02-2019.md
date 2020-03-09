@@ -135,7 +135,7 @@ Het maken van een controlemodule kost 40 uur. Heeft iemand interesse om mee te b
 * Zeeland: periodiek overleg met Kadaster – hoe check uitvoeren. Via GDS koppeling? 
 * Op deze manier is het mogelijk om ook juridisch te kunnen bewijzen wat er geleverd is. 
 
-Actie Chris: deze week een voorstel maken en mailen naar de BRMO gebruikers [CvL: dit is gebeurt, module is gemaakt en wordt gepresenteerd]
+Actie Chris: deze week een voorstel maken en mailen naar de BRMO gebruikers [CvL: dit is gebeurd, module is gemaakt en wordt gepresenteerd]
 
 # 4. Informatie over (aankomende) releases
 
