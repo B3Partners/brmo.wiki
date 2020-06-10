@@ -138,21 +138,21 @@ De drivers voor PostgreSQL zijn te vinden in de download zip.
         testOnBorrow="true"
     />
 
-	<Resource name="jdbc/brmo/rsgbbgt"
-		auth="Container"
-		type="javax.sql.DataSource"
-		username="rsgb"
-		password="rsgb"
-		schema="rsgbbgt"
-		driverClassName="org.postgresql.Driver"
-		url="jdbc:postgresql://hostname/rsgb?currentSchema=rsgbbgt,searchpath=rsgbbgt,public"
-		maxTotal="40"
-		validationQuery="select 1"
-		timeBetweenEvictionRunsMillis="30000"
-		minEvictableIdleTimeMillis="5000"
-	/>
+    <Resource name="jdbc/brmo/rsgbbgt"
+        auth="Container"
+        type="javax.sql.DataSource"
+        username="rsgb"
+        password="rsgb"
+        schema="rsgbbgt"
+        driverClassName="org.postgresql.Driver"
+        url="jdbc:postgresql://hostname/rsgb?currentSchema=rsgbbgt,searchpath=rsgbbgt,public"
+        maxTotal="40"
+        validationQuery="select 1"
+        timeBetweenEvictionRunsMillis="30000"
+        minEvictableIdleTimeMillis="5000"
+    />
 
- <Resource name="jdbc/brmo/rsgbtopnl"
+    <Resource name="jdbc/brmo/rsgbtopnl"
         auth="Container"
         type="javax.sql.DataSource"
         username="brmo"
@@ -171,7 +171,8 @@ De drivers voor PostgreSQL zijn te vinden in de download zip.
 
 ### Voor Oracle
 
-Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client installatie nodig. Plaats ojdbc8.jar in de “lib” subdirectory van de installatiedirectory van de BRMO Tomcat instantie. Let op dat de laatste versie van de driver gebruikt wordt. In de download zip is een link te vinden naar de laatste drivers.
+Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download zip. 
+
 ```
     <Resource name="jdbc/brmo/staging"
         auth="Container"
@@ -236,9 +237,9 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt. Daarom is geen Oracle client ins
     
 ```
 
-### MS SQL server
+### MS SQL Server
 
-Voor SQL server wordt de jDTS driver gebruikt, deze is te vinden in de download zip
+Voor SQL Server wordt de MSSQL-JDBC driver gebruikt (vanaf versie 2.0.2), deze is te vinden in de download zip
 
 ```
 <Resource name="jdbc/brmo/staging"
@@ -246,8 +247,8 @@ Voor SQL server wordt de jDTS driver gebruikt, deze is te vinden in de download 
         type="javax.sql.DataSource"
         username="XXXX"
         password="XXXX"
-        driverClassName="net.sourceforge.jtds.jdbc.Driver"
-        url="jdbc:jtds:sqlserver://HOSTNAME:1433/staging;instance=oltp"
+        driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
+        url="jdbc:sqlserver://HOSTNAME:1433;databaseName=staging;instance=INSTANCE"
         maxActive="40"
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
@@ -259,8 +260,8 @@ Voor SQL server wordt de jDTS driver gebruikt, deze is te vinden in de download 
         type="javax.sql.DataSource"
         username="XXXX"
         password="XXXX"
-        driverClassName="net.sourceforge.jtds.jdbc.Driver"
-        url="jdbc:jtds:sqlserver://HOSTNAME:1433/rsgb;instance=INSTANCE"
+        driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
+        url="jdbc:sqlserver://HOSTNAME:1433;databaseName=rsgb;instance=INSTANCE"
         maxActive="40"
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
@@ -272,8 +273,8 @@ Voor SQL server wordt de jDTS driver gebruikt, deze is te vinden in de download 
         type="javax.sql.DataSource"
         username="XXXX"
         password="XXXX"
-        driverClassName="net.sourceforge.jtds.jdbc.Driver"
-        url="jdbc:jtds:sqlserver://HOSTNAME:1433/rsgb;instance=INSTANCE"
+        driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
+        url="jdbc:sqlserver://HOSTNAME:1433;databaseName=rsgb;instance=INSTANCE"
         maxActive="40"
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
@@ -285,8 +286,8 @@ Voor SQL server wordt de jDTS driver gebruikt, deze is te vinden in de download 
         type="javax.sql.DataSource"
         username="brmo"
         password="XXXX"
-        driverClassName="net.sourceforge.jtds.jdbc.Driver"
-        url="jdbc:jtds:sqlserver://HOSTNAME:1433/rsgb;instance=INSTANCE"
+        driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
+        url="jdbc:sqlserver://HOSTNAME:1433;databaseName=rsgb;instance=INSTANCE"
         maxActive="40"
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
@@ -295,7 +296,7 @@ Voor SQL server wordt de jDTS driver gebruikt, deze is te vinden in de download 
     />
 ```
 
-Zie [deze pagina](http://tomcat.apache.org/tomcat-8.0-doc/jndi-resources-howto.html#JDBC_Data_Sources) voor de Tomcat documentatie.
+Zie [deze pagina](http://tomcat.apache.org/tomcat-9.0-doc/jndi-resources-howto.html#JDBC_Data_Sources) voor de Tomcat documentatie.
 
 # Configureren geheugeninstellingen Tomcat
 Voor de goede werking van de BRMO wordt geadviseerd minimaal 2GB RAM toe te wijzen aan Tomcat. Dit is in de service instellingen op de “Java” tab in te stellen.
