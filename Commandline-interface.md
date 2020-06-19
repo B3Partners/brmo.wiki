@@ -5,8 +5,7 @@
 Met de commandline tool kunnen een aantal beheer taken worden uitgevoerd. Hieronder vallen bijvoorbeeld het opvragen van informatie over de databases, het laden en verwijderen van bestanden (laadprocessen), het transformeren en het dumpen van GDS2 berichten.
 
 ## Installatie
-Pak de zipfile uit de distributie set uit naar een directory; de database drivers voor PostgreSQL en MS SQL server zijn meegeleverd. Omdat de Oracle jdbc driver niet gedistribueerd mag worden dient deze zelf in de lib directory te worden gezet met de aangepaste commando regel zal deze worden opgepikt.
-Daartoe de `ojdbc7.jar` driver library in de 'lib' directory neerzetten en de alternatieve command line gebruiken. De DBA kan de passende versie leveren voor de database, als alternatief downloaden van de [Oracle website](http://www.oracle.com/technetwork/database/features/jdbc/index-091264.html)
+Pak de zipfile uit de distributie set uit naar een directory; de database drivers voor PostgreSQL en MS SQL server zijn meegeleverd. 
 
 Maak een configuratiebestand aan aan de hand van het meegeleverde voorbeeld `/conf/commandline-example.properties`
 
@@ -15,11 +14,6 @@ De basis commandoregel is: `java -jar ./bin/brmo-commandline.jar` deze geeft out
 
 ```
 usage: java -jar brmo-commandline.jar --<actie> --dbprops <db-props>
-usage: [Oracle] java -cp "bin/brmo-commandline.jar;lib/*"
-                nl.b3p.brmo.commandline.Main --<actie> --dbprops <db-props>
-
-                [Omdat de Oracle jdbc driver niet gedistribueerd mag worden
-                 dient deze zelf op de commando regel te worden opgegeven.]
 
 Acties:
   -v,--versieinfo <[format]>                                 Versie informatie van de verschillende
