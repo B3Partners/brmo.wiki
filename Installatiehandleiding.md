@@ -25,9 +25,6 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Postgis extensie installeren op “topnl” database via SQL (als superuser):
 * Postgis extensie installeren op “brmo_rsgb” database via SQL (als superuser):
 * Uitvoeren “create-brmo-persistence-postgres.sql” op brmo_staging database, `public` schema
-* Uitvoeren “01_create_indexes.sql” op brmo_staging database
-* Uitvoeren “02_insert_default_user.sql” op brmo_staging database
-* Uitvoeren eventuele andere scripts in de db-map (let op juiste db-versie)
 * In de staging database staan ook inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Als superuser uitvoeren op de “brmo_rsgb” database: “grant select on spatial_ref_sys to public;” en “grant select on geometry_columns to public;”
 * Uitvoeren “datamodel_postgres.sql” als user “brmo” op “brmo_rsgb” database
@@ -37,15 +34,11 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 
 # Databaseserver installatie [Oracle]
 * Aanmaken user/schema “brmo_staging” 
-* Uitvoeren “create-brmo-persistence-oracle.sql” op brmo_staging schema
-* Uitvoeren “01_create_indexes.sql” op brmo_staging schema
-* Uitvoeren “02_insert_default_user.sql” op brmo_staging schema
-* Uitvoeren “04_create_triggers_oracle.sql” op brmo_staging schema
-* Uitvoeren eventuele andere scripts in de db-map (let op juiste db-versie)
-* In het brmo_staging schema staan inloggegevens voor toegang tot de “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Aanmaken user/schema “brmo_rsgb”
 * Aanmaken user/schema “brmo_rsgbbgt” 
 * Aanmaken user/schema “topnl” 
+* Uitvoeren “create-brmo-persistence-oracle.sql” op brmo_staging schema
+* In het brmo_staging schema staan inloggegevens voor toegang tot de “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Uitvoeren “datamodel_oracle.sql” op “brmo_rsgb” schema
 * Uitvoeren “create_rsgb_bgt.sql” op “brmo_rsgbbgt” schema
 * Uitvoeren “oracletop10nl.sql”, “oracletop50nl.sql”, “oracletop100nl.sql” en “oracletop250nl.sql”
@@ -54,17 +47,14 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 
 # Databaseserver installatie [SQL server]
 * Aanmaken user/schema “brmo_staging” 
-* Uitvoeren “create-brmo-persistence-oracle.sql” op brmo_staging schema
-* Uitvoeren “01_create_indexes.sql” op brmo_staging schema
-* Uitvoeren “02_insert_default_user.sql” op brmo_staging schema
-* Uitvoeren eventuele andere scripts in de db-map (let op juiste db-versie)
-* In de brmo_staging schema staan inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Aanmaken user/schema “brmo_rsgb”
 * Aanmaken user/schema “topnl”
 * Aanmaken user/schema “brmo_rsgbbgt” of een subschema in de brmo_rsgb database
+* Uitvoeren “create-brmo-persistence-oracle.sql” op brmo_staging schema
+* In de brmo_staging schema staan inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Uitvoeren “datamodel_sqlserver.sql” op “brmo_rsgb” schema
 * Uitvoeren “create_rsgb_bgt.sql” op “brmo_rsgbbgt” schema
-**nb** topnl wordt op dit moment niet ondersteund
+**NB** topnl wordt op dit moment niet ondersteund voor SQL Server
 
 Als er een BGT subschema wordt gebruikt in SQL server (niet `dbo` waarin rsgb zit) dan moet dat met een andere dan de reguliere rsgb gebruiker worden benaderd welk dat schema als default heeft ingesteld staan, dit omdat de jDTS driver geen schema selectie ondersteund.
 
