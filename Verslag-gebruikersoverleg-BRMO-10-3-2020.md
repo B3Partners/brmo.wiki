@@ -36,7 +36,20 @@ b. verslag vorig overleg
 Het verslag stond op Github. Er zijn geen opmerkingen. 
 
 # 2. Consultancy en beheertaken
-powerpoint
+
+## Beheertaken BRMO
+- laden standlevering (periodiek)
+
+BGT en BRK (updaten gegevens eigenaar) 
+
+- Dagelijks controleren van mutatieberichten
+(BAG, BRK, NHR)
+
+- Opvolgen geconstateerde problemen
+
+- Installatie van update's en bijwerken views/scripts/koppelingen met backoffice
+
+## Consultancy
 
 # 3. Discussie ontwikkelrichting BRMO
 
