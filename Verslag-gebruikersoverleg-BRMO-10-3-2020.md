@@ -164,7 +164,7 @@ Op zich wel. Er zijn 6 opdrachten samengebundeld.
 B3P gaat ook bijdragen.
 Wie wilt nog mee betalen? Nog intern bespreken. Is uiteindelijk het bedrag per deelnemer te hoog, dan per losse onderdeel aanbieden. 
 
-Actie B3P: email sturen naar de beheerders individueel : wil je wel/niet meedoen en max. bedrag aangeven.
+Actie B3P: email sturen naar de beheerders individueel : wil je wel/niet meedoen en max. bedrag opgeven.
 
 Onderdelen duidelijk?
 Spatial filter wordt uitgelegd- alleen kies kaartlaag en bij geavanceerde gebruikers meer opties
