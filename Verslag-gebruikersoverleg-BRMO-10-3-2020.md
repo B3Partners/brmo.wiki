@@ -52,14 +52,23 @@ BGT en BRK (updaten gegevens eigenaar)
 Wat vinden de aanwezigen hiervan? Is er interesse?
 
 Overijssel – zal deze diensten inzetten voor expertise
+
 PLIM – op dit moment geen interesse maar waarschijnlijk iets voor in de toekomst.  Wat ook belangrijk is: Wat zijn de kosten hiervan?
+
 Vlaardingen- deels, goed voorstel?
+
 GGO – eventueel inzetten voor standen inladen (dat is zeker interessant). In juni komt er een aanbesteding.
+
 Gouda – daar is het huidige contract inmiddels uitgebreid
 
 
 
 ## Consultancy
+- Analyse van afwijkingen/fouten
+- Analyse van beschikbare data
+- Ontwikkelen business logic/regels
+
+Binnenkort zal B3P een nieuwe dienst aanbieden, namelijk Consultancy. Momenteel lopen er sollicitatierondes (1 misschien 2 mensen worden aangenomen)
 
 # 3. Discussie ontwikkelrichting BRMO
 
