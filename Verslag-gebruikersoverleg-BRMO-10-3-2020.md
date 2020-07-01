@@ -132,6 +132,16 @@ Actie B3P: nieuwsbrief opstellen, interesse peilen
 - Een fix voor een "Numeric Overflow"
 
 # 5. Actiepunten
+Maaike – nog niet
+Zeeland – wordt weggehaald
+LV WOZ – afrondende fase – onderdeel van BRMO
+
+# Drenthe ; transformatie stopt → door laten gaan ( oplossing zoeken)
+
+
+Effect nieuwe versie browsers  FireFox/Chrome op BRMO?
+Mailserver? Beheerapplicatie? 
+Actie B3P: even checken
 
 # 6. Rondvraag
 
