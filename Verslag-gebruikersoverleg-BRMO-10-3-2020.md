@@ -119,7 +119,7 @@ Schakelmechanisme in BRMO inbouwen/ API’s gaan implementeren – in gegevensma
 
 Actie B3P: Voorstel hiervoor volgt
 
-Toevoegen business logiga (voorbeeld windmolens); omgevingswet (onderzoeken welke data wel/niet gebruikt mogen worden) – suggesties?
+Toevoegen business logica (voorbeeld windmolens); omgevingswet (onderzoeken welke data wel/niet gebruikt mogen worden) – suggesties?
 
 Actie B3P: nieuwsbrief opstellen, interesse peilen
 
