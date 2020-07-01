@@ -191,11 +191,12 @@ Wie staat open voor een interview? Bijna alle aanwezigen hebben hun contactgegev
 
  Gereleased
 - Audit logging
-
 - Zoeken op coördinaat
 - Automatische velden in Edit
 - EditBulk
 - Highlight object
+(Extended) FeatureInfo, (Direct) Search
+- Meerdere WMS stylen
 
 # 6. Qgis Bridge plugin
 
