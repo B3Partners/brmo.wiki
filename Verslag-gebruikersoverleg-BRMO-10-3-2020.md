@@ -216,8 +216,10 @@ Automatische waarde aanvinken:
 – gebruiker
 
 Actie B3P: wiki aanvullen
+
 PDOK adres zoeker
-Nieuw release FireFox/Chrome1.2 op Flamingo? Mocht je iets merken/ontdekken graag doorgeven aan B3P. Dan wordt het aangepast.
+
+Nieuw release FireFox/Chrome1.2 invloed Flamingo? Mocht je iets merken/ontdekken graag doorgeven aan B3P. Dan wordt het aangepast.
 
 Actie B3P: Release note’s 5.6.0. maken– volgt!
 
