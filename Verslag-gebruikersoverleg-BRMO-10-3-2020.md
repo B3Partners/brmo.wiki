@@ -183,7 +183,7 @@ Sinds een maand lopen 4 stagiaires hun stage bij B3 Partners: Thijs Dolman, Misc
 - Interviews met beheerders
 - Observeren hoe Tailormap/Flamingo gebruikt wordt
 
-Na afloop worden de resultaten gepubliceerd/
+Na afloop worden de resultaten gepubliceerd.
 
 Wie staat open voor een interview? Veel aanwezigen hebben hun contactgegevens doorgegeven aan de stagiaires, en vinden dit een goed initiatief van B3partners. 
 
