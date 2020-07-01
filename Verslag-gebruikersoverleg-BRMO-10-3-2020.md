@@ -183,6 +183,10 @@ Sinds een maand lopen 4 stagiaires hun stage bij B3 Partners: Thijs Dolman, Misc
 - Interviews met beheerders
 - Observeren hoe Tailormap/Flamingo gebruikt wordt
 
+Na afloop worden de resultaten gepubliceerd/
+
+Wie staat open voor een interview? Bijna alle aanwezigen hebben hun contactgegevens doorgegeven aan de stagiaires, en vinden dit een goed initiatief. 
+
 # 5. Flamingo 5.6.0
 
 # 6. Qgis Bridge plugin
