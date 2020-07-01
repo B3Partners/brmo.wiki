@@ -1,4 +1,4 @@
-BRMO en Tailormap overleg 19 november 2019
+BRMO en Tailormap overleg 10 maart 2020
 Leidseveer 2, Utrecht (BIJ12)
 
 Aanwezig:  
@@ -20,4 +20,5 @@ Aanwezig:
     • Maaike Bos (Provincie Drenthe)
     • Mark Wolters (Veiligheidsregio Limburg-Noord)
     • Cas Callaars (Provincie Noord Brabant)
-    • Sjoerd Harmsen (Veiligheids-en Gezondheidsregio Gelderland-Mi
+    • Sjoerd Harmsen (Veiligheids-en Gezondheidsregio Gelderland-Miden)
+
