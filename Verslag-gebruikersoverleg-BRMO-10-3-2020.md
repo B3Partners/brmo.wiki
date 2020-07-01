@@ -74,6 +74,12 @@ Binnenkort zal B3P een nieuwe dienst aanbieden, namelijk Consultancy. Momenteel 
 
 # 4. Informatie over relese 2.0.1
 
+- Maakt het mogelijk om laadprocessen toe te voegen met status STAGING_MISSING voor ontbrekende klant- of contractafgiftenummers
+- Maak het mogelijk om automatisch transformeren te blokkeren bij STAGING_MISSING laadprocessen
+- Een paar kleine fixes en aanvullingen in de RSGB views
+- Een fix voor niet vullen van bestand_naam_hersteld
+- Een fix voor een "Numeric Overflow"
+
 # 5. Actiepunten
 
 # 6. Rondvraag
