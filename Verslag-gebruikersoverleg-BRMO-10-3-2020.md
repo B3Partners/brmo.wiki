@@ -189,6 +189,14 @@ Wie staat open voor een interview? Bijna alle aanwezigen hebben hun contactgegev
 
 # 5. Flamingo 5.6.0
 
+ Gereleased
+- Audit logging
+
+- Zoeken op coördinaat
+- Automatische velden in Edit
+- EditBulk
+- Highlight object
+
 # 6. Qgis Bridge plugin
 
 # 7. Sluiting
