@@ -28,11 +28,24 @@ Aanwezig:
 Chris opent de vergadering en heet de aanwezigen welkom. 
 
 a. vaststellen agenda
+
 De agenda wordt ongewijzigd vastgesteld.
 
 b. verslag vorig overleg
+
 Het verslag stond op Github. Er zijn geen opmerkingen. 
 
 # 2. Consultancy en beheertaken
 powerpoint
+
+# 3. Discussie ontwikkelrichting BRMO
+
+# 4. Informatie over relese 2.0.1
+
+# 5. Actiepunten
+
+# 6. Rondvraag
+
+
+# Verslag Tailormap gebruikersoverleg
 
