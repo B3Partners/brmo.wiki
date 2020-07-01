@@ -177,6 +177,12 @@ Actie B3P: mogelijkheden uitzoeken (buiten dit overleg voorstel)
 
 # 4. Onderzoek gebruikerstevredenheid (stageopdracht)
 
+Sinds een maand lopen 4 stagiaires hun stage bij B3 Partners: Thijs Dolman, Mischa van Ek, Rutger ter Heide en Dominique Pril. Ze zijn 3de jaars studenten aan de Hogeschool Windesheim. Zij gaan een onderzoek doen naar gebruikerstevredenheid.
+
+- Onderzoek wordt gedaan om punten te vinden waar het product Tailormap/Flamingo en de bijbehorende support verbeterd kan worden
+- Interviews met beheerders
+- Observeren hoe Tailormap/Flamingo gebruikt wordt
+
 # 5. Flamingo 5.6.0
 
 # 6. Qgis Bridge plugin
