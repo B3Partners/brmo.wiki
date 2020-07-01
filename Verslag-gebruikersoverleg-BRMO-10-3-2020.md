@@ -185,7 +185,7 @@ Sinds een maand lopen 4 stagiaires hun stage bij B3 Partners: Thijs Dolman, Misc
 
 Na afloop worden de resultaten gepubliceerd/
 
-Wie staat er open voor een interview? Veel aanwezigen hebben hun contactgegevens doorgegeven aan de stagiaires, en vinden dit een goed initiatief van B3partners. 
+Wie staat open voor een interview? Veel aanwezigen hebben hun contactgegevens doorgegeven aan de stagiaires, en vinden dit een goed initiatief van B3partners. 
 
 # 5. Flamingo 5.6.0
 
