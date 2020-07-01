@@ -198,6 +198,8 @@ Wie staat open voor een interview? Bijna alle aanwezigen hebben hun contactgegev
 (Extended) FeatureInfo, (Direct) Search
 - Meerdere WMS stylen
 
+Actie B3P: Release note’s 5.6.0. maken– volgt!
+
 # 6. Qgis Bridge plugin
 - QGIS 3.12 plugin voor o.a. Geoserver
 - Experimentele plugin: nog in ontwikkeling
