@@ -72,6 +72,22 @@ Binnenkort zal B3P een nieuwe dienst aanbieden, namelijk Consultancy. Momenteel 
 
 # 3. Discussie ontwikkelrichting BRMO
 
+- Volgen van wijzigingen van BR’s
+Format
+Inhoud
+- Af gaan wijken van RSGB
+Modelmatig
+Inhoudelijk
+Voorbeeld: actuele bronhouder BGT
+- Implementatie van HaalCentraal API’s
+Use case?
+
+- Toevoegen van business logica/regels
+
+Omgevingswet
+werkingsgebieden van objecten
+signalering van mutaties
+
 # 4. Informatie over relese 2.0.1
 
 - Maakt het mogelijk om laadprocessen toe te voegen met status STAGING_MISSING voor ontbrekende klant- of contractafgiftenummers
