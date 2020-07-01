@@ -22,3 +22,17 @@ Aanwezig:
     • Cas Callaars (Provincie Noord Brabant)
     • Sjoerd Harmsen (Veiligheids-en Gezondheidsregio Gelderland-Miden)
 
+# Verslag BRMO-gebruikersoverleg:
+
+# 1. Opening
+Chris opent de vergadering en heet de aanwezigen welkom. 
+
+a. vaststellen agenda
+De agenda wordt ongewijzigd vastgesteld.
+
+b. verslag vorig overleg
+Het verslag stond op Github. Er zijn geen opmerkingen. 
+
+# 2. Consultancy en beheertaken
+powerpoint
+
