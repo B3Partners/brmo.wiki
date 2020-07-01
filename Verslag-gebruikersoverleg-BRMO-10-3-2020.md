@@ -87,12 +87,15 @@ Inhoudelijk
 Voorbeeld: actuele bronhouder BGT
 
 - Implementatie van HaalCentraal API’s
+
 Use case?
 
 - Toevoegen van business logica/regels
 
 Omgevingswet
+
 werkingsgebieden van objecten
+
 signalering van mutaties
 
 # 4. Informatie over relese 2.0.1
