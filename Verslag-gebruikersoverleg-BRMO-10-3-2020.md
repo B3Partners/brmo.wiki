@@ -162,7 +162,7 @@ Kees-Jan stelt de vraag of de omschrijving van zijn voorstel overeenkomt met de 
 
 Op zich wel. Er zijn 6 opdrachten samengebundeld. 
 B3P gaat ook bijdragen.
-Wie wilt nog mee betalen? Nog intern bespreken. Is uiteindelijk het bedrag per deelnemer te hoog, dan per losse onderdeel aanbieden. 
+Wie wilt mee betalen aan deze gezamenlijke ontwikkeling? Nog intern bespreken. Is uiteindelijk het bedrag per deelnemer te hoog, dan per losse onderdeel aanbieden. 
 
 Actie B3P: email sturen naar de beheerders individueel : wil je wel/niet meedoen en max. bedrag opgeven.
 
