@@ -49,6 +49,16 @@ BGT en BRK (updaten gegevens eigenaar)
 
 - Installatie van update's en bijwerken views/scripts/koppelingen met backoffice
 
+Wat vinden de aanwezigen hiervan? Is er interesse?
+
+Overijssel – zal deze diensten inzetten voor expertise
+PLIM – op dit moment geen interesse maar waarschijnlijk iets voor in de toekomst.  Wat ook belangrijk is: Wat zijn de kosten hiervan?
+Vlaardingen- deels, goed voorstel?
+GGO – eventueel inzetten voor standen inladen (dat is zeker interessant). In juni komt er een aanbesteding.
+Gouda – daar is het huidige contract inmiddels uitgebreid
+
+
+
 ## Consultancy
 
 # 3. Discussie ontwikkelrichting BRMO
