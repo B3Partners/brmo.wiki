@@ -72,7 +72,7 @@ Binnenkort zal B3P een nieuwe dienst aanbieden, namelijk Consultancy. Momenteel 
 
 # 3. Discussie ontwikkelrichting BRMO
 
-- Volgen van wijzigingen van BR’
+- Volgen van wijzigingen van BR’s
 
 Format
 
@@ -97,6 +97,31 @@ Omgevingswet
 werkingsgebieden van objecten
 
 signalering van mutaties
+
+Ambitie – model vereenvoudigen, tussentabellen eruit halen = overzichtelijker
+
+Nieuw model betekent meer verantwoordelijkheid qua documentatie richting B3P 
+(naamgeving makkelijker maken, tabellen aanpassen)
+Maar views zijn leidend!
+
+Eerst moeten alle gebruikers naar versie 2.0 pas daarna worden de tabellen aangepast
+
+Actie B3P – nieuwsbrief betreffende deze aanpassingen opstellen en naar de gebruikers mailen
+
+Ambitie B3P: RSGB schema loslaten → oorspronkelijke BR terug laten komen waarbij de datakwaliteit zeer belangrijk is; daarnaast overzichtelijker
+
+Vraag WS Fryslan mbt toevoegen extra kolom met (actuele) bronhouder in BGT (zit er nu niet in alleen de bronhouder die een object heeft gemaakt zit erin als onderdeel van de sleutel → objecten van bronhouder kunnen blijkbaar wisselen? Oplossing: datamodel aanpassen.
+
+HaalCentraal→ use case is moeilijk na te bootsen
+
+Plim: BRMO (architectuur) intern wordt eerst benaderd; geen hits? Dan extern heel NL via NHR
+Schakelmechanisme in BRMO inbouwen/ API’s gaan implementeren – in gegevensmagazijn zetten?
+
+Actie B3P: Voorstel hiervoor volgt
+
+Toevoegen business logiga (voorbeeld windmolens); omgevingswet (onderzoeken welke data wel/niet gebruikt mogen worden) – suggesties?
+
+Actie B3P: nieuwsbrief opstellen, interesse peilen
 
 # 4. Informatie over relese 2.0.1
 
