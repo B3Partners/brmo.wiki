@@ -72,13 +72,20 @@ Binnenkort zal B3P een nieuwe dienst aanbieden, namelijk Consultancy. Momenteel 
 
 # 3. Discussie ontwikkelrichting BRMO
 
-- Volgen van wijzigingen van BR’s
+- Volgen van wijzigingen van BR’
+
 Format
+
 Inhoud
+
 - Af gaan wijken van RSGB
+
 Modelmatig
+
 Inhoudelijk
+
 Voorbeeld: actuele bronhouder BGT
+
 - Implementatie van HaalCentraal API’s
 Use case?
 
