@@ -158,6 +158,23 @@ Geen opmerkingen.
 
 # 3. Gezamenlijke ontwikkeling nieuwe functionaliteit
 
+Kees-Jan stelt de vraag of de omschrijving van zijn voorstel overeenkomt met de ideeën van gebruikers?
+
+Op zich wel. Er zijn 6 opdrachten samengebundeld. 
+B3P gaat ook bijdragen.
+Wie wilt nog mee betalen? Nog intern bespreken. Is uiteindelijk het bedrag per deelnemer te hoog, dan per losse onderdeel aanbieden. 
+
+Actie B3P: email sturen naar de beheerders individueel : wil je wel/niet meedoen en max. bedrag aangeven.
+
+Onderdelen duidelijk?
+Spatial filter wordt uitgelegd- alleen kies kaartlaag en bij geavanceerde gebruikers meer opties
+
+Simple filter – is het mogelijk om Zoek functie toe te voegen (alles op alfabet sorteren). Is dit wel mogelijk?
+
+Vlaardingen: instelling Trasparancy: nu wordt dit ingesteld bij kaart niveau, kan dit op kaart laag niveau? Zo ja, hoeveel uur kost het realiseren.
+
+Actie B3P: mogelijkheden uitzoeken (buiten dit overleg voorstel)
+
 # 4. Onderzoek gebruikerstevredenheid (stageopdracht)
 
 # 5. Flamingo 5.6.0
