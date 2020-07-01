@@ -136,7 +136,7 @@ Maaike – nog niet
 Zeeland – wordt weggehaald
 LV WOZ – afrondende fase – onderdeel van BRMO
 
-# Drenthe ; transformatie stopt → door laten gaan ( oplossing zoeken)
+Drenthe ; transformatie stopt → door laten gaan ( oplossing zoeken)
 
 
 Effect nieuwe versie browsers  FireFox/Chrome op BRMO?
