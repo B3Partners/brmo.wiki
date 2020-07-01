@@ -198,6 +198,27 @@ Wie staat open voor een interview? Bijna alle aanwezigen hebben hun contactgegev
 (Extended) FeatureInfo, (Direct) Search
 - Meerdere WMS stylen
 
+OpenLayers 5 zit er wel in maar is nog niet stabiel genoeg.
+Verschil : knopje boven  + functionele verbetering – beter gebruik mob. Apparaten
+OL5 verder testen. B3P heeft alleen de test scripts gevolgd, maar de gebruikers ontdekken meestal nog een aantal fouten. Verzoek aan alle gebruikers: testen
+
+WFS 2.0 – nee, staat niet op de lijst
+uitrol LCMS plot gaat wel problemen opleveren
+
+Uitzoeken hoeveel uur
+
+Audit loggin – voldoet aan de AVG standaarden. Interesse? Neem contact op met B3P.
+Audit loggin: wat houdt dit precies in? Dit wordt opgenomen in Release note’s
+
+
+Automatische waarde aanvinken:
+– datum
+– gebruiker
+
+Actie B3P: wiki aanvullen
+PDOK adres zoeker
+Nieuw release FireFox/Chrome1.2 op Flamingo? Mocht je iets merken/ontdekken graag doorgeven aan B3P. Dan wordt het aangepast.
+
 Actie B3P: Release note’s 5.6.0. maken– volgt!
 
 # 6. Qgis Bridge plugin
