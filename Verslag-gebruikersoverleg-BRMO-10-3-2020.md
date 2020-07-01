@@ -148,3 +148,22 @@ Actie B3P: even checken
 
 # Verslag Tailormap gebruikersoverleg
 
+# 1. Opening en vaststellen agenda
+
+Kees-Jan opent de vergadering en heet de aanwezigen welkom. De agenda wordt ongewijzigd vastgesteld.
+
+# 2. Verslag vorig overleg
+
+Geen opmerkingen.
+
+# 3. Gezamenlijke ontwikkeling nieuwe functionaliteit
+
+# 4. Onderzoek gebruikerstevredenheid (stageopdracht)
+
+# 5. Flamingo 5.6.0
+
+# 6. Qgis Bridge plugin
+
+# 7. Sluiting
+
+
