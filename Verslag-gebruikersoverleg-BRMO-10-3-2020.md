@@ -199,6 +199,11 @@ Wie staat open voor een interview? Bijna alle aanwezigen hebben hun contactgegev
 - Meerdere WMS stylen
 
 # 6. Qgis Bridge plugin
+- QGIS 3.12 plugin voor o.a. Geoserver
+- Experimentele plugin: nog in ontwikkeling
+- Workspaces, lagen, stijlen, iconen publiceren naar Geoserver
+- Ondersteuning voor Geopackage
+- Input gebruikersoverleg
 
 # 7. Sluiting
 
