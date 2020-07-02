@@ -146,7 +146,7 @@ Actie B3P: even checken
 # 6. Rondvraag
 
 
-# Verslag Tailormap gebruikersoverleg
+# Verslag Tailormap gebruikersoverleg:
 
 # 1. Opening en vaststellen agenda
 
@@ -237,13 +237,12 @@ Gouda: Werkt deze plugin ook met Geopackage? Ja
 
 Ideeën ikv doorontwikkeling? Graag doorgeven aan B3P
 
-Deze experimentele plugin werkt in QGIS versie 3.12
-Graag testen.
+Deze experimentele plugin werkt op het moment van het overleg alleen in QGIS versie 3.12
+Graag testen. Wees voorzichtig met het in productie nemen van deze plugin.
 
 Ambitie: publiceren knop ontwikkelen – die gelijk updaten mogelijk maakt
 TIP: naam QGIS wordt workspace in Geoserver (dus niet dezelfde naam geven!)
 
-Werkt deze plugin met Oracle database? Nee (bij interesse kan deze functie ook gebouwd worden)
 
 Wensen extra functies graag doorgeven aan B3P.
 
