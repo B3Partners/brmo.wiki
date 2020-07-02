@@ -55,7 +55,7 @@ Overijssel – zal deze diensten inzetten voor expertise
 
 PLIM – op dit moment geen interesse maar waarschijnlijk iets voor in de toekomst.  Wat ook belangrijk is: Wat zijn de kosten hiervan?
 
-Vlaardingen- deels, goed voorstel?
+Vlaardingen- deels al afgenomen
 
 GGO – eventueel inzetten voor standen inladen (dat is zeker interessant). In juni komt er een aanbesteding.
 
@@ -72,31 +72,10 @@ Binnenkort zal B3P een nieuwe dienst aanbieden, namelijk Consultancy. Momenteel 
 
 # 3. Discussie ontwikkelrichting BRMO
 
-- Volgen van wijzigingen van BR’s
-
-Format
-
-Inhoud
-
 - Af gaan wijken van RSGB
 
-Modelmatig
+Voorbeeld: Vraag WS Fryslan mbt toevoegen extra kolom met (actuele) bronhouder in BGT (zit er nu niet in alleen de bronhouder die een object heeft gemaakt zit erin als onderdeel van de sleutel → objecten van bronhouder kunnen blijkbaar wisselen? Oplossing: datamodel aanpassen.
 
-Inhoudelijk
-
-Voorbeeld: actuele bronhouder BGT
-
-- Implementatie van HaalCentraal API’s
-
-Use case?
-
-- Toevoegen van business logica/regels
-
-Omgevingswet
-
-werkingsgebieden van objecten
-
-signalering van mutaties
 
 Ambitie – model vereenvoudigen, tussentabellen eruit halen = overzichtelijker
 
@@ -106,20 +85,21 @@ Maar views zijn leidend!
 
 Eerst moeten alle gebruikers naar versie 2.0 pas daarna worden de tabellen aangepast
 
-Actie B3P – nieuwsbrief betreffende deze aanpassingen opstellen en naar de gebruikers mailen
-
 Ambitie B3P: RSGB schema loslaten → oorspronkelijke BR terug laten komen waarbij de datakwaliteit zeer belangrijk is; daarnaast overzichtelijker
 
-Vraag WS Fryslan mbt toevoegen extra kolom met (actuele) bronhouder in BGT (zit er nu niet in alleen de bronhouder die een object heeft gemaakt zit erin als onderdeel van de sleutel → objecten van bronhouder kunnen blijkbaar wisselen? Oplossing: datamodel aanpassen.
 
-HaalCentraal→ use case is moeilijk na te bootsen
+- Implementatie van HaalCentraal API’s
+
+Use case is nog moeilijk te defineren
 
 Plim: BRMO (architectuur) intern wordt eerst benaderd; geen hits? Dan extern heel NL via NHR
 Schakelmechanisme in BRMO inbouwen/ API’s gaan implementeren – in gegevensmagazijn zetten?
 
-Actie B3P: Voorstel hiervoor volgt
+- Toevoegen van business logica/regels
 
-Toevoegen business logica (voorbeeld windmolens); omgevingswet (onderzoeken welke data wel/niet gebruikt mogen worden) – suggesties?
+voorbeeld: Toevoegen business logica (voorbeeld windmolens); omgevingswet (onderzoeken welke data wel/niet gebruikt mogen worden) – suggesties?
+
+signalering van mutaties
 
 Actie B3P: nieuwsbrief opstellen, interesse peilen
 
@@ -132,19 +112,12 @@ Actie B3P: nieuwsbrief opstellen, interesse peilen
 - Een fix voor een "Numeric Overflow"
 
 # 5. Actiepunten
-Maaike – nog niet
-Zeeland – wordt weggehaald
-LV WOZ – afrondende fase – onderdeel van BRMO
 
-ticket van Drenthe ; transformatie stopt → door laten gaan ( oplossing zoeken)
+Maaike – NHR views nog niet uitgevoerd
 
+LV WOZ wordt onderdeel van BRMO en wordt nu gebouwd
 
-Effect nieuwe versie browsers  FireFox/Chrome op BRMO?
-Mailserver? Beheerapplicatie? 
-Actie B3P: even checken
-
-# 6. Rondvraag
-
+Onderzoeken effect nieuwe versie browsers  FireFox/Chrome op BRMO
 
 # Verslag Tailormap gebruikersoverleg:
 
