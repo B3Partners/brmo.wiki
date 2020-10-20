@@ -5,8 +5,8 @@ Bij het aanmaken van een nieuw proces dienen in ieder geval de "scan directory u
 
 | scan directory URL | css path expressie |
 |---|---|
-|`http://files.b3p.nl/brmo/bag/` |`td:nth-child(2) > a[href]` |
-|`http://mirror.openstreetmap.nl/bag/mutatie/?order=d` |`td:nth-child(2) > a[href]` |
+|`http(s)://files.b3p.nl/brmo/bag/` |`td:nth-child(2) > a[href]` |
+|`http(s)://mirror.openstreetmap.nl/bag/mutatie/?order=d` |`td:nth-child(2) > a[href]` |
 
 Verder kunnen (optioneel) een label en een [cron expressie](Geplande-taken-configuratie) worden gegeven.
 
