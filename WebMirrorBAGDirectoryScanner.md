@@ -1,7 +1,7 @@
 De WebMirrorBAGDirectoryScanner is een automatisch proces dat BAG mutaties van een [mirror site](http://files.b3p.nl/brmo/bag/) kan ophalen en laden.
 
 ## Configuratie
-Bij het aanmaken van een nieuw proces dienen in ieder geval de "scan directory url" en de "css path expressie" te worden ingevuld. Onderstaande tabel heeft een aantal voorbeelden.
+Bij het aanmaken van een nieuw proces dienen in ieder geval de "scan directory url" en de "css path expressie" te worden ingevuld. Onderstaande tabel heeft een aantal voorbeelden. dit kan nu ook nog via http, maar https heeft de voorkeur
 
 | scan directory URL | css path expressie |
 |---|---|
