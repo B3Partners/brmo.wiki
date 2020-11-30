@@ -67,7 +67,7 @@ Bij gebruik van bepaalde SQL-tools, zoals Toad of sqlplus (maar bijvoorbeeld nie
 `SET DEFINE OFF;`
 
 # Applicatieserver installatie
-Het is het handigst om de webapplicaties voor de BRMO in een aparte Tomcat 8 instantie te installeren die alleen voor de BRMO wordt gebruikt. Indien de applicatie server al voor andere applicaties een Tomcat installatie heeft kan dit door Tomcat opnieuw te installeren en andere poorten en een andere service naam te kiezen. Let op dat je bij het installeren van Tomcat expliciet “Start service on startup” (oid) moet aanvinken. 
+Het is het handigst om de webapplicaties voor de BRMO in een aparte Tomcat 8.5 instantie te installeren die alleen voor de BRMO wordt gebruikt. Indien de applicatie server al voor andere applicaties een Tomcat installatie heeft kan dit door Tomcat opnieuw te installeren en andere poorten en een andere service naam te kiezen. Let op dat je bij het installeren van Tomcat expliciet “Start service on startup” (oid) moet aanvinken. 
 
 Op de server is deze instantie met de volgende configuratie geïnstalleerd (admin wachtwoord “brmo”):
 
@@ -86,14 +86,15 @@ In de `server.xml` dient een resource te worden toegevoegd met de naam "mail/ses
 ```
 
 Voor meer informatie zie: 
-* http://tomcat.apache.org/tomcat-8.0-doc/jndi-resources-howto.html#JavaMail_Sessions
-* https://java.net/projects/javamail/pages/Home
+* https://tomcat.apache.org/tomcat-8.5-doc/jndi-resources-howto.html#JavaMail_Sessions
+* https://javaee.github.io/javamail/
 
 # Configureren JNDI data sources
 Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. Voeg na `<GlobalNamingResources\>` de configuratie regels voor de JNDI data sources toe met de juiste connectie gegevens (gebruikersnaam/wachtwoord, database naam en hostname). 
 
 **NB** Er zijn verschillen in syntax tussen verschillende versies van Tomcat; oa. de `maxActive` optie is in nieuwere versies van Tomcat vervangen door `maxTotal` en `maxWait` door `maxWaitMillis` zie verder: 
-* https://tomcat.apache.org/tomcat-8.0-doc/jndi-datasource-examples-howto.html
+* https://tomcat.apache.org/tomcat-9.0-doc/jndi-datasource-examples-howto.html
+* https://tomcat.apache.org/tomcat-8.5-doc/jndi-datasource-examples-howto.html
 * https://tomcat.apache.org/tomcat-7.0-doc/jndi-datasource-examples-howto.html
 
 ### Voor PostgreSQL
