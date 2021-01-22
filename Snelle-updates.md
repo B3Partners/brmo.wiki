@@ -12,3 +12,4 @@ Beschikbare snelle updates:
 * [[Bijwerken gba:NietIngezetene]]
 * [[Bijwerken subject adres comfort data]]
 * [[Bijwerken ingangsdatum_recht zakelijk recht]]
+* [[Bijwerken vestiging activiteit]]
