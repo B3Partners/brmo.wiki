@@ -72,6 +72,7 @@ keytool -importcert -file EVRootCA.cer -alias "Staat der Nederlanden EV Root CA"
 ```
 
 Het wachtwoord van de java certificaten store is `changeit`. ([keytool documentatie](https://docs.oracle.com/javase/8/docs/technotes/tools/unix/keytool.html))
+Na het bijwerken van de certificate store moet de java runtime/tomcat applicatie herstart worden; het volstaat niet om alleen de webapplicatie te herstarten.
 
 Zie verder: https://cert.pkioverheid.nl/ en https://zoek.officielebekendmakingen.nl/stcrt-2008-1885.html
 
