@@ -2,7 +2,7 @@ Als Kadaster een 2e verwijderbericht stuurt voor een object dan zal dat 2e beric
 
 Een object kan maar 1x verwijderd worden; het is niet duidelijk waarom kadaster dit doet.
 
-Dit euvel steekt met name op als de hele BRK (stand en mutaties) in de staging opnieuw verwerkt worden.
+Dit euvel steekt met name op als de hele BRK (stand en mutaties) in de staging [opnieuw verwerkt](BRK-opnieuw-verwerken) worden.
 
 ## Probleem analyse
 
