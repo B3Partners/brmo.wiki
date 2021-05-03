@@ -59,4 +59,4 @@ Veelal zullen de twee laatste berichten van een bepaalde "OBJECT_REF" dan beide 
 |2018-10-23 00:00:00|NL.KAD.OnroerendeZaak:20940854470000|RSGB_NOK|2 |`<empty/>` |
 
 
-_zie ook Matis tickets: 13509, 15814, 15846_
+_zie ook Mantis tickets: 13509, 15814, 15846. In oktober 2018 veel voorkomend_
