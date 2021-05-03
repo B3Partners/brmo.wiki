@@ -1,13 +1,13 @@
 # Algemeen
 
-* [BAG stand laden](https://github.com/B3Partners/brmo/wiki/BAG-stand-laden)
-* [Gemeente-georiënteerde BAG-standen laden](https://github.com/B3Partners/brmo/wiki/Gemeente-geori%C3%ABnteerde-BAG-standen-laden-in-staging)
-* [Geoserver optimalisaties](https://github.com/B3Partners/brmo/wiki/Geoserver-optimalisaties)
+* [[BAG stand laden]]
+* [Gemeente-georiënteerde BAG-standen laden](Gemeente-geori%C3%ABnteerde-BAG-standen-laden-in-staging)
+* [[Geoserver optimalisaties]]
 * [Hoe controleer ik (de kwaliteit van) de gegevens](Kwaliteits-en-integriteits-controle)
 * [Hoeveel mutaties per dag voor BRK](aantal-BRK-mutaties)
-* [Private key formaat GDS2](https://github.com/B3Partners/brmo/wiki/Private%20key%20formaat%20GDS2)
-* [SSL Certificaten converteren](SSL-Certificaten-converteren)
-* [BRK opnieuw verwerken](BRK-opnieuw-verwerken)
+* [[Private key formaat GDS2]]
+* [[SSL Certificaten converteren]]
+* [[BRK opnieuw verwerken]]
 * [[Dubbele verwijderberichten (BRK)]]
 
 # Oracle
