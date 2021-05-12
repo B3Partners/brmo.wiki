@@ -67,7 +67,7 @@ Bij gebruik van bepaalde SQL-tools, zoals Toad of sqlplus (maar bijvoorbeeld nie
 `SET DEFINE OFF;`
 
 # Applicatieserver installatie
-Het is het handigst om de webapplicaties voor de BRMO in een aparte Tomcat 8.5 instantie te installeren die alleen voor de BRMO wordt gebruikt. Indien de applicatie server al voor andere applicaties een Tomcat installatie heeft kan dit door Tomcat opnieuw te installeren en andere poorten en een andere service naam te kiezen. Let op dat je bij het installeren van Tomcat expliciet “Start service on startup” (oid) moet aanvinken. 
+Het is het handigst om de webapplicaties voor de BRMO in een aparte Tomcat 9.0 instantie te installeren die alleen voor de BRMO wordt gebruikt. Indien de applicatie server al voor andere applicaties een Tomcat installatie heeft kan dit door Tomcat opnieuw te installeren en andere poorten en een andere service naam te kiezen. Let op dat je bij het installeren van Tomcat expliciet “Start service on startup” (oid) moet aanvinken. 
 
 Op de server is deze instantie met de volgende configuratie geïnstalleerd (admin wachtwoord “brmo”):
 
@@ -86,16 +86,15 @@ In de `server.xml` dient een resource te worden toegevoegd met de naam "mail/ses
 ```
 
 Voor meer informatie zie: 
-* https://tomcat.apache.org/tomcat-8.5-doc/jndi-resources-howto.html#JavaMail_Sessions
+* https://tomcat.apache.org/tomcat-9.0-doc/jndi-resources-howto.html#JavaMail_Sessions
 * https://javaee.github.io/javamail/
 
 # Configureren JNDI data sources
 Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. Voeg na `<GlobalNamingResources\>` de configuratie regels voor de JNDI data sources toe met de juiste connectie gegevens (gebruikersnaam/wachtwoord, database naam en hostname). 
 
-**NB** Er zijn verschillen in syntax tussen verschillende versies van Tomcat; oa. de `maxActive` optie is in nieuwere versies van Tomcat vervangen door `maxTotal` en `maxWait` door `maxWaitMillis` zie verder: 
+**NB** Er zijn verschillen in syntax tussen verschillende versies van Tomcat; oa. de `maxActive` optie is in versies na Tomcat 7 vervangen door `maxTotal` en `maxWait` door `maxWaitMillis` zie verder: 
 * https://tomcat.apache.org/tomcat-9.0-doc/jndi-datasource-examples-howto.html
 * https://tomcat.apache.org/tomcat-8.5-doc/jndi-datasource-examples-howto.html
-* https://tomcat.apache.org/tomcat-7.0-doc/jndi-datasource-examples-howto.html
 
 ### Voor PostgreSQL
 
@@ -172,9 +171,9 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download
         url="jdbc:oracle:thin:@hostname:1521:orcl"
         username="brmo_staging"
         password="**"
-        maxActive="100"
+        maxTotal="100"
         maxIdle="30"
-        maxWait="8000"
+        maxWaitMillis="8000"
         validationQuery="select 1 from dual"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
@@ -187,9 +186,9 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download
         url="jdbc:oracle:thin:@hostname:1521:orcl"
         username="brmo_rsgb"
         password="**"
-        maxActive="100"
+        maxTotal="100"
         maxIdle="30"
-        maxWait="8000"
+        maxWaitMillis="8000"
         validationQuery="select 1 from dual"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
@@ -202,9 +201,9 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download
         url="jdbc:oracle:thin:@hostname:1521:orcl"
         username="brmo_rsgbbgt"
         password="**"
-        maxActive="100"
+        maxTotal="100"
         maxIdle="30"
-        maxWait="8000"
+        maxWaitMillis="8000"
         validationQuery="select 1 from dual"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
@@ -217,9 +216,9 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download
         url="jdbc:oracle:thin:@hostname:1521:orcl"
         username="brmo_rsgbtopnl"
         password="**"
-        maxActive="100"
+        maxTotal="100"
         maxIdle="30"
-        maxWait="8000"
+        maxWaitMillis="8000"
         validationQuery="select 1 from dual"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
@@ -230,7 +229,7 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download
 
 ### MS SQL Server
 
-Voor SQL Server wordt de MSSQL-JDBC driver gebruikt (vanaf versie 2.0.2), deze is te vinden in de download zip
+Voor SQL Server wordt de MSSQL-JDBC driver gebruikt, deze is te vinden in de download zip
 
 ```
 <Resource name="jdbc/brmo/staging"
@@ -240,7 +239,7 @@ Voor SQL Server wordt de MSSQL-JDBC driver gebruikt (vanaf versie 2.0.2), deze i
         password="XXXX"
         driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
         url="jdbc:sqlserver://HOSTNAME:1433;databaseName=staging;instance=INSTANCE"
-        maxActive="40"
+        maxTotal="100"
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
@@ -253,7 +252,7 @@ Voor SQL Server wordt de MSSQL-JDBC driver gebruikt (vanaf versie 2.0.2), deze i
         password="XXXX"
         driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
         url="jdbc:sqlserver://HOSTNAME:1433;databaseName=rsgb;instance=INSTANCE"
-        maxActive="40"
+        maxTotal="100"
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
@@ -266,7 +265,7 @@ Voor SQL Server wordt de MSSQL-JDBC driver gebruikt (vanaf versie 2.0.2), deze i
         password="XXXX"
         driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
         url="jdbc:sqlserver://HOSTNAME:1433;databaseName=rsgb;instance=INSTANCE"
-        maxActive="40"
+        maxTotal="100"
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
@@ -279,7 +278,7 @@ Voor SQL Server wordt de MSSQL-JDBC driver gebruikt (vanaf versie 2.0.2), deze i
         password="XXXX"
         driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
         url="jdbc:sqlserver://HOSTNAME:1433;databaseName=rsgb;instance=INSTANCE"
-        maxActive="40"
+        maxTotal="100"
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
@@ -290,7 +289,7 @@ Voor SQL Server wordt de MSSQL-JDBC driver gebruikt (vanaf versie 2.0.2), deze i
 Zie [deze pagina](http://tomcat.apache.org/tomcat-9.0-doc/jndi-resources-howto.html#JDBC_Data_Sources) voor de Tomcat documentatie.
 
 # Configureren geheugeninstellingen Tomcat
-Voor de goede werking van de BRMO wordt geadviseerd minimaal 2GB RAM toe te wijzen aan Tomcat. Dit is in de service instellingen op de “Java” tab in te stellen.
+Voor de goede werking van de BRMO wordt geadviseerd minimaal 4GB RAM toe te wijzen aan Tomcat (ervan uitgaande dat de brmo-service de enige applicatie is die in deze tomcat instantie wordt gehost). Dit is in de service instellingen op de “Java” tab in te stellen.
 
 Hierna de Tomcat instantie herstarten.
 
@@ -317,8 +316,8 @@ Mutaties kunnen ook van het GDS2 koppelvlak van Kadaster worden opgehaald indien
 Op dit moment wordt het [laden van BGT in GML Light formaat ondersteund](BGT-laden).
 
 # Geoserver
-Zie www.geoserver.org. Download de “Web Archive (war) for servlet containers.” en deploy deze. http://docs.geoserver.org/stable/en/user/installation/war.html
-De applicatie is getest met GeoServer 2.11.1.
+Zie www.geoserver.org. Download de “Web Archive (war) for servlet containers.” en deploy deze. https://docs.geoserver.org/stable/en/user/installation/war.html
+De applicatie is getest met GeoServer 2.19.0.
 
 * Kopieer geoserver.war naar de webapps directory
 * Kopieer de inhoud van webapps/geoserver/data naar E:\Software\geoserver_data
