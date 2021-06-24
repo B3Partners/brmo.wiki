@@ -9,6 +9,7 @@
 * [[SSL Certificaten converteren]]
 * [[BRK opnieuw verwerken]]
 * [[Dubbele verwijderberichten (BRK)]]
+* [[Update wachtwoord procedure]]
 
 # Oracle
 
