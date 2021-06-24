@@ -19,13 +19,14 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
  - **D** Bij deze configuratie ligt de verantwoordelijkheid voor het ophalen van de berichten volledig bij de ESB. Deze functie van BRMO-service wordt niet gebruikt. De ESB levert de berichten af bij de BRMO-service op het LAN. Deze BRMO-service schrijft de resultaten dan weer in de database op het LAN.
 
 # Databaseserver installatie [Postgresql]
-* Aanmaken postgresql gebruiker “brmo” met hetzelfde wachtwoord
-* Aanmaken databases “brmo_staging”, “brmo_rsgb”, "rsgbbgt", "topnl" met owner “brmo”
+
+* Aanmaken postgresql gebruiker “brmo” met een veilig wachtwoord
+* Aanmaken databases “brmo_staging”, “brmo_rsgb”, "rsgbbgt", "topnl" met owner “brmo” (of een eigen user als "owner" - het is van belang dat de installtie van het schema met de "owner" rol wordt uitgevoerd)
 * Postgis extensie installeren op “rsgbbgt” database via SQL (als superuser):
 * Postgis extensie installeren op “topnl” database via SQL (als superuser):
 * Postgis extensie installeren op “brmo_rsgb” database via SQL (als superuser):
 * Uitvoeren “create-brmo-persistence-postgres.sql” op brmo_staging database, `public` schema
-* In de staging database staan ook inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
+* In de brmo_staging database staan inloggegevens voor toegang tot de “brmo-service” webapplicatie in de “gebruiker_” tabel. Dit moet gewijzigd worden in een ander wachtwoord, zie daarvoor de [[update wachtwoord procedure]]. Het default beheer account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Als superuser uitvoeren op de “brmo_rsgb” database: “grant select on spatial_ref_sys to public;” en “grant select on geometry_columns to public;”
 * Uitvoeren “datamodel_postgres.sql” als user “brmo” op “brmo_rsgb” database
 * Uitvoeren “create_rsgb_bgt.sql” als user “brmo” op “rsgbbgt” database
@@ -33,12 +34,13 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Let op dat de applicatieserver moet kunnen verbinden met de databaseserver. PostgreSQL instellingen hiervoor staan in “pg_hba.conf”.
 
 # Databaseserver installatie [Oracle]
+
 * Aanmaken user/schema “brmo_staging” 
 * Aanmaken user/schema “brmo_rsgb”
 * Aanmaken user/schema “brmo_rsgbbgt” 
 * Aanmaken user/schema “topnl” 
 * Uitvoeren “create-brmo-persistence-oracle.sql” op brmo_staging schema
-* In het brmo_staging schema staan inloggegevens voor toegang tot de “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
+* In het brmo_staging schema staan inloggegevens voor toegang tot de “brmo-service” webapplicatie in de “gebruiker_” tabel. Dit moet gewijzigd worden in een ander wachtwoord, zie daarvoor de [[update wachtwoord procedure]]. Het default beheer account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Uitvoeren “datamodel_oracle.sql” op “brmo_rsgb” schema
 * Uitvoeren “create_rsgb_bgt.sql” op “brmo_rsgbbgt” schema
 * Uitvoeren “oracletop10nl.sql”, “oracletop50nl.sql”, “oracletop100nl.sql” en “oracletop250nl.sql”
@@ -46,12 +48,13 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 **NB** Het verdient de voorkeur om de (tenminste rsgb) database aan te maken met een UTF8 of UTF16 default karakterset en de `NLS_LENGTH_SEMANTICS` op `CHAR` te zetten dit zodat 2-byte characters zoals tekens met een diakriet ook in de kolommen passen. Bijvoorbeeld de verkorte straatnaam in de tabel GEM_OPENB_RMTE (zie ook [#240](https://github.com/B3Partners/brmo/issues/240)).
 
 # Databaseserver installatie [SQL server]
+
 * Aanmaken user/schema “brmo_staging” 
 * Aanmaken user/schema “brmo_rsgb”
 * Aanmaken user/schema “topnl”
 * Aanmaken user/schema “brmo_rsgbbgt” of een subschema in de brmo_rsgb database
 * Uitvoeren “create-brmo-persistence-oracle.sql” op brmo_staging schema
-* In de brmo_staging schema staan inloggegevens voor toegang tot “brmo-service” webapplicatie in de “gebruiker_” tabel. Het wachtwoord is met SHA-1 gehashed. Dit kan je wijzigen in een ander wachtwoord door in een terminal “echo -n <nieuw wachtwoord> |sha1sum” te typen en de hash te updaten in de tabel. Het standaard account is gebruiker “brmo” met hetzelfde wachtwoord.
+* In de brmo_staging database staan inloggegevens voor toegang tot de “brmo-service” webapplicatie in de “gebruiker_” tabel. Dit moet gewijzigd worden in een ander wachtwoord, zie daarvoor de [[update wachtwoord procedure]]. Het default beheer account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Uitvoeren “datamodel_sqlserver.sql” op “brmo_rsgb” schema
 * Uitvoeren “create_rsgb_bgt.sql” op “brmo_rsgbbgt” schema
 **NB** topnl wordt op dit moment niet ondersteund voor SQL Server
@@ -67,22 +70,21 @@ Bij gebruik van bepaalde SQL-tools, zoals Toad of sqlplus (maar bijvoorbeeld nie
 `SET DEFINE OFF;`
 
 # Applicatieserver installatie
-Het is het handigst om de webapplicaties voor de BRMO in een aparte Tomcat 9.0 instantie te installeren die alleen voor de BRMO wordt gebruikt. Indien de applicatie server al voor andere applicaties een Tomcat installatie heeft kan dit door Tomcat opnieuw te installeren en andere poorten en een andere service naam te kiezen. Let op dat je bij het installeren van Tomcat expliciet “Start service on startup” (oid) moet aanvinken. 
 
-Op de server is deze instantie met de volgende configuratie geïnstalleerd (admin wachtwoord “brmo”):
+Het is het handigst om de webapplicaties voor de BRMO in een aparte Tomcat 9.0 instantie te installeren die alleen voor de BRMO wordt gebruikt. Indien de applicatie server al voor andere applicaties een Tomcat installatie heeft kan dit door Tomcat opnieuw te installeren en andere poorten en een andere service naam te kiezen. 
 
 # Configureren JavaMail resource
 
 Voor het versturen van mail voor bijvoorbeeld de [[MailRapportage]] dient JavaMail te worden geïnstalleerd en geconfigureerd in Tomcat. De mail drivers zijn te vinden in de download zip.
 
-In de `server.xml` dient een resource te worden toegevoegd met de naam "mail/session" met daarin de mail configuratie (na `\<GlobalNamingResources\>`):
+In de `server.xml` dient een resource te worden toegevoegd met de naam "mail/session" met daarin de mail configuratie (na `<GlobalNamingResources>`):
 ```
-          <Resource name="mail/session"
-                    auth="Container"
-                    type="javax.mail.Session"
-                    mail.smtp.host="<smtp server voor domein>"
-                    mail.from="brmo-no-reply@<fq-domein>"
-          />
+<Resource name="mail/session"
+          auth="Container"
+          type="javax.mail.Session"
+          mail.smtp.host="<smtp server voor fq-domein>"
+          mail.from="brmo-no-reply@<fq-domein>"
+/>
 ```
 
 Voor meer informatie zie: 
@@ -90,7 +92,7 @@ Voor meer informatie zie:
 * https://javaee.github.io/javamail/
 
 # Configureren JNDI data sources
-Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. Voeg na `<GlobalNamingResources\>` de configuratie regels voor de JNDI data sources toe met de juiste connectie gegevens (gebruikersnaam/wachtwoord, database naam en hostname). 
+Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. Voeg na `<GlobalNamingResources>` de configuratie regels voor de JNDI data sources toe met de juiste connectie gegevens (gebruikersnaam/wachtwoord, database naam en hostname). 
 
 **NB** Er zijn verschillen in syntax tussen verschillende versies van Tomcat; oa. de `maxActive` optie is in versies na Tomcat 7 vervangen door `maxTotal` en `maxWait` door `maxWaitMillis` zie verder: 
 * https://tomcat.apache.org/tomcat-9.0-doc/jndi-datasource-examples-howto.html
@@ -100,7 +102,7 @@ Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. 
 
 De drivers voor PostgreSQL zijn te vinden in de download zip.
 ```
-    <Resource name="jdbc/brmo/staging"
+<Resource name="jdbc/brmo/staging"
         auth="Container"
         type="javax.sql.DataSource"
         username="staging"
@@ -112,8 +114,8 @@ De drivers voor PostgreSQL zijn te vinden in de download zip.
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
-    />
-    <Resource name="jdbc/brmo/rsgb"
+/>
+<Resource name="jdbc/brmo/rsgb"
         auth="Container"
         type="javax.sql.DataSource"
         username="rsgb"
@@ -126,9 +128,9 @@ De drivers voor PostgreSQL zijn te vinden in de download zip.
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
-    />
+/>
 
-    <Resource name="jdbc/brmo/rsgbbgt"
+<Resource name="jdbc/brmo/rsgbbgt"
         auth="Container"
         type="javax.sql.DataSource"
         username="rsgb"
@@ -140,9 +142,9 @@ De drivers voor PostgreSQL zijn te vinden in de download zip.
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
-    />
+/>
 
-    <Resource name="jdbc/brmo/rsgbtopnl"
+<Resource name="jdbc/brmo/rsgbtopnl"
         auth="Container"
         type="javax.sql.DataSource"
         username="brmo"
@@ -155,7 +157,7 @@ De drivers voor PostgreSQL zijn te vinden in de download zip.
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
-    />
+/>
 
 ```
 
@@ -164,7 +166,7 @@ De drivers voor PostgreSQL zijn te vinden in de download zip.
 Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download zip. 
 
 ```
-    <Resource name="jdbc/brmo/staging"
+<Resource name="jdbc/brmo/staging"
         auth="Container"
         type="javax.sql.DataSource"
         driverClassName="oracle.jdbc.OracleDriver"
@@ -178,8 +180,8 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
-    />
-    <Resource name="jdbc/brmo/rsgb"
+/>
+<Resource name="jdbc/brmo/rsgb"
         auth="Container"
         type="javax.sql.DataSource"
         driverClassName="oracle.jdbc.OracleDriver"
@@ -193,8 +195,8 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
-    />
-    <Resource name="jdbc/brmo/rsgbbgt"
+/>
+<Resource name="jdbc/brmo/rsgbbgt"
         auth="Container"
         type="javax.sql.DataSource"
         driverClassName="oracle.jdbc.OracleDriver"
@@ -208,8 +210,8 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
-    />
-    <Resource name="jdbc/brmo/rsgbtopnl"
+/>
+<Resource name="jdbc/brmo/rsgbtopnl"
         auth="Container"
         type="javax.sql.DataSource"
         driverClassName="oracle.jdbc.OracleDriver"
@@ -223,7 +225,7 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
-    />
+/>
     
 ```
 
@@ -244,8 +246,8 @@ Voor SQL Server wordt de MSSQL-JDBC driver gebruikt, deze is te vinden in de dow
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
-    />
-    <Resource name="jdbc/brmo/rsgb"
+/>
+<Resource name="jdbc/brmo/rsgb"
         auth="Container"
         type="javax.sql.DataSource"
         username="XXXX"
@@ -257,8 +259,8 @@ Voor SQL Server wordt de MSSQL-JDBC driver gebruikt, deze is te vinden in de dow
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
-    />
-    <Resource name="jdbc/brmo/rsgbbgt"
+/>
+<Resource name="jdbc/brmo/rsgbbgt"
         auth="Container"
         type="javax.sql.DataSource"
         username="XXXX"
@@ -270,8 +272,8 @@ Voor SQL Server wordt de MSSQL-JDBC driver gebruikt, deze is te vinden in de dow
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
-    />
-    <Resource name="jdbc/brmo/rsgbtopnl"
+/>
+<Resource name="jdbc/brmo/rsgbtopnl"
         auth="Container"
         type="javax.sql.DataSource"
         username="brmo"
@@ -283,24 +285,27 @@ Voor SQL Server wordt de MSSQL-JDBC driver gebruikt, deze is te vinden in de dow
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
-    />
+/>
 ```
 
 Zie [deze pagina](http://tomcat.apache.org/tomcat-9.0-doc/jndi-resources-howto.html#JDBC_Data_Sources) voor de Tomcat documentatie.
 
 # Configureren geheugeninstellingen Tomcat
-Voor de goede werking van de BRMO wordt geadviseerd minimaal 4GB RAM toe te wijzen aan Tomcat (ervan uitgaande dat de brmo-service de enige applicatie is die in deze tomcat instantie wordt gehost). Dit is in de service instellingen op de “Java” tab in te stellen.
 
-Hierna de Tomcat instantie herstarten.
+Voor de goede werking van de BRMO wordt geadviseerd minimaal 12GB RAM toe te wijzen aan Tomcat (ervan uitgaande dat de brmo-service de enige applicatie is die in deze tomcat instantie wordt gehost). 
+
 
 # Deployen webapplicatie
+
 Deploy de “brmo-service.war” door deze te kopiëren naar de “webapps” directory. Controleer in de “logs” directory in het “brmo-service.log” bestand of er geen fouten optreden en of de applicatie werkt (http://localhost:8080/brmo-service/).
 
 # Inladen beginstand basisregistraties
+
 ## BAG -via ETL
 Voor de BAG kan de BRMO RSGB database gevuld worden via de ETL-tool van B3Partners (DataStoreLinker) indien een organisatie zelf bronhouder is van de BAG of de BAG al in een database beschikbaar heeft.
 
 ## BAG -via BAG Extract
+
 Indien er nog geen BAG database aanwezig is kan de beginstand worden ingeladen door een BAG Extract te bestellen bij het Kadaster. 
 
 Een alternatief is ook beschikbaar. Vanwege Europese INSPIRE-wetgeving wordt de BAG ook gepubliceerd via de volgende link: http://geodata.nationaalgeoregister.nl/inspireadressen/atom/inspireadresse n.xml
@@ -309,13 +314,16 @@ In deze Atom-feed staat een link om de BAG te downloaden (inspireadressen.zip). 
 Deze eenmalige actie kan naar keuze ook door B3Partners worden uitgevoerd en het resultaat als PostgreSQL database-dump worden opgeleverd. Dit is de meest efficiënte manier om de BAG in te laden in de BMRO omgeving.
 
 ## BAG en BRK - mutaties
+
 Mutaties kunnen worden verstuurd naar de brmo-service webapp. Deze moet dus via Internet bereikbaar zijn om de mutaties te ontvangen. De service verwacht deze als een HTTP POST op http://<adres-vanserver>:<poort>/brmo-service/post/bag (of brk)
 Mutaties kunnen ook van het GDS2 koppelvlak van Kadaster worden opgehaald indien een abonnement is afgesloten.
 
 ## BGT laden
+
 Op dit moment wordt het [laden van BGT in GML Light formaat ondersteund](BGT-laden).
 
 # Geoserver
+
 Zie www.geoserver.org. Download de “Web Archive (war) for servlet containers.” en deploy deze. https://docs.geoserver.org/stable/en/user/installation/war.html
 De applicatie is getest met GeoServer 2.19.0.
 
@@ -325,6 +333,7 @@ De applicatie is getest met GeoServer 2.19.0.
 * Herstart Tomcat.
 
 # ArcGIS op PostgreSQL
+
 Het is mogelijk om ArcGIS REST services te maken op de BRMO tabellen bij toepassing van Oracle en PostgreSQL.
 Hier wordt een overzicht gegeven van de versies van PostgreSQL (met PostGIS 2.0) welke ondersteund worden bij de recente versies van ArcGIS:
 * ArcGIS 10.1 SP1 ondersteunt PostgreSQL 9.1.3
