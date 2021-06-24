@@ -6,7 +6,7 @@ Het default/standaard account is gebruiker "brmo" met hetzelfde wachtwoord.
 
 ## versies tot 2.0.3
 
-Het wachtwoord is met SHA-1 gehashed.
+Het wachtwoord is met `SHA-1` gehashed.
 Maak een nieuw wachtwoord met een `sha1sum` command-line tool of gebruik een online tool zoals http://www.sha1-online.com/.
 
 ### voorbeeld
@@ -26,7 +26,7 @@ UPDATE gebruiker_ SET wachtwoord='6310227872580fec7d1262ab7ab3b4b3902a9f61' WHER
 
 ## versies vanaf 2.1.0
 
-Het wachtwoord is met PBKDF2WithHmacSHA512 gehashed.
+Het wachtwoord is met `PBKDF2WithHmacSHA512` gehashed.
 Tomcat levert in de "bin" directory een command-line tool om het wachtwoord te versleutelen: `digest.sh` of `digest.bat`.
 
 
