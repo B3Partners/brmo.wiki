@@ -13,3 +13,4 @@ Beschikbare snelle updates:
 * [[Bijwerken subject adres comfort data]]
 * [[Bijwerken ingangsdatum_recht zakelijk recht]]
 * [[Bijwerken vestiging activiteit]]
+* [[Bijwerken non-mailing attribuut maatschappelijke activiteit]]
