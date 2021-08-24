@@ -18,9 +18,10 @@ In de BRMO zijn de volgende automatische processen beschikbaar:
 * [BRKDirectoryScanner](BRKDirectoryScanner) BRK berichten laden vanuit directory
 * [GDS2OphalenProces](GDS2OphalenProces) BRK of BAG berichten laden vanaf GDS2 Kadaster service 
 * [BGTLightDirectoryScanner](BGTLightDirectoryScanner) BGT light bestanden laden vanuit directory
-* ~~[BGTLightOphaalProces](BGTLightOphaalProces) BGT light bestanden laden vanaf PDOK service~~ PDOK heeft het endpoint doen vervallen, deze ophaal functie werkt niet meer
+* ~~[BGTLoaderProces](BGTLightOphaalProces) BGT light bestanden laden vanaf PDOK service~~ PDOK heeft het endpoint doen vervallen, deze ophaal functie werkt niet meer
 * [WebMirrorBAGDirectoryScanner](WebMirrorBAGDirectoryScanner) BAG berichten laden vanaf website
 * [TopNLScannerProces](TopNLScannerProces) BRT bestanden laden vanuit directory
+* [[BGTLoaderProces]] BGT CityGML downloaden en laden van de PDOK mutatie service
 
 ### data verwerken
 
