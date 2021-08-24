@@ -1,3 +1,5 @@
+**Verwijderd in versie 2.1.0** gebruik [[BGTLoaderProces]]
+
 Het BGTLightDirectoryScanner proces wordt gebruikt om [BGT GML Light downloads](https://www.pdok.nl/nl/producten/pdok-downloads/download-basisregistratie-grootschalige-topografie) uit een directory op het bestandsysteem in de staging database te laden. Dit proces kan worden gebruikt als bestanden met de hand zijn opgehaald.
 
 ## Configuratie
