@@ -1,6 +1,6 @@
-**PDOK heeft het download endpoint doen vervallen, deze ophaal functie werkt daardoor niet meer. Op korte termijn zal er een alternatieve procedure worden beschreven die gebruik maakt van een losstaand script en de [[BGTLightDirectoryScanner]]** of de voorpagina van de brmo-service.
+**Verwijderd in versie 2.1.0** gebruik [[BGTLoaderProces]]
 
-_verwijderd in versie 2.1.0_
+PDOK heeft het download endpoint doen vervallen, deze ophaal functie werkt daardoor niet meer. Op korte termijn zal er een alternatieve procedure worden beschreven die gebruik maakt van een losstaand script en de [[BGTLightDirectoryScanner]] of de voorpagina van de brmo-service.
 
 Het BGTLightOphaalProces proces wordt gebruikt om [BGT GML Light downloads](https://www.pdok.nl/downloads?articleid=1948972#7eedc55878c2562e833f17344aa78cf5) 
 te downloaden naar een directory op het bestandsysteem en in de staging database te laden.
