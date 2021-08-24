@@ -101,28 +101,14 @@ Open Notepad als Administrator en open server.xml van de BRMO Tomcat instantie. 
 ### Voor PostgreSQL
 
 De drivers voor PostgreSQL zijn te vinden in de download zip.
-```
+```xml
 <Resource name="jdbc/brmo/staging"
         auth="Container"
         type="javax.sql.DataSource"
         username="staging"
         password="**"
         driverClassName="org.postgresql.Driver"
-        url="jdbc:postgresql://hostname/staging"
-        maxTotal="40"
-        validationQuery="select 1"
-        timeBetweenEvictionRunsMillis="30000"
-        minEvictableIdleTimeMillis="5000"
-        testOnBorrow="true"
-/>
-<Resource name="jdbc/brmo/rsgb"
-        auth="Container"
-        type="javax.sql.DataSource"
-        username="rsgb"
-        password="**"
-        driverClassName="org.postgresql.Driver"
-        schema="public"
-        url="jdbc:postgresql://hostname/rsgb?currentSchema=public,searchpath=public"
+        url="jdbc:postgresql://HOSTNAME/staging"
         maxTotal="40"
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
@@ -130,15 +116,29 @@ De drivers voor PostgreSQL zijn te vinden in de download zip.
         testOnBorrow="true"
 />
 
-<Resource name="jdbc/brmo/rsgbbgt"
+<Resource name="jdbc/brmo/rsgb"
         auth="Container"
         type="javax.sql.DataSource"
         username="rsgb"
-        password="rsgb"
-        schema="rsgbbgt"
+        password="**"
         driverClassName="org.postgresql.Driver"
-        url="jdbc:postgresql://hostname/rsgb?currentSchema=rsgbbgt,searchpath=rsgbbgt,public"
+        url="jdbc:postgresql://HOSTNAME/rsgb"
         maxTotal="40"
+        validationQuery="select 1"
+        timeBetweenEvictionRunsMillis="30000"
+        minEvictableIdleTimeMillis="5000"
+        testOnBorrow="true"
+/>
+<!-- let op de accessToUnderlyingConnectionAllowed en url opties vanaf versie 2.1.0 -->
+<Resource name="jdbc/brmo/rsgbbgt"
+        auth="Container"
+        type="javax.sql.DataSource"
+        username="rsgbbgt"
+        password="**"
+        driverClassName="org.postgresql.Driver"
+        url="jdbc:postgresql://HOSTNAME/rsgbbgt?sslmode=disable&amp;reWriteBatchedInserts=true"
+        accessToUnderlyingConnectionAllowed="true"
+        maxTotal="10"
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
         minEvictableIdleTimeMillis="5000"
@@ -150,8 +150,7 @@ De drivers voor PostgreSQL zijn te vinden in de download zip.
         username="brmo"
         password="**"
         driverClassName="org.postgresql.Driver"
-        schema="public"
-        url="jdbc:postgresql://hostname/topnl"
+        url="jdbc:postgresql://HOSTNAME/topnl"
         maxTotal="40"
         validationQuery="select 1"
         timeBetweenEvictionRunsMillis="30000"
@@ -165,12 +164,12 @@ De drivers voor PostgreSQL zijn te vinden in de download zip.
 
 Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download zip. 
 
-```
+```xml
 <Resource name="jdbc/brmo/staging"
         auth="Container"
         type="javax.sql.DataSource"
         driverClassName="oracle.jdbc.OracleDriver"
-        url="jdbc:oracle:thin:@hostname:1521:orcl"
+        url="jdbc:oracle:thin:@HOSTNAME:1521:orcl"
         username="brmo_staging"
         password="**"
         maxTotal="100"
@@ -181,11 +180,12 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
 />
+
 <Resource name="jdbc/brmo/rsgb"
         auth="Container"
         type="javax.sql.DataSource"
         driverClassName="oracle.jdbc.OracleDriver"
-        url="jdbc:oracle:thin:@hostname:1521:orcl"
+        url="jdbc:oracle:thin:@HOSTNAME:1521:orcl"
         username="brmo_rsgb"
         password="**"
         maxTotal="100"
@@ -196,11 +196,12 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
 />
+
 <Resource name="jdbc/brmo/rsgbbgt"
         auth="Container"
         type="javax.sql.DataSource"
         driverClassName="oracle.jdbc.OracleDriver"
-        url="jdbc:oracle:thin:@hostname:1521:orcl"
+        url="jdbc:oracle:thin:@HOSTNAME:1521:orcl"
         username="brmo_rsgbbgt"
         password="**"
         maxTotal="100"
@@ -211,11 +212,12 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
 />
+
 <Resource name="jdbc/brmo/rsgbtopnl"
         auth="Container"
         type="javax.sql.DataSource"
         driverClassName="oracle.jdbc.OracleDriver"
-        url="jdbc:oracle:thin:@hostname:1521:orcl"
+        url="jdbc:oracle:thin:@HOSTNAME:1521:orcl"
         username="brmo_rsgbtopnl"
         password="**"
         maxTotal="100"
@@ -233,7 +235,7 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download
 
 Voor SQL Server wordt de MSSQL-JDBC driver gebruikt, deze is te vinden in de download zip
 
-```
+```xml
 <Resource name="jdbc/brmo/staging"
         auth="Container"
         type="javax.sql.DataSource"
@@ -247,6 +249,7 @@ Voor SQL Server wordt de MSSQL-JDBC driver gebruikt, deze is te vinden in de dow
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
 />
+
 <Resource name="jdbc/brmo/rsgb"
         auth="Container"
         type="javax.sql.DataSource"
@@ -260,6 +263,7 @@ Voor SQL Server wordt de MSSQL-JDBC driver gebruikt, deze is te vinden in de dow
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
 />
+
 <Resource name="jdbc/brmo/rsgbbgt"
         auth="Container"
         type="javax.sql.DataSource"
@@ -273,6 +277,7 @@ Voor SQL Server wordt de MSSQL-JDBC driver gebruikt, deze is te vinden in de dow
         minEvictableIdleTimeMillis="5000"
         testOnBorrow="true"
 />
+
 <Resource name="jdbc/brmo/rsgbtopnl"
         auth="Container"
         type="javax.sql.DataSource"
