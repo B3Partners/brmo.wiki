@@ -29,7 +29,6 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * In de brmo_staging database staan inloggegevens voor toegang tot de “brmo-service” webapplicatie in de “gebruiker_” tabel. Dit moet gewijzigd worden in een ander wachtwoord, zie daarvoor de [[update wachtwoord procedure]]. Het default beheer account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Als superuser uitvoeren op de “brmo_rsgb” database: “grant select on spatial_ref_sys to public;” en “grant select on geometry_columns to public;”
 * Uitvoeren “datamodel_postgres.sql” als user “brmo” op “brmo_rsgb” database
-* Uitvoeren “create_rsgb_bgt.sql” als user “brmo” op “rsgbbgt” database
 * Uitvoeren “postgresql.sql” als user “brmo” op “topnl” database
 * Let op dat de applicatieserver moet kunnen verbinden met de databaseserver. PostgreSQL instellingen hiervoor staan in “pg_hba.conf”.
 
@@ -42,7 +41,6 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Uitvoeren “create-brmo-persistence-oracle.sql” op brmo_staging schema
 * In het brmo_staging schema staan inloggegevens voor toegang tot de “brmo-service” webapplicatie in de “gebruiker_” tabel. Dit moet gewijzigd worden in een ander wachtwoord, zie daarvoor de [[update wachtwoord procedure]]. Het default beheer account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Uitvoeren “datamodel_oracle.sql” op “brmo_rsgb” schema
-* Uitvoeren “create_rsgb_bgt.sql” op “brmo_rsgbbgt” schema
 * Uitvoeren “oracletop10nl.sql”, “oracletop50nl.sql”, “oracletop100nl.sql” en “oracletop250nl.sql”
 
 **NB** Het verdient de voorkeur om de (tenminste rsgb) database aan te maken met een UTF8 of UTF16 default karakterset en de `NLS_LENGTH_SEMANTICS` op `CHAR` te zetten dit zodat 2-byte characters zoals tekens met een diakriet ook in de kolommen passen. Bijvoorbeeld de verkorte straatnaam in de tabel GEM_OPENB_RMTE (zie ook [#240](https://github.com/B3Partners/brmo/issues/240)).
@@ -56,10 +54,7 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Uitvoeren “create-brmo-persistence-oracle.sql” op brmo_staging schema
 * In de brmo_staging database staan inloggegevens voor toegang tot de “brmo-service” webapplicatie in de “gebruiker_” tabel. Dit moet gewijzigd worden in een ander wachtwoord, zie daarvoor de [[update wachtwoord procedure]]. Het default beheer account is gebruiker “brmo” met hetzelfde wachtwoord.
 * Uitvoeren “datamodel_sqlserver.sql” op “brmo_rsgb” schema
-* Uitvoeren “create_rsgb_bgt.sql” op “brmo_rsgbbgt” schema
 **NB** topnl wordt op dit moment niet ondersteund voor SQL Server
-
-Als er een BGT subschema wordt gebruikt in SQL server (niet `dbo` waarin rsgb zit) dan moet dat met een andere dan de reguliere rsgb gebruiker worden benaderd welk dat schema als default heeft ingesteld staan, dit omdat de jDTS driver geen schema selectie ondersteund.
 
 **NB** Als de scripts in MS SQL Server Management Studio of de commandline `sqlcmd` worden gedraaid dan dient de optie quoted identifier optie te worden gebruikt `SET QUOTED_IDENTIFIER ON` of `-I`) omdat er anders geen ruimtelijke indexen kunnen worden gemaakt.
 
