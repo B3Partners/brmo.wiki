@@ -18,6 +18,7 @@ Vanwege een 8000 byte bug [issue #362](https://github.com/B3Partners/brmo/issues
 NB. in brmo-service 1.4.6 is een hack toegevoegd die om deze Oracle bug heen werkt.
 
 Stabiele resultaten zijn bereikt met:
+- **ojdbc11 versie 21.3.0.0**
 - **ojdbc11 versie 21.1.0.0**
 - **ojdbc8 versie 12.2.0.1**
 - **ojdbc8 versie 18.3.0.0**
@@ -25,7 +26,7 @@ Stabiele resultaten zijn bereikt met:
 
 
 Op dit moment draaien de testsuites met:
-- **ojdbc11 versie 21.1.0.0**
+- **ojdbc11 versie 21.3.0.0**
 
 Deze versie wordt ook meegeleverd als onderdeel van de installatie zipfile.
 
