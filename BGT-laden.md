@@ -1,10 +1,16 @@
 Vanaf versie [1.3.2](https://github.com/B3Partners/brmo/releases/tag/brmo-1.3.2) tot versie [2.1.0](https://github.com/B3Partners/brmo/releases/tag/v2.1.0) biedt de BRMO service ondersteuning voor het laden van BGT data in de vorm van BGT GML Light, zoals destijds [aangeboden door PDOK](https://www.pdok.nl/introductie/-/article/basisregistratie-grootschalige-topografie-bgt-).
 Vanaf versie [2.1.0](https://github.com/B3Partners/brmo/releases/tag/v2.1.0) biedt de BRMO service ondersteuning voor het laden van BGT data in de vorm van City GML, de mogelijkheid om "BGT GML Light" te laden zoals hieronder beschreven vervalt daarmee. Het laden van BGT CityGML is beschreven op: [[BGT CityGML laden]]
 
-De data komt beschikbaar in een apart aan te maken schema; de oorzaak hiervan zit in de gekozen versie van het geimplementeerde RSGB schema (voor BGT is gekozen om versie 3 te gaan gebruiken).
+De data komt beschikbaar in een apart aan te maken schema; de oorzaak hiervan zit in de gekozen versie van het geïmplementeerde RSGB schema (voor BGT is gekozen om versie 3 te gaan gebruiken).
 
 ## laden
-**vanaf versie 2.1.0 is het niet laneg mogelijk BGT Light te laden**
+
+**vanaf versie 2.1.0 is het niet langer mogelijk BGT Light te laden**
+
+***
+
+
+
 
 Er zijn drie manieren om BGT GML Light bestanden in de staging te laden:
 
