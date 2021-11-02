@@ -2,6 +2,10 @@
 In dit hoofdstuk staan de installatieinstructies voor de BRMO. Uitgangspunt hierbij is dat het operating systeem en de database al geinstalleerd zijn.
 Bij het daadwerkelijk doen van de installatie wordt ook vaak een scherm-voor-scherm installatiehandleiding gemaakt. Een voorbeeld hiervan is los beschikbaar.
 
+## Systeemeisen
+
+Zie [[Systeemeisen]].
+
 # Configuraties
 De webapplicatie BRMO-service combineert een aantal functies: ophalen van berichten en verwerken van de berichten in een database. In bepaalde gevallen kunnen deze functies vanuit één instantie gebruikt worden, maar bij andere configuraties worden twee instanties ingezet, waarbij telkens een deel van de functies wordt geactiveerd.
 
