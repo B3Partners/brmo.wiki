@@ -13,7 +13,7 @@ De programmatuur kan ook naar Microsoft SQL Server laden. Hier is echter momente
 
 ## Webapplicatie
 
-De brmo-service webapplicatie is een Java webapplicatie die gedeployed kan worden op Tomcat. Ook hier geldt dat alleen de door het [Apache Tomcat project ondersteunde](http://tomcat.apache.org/whichversion.html) versies ondersteund worden. 
+De brmo-service webapplicatie is een Java webapplicatie die gedeployed kan worden op Tomcat. Ook hier geldt dat alleen de door het [Apache Tomcat project ondersteunde](http://tomcat.apache.org/whichversion.html) versies ondersteund worden. Tomcat 10 of hoger wordt nog niet ondersteund. 
 
 ### Java versie
 
@@ -31,3 +31,9 @@ Voor een aantal basisregistraties is naast de webapplicatie ook een command-line
 De Docker tag `latest` verwijst altijd naar de laatste release. Er kunnen nieuwere versies sinds de laatste release beschikbaar zijn onder de `snapshot` tag.
 
 Er is al wel een [Dockerfile beschikbaar](https://github.com/B3Partners/brmo/tree/master/docker) voor de brmo-service, deze is echter nog niet gepubliceerd naar een registry. In de toekomst zal voor de brmo-service aangeraden worden een Docker container te gebruiken voor deployment.
+
+# Besturingssystemen
+
+Linux of Windows. Let erop dat je voor Windows mogelijk een serverlicentie nodig hebt en een ondersteunde versie gebruikt.
+
+Voor Docker kan je het beste Linux gebruiken of een Windows versie met WSL2 ondersteuning.
