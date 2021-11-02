@@ -34,6 +34,6 @@ Er is al wel een [Dockerfile beschikbaar](https://github.com/B3Partners/brmo/tre
 
 # Besturingssystemen
 
-Linux of Windows. Let erop dat je voor Windows mogelijk een serverlicentie nodig hebt en een ondersteunde versie gebruikt. Windows-versies die alleen met extra betaling zijn ondersteund door Microsoft worden niet ondersteund.
+Linux of Windows. Let erop dat je voor Windows mogelijk een serverlicentie nodig hebt en een ondersteunde versie gebruikt. Windows-versies die alleen met extra betaling door Microsoft worden geupdate worden niet ondersteund.
 
 Voor Docker kan je het beste Linux gebruiken of een Windows versie met WSL2 ondersteuning.
