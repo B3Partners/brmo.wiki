@@ -4,9 +4,9 @@
 
 De BRMO kan basisregistraties inladen naar de volgende databases:
 
-| Database | Versie |
-| -------- | ------ |
-| Oracle Database | [Door Oracle ondersteund](https://support.oracle.com/knowledge/Oracle%20Database%20Products/742060_1.html) |
+| Database | Versie | Notities |
+| -------- | ------ | -------- |
+| Oracle Database | [Door Oracle ondersteund](https://support.oracle.com/knowledge/Oracle%20Database%20Products/742060_1.html) | Geen betaalde support uitbreidingen zoals Extended Support, ULA, MDS en dergelijke
 | PostgreSQL met PostGIS | [Door PostgreSQL project ondersteund](https://www.postgresql.org/support/versioning/) |
 
 De programmatuur kan ook naar Microsoft SQL Server laden. Hier is echter momenteel geen officiele ondersteuning (meer) voor.
@@ -34,6 +34,6 @@ Er is al wel een [Dockerfile beschikbaar](https://github.com/B3Partners/brmo/tre
 
 # Besturingssystemen
 
-Linux of Windows. Let erop dat je voor Windows mogelijk een serverlicentie nodig hebt en een ondersteunde versie gebruikt.
+Linux of Windows. Let erop dat je voor Windows mogelijk een serverlicentie nodig hebt en een ondersteunde versie gebruikt. Windows-versies die alleen met extra betaling zijn ondersteund door Microsoft worden niet ondersteund.
 
 Voor Docker kan je het beste Linux gebruiken of een Windows versie met WSL2 ondersteuning.
