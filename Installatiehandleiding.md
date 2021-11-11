@@ -322,6 +322,10 @@ Deze eenmalige actie kan naar keuze ook door B3Partners worden uitgevoerd en het
 Mutaties kunnen worden verstuurd naar de brmo-service webapp. Deze moet dus via Internet bereikbaar zijn om de mutaties te ontvangen. De service verwacht deze als een HTTP POST op http://<adres-vanserver>:<poort>/brmo-service/post/bag (of brk)
 Mutaties kunnen ook van het GDS2 koppelvlak van Kadaster worden opgehaald indien een abonnement is afgesloten.
 
+## BAG 2.0 laden
+
+Zie pagina [BAG 2.0 laden](BAG2-laden).
+
 ## BGT laden
 
 Op dit moment wordt het [laden van BGT in GML Light formaat ondersteund](BGT-laden).
