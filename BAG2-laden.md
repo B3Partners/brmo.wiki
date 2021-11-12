@@ -121,4 +121,4 @@ sqlplus -l system/****@//HOSTNAME:1521/orcl
 drop user c##bag cascade;
 create user c##bag ...
 ```
-_Voer de SQL commando's bij van de initiele setup opnieuw uit (zie [hierboven](#oracle)).
+Voer de SQL commando's bij van de initiele setup opnieuw uit (zie [hierboven](#oracle)).
