@@ -8,7 +8,7 @@ De BAG 2.0 wordt via een aparte JNDI resource geladen. Deze moet dus geconfigure
 
 ### PostgreSQL
 
-De JNDI resource moet `jdbc/brmo/rsgbbag` heten, maar kan verder exact hetzelfde zijn als `jdbc/brmo/rsgb`, aangezien automatisch het schema `bag` wordt aangemaakt waarin de BAG 2.0 wordt ingeladen. Als je de BAG 2.0 in een aparte database wil laden is ook mogelijk om andere database-verbindingsgegevens op te geven. Voorbeeld:
+De JNDI resource moet `jdbc/brmo/rsgbbag` heten, maar kan verder exact hetzelfde zijn als `jdbc/brmo/rsgb`, aangezien automatisch het schema `bag` wordt aangemaakt waarin de BAG 2.0 wordt ingeladen. De BAG 2.0 in een aparte database laden is ook mogelijk door andere database-verbindingsgegevens op te geven. Voorbeeld:
 
 ```
 <Resource name="jdbc/brmo/rsgbbag"
@@ -110,6 +110,8 @@ Als je de definities van alle extra views hebt zekergesteld en opnieuw kan aanma
 drop schema bag cascade;
 ```
 
+Het `bag` schema wordt bij het inladen van een stand automatisch opnieuw aangemaakt.
+
 ### Oracle
 
 Het is het makkelijkst om de gebruiker voor het BAG schema te verwijderen en opnieuw aan te maken:
@@ -119,4 +121,4 @@ sqlplus -l system/****@//HOSTNAME:1521/orcl
 drop user c##bag cascade;
 create user c##bag ...
 ```
-_Voer de SQL commando's bij van de initiele setup opnieuw uit (zie boven).
+_Voer de SQL commando's bij van de initiele setup opnieuw uit (zie [hierboven](#oracle)).
