@@ -37,6 +37,8 @@ alter user c##bag quota unlimited on users;
 grant connect, resource, create view to c##bag;
 alter user c##bag default role connect, resource;
 ```
+_Let op: als je deze SQL commando's aanpast, bewaar de aanpassingen. Als je de stand later een keer opnieuw wilt inladen, heb je ze opnieuw nodig._
+
 En in `conf/server.xml` van Tomcat:
 ```
 <Resource name="jdbc/brmo/rsgbbag"
@@ -61,3 +63,60 @@ En in `conf/server.xml` van Tomcat:
 Klik op het menu "Bestand inladen" en dan onderaan op de link om een BAG 2.0 bestand in te laden. Gebruik niet de formulieren op de "Bestand inladen" pagina zelf.
 
 De aparte "BAG 2.0 bestand inladen" pagina geeft verder uitleg.
+
+## Opnieuw inladen van een stand
+
+Het is altijd mogelijk om een stand opnieuw in te laden. Een BAG 2.0 stand bevat altijd de volledige historie, dus er gaat geen historie verloren.
+
+Het BAG 2.0 schema moet dan wel eerst leeggemaakt worden. Gebruik daarvoor de volgende SQL-statements:
+
+### PostgreSQL
+
+Voer eerst het volgende SQL statement uit:
+```
+drop schema bag;
+```
+Je krijgt nu te zien welke objecten in het `bag` schema zitten of er van afhankelijk zijn. Ook views die gebruik maken van views of tabellen in het `bag` schema moeten namelijk verwijderd worden en opnieuw aangemaakt worden.
+
+De standaardobjecten die bij het inladen van een stand worden aangemaakt zijn als volgt. Alle andere objecten moeten handmatig opnieuw worden aangemaakt:
+
+```
+brmo_rsgb=# drop schema bag;
+ERROR:  cannot drop schema bag because other objects depend on it
+DETAIL:  table bag.openbareruimte depends on schema bag
+table bag.nummeraanduiding depends on schema bag
+table bag.standplaats_nevenadres depends on schema bag
+table bag.standplaats depends on schema bag
+table bag.pand depends on schema bag
+table bag.ligplaats_nevenadres depends on schema bag
+table bag.ligplaats depends on schema bag
+table bag.woonplaats depends on schema bag
+table bag.verblijfsobject_gebruiksdoel depends on schema bag
+table bag.verblijfsobject_nevenadres depends on schema bag
+table bag.verblijfsobject_maaktdeeluitvan depends on schema bag
+table bag.verblijfsobject depends on schema bag
+view bag.v_woonplaats_actueel depends on schema bag
+view bag.v_pand_actueel depends on schema bag
+view bag.v_ligplaats_actueel depends on schema bag
+view bag.v_nummeraanduiding_actueel depends on schema bag
+view bag.v_standplaats_actueel depends on schema bag
+view bag.v_openbareruimte_actueel depends on schema bag
+view bag.v_verblijfsobject_actueel depends on schema bag
+HINT:  Use DROP ... CASCADE to drop the dependent objects too.
+```
+Als je de definities van alle extra views hebt zekergesteld en opnieuw kan aanmaken, voer dan uit:
+
+```
+drop schema bag cascade;
+```
+
+### Oracle
+
+Het is het makkelijkst om de gebruiker voor het BAG schema te verwijderen en opnieuw aan te maken:
+
+```
+sqlplus -l system/****@//HOSTNAME:1521/orcl
+drop user c##bag cascade;
+create user c##bag ...
+```
+_Voer de SQL commando's bij van de initiele setup opnieuw uit (zie boven).
