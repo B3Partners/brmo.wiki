@@ -157,6 +157,21 @@ De drivers voor PostgreSQL zijn te vinden in de download zip.
         testOnBorrow="true"
 />
 
+<!-- BAG 2 vanaf 2.2.0-rc1 -->
+<Resource name="jdbc/brmo/rsgbbag"
+        auth="Container"
+        type="javax.sql.DataSource"
+        username="brmo"
+        password="****"
+        driverClassName="org.postgresql.Driver"
+        url="jdbc:postgresql://HOSTNAME/brmo_rsgb"
+        maxTotal="40"
+        validationQuery="select 1"
+        timeBetweenEvictionRunsMillis="30000"
+        minEvictableIdleTimeMillis="5000"
+        testOnBorrow="true"
+/>
+
 ```
 
 ### Voor Oracle
@@ -228,6 +243,23 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download
         testOnBorrow="true"
 />
     
+<!-- BAG 2 vanaf 2.2.0-rc1 -->
+<Resource name="jdbc/brmo/rsgbbag"
+        auth="Container"
+        type="javax.sql.DataSource"
+        driverClassName="oracle.jdbc.OracleDriver"
+        url="jdbc:oracle:thin:@HOSTNAME:1521:orcl"
+        username="c##bag"
+        password="****"
+        maxTotal="100"
+        maxIdle="30"
+        maxWaitMillis="8000"
+        validationQuery="select 1 from dual"
+        timeBetweenEvictionRunsMillis="30000"
+        minEvictableIdleTimeMillis="5000"
+        testOnBorrow="true"
+/>
+
 ```
 
 ### MS SQL Server
