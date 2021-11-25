@@ -1,5 +1,7 @@
 # BAG 2.0 laden
 
+_Vanaf versie 2.2.0_
+
 De BAG 2.0 wordt in een apart schema ingeladen. Voor Oracle betekent een apart schema een aparte database-gebruiker. Voor PostgreSQL wordt automatisch een schema genaamd `bag` gemaakt.
 
 ## Database configuratie
@@ -63,6 +65,14 @@ En in `conf/server.xml` van Tomcat:
 Klik op het menu "Bestand inladen" en dan onderaan op de link om een BAG 2.0 bestand in te laden. Gebruik niet de formulieren op de "Bestand inladen" pagina zelf.
 
 De aparte "BAG 2.0 bestand inladen" pagina geeft verder uitleg.
+
+### Automatisch verwerken mutaties
+
+Om automatisch mutaties te verwerken kan een automatisch proces worden aangemaakt.
+
+## Inladen via de command-line
+
+Zie de [README](https://github.com/B3Partners/brmo/blob/master/bag2-loader/README.md) van de `brmo-bag2-loader` command-line tool voor meer informatie. Deze tool is beschikbaar als docker image.
 
 ## Opnieuw inladen van een stand
 
