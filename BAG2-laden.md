@@ -68,7 +68,7 @@ De aparte "BAG 2.0 bestand inladen" pagina geeft verder uitleg.
 
 ### Automatisch verwerken mutaties
 
-Om automatisch mutaties te verwerken kan een automatisch proces worden aangemaakt.
+Om automatisch mutaties te verwerken kan een [BAG2MutatieProces](BAG2MutatieProces) worden aangemaakt.
 
 ## Inladen via de command-line
 
