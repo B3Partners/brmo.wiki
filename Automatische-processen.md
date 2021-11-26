@@ -8,12 +8,15 @@ In bepaalde situaties kan het zinvol zijn om meerdere geplande taken tegelijkert
 
 Zeer specifieke, incidentele beheer taken zoals datafixes en data beheer worden middels zogenaamde [snelle updates](Snelle-updates) en [geavanceerde functies](Geavanceerde functies) uitgevoerd.
 
+Let op dat een proces dat de laatste keer is afgesloten met een fout de status `ERROR` krijgt. Deze status moet in de databasetabel `automatisch_proces` in de staging database handmatig weer op `WAITING` gezet worden voordat het proces weer uitgevoerd kan worden.
+
 ## Beschikbare processen
 
 In de BRMO zijn de volgende automatische processen beschikbaar:
 
 ### data laden
 
+* [BAG2MutatieProces](BAG2MutatieProces) BAG 2.0 mutatiebestanden downloaden en/of verwerken.
 * [BAGDirectoryScanner](BAGDirectoryScanner) BAG berichten laden vanuit directory.
 * [BRKDirectoryScanner](BRKDirectoryScanner) BRK berichten laden vanuit directory
 * [GDS2OphalenProces](GDS2OphalenProces) BRK of BAG berichten laden vanaf GDS2 Kadaster service 
