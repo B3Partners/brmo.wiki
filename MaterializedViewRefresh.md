@@ -13,6 +13,8 @@ Sommige materialized [[basis views|basisviews_v2#materialized-views]] zijn afhan
 1. mb_avg_koz_rechth
 1. mb_koz_rechth
 
+
+
 De doorlooptijd is afhankelijk van de hoeveelheid data in de database, en indien een taakplanning wordt gebruikt zal daar dus even rekening mee moeten worden gehouden.
 
 Vanaf versie 2.0.0 is de volgorde voor verversen van de materialized views (de procedures per regel item kunnen parallel draaien als daarvoor voldoende resources beschikbaar zijn, dwz alle van regel 1. tegelijk, alle van regel 2. tegelijk enz.)
@@ -41,6 +43,12 @@ REFRESH MATERIALIZED VIEW mb_util_app_re_kad_perceel;
 REFRESH MATERIALIZED VIEW mb_kad_onrrnd_zk_adres;
 REFRESH MATERIALIZED VIEW mb_avg_koz_rechth;
 REFRESH MATERIALIZED VIEW mb_koz_rechth;
+
+REFRESH MATERIALIZED VIEW mb_adres_bag;
+REFRESH MATERIALIZED VIEW mb_adresseerbaar_object_geometrie_bag;
+REFRESH MATERIALIZED VIEW mb_avg_koz_rechth_bag;
+REFRESH MATERIALIZED VIEW mb_koz_rechth_bag;
+REFRESH MATERIALIZED VIEW mb_kad_onrrnd_zk_adres_bag;
 ```
 
 
