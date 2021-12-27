@@ -46,9 +46,10 @@ REFRESH MATERIALIZED VIEW mb_koz_rechth;
 
 REFRESH MATERIALIZED VIEW mb_adres_bag;
 REFRESH MATERIALIZED VIEW mb_adresseerbaar_object_geometrie_bag;
+REFRESH MATERIALIZED VIEW mb_kad_onrrnd_zk_adres_bag;
 REFRESH MATERIALIZED VIEW mb_avg_koz_rechth_bag;
 REFRESH MATERIALIZED VIEW mb_koz_rechth_bag;
-REFRESH MATERIALIZED VIEW mb_kad_onrrnd_zk_adres_bag;
+
 ```
 
 
