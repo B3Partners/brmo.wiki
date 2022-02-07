@@ -16,6 +16,8 @@ Voor Oracle databases:
   * [[consistentie check|Kwaliteits controle kadastrale kaart (Oracle)#consistentie check]]
   * [[overlap controle|Kwaliteits controle kadastrale kaart (Oracle)#overlap controle]]
   * [[gaten controle|Kwaliteits controle kadastrale kaart (Oracle)#gaten controle]]
+* [[Kwaliteits controle kadastrale gegevens (Oracle)]]
+  * [[eigenaren controle|Kwaliteits controle kadastrale gegevens (Oracle)#Controle eigenaren]]
 
 Voor MS SQL Server databases:
 * [[Kwaliteits controle kadastrale kaart (MSSQL)]]
