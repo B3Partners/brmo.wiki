@@ -19,7 +19,8 @@ FROM
 WHERE
     -- '2' is recht van eigendom, zie tabel 'aard_recht_verkort'
     fk_3avr_aand = '2'
-AND eindd_recht IS null   
+AND 
+    eindd_recht IS null   
 GROUP BY
     fk_7koz_kad_identif
 HAVING
