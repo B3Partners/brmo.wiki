@@ -39,7 +39,7 @@ echo "start ophalen top100nl" >> topnl-download.log
 wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top100nl/extract/chunkdata/top100nl_gml_filechunks.zip?formaat=gml" --output-document=./Top100NL/TOP100NL.zip
 
 echo "start ophalen top250nl" >> topnl-download.log
-wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top250nl/extract/kaartbladtotaal/top250nl.zip?formaat=gml" --output-document=./Top250NL/TOP250NL.zip
+wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "https://api.pdok.nl/brt/top250nl/download/v1_0/cache/24/b45351fd-7fd4-4259-bdb4-76b495b0e335/top250nl-gml-nl-nohist.zip" --output-document=./Top250NL/TOP250NL.zip
 
 echo "einde ophalen: $(date)" >> topnl-download.log
 
@@ -77,7 +77,7 @@ New-Item -Force -ItemType "Directory" -Path "$dest\Top100NL"
 New-Item -Force -ItemType "Directory" -Path "$dest\Top250NL"
 
 Write-Host "ophalen top250"
-Invoke-WebRequest -Uri "http://geodata.nationaalgeoregister.nl/top250nl/extract/kaartbladtotaal/top250nl.zip?formaat=gml" -OutFile "$dest\Top250NL\top250nl.zip" -TimeoutSec 60
+Invoke-WebRequest -Uri "https://api.pdok.nl/brt/top250nl/download/v1_0/cache/24/b45351fd-7fd4-4259-bdb4-76b495b0e335/top250nl-gml-nl-nohist.zip" -OutFile "$dest\Top250NL\top250nl.zip" -TimeoutSec 60
 Write-Host "uitpakken top250..."
 & $ZIP $arg1 "$dest\Top250NL\top250nl.zip" "-o$dest\Top250NL" $arg3 $arg4
 
