@@ -49,19 +49,6 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 
 **NB** Het verdient de voorkeur om de (tenminste rsgb) database aan te maken met een UTF8 of UTF16 default karakterset en de `NLS_LENGTH_SEMANTICS` op `CHAR` te zetten dit zodat 2-byte characters zoals tekens met een diakriet ook in de kolommen passen. Bijvoorbeeld de verkorte straatnaam in de tabel GEM_OPENB_RMTE (zie ook [#240](https://github.com/B3Partners/brmo/issues/240)).
 
-# Databaseserver installatie [SQL server]
-
-* Aanmaken user/schema “brmo_staging” 
-* Aanmaken user/schema “brmo_rsgb”
-* Aanmaken user/schema “topnl”
-* Aanmaken user/schema “brmo_rsgbbgt” of een subschema in de brmo_rsgb database
-* Uitvoeren “create-brmo-persistence-oracle.sql” op brmo_staging schema
-* In de brmo_staging database staan inloggegevens voor toegang tot de “brmo-service” webapplicatie in de “gebruiker_” tabel. Dit moet gewijzigd worden in een ander wachtwoord, zie daarvoor de [[update wachtwoord procedure]]. Het default beheer account is gebruiker “brmo” met hetzelfde wachtwoord.
-* Uitvoeren “datamodel_sqlserver.sql” op “brmo_rsgb” schema
-**NB** topnl wordt op dit moment niet ondersteund voor SQL Server
-
-**NB** Als de scripts in MS SQL Server Management Studio of de commandline `sqlcmd` worden gedraaid dan dient de optie quoted identifier optie te worden gebruikt `SET QUOTED_IDENTIFIER ON` of `-I`) omdat er anders geen ruimtelijke indexen kunnen worden gemaakt.
-
 # Let op!
 
 Bij gebruik van bepaalde SQL-tools, zoals Toad of sqlplus (maar bijvoorbeeld niet DbVisualiser) worden tekens als & of %, zelfs als deze in een tekenreeks waarde staan, aangezien als query parameter. In het datamodel_oracle.sql script staan INSERT statements voor de tabellen 'wijk' en 'buurt' met & tekens. Zet bij het gebruik van deze tools dan bovenaan het script de regel:
@@ -262,67 +249,6 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download
 
 ```
 
-### MS SQL Server
-
-Voor SQL Server wordt de MSSQL-JDBC driver gebruikt, deze is te vinden in de download zip
-
-```xml
-<Resource name="jdbc/brmo/staging"
-        auth="Container"
-        type="javax.sql.DataSource"
-        username="XXXX"
-        password="XXXX"
-        driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
-        url="jdbc:sqlserver://HOSTNAME:1433;databaseName=staging;instance=INSTANCE"
-        maxTotal="100"
-        validationQuery="select 1"
-        timeBetweenEvictionRunsMillis="30000"
-        minEvictableIdleTimeMillis="5000"
-        testOnBorrow="true"
-/>
-
-<Resource name="jdbc/brmo/rsgb"
-        auth="Container"
-        type="javax.sql.DataSource"
-        username="XXXX"
-        password="XXXX"
-        driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
-        url="jdbc:sqlserver://HOSTNAME:1433;databaseName=rsgb;instance=INSTANCE"
-        maxTotal="100"
-        validationQuery="select 1"
-        timeBetweenEvictionRunsMillis="30000"
-        minEvictableIdleTimeMillis="5000"
-        testOnBorrow="true"
-/>
-
-<Resource name="jdbc/brmo/rsgbbgt"
-        auth="Container"
-        type="javax.sql.DataSource"
-        username="XXXX"
-        password="XXXX"
-        driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
-        url="jdbc:sqlserver://HOSTNAME:1433;databaseName=rsgb;instance=INSTANCE"
-        maxTotal="100"
-        validationQuery="select 1"
-        timeBetweenEvictionRunsMillis="30000"
-        minEvictableIdleTimeMillis="5000"
-        testOnBorrow="true"
-/>
-
-<Resource name="jdbc/brmo/rsgbtopnl"
-        auth="Container"
-        type="javax.sql.DataSource"
-        username="brmo"
-        password="XXXX"
-        driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
-        url="jdbc:sqlserver://HOSTNAME:1433;databaseName=rsgb;instance=INSTANCE"
-        maxTotal="100"
-        validationQuery="select 1"
-        timeBetweenEvictionRunsMillis="30000"
-        minEvictableIdleTimeMillis="5000"
-        testOnBorrow="true"
-/>
-```
 
 Zie [deze pagina](http://tomcat.apache.org/tomcat-9.0-doc/jndi-resources-howto.html#JDBC_Data_Sources) voor de Tomcat documentatie.
 
