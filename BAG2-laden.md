@@ -132,3 +132,16 @@ drop user c##bag cascade;
 create user c##bag ...
 ```
 Voer de SQL commando's bij van de initiele setup opnieuw uit (zie [hierboven](#oracle)).
+
+## Views
+
+### Actuele BAG voorkomens
+
+Standaard worden views voor actuele gegevens ("voorkomen") (zoals `v_pand_actueel`) aangemaakt. Let op! Deze bevatten nog wel BAG objecten met een status die bijvoorbeeld aangeven dat een pand is gesloopt of een nummeraanduiding is ingetrokken. Soms worden ook objecten met overduidelijk verkeerde geometrie (een pand van honderden kilometers breed) op de laatste actuele versie gehouden maar met een status dat deze niet meer bestaat. In de `*_actueel` views worden deze statussen er niet uitgefilterd (in tegenstelling tot de "actueelbestaand" views in NLExtract).
+
+### Extra BAG views
+
+Er is een script om extra BAG views aan te maken. Deze combineren vooral de verschillende BAG tabellen. Deze kunnen pas na het inladen van de BAG worden aangemaakt. Deze views staan in de volgende scripts:
+
+PostgreSQL: [208_bag2_views.sql](https://github.com/B3Partners/brmo/blob/master/datamodel/extra_scripts/postgresql/208_bag2_views.sql) en [209_bag2_rsgb_views.sql](https://github.com/B3Partners/brmo/blob/master/datamodel/extra_scripts/postgresql/209_bag2_rsgb_views.sql)  
+Oracle: [208_bag2_views.sql](https://github.com/B3Partners/brmo/blob/master/datamodel/extra_scripts/oracle/208_bag2_views.sql) en [209_bag2_rsgb_views.sql](https://github.com/B3Partners/brmo/blob/master/datamodel/extra_scripts/oracle/209_bag2_rsgb_views.sql)
