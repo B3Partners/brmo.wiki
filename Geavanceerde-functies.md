@@ -18,3 +18,4 @@ Toegang tot deze functies gaat via de knop "Geavanceerde functies" op de bericht
 * [[Herhaal transformatie BRK verwijderberichten]]
 * [[Fix 'typering' en 'clazz' van nHR persoon]]
 * [[Vul de 'herstelde bestandsnaam' van BRK laadprocessen]]
+* [[Opnieuw verwerken van nHR berichten met status RSGB_NOK]]
