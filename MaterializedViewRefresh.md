@@ -56,11 +56,30 @@ REFRESH MATERIALIZED VIEW mb_koz_rechth_bag;
 
 ## BRK schema
 
-Vanaf versie 3 is de verwerking van BRK Levering 2 berichten mogelijk. Deze worden in een apart "brk" schema geladen. Hierin zijn ook een aantal materialized views beschikbaar die in de juiste volgorde ververst moeten worden:
+Vanaf versie 3.0.0 is de verwerking van BRK Levering 2 berichten mogelijk. Deze bericheten worden in een apart "brk" schema verwerkt. Hierin zijn ook een aantal materialized views beschikbaar die in de juiste volgorde ververst moeten worden:
 
-1. 
-1. 
-1. 
+1. `mb_subject`, `mb_kad_onrrnd_zk_adres`, `mb_percelenkaart`, `mb_kad_onrrnd_zk_archief`
+1. `mb_avg_subject`
+1. `mb_zr_rechth`, `mb_avg_zr_rechth`
+1. `mb_koz_rechth`, `mb_avg_koz_rechth`
+
+### PostgreSQL
+```sql
+SET SCHEMA 'brk';
+REFRESH MATERIALIZED VIEW mb_subject;
+REFRESH MATERIALIZED VIEW mb_kad_onrrnd_zk_adres;
+REFRESH MATERIALIZED VIEW mb_percelenkaart;
+REFRESH MATERIALIZED VIEW mb_kad_onrrnd_zk_archief;
+REFRESH MATERIALIZED VIEW mb_avg_subject;
+REFRESH MATERIALIZED VIEW mb_zr_rechth;
+REFRESH MATERIALIZED VIEW mb_avg_zr_rechth;
+REFRESH MATERIALIZED VIEW mb_koz_rechth;
+REFRESH MATERIALIZED VIEW mb_avg_koz_rechth;
+
+```
+
+
+**NB** de naamgeving is expliciet identiek aan die in het RSGB public schema gehouden
 
 _beschikbaar vanaf versie 1.4.2 voor databases die `materialized view` ondersteunen_
 
