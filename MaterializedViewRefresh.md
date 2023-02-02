@@ -1,3 +1,5 @@
+## RSGB schema
+
 Het MaterializedViewRefresh proces kan gebruikt worden om materialized views in het RSGB schema van de BRMO te verversen zodat het verversen niet meer middels externe (batch of database) processen hoeft te lopen.
 
 ## Configuratie
@@ -52,6 +54,13 @@ REFRESH MATERIALIZED VIEW mb_koz_rechth_bag;
 
 ```
 
+## BRK schema
+
+Vanaf versie 3 is de verwerking van BRK Levering 2 berichten mogelijk. Deze worden in een apart "brk" schema geladen. Hierin zijn ook een aantal materialized views beschikbaar die in de juiste volgorde ververst moeten worden:
+
+1. 
+1. 
+1. 
 
 _beschikbaar vanaf versie 1.4.2 voor databases die `materialized view` ondersteunen_
 
