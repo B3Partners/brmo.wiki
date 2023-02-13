@@ -1,3 +1,3 @@
 Upgrade Instructies van versie naar versie:
 
-- [[Upgrade 2.3.0 naar 3.0.0]]
+- [[Upgrade v2.3.3 naar v3.0.0]]
