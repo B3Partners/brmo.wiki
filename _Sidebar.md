@@ -3,6 +3,7 @@
 * [Architectuurplaat](https://github.com/B3Partners/brmo/wiki/Architectuurplaat)
 * [BRMO-componenten](https://github.com/B3Partners/brmo/wiki/BRMO-componenten)
 * [BRMO voor beheerders](BRMO-voor-beheerders)
+* [[Upgrade Instructies]]
 * [Begrippenlijst](https://github.com/B3Partners/brmo/wiki/Begrippenlijst)
 * [FAQ](https://github.com/B3Partners/brmo/wiki/FAQ-(veel-gestelde-vragen-en-bijzonderheden))
 
