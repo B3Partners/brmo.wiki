@@ -49,3 +49,9 @@ Alle genoemde SQL scripts zijn ook beschikbaar in de download zip-file.
 #### upgrade scripts
 - oracle: geen updates
 - postgresql: geen updates
+
+
+***
+
+_terug naar het [[upgrades overzicht|Upgrade Instructies]]_
+
