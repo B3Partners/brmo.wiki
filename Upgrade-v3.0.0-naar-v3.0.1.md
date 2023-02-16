@@ -8,7 +8,9 @@ Upgrade de database schema's middels hieronder beschreven procedures, upgrade da
 
 ### Release
 
-Release 3.0.1: https://github.com/B3Partners/brmo/releases/tag/v3.0.1
+**Release 3.0.1**: https://github.com/B3Partners/brmo/releases/tag/v3.0.1
+
+**Volledig wijzigingsoverzicht**: https://github.com/B3Partners/brmo/compare/v3.0.0...v3.0.1
 
 
 ## Upgrade instructies database
