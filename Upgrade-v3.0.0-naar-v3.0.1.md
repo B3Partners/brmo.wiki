@@ -1,5 +1,11 @@
 Upgrade de database schema's middels hieronder beschreven procedures, upgrade daarna de database drivers in de servlet container en daarna de web applicatie(s). Voor docker scenarios volstaat het upgraden van de database schema's en het updaten (`pull`) en herstarten van de `latest` of upgrade en herstart van de container naar `3.0.0` tag.
 
+
+### Release
+
+Release 3.0.1: https://github.com/B3Partners/brmo/releases/tag/v3.0.1
+
+
 ## Upgrade instructies database
 
 De database schema's "staging", "rsgb", "bag", "brk" en "rsgbbgt" dienen bijgewerkt te worden met behulp van onderstaande scripts om het database/schema versienummer bij te werken en een aantal aanpassingen door te voeren. 
