@@ -1,8 +1,10 @@
 ## Upgrade instructies 
 
-Release: https://github.com/B3Partners/brmo/releases/tag/v3.0.0
-
 Upgrade de database schema's middels hieronder beschreven procedures, upgrade daarna de database drivers en daarna de web applicatie(s). 
+
+### Release
+
+Release 3.0.0: https://github.com/B3Partners/brmo/releases/tag/v3.0.0
 
 ### Upgrade instructies database
 
