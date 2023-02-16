@@ -1,4 +1,7 @@
 ## Upgrade instructies 
+
+Release: https://github.com/B3Partners/brmo/releases/tag/v3.0.0
+
 Upgrade de database schema's middels hieronder beschreven procedures, upgrade daarna de database drivers en daarna de web applicatie(s). 
 
 ### Upgrade instructies database
@@ -76,3 +79,8 @@ BRK Levering 2 is een nieuw leveringsformaat met andere berichtopmaak. Deze word
 ##### upgrade scripts
 - oracle: geen updates
 - postgresql: geen updates
+
+
+***
+
+_terug naar het [[upgrades overzicht|Upgrade Instructies]]_
