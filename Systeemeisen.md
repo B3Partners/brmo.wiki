@@ -8,6 +8,7 @@ De BRMO kan basisregistraties inladen naar de volgende databases:
 |------------------------|------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
 | Oracle Database        | [Door Oracle ondersteund](https://support.oracle.com/knowledge/Oracle%20Database%20Products/742060_1.html) | Geen betaalde support uitbreidingen zoals Extended Support, ULA, MDS en dergelijke |
 | PostgreSQL met PostGIS | [Door PostgreSQL project ondersteund](https://www.postgresql.org/support/versioning/)                      |                                                                                    |
+
 _zie [Security Policy](https://github.com/B3Partners/brmo/security/policy) voor exacte versies._
 
 ## Webapplicatie
