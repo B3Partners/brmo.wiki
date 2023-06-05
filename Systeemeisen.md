@@ -42,4 +42,4 @@ Voor Docker dient Docker Engine versie 23 of hoger gebruikt te worden, zie https
 Linux of Windows. Let erop dat je voor Windows mogelijk een serverlicentie nodig hebt en een ondersteunde versie
 gebruikt (versie 2019 en hoger). Windows-versies die alleen met extra betaling door Microsoft worden geupdated worden niet ondersteund.
 
-Voor Docker wordt aanbevolen Linux als host te gebruiken, voor Windows alleeen versies met WSL2 ondersteuning.
+Voor Docker wordt aanbevolen Linux als host te gebruiken, voor Windows alleen versies met WSL2 ondersteuning.
