@@ -36,11 +36,11 @@ Voor een aantal basisregistraties is naast de webapplicatie ook een command-line
 De Docker tag `latest` verwijst altijd naar de laatste release. Er kunnen nieuwere versies sinds de laatste release
 beschikbaar zijn onder de `snapshot` tag.
 
-Voor Docker dient Docker Engine versie 23 of hoger gebruikt te worden, zie https://docs.docker.com/engine/release-notes/23.0/
+Voor Docker dient Docker Engine versie 24 of hoger gebruikt te worden, zie https://docs.docker.com/engine/release-notes/24.0/
 
 # Besturingssystemen
 
 Linux of Windows. Let erop dat je voor Windows mogelijk een serverlicentie nodig hebt en een ondersteunde versie
-gebruikt (versie 2019 en hoger). Windows-versies die alleen met extra betaling door Microsoft worden geupdated worden niet ondersteund.
+gebruikt (versie 2019 en hoger). Windows-versies die alleen met extra betaling door Microsoft worden geupdated (bijv. "Extended Support") worden niet ondersteund.
 
 Voor Docker wordt aanbevolen Linux als host te gebruiken, voor Windows alleen versies met WSL2 ondersteuning.
