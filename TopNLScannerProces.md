@@ -26,17 +26,13 @@ mkdir -p ./Top{10,50,100,250}NL
 echo "start ophalen: $(date)" >> topnl-download.log
 
 echo "start ophalen top10nl" >> topnl-download.log
-wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top10nlv2/extract/kaartbladen/TOP10NL_07W.zip?formaat=gml" --output-document=./Top10NL/TOP10NL_07W.zip
-wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top10nlv2/extract/kaartbladen/TOP10NL_12W.zip?formaat=gml" --output-document=./Top10NL/TOP10NL_12W.zip
-wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top10nlv2/extract/kaartbladen/TOP10NL_12O.zip?formaat=gml" --output-document=./Top10NL/TOP10NL_12O.zip
+wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "https://api.pdok.nl/brt/top10nl/download/v1_0/full/predefined/top10nl-gml-nl-nohist.zip" --output-document=./Top10NL/TOP10NL_07W.zip
 
 echo "start ophalen top50nl" >> topnl-download.log
-wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top50nl/extract/kaartbladen/TOP50NL_07W.zip?formaat=gml" --output-document=./Top50NL/TOP50NL_07W.zip
-wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top50nl/extract/kaartbladen/TOP50NL_12W.zip?formaat=gml" --output-document=./Top50NL/TOP50NL_12W.zip
-wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top50nl/extract/kaartbladen/TOP50NL_12O.zip?formaat=gml" --output-document=./Top50NL/TOP50NL_12O.zip
+wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "https://api.pdok.nl/brt/top50nl/download/v1_0/full/predefined/top50nl-gml-nl-nohist.zip" --output-document=./Top50NL/TOP50NL_07W.zip
 
 echo "start ophalen top100nl" >> topnl-download.log
-wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "http://geodata.nationaalgeoregister.nl/top100nl/extract/chunkdata/top100nl_gml_filechunks.zip?formaat=gml" --output-document=./Top100NL/TOP100NL.zip
+wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "https://api.pdok.nl/brt/top100nl/download/v1_0/full/predefined/top100nl-gml-nl-nohist.zip" --output-document=./Top100NL/TOP100NL.zip
 
 echo "start ophalen top250nl" >> topnl-download.log
 wget --no-verbose --append-output=topnl-download.log --tries=5 --timeout=60 --waitretry=300 --user-agent="" "https://api.pdok.nl/brt/top250nl/download/v1_0/cache/24/b45351fd-7fd4-4259-bdb4-76b495b0e335/top250nl-gml-nl-nohist.zip" --output-document=./Top250NL/TOP250NL.zip
