@@ -15,6 +15,10 @@ Upgrade de database schema's middels hieronder beschreven procedures, upgrade da
 
 ## Upgrade instructies database
 
+### PostgreSQL bump
+Voor `docker compose` instanties die de compose file van 3.0.1 of eerder gebruiken dient de database middels een dump (van de oude versie)/restore (in de nieuwe versie) te worden geüpgraded omdat de major versie van PostgreSQL is verhoogd van 15 naar 16 (https://github.com/B3Partners/brmo/pull/1893).
+
+### schema updates
 De database schema's "staging", "rsgb", "bag", "brk" en "rsgbbgt" dienen bijgewerkt te worden met behulp van onderstaande scripts om het database/schema versienummer bij te werken en een aantal aanpassingen door te voeren. 
 
 **NB** Indien er maatwerk views zijn gemaakt of er "oude", niet meer ondersteunde views in de database zitten dan moeten deze mogelijk ook aangepast en/of verwijderd en/of nieuw aangemaakt worden, dit is afhankelijk van de database engine.
