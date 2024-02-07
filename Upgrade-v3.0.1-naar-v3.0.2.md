@@ -1,8 +1,3 @@
-**Deze versie is nog niet beschikbaar / aan deze versie wordt nog gewerkt**
-
-***
-
-
 Upgrade de database schema's middels hieronder beschreven procedures, upgrade daarna de database drivers in de servlet container en daarna de web applicatie(s). Voor docker scenarios volstaat het upgraden van de database schema's en het updaten (`pull`) en herstarten van de `latest` of upgrade en herstart van de container naar `3.0.1` tag.
 
 
