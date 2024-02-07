@@ -6,7 +6,7 @@ De BRMO kan basisregistraties inladen naar de volgende databases:
 
 | Database               | Versie                                                                                                     | Notities                                                                           |
 |------------------------|------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
-| Oracle Database        | [Door Oracle ondersteund](https://support.oracle.com/knowledge/Oracle%20Database%20Products/742060_1.html) | Geen betaalde support uitbreidingen zoals Extended Support, ULA, MDS en dergelijke |
+| Oracle Database        | [Door Oracle ondersteund](https://support.oracle.com/knowledge/Oracle%20Database%20Products/742060_1.html) | Geen betaalde support uitbreidingen zoals Extended Support, ULA, MDS en dergelijke, geen 23c in native compatibility|
 | PostgreSQL met PostGIS | [Door PostgreSQL project ondersteund](https://www.postgresql.org/support/versioning/)                      |                                                                                    |
 
 _zie [Security Policy](https://github.com/B3Partners/brmo/security/policy) voor exacte versies._
@@ -19,7 +19,7 @@ Tomcat 10 of hoger wordt nog niet ondersteund.
 
 ### Java versie
 
-Alleen Java 11 (LTS versie) wordt ondersteund. Java 17 zal in de toekomst ondersteund worden.
+Alleen Java 11 (LTS versie) wordt ondersteund. Java 17 en 21 zullen in de toekomst ondersteund worden.
 Er kan gebruik gemaakt worden van de Oracle Java maar ook open source distributies zoals
 de [Adoptium Temurin](https://adoptium.net/temurin/releases/?version=11).
 
@@ -36,7 +36,7 @@ Voor een aantal basisregistraties is naast de webapplicatie ook een command-line
 De Docker tag `latest` verwijst altijd naar de laatste release. Er kunnen nieuwere versies sinds de laatste release
 beschikbaar zijn onder de `snapshot` tag.
 
-Voor Docker dient Docker Engine versie 24 of hoger gebruikt te worden, zie https://docs.docker.com/engine/release-notes/24.0/
+Voor Docker dient Docker Engine versie 25 of hoger gebruikt te worden, zie https://docs.docker.com/engine/release-notes/25.0/
 
 # Besturingssystemen
 
