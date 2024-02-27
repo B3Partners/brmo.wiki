@@ -1,3 +1,7 @@
+**Vanaf versie 4.0.0 is het niet langer mogelijk om BAG op te halen**
+
+***
+
 Met het GDS2OphalenProces proces kunnen BRK en BAG mutaties worden opgehaald van het [GDS2 koppelvlak van Kadaster](https://www.kadaster.nl/schemas). Hiertoe dienen het publieke en private deel van het PKIOverheid certificaat worden opgegeven, zodat de verbinding met het Kadaster opgezet kan worden. Een contractnummer maakt het mogelijk meerdere contracten in aparte processen te definiëren. Met het artikelnummer kunnen alleen bepaalde artikelnummers (bijvoorbeeld maandelijkse BAG Extract updates) opgehaald worden. Dagelijkse BAG mutaties moeten opgehaald worden met artikelnummer 2516.
 
 Voor dit proces kan een label (process ID) en een cron expressie worden opgegeven. Via een cron expressie kan de frequentie worden opgegeven, zie: [[Geplande taken configuratie]]
@@ -21,5 +25,7 @@ zie ook:
 _BAG Extract download is beschikbaar vanaf versie 1.4.5_
 
 _Klantafgiftenummer selectie is beschikbaar vanaf versie 2.0.0_
+
+_BAG ophalen is niet langer mogelijk vanaf versie 4.0.0_
 
 _[[⇤ terug naar automatische processen overzicht|Automatische-processen]]_
