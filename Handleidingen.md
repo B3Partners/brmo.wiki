@@ -19,5 +19,5 @@ U vindt een globale beschrijving van de views [hier](https://github.com/B3Partne
 * [[Snelle updates]] voor het uitvoeren van data fixes
 * [[Geavanceerde-functies]] voor het uitvoeren van archivering acties en datafixes
 * [BRMO Commandline interface](Commandline-interface) voor het gescript uitvoeren van een beperkt aantal taken
-* [BRMO SOAP service handleiding](BRMO-SOAP-handleiding) biedt een soap bevraging interface voor bijvoorbeeld een ESB
+* ~~[BRMO SOAP service handleiding](BRMO-SOAP-handleiding) biedt een soap bevraging interface voor bijvoorbeeld een ESB~~ (verwijderd in versie 4.0.0)
 * [BRMO proxyservice](brmo-proxyservice) voor het doorsturen of ontvangen van berichten in een DMZ
