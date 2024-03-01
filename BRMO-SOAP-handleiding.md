@@ -1,3 +1,7 @@
+**Verwijderd in versie 4.0.0**
+
+***
+
 # BRMO-SOAP
 
 ## SOAP Algemeen
