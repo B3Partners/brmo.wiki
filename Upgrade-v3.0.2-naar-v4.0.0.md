@@ -15,13 +15,15 @@ updaten (`pull`) en herstarten van de `latest` of upgrade en herstart van de con
 
 **Volledig wijzigingsoverzicht**: https://github.com/B3Partners/brmo/compare/v3.0.2...v4.0.0
 
-In de versie is de `brmo-soap` module verwijderd, zie [BRMO-354](https://b3partners.atlassian.net/browse/BRMO-354)/[#2055](https://github.com/B3Partners/brmo/pull/2055).
+In deze versie is de `brmo-soap` module verwijderd, zie: [BRMO-354](https://b3partners.atlassian.net/browse/BRMO-354)/[#2055](https://github.com/B3Partners/brmo/pull/2055).
+In deze versie is ondersteuning voor BAG 1 verwijderd, zie: [BRMO-123](https://b3partners.atlassian.net/browse/BRMO-123)/[#2052](https://github.com/B3Partners/brmo/pull/2052)
 
 ## Upgrade instructies database
 
 ### schema updates
 De database schema's "staging", "rsgb", "bag", "brk" en "rsgbbgt" dienen bijgewerkt te worden met behulp van
 onderstaande scripts om het database/schema versienummer bij te werken en een aantal aanpassingen door te voeren. 
+Voor "staging" en "rsgb" zijn extra scripts aangegeven om BAG 1 data op te ruimen.
 
 **NB** Indien er maatwerk views zijn gemaakt of er "oude", niet meer ondersteunde views in de database zitten
 dan moeten deze mogelijk ook aangepast en/of verwijderd en/of nieuw aangemaakt worden, dit is afhankelijk van de database engine.
@@ -32,35 +34,47 @@ Alle genoemde SQL scripts zijn ook beschikbaar in de download zip-file.
 ### BAG schema 
 
 #### upgrade scripts
-- oracle: https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/oracle/bag.sql
+- oracle:     https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/oracle/bag.sql
 - postgresql: https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/postgresql/bag.sql
 
 
 ### BRK schema 
 
 #### upgrade scripts
-- oracle: https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/oracle/brk.sql
+- oracle:     https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/oracle/brk.sql
 - postgresql: https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/postgresql/brk.sql
 
 
 ### RSGB schema
 
+Om BAG 1 data, brondocumenten, tabellen en views te verwijderen uit de rsgb database dienen de volgende scripts te worden uitgevoerd:
+
+- oracle:     https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/utility_scripts/oracle/202_delete_bag_brondocumenten.sql
+- oracle:     https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/extra_scripts/oracle/300_drop_bag_tabellen.sql
+- postgresql: https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/utility_scripts/postgresql/202_delete_bag_brondocumenten.sql
+- postgresql: https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/extra_scripts/postgresql/300_drop_bag_tabellen.sql
+
+
 #### upgrade scripts
-- oracle: https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/oracle/rsgb.sql
+- oracle:     https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/oracle/rsgb.sql
 - postgresql: https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/postgresql/rsgb.sql
 
 
 ### RSGBBGT schema
 
 #### upgrade scripts
-- oracle: https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/oracle/rsgbbgt.sql
+- oracle:     https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/oracle/rsgbbgt.sql
 - postgresql: https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/postgresql/rsgbbgt.sql
 
 
 ### STAGING schema
 
+Om alle BAG 1 laadprocessen en berichten op te ruimen dient het volgende script te worden uitgeoerd in het schema:
+- oracle:     https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/utility_scripts/oracle/1000_delete_bag_berichten.sql
+- postgresql: https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/utility_scripts/postgresql/1000_delete_bag_berichten.sql
+
 #### upgrade scripts
-- oracle: https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/oracle/staging.sql
+- oracle:     https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/oracle/staging.sql
 - postgresql: https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/postgresql/staging.sql
 
 
