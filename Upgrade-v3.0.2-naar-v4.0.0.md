@@ -17,6 +17,7 @@ updaten (`pull`) en herstarten van de `latest` of upgrade en herstart van de con
 
 In deze versie is de `brmo-soap` module verwijderd, zie: [BRMO-354](https://b3partners.atlassian.net/browse/BRMO-354)/[#2055](https://github.com/B3Partners/brmo/pull/2055).
 In deze versie is ondersteuning voor BAG 1 verwijderd, zie: [BRMO-123](https://b3partners.atlassian.net/browse/BRMO-123)/[#2052](https://github.com/B3Partners/brmo/pull/2052)
+Voor deze versie is Java 17 als runtime omgeving noodzakelijk, zie ook [[Systeemeisen]].
 
 ## Upgrade instructies database
 
