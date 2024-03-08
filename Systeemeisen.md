@@ -19,9 +19,9 @@ Tomcat 10 of hoger wordt nog niet ondersteund.
 
 ### Java versie
 
-Alleen Java 11 (LTS versie) wordt ondersteund. Java 17 en 21 zullen in de toekomst ondersteund worden.
+Alleen Java 11 (LTS versie) wordt ondersteund voor versie tot 3.0.2. Vanaf versie 4.0.0 is Java 17 noodzakelijk. Java 21 zal in de toekomst ondersteund worden.
 Er kan gebruik gemaakt worden van de Oracle Java maar ook open source distributies zoals
-de [Adoptium Temurin](https://adoptium.net/temurin/releases/?version=11).
+de [Adoptium Temurin](https://adoptium.net/temurin/releases/?version=17).
 
 ## Docker images
 
