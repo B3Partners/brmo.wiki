@@ -41,6 +41,8 @@ Alle genoemde SQL scripts zijn ook beschikbaar in de download zip-file.
 
 ### BRK schema 
 
+View `vb_util_zk_recht_op_koz` wordt aangepast ([BRMO-351](https://b3partners.atlassian.net/browse/BRMO-351)/[#2043](https://github.com/B3Partners/brmo/pull/2043))
+
 #### upgrade scripts
 - oracle:     https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/oracle/brk.sql
 - postgresql: https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/postgresql/brk.sql
