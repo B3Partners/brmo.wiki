@@ -16,8 +16,14 @@ updaten (`pull`) en herstarten van de `latest` of upgrade en herstart van de con
 **Volledig wijzigingsoverzicht**: https://github.com/B3Partners/brmo/compare/v3.0.2...v4.0.0
 
 In deze versie is de `brmo-soap` module verwijderd, zie: [BRMO-354](https://b3partners.atlassian.net/browse/BRMO-354)/[#2055](https://github.com/B3Partners/brmo/pull/2055).
+
 In deze versie is ondersteuning voor BAG 1 verwijderd, zie: [BRMO-123](https://b3partners.atlassian.net/browse/BRMO-123)/[#2052](https://github.com/B3Partners/brmo/pull/2052)
+
 Voor deze versie is Java 17 als runtime omgeving noodzakelijk, zie ook [[Systeemeisen]].
+
+Indien gebruik wordt gemaakt van de `boolean` velden van BAG en BGT in Oracle databases dient een nieuwe stand te worden geladen om de inhoud van deze kolommen te corrigeren ([BRMO-356](https://b3partners.atlassian.net/browse/BRMO-356), [BRMO-357](https://b3partners.atlassian.net/browse/BRMO-357)).
+
+
 
 ## Upgrade instructies database
 
