@@ -20,6 +20,7 @@ In deze versie is de `brmo-soap` module verwijderd, zie: [BRMO-354](https://b3pa
 In deze versie is ondersteuning voor BAG 1 verwijderd, zie: [BRMO-123](https://b3partners.atlassian.net/browse/BRMO-123)/[#2052](https://github.com/B3Partners/brmo/pull/2052)
 
 Voor deze versie is Java 17 als runtime omgeving noodzakelijk, zie ook [[Systeemeisen]].
+Deze versie biedt ondersteuning voor Oracle 23c. 
 
 Indien gebruik wordt gemaakt van de `boolean` velden van BAG en BGT in Oracle databases dient een nieuwe stand te worden geladen om de inhoud van deze kolommen te corrigeren ([BRMO-356](https://b3partners.atlassian.net/browse/BRMO-356), [BRMO-357](https://b3partners.atlassian.net/browse/BRMO-357)).
 
@@ -89,7 +90,7 @@ Om alle BAG 1 laadprocessen en berichten op te ruimen dient het volgende script 
 
 ### TOPNL schema
 
-In de Oracle TopNL schema's zijn de `CHAR(1)` waarmee boolean waarden werden vastgelegd vervangen door `VARCHAR2(5)` waar de waarden true en false in passen. Derhalve dient bij Oracle databases de TopNL opnieuw geladen te worden, iets wat normaal gezien ieder kwartaal dient te gebeuren om bij te blijven met aanpassingen in de kaarten.
+In de Oracle TopNL schema's zijn de `CHAR(1)` waarmee boolean waarden werden vastgelegd vervangen door `VARCHAR2(5)` waar de waarden true en false in passen. ([BRMO-363](https://b3partners.atlassian.net/browse/BRMO-363)) Derhalve dient bij Oracle databases de TopNL opnieuw geladen te worden, iets wat normaal gezien ieder kwartaal dient te gebeuren om bij te blijven met aanpassingen in de kaarten.
 **NB** het Oracle upgrade script dient door een user met toereikende privileges te worden uitgevoerd, bijvoorbeeld een `sys` account
 
 #### upgrade scripts
