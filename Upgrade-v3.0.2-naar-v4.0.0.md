@@ -89,8 +89,11 @@ Om alle BAG 1 laadprocessen en berichten op te ruimen dient het volgende script 
 
 ### TOPNL schema
 
+In de Oracle TopNL schema's zijn de `CHAR(1)` waarmee boolean waarden werden vastgelegd vervangen door `VARCHAR2(5)` waar de waarden true en false in passen. Derhalve dient bij Oracle databases de TopNL opnieuw geladen te worden, iets wat normaal gezien ieder kwartaal dient te gebeuren om bij te blijven met aanpassingen in de kaarten.
+**NB** het Oracle upgrade script dient door een user met toereikende privileges te worden uitgevoerd, bijvoorbeeld een `sys` account
+
 #### upgrade scripts
-- oracle: geen updates
+- oracle:     https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/oracle/topnl.sql
 - postgresql: geen updates
 
 
