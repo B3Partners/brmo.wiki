@@ -20,6 +20,7 @@ In deze versie is de `brmo-soap` module verwijderd, zie: [BRMO-354](https://b3pa
 In deze versie is ondersteuning voor BAG 1 verwijderd, zie: [BRMO-123](https://b3partners.atlassian.net/browse/BRMO-123)/[#2052](https://github.com/B3Partners/brmo/pull/2052)
 
 Voor deze versie is Java 17 als runtime omgeving noodzakelijk, zie ook [[Systeemeisen]].
+
 Deze versie biedt ondersteuning voor Oracle 23c. 
 
 Indien gebruik wordt gemaakt van de `boolean` velden van BAG en BGT in Oracle databases dient een nieuwe stand te worden geladen om de inhoud van deze kolommen te corrigeren ([BRMO-356](https://b3partners.atlassian.net/browse/BRMO-356), [BRMO-357](https://b3partners.atlassian.net/browse/BRMO-357)).
