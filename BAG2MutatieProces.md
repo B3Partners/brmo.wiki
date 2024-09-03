@@ -22,6 +22,26 @@ Een publieke mirror opzetten kan ook makkelijk met de command-line tool. Zie [de
 
 Als de instantie van brmo-service geen internettoegang heeft maar wel toegang tot mutatiebestanden via bijvoorbeeld een share, kan deze modus worden gebruikt om mutatiebestanden uit een directory te verwerken.
 
+## Geografisch filter toepassen
+
+Beschikbaar vanaf versie 4.0.0.
+
+Bij het configureren van het automatisch proces kan in een tekstveld een geometrie worden opgegeven in WKT formaat. 
+Na het verwerken van mutaties worden dan records die niet snijden met deze geometrie verwijderd en worden records van 
+niet-geografische objecttypen (nummeraanduiding en openbareruimte) waarnaar niet meer gerefereerd wordt verwijderd.
+
+Deze functie is nuttig bij het toepassen van de dagelijkse mutaties die alleen voor heel Nederland beschikbaar zijn, 
+terwijl je alleen geïnteresseerd bent in de BAG van een bepaald gebied.
+
+Het is mogelijk dit filter te gebruiken na het inladen van de stand van heel Nederland. Voor PostGIS zal op een redelijk
+snelle server het verwijderen van records enkele uren kunnen duren, dus hou hier rekening mee. Mogelijk dat het met 
+Oracle te lang duurt. Het is in dat geval verstandig om bij het Kadaster een stand van de gemeentes waarvan de 
+gemeentegrens snijdt met je gewenste geografisch filter te bestellen en in te laden.
+
+Als na het inladen van een stand veel records zijn verwijderd door het geografisch filter, is het verstandig om 
+onderhoud uit te voeren op de BAG tabellen zodat deze geoptimaliseerd zijn door verwijderde records ook fysiek te 
+verwijderen. Met PostGIS kan dit met het `VACUUM` statement, alhoewel dit ook automatisch op de achtergrond plaatsvindt.
+
 ## Meer documentatie
 
 Zie de pagina [[BAG 2.0 inladen|BAG2-laden]] voor documentatie over het inladen van de stand en ook de [documentatie van de command-line tool](https://github.com/B3Partners/brmo/tree/master/bag2-loader).
