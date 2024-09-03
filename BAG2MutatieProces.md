@@ -24,7 +24,7 @@ Als de instantie van brmo-service geen internettoegang heeft maar wel toegang to
 
 ## Meer documentatie
 
-Zie de pagina [BAG2-laden](BAG 2.0 inladen) voor documentatie over het inladen van de stand en ook de [documentatie van de command-line tool](https://github.com/B3Partners/brmo/tree/master/bag2-loader).
+Zie de pagina [[BAG 2.0 inladen|BAG2-laden]] voor documentatie over het inladen van de stand en ook de [documentatie van de command-line tool](https://github.com/B3Partners/brmo/tree/master/bag2-loader).
 
 _beschikbaar vanaf versie 2.2.0_
 
