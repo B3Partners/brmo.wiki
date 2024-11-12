@@ -70,6 +70,12 @@ Om BAG 1 data, brondocumenten, tabellen en views te verwijderen uit de rsgb data
 - oracle:     https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/oracle/rsgb.sql
 - postgresql: https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/postgresql/rsgb.sql
 
+De volgende materialized views moeten handmatig verwijderd worden vanwege mogelijke afhankelijkheid:
+- mb_kad_onrrnd_zk_adres_bag
+- mb_koz_rechth_bag
+- mb_avg_koz_rechth_bag
+
+De SQL-statements zijn in de bovenstaande upgrade-scripts uitgecommentarieerd.
 
 ### RSGBBGT schema
 
