@@ -19,6 +19,8 @@ In deze versie is de `brmo-soap` module verwijderd, zie: [BRMO-354](https://b3pa
 
 In deze versie is ondersteuning voor BAG 1 verwijderd, zie: [BRMO-123](https://b3partners.atlassian.net/browse/BRMO-123)/[#2052](https://github.com/B3Partners/brmo/pull/2052)
 
+In deze versie zijn drie NHR-views toegevoegd, zie: [BRMO-352](https://b3partners.atlassian.net/browse/BRMO-352)/[#2090](https://github.com/B3Partners/brmo/pull/2090)
+
 Voor deze versie is Java 17 als runtime omgeving noodzakelijk, zie ook [[Systeemeisen]].
 
 Deze versie biedt ondersteuning voor Oracle 23c. 
@@ -70,7 +72,7 @@ Om BAG 1 data, brondocumenten, tabellen en views te verwijderen uit de rsgb data
 - oracle:     https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/oracle/rsgb.sql
 - postgresql: https://github.com/B3Partners/brmo/blob/v4.0.0/datamodel/upgrade_scripts/3.0.2-4.0.0/postgresql/rsgb.sql
 
-De volgende materialized views moeten handmatig verwijderd worden vanwege mogelijke afhankelijkheid:
+De volgende materialized views kunnen handmatig verwijderd worden vanwege mogelijke afhankelijkheid:
 - mb_kad_onrrnd_zk_adres_bag
 - mb_koz_rechth_bag
 - mb_avg_koz_rechth_bag
