@@ -1,8 +1,3 @@
-**Deze versie is nog niet beschikbaar / aan deze versie wordt nog gewerkt**
-
-***
-
-
 Upgrade de database schema's middels hieronder beschreven procedures, upgrade daarna de database drivers in de servlet
 container en daarna de web applicatie(s).
 Voor docker scenarios volstaat het upgraden van de database schema's en het
@@ -78,6 +73,17 @@ De volgende materialized views kunnen handmatig verwijderd worden vanwege mogeli
 - mb_avg_koz_rechth_bag
 
 De SQL-statements zijn in de bovenstaande upgrade-scripts uitgecommentarieerd.
+
+Views `mb_onroerendezakenmetrechthebbenden` en `mb_avg_onroerendezakenmetrechthebbenden` hebben een tweetal nieuwe kolommen (`tijdstipaanbieding_stuk` en `tijdstipaanbieding_stuk2`) gekregen ([BRMO-383](https://b3partners.atlassian.net/browse/BRMO-383)/[#2303](https://github.com/B3Partners/brmo/pull/2303)) en dienen handmatig te worden bijgewerkt ([uitleg/details](https://github.com/B3Partners/brmo/pull/2303).  
+Drop de betreffende materialized views uit het RSGB schema met onderstaande statements
+
+```sql
+DROP MATERIALIZED VIEW mb_onroerendezakenmetrechthebbenden;
+DROP MATERIALIZED VIEW mb_avg_onroerendezakenmetrechthebbenden;
+```
+
+Maak daarna de materialized views en commentaar opnieuw aan met de database specifieke code uit `db/rsgb/oracle/210_bag2_brk2.0_mat_views.sql#187-591` dan wel `db/rsgb/postgresql/210_bag2_brk2.0_mat_views.sql#152-444` (let op er zijn meerdere views in het bestand gedefinieerd).
+
 
 ### RSGBBGT schema
 
