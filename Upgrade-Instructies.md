@@ -2,6 +2,7 @@ Upgrade Instructies van versie naar versie.
 
 ## Versie 4.x
 
+- [[Upgrade v4.0.0 naar v4.0.1]]
 - [[Upgrade v3.0.2 naar v4.0.0]]
 
 ## Versie 3.x
