@@ -18,7 +18,7 @@ In de BRMO zijn de volgende automatische processen beschikbaar:
 
 * [BAG2MutatieProces](BAG2MutatieProces) BAG 2.0 mutatiebestanden downloaden en/of verwerken.
 * ~~[BAGDirectoryScanner](BAGDirectoryScanner) BAG berichten laden vanuit directory~~ (verwijderd in versie 4.0.0)
-* [BRKDirectoryScanner](BRKDirectoryScanner) BRK berichten laden vanuit directory
+* ~~[BRKDirectoryScanner](BRKDirectoryScanner) BRK berichten laden vanuit directory~~ (verwijderd in versie 5.0.0)
 * [GDS2OphalenProces](GDS2OphalenProces) BRK berichten laden vanaf GDS2 Kadaster service 
 * ~~[WebMirrorBAGDirectoryScanner](WebMirrorBAGDirectoryScanner) BAG berichten laden vanaf website~~ (verwijderd in versie 4.0.0)
 * [TopNLScannerProces](TopNLScannerProces) BRT bestanden laden vanuit directory
