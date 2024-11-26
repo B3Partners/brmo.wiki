@@ -1,3 +1,8 @@
+**Verwijderd in versie 5.0.0**
+
+
+***
+
 Met deze procedure wordt de kolom `ingangsdatum_recht` in de tabel `zak_recht` gevuld met een datum uit de BRK-berichten. Tevens worden de `db_xml` gegevens van alle (RSGB_OK) BRK-berichten in de `bericht` tabel van de staging database bijgewerkt, zodat zakelijk rechten correct gearchiveerd kunnen worden in de RSGB database. 
 
 _Dit is een langdurig proces omdat alle berichten opnieuw verwerkt moeten worden in de staging database._
