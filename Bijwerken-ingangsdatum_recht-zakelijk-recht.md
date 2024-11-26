@@ -7,6 +7,6 @@ Met deze procedure wordt de kolom `ingangsdatum_recht` in de tabel `zak_recht` g
 
 _Dit is een langdurig proces omdat alle berichten opnieuw verwerkt moeten worden in de staging database._
 
-_beschikbaar vanaf versie [2.0.0](https://github.com/B3Partners/brmo/releases/tag/v2.0.0) (zie ook: [#707](https://github.com/B3Partners/brmo/pull/707))_
+_beschikbaar vanaf versie [2.0.0](https://github.com/B3Partners/brmo/releases/tag/v2.0.0) (zie ook: [#707](https://github.com/B3Partners/brmo/pull/707)), verwijderd in versie 5.0.0_
 
 terug naar [[Snelle updates]]
