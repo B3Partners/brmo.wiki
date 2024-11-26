@@ -49,5 +49,6 @@ Om een nalevering van een periode te verwerken kun je onderstaande procedure vol
 
 6. Inregelen van een BRKDirectoryScanner voor de directory `NALEVERING-MUTBX01-XXX-NNNNNNN-20180701-20180731`
 
+_verwijderd in versie 5.0.0_
 
 _[[⇤ terug naar automatische processen overzicht|Automatische-processen]]_
