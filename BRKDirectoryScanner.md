@@ -1,3 +1,9 @@
+
+**Verwijderd in versie 5.0.0** gebruik [[BRK2DirectoryScanner]]
+
+
+***
+
 Het BRKDirectoryScanner proces wordt gebruikt om BRK mutatie berichten (in XML formaat zoals dat uit GDS2 komt, dus 1 bericht per bestand) uit een directory op het bestandssysteem in de staging database te laden.
 
 
