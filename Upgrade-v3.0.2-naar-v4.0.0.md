@@ -1,7 +1,7 @@
 Upgrade de database schema's middels hieronder beschreven procedures, upgrade daarna de database drivers in de servlet
 container en daarna de web applicatie(s).
-Voor docker scenarios volstaat het upgraden van de database schema's en het
-updaten (`pull`) en herstarten van de `latest` of upgrade en herstart van de container naar `4.0.0` tag.
+
+Voor docker scenarios volstaat het upgraden van de database middels dump/restore [#2263](https://github.com/B3Partners/brmo/pull/2263) en daarna upgrade van de database schema's en het updaten (`pull`) en herstarten van de `latest` of upgrade en herstart van de container naar `4.0.0` tag.
 
 
 ### Release
@@ -34,7 +34,7 @@ Voor "staging" en "rsgb" zijn extra scripts aangegeven om BAG 1 data op te ruime
 **NB** Indien er maatwerk views zijn gemaakt of er "oude", niet meer ondersteunde views in de database zitten
 dan moeten deze mogelijk ook aangepast en/of verwijderd en/of nieuw aangemaakt worden, dit is afhankelijk van de database engine.
 
-Alle genoemde SQL scripts zijn ook beschikbaar in de download zip-file.
+Alle genoemde SQL scripts zijn ook beschikbaar in de download zip-file en de docker image.
 
 
 ### BAG schema 
