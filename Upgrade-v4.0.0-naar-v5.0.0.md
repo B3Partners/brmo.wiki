@@ -13,7 +13,7 @@ updaten (`pull`) en herstarten van de `latest` of upgrade en herstart van de con
 
 **Volledig wijzigingsoverzicht**: https://github.com/B3Partners/brmo/compare/v4.0.0...v5.0.0
 
-In deze versie is ondersteuning voor l;aden en verwerken van BRK Levering v1 verwijderd, zie: [BRMO-231](https://b3partners.atlassian.net/browse/BRMO-231)/[#2317](https://github.com/B3Partners/brmo/pull/2317)
+In deze versie is ondersteuning voor laden en verwerken van BRK Levering v1 verwijderd, zie: [BRMO-231](https://b3partners.atlassian.net/browse/BRMO-231)/[#2317](https://github.com/B3Partners/brmo/pull/2317)
 
 
 
@@ -47,14 +47,13 @@ Alle genoemde SQL scripts zijn ook beschikbaar in de download zip-file en de doc
 
 ### RSGB schema
 
-<!--
-Om BAG 1 data, brondocumenten, tabellen en views te verwijderen uit de rsgb database dienen de volgende scripts te worden uitgevoerd:
+Om BRK 1 data, brondocumenten, tabellen en views te verwijderen uit de rsgb database dienen de volgende scripts te worden uitgevoerd:
 
-- oracle:     https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/utility_scripts/oracle/202_delete_bag_brondocumenten.sql
-- oracle:     https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/extra_scripts/oracle/300_drop_bag_tabellen.sql
-- postgresql: https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/utility_scripts/postgresql/202_delete_bag_brondocumenten.sql
-- postgresql: https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/extra_scripts/postgresql/300_drop_bag_tabellen.sql
--->
+- oracle:     https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/utility_scripts/oracle/205_delete_brk_brondocumenten.sql
+- oracle:     https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/extra_scripts/oracle/301_drop_brk1_tabellen.sql
+- postgresql: https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/utility_scripts/postgresql/205_delete_brk_brondocumenten.sql
+- postgresql: https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/extra_scripts/postgresql/301_drop_brk1_tabellen.sql
+
 
 #### upgrade scripts
 - oracle:     https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/upgrade_scripts/4.0.0-5.0.0/oracle/rsgb.sql
@@ -71,9 +70,9 @@ Om BAG 1 data, brondocumenten, tabellen en views te verwijderen uit de rsgb data
 ### STAGING schema
 
 <!--
-Om alle BRK1 1 laadprocessen en berichten op te ruimen dient het volgende script te worden uitgeoerd in het schema:
-- oracle:     https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/utility_scripts/oracle/1000_delete_bag_berichten.sql
-- postgresql: https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/utility_scripts/postgresql/1000_delete_bag_berichten.sql
+Om alle BRK 1 laadprocessen en berichten op te ruimen dient het volgende script te worden uitgeoerd in het schema:
+- oracle:     https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/utility_scripts/oracle/1001_delete_brk_berichten.sql
+- postgresql: https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/utility_scripts/postgresql/1001_delete_brk_berichten.sql
 -->
 
 #### upgrade scripts
