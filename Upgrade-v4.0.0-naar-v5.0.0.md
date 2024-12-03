@@ -69,11 +69,11 @@ Om BRK 1 data, brondocumenten, tabellen en views te verwijderen uit de rsgb data
 
 ### STAGING schema
 
-<!--
-Om alle BRK 1 laadprocessen en berichten op te ruimen dient het volgende script te worden uitgeoerd in het schema:
-- oracle:     https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/utility_scripts/oracle/1001_delete_brk_berichten.sql
-- postgresql: https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/utility_scripts/postgresql/1001_delete_brk_berichten.sql
--->
+
+Om alle BRK 1 laadprocessen en berichten op te ruimen dient het volgende script te worden uitgevoerd in het schema:
+- oracle:     https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/utility_scripts/oracle/1001_delete_brk1_berichten.sql
+- postgresql: https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/utility_scripts/postgresql/1001_delete_brk1_berichten.sql
+
 
 #### upgrade scripts
 - oracle:     https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/upgrade_scripts/4.0.0-5.0.0/oracle/staging.sql
