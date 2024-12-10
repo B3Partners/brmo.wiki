@@ -54,6 +54,9 @@ Om BRK 1 data, brondocumenten, tabellen en views te verwijderen uit de rsgb data
 - postgresql: https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/utility_scripts/postgresql/205_delete_brk_brondocumenten.sql
 - postgresql: https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/extra_scripts/postgresql/301_drop_brk1_tabellen.sql
 
+Let op: de "subject" structuur blijft intact zodat ondersteuning voor nHR/WOZ/BRP/GBA intact blijft; dat betekent dat de geladen persoonsgegevens uit BRK 1 in het RSGB schema aanwezig blijven na de upgrade procedures. Deze gegevens kunnen eventueel handmatig verwijderd worden; indien geen nHR ed. geladen worden kunnen deze gegevens worden verwijderd middels 
+- oracle: https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/utility_scripts/oracle/204_truncate_brk_tables.sql
+- postgresql: https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/utility_scripts/postgresql/204_truncate_brk_tables.sql
 
 #### upgrade scripts
 - oracle:     https://github.com/B3Partners/brmo/blob/v5.0.0/datamodel/upgrade_scripts/4.0.0-5.0.0/oracle/rsgb.sql
