@@ -15,6 +15,8 @@ updaten (`pull`) en herstarten van de `latest` of upgrade en herstart van de con
 
 In deze versie is ondersteuning voor laden en verwerken van BRK Levering v1 verwijderd, zie: [BRMO-231](https://b3partners.atlassian.net/browse/BRMO-231)/[#2317](https://github.com/B3Partners/brmo/pull/2317)
 
+In deze versie is ondersteuning voor BRK (BRK levering 1) verwijderd uit het RSGB en Staging datamodel, zie: [BRMO-230](https://b3partners.atlassian.net/browse/BRMO-230)
+
 
 
 
