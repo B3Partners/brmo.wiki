@@ -19,7 +19,7 @@ Tomcat 10 of hoger wordt nog niet ondersteund.
 
 ### Java versie
 
-Alleen Java 11 (LTS versie) wordt ondersteund voor versie tot 3.0.2. Vanaf versie 4.0.0 is Java 17 noodzakelijk. Java 21 zal in de toekomst ondersteund worden.
+Vanaf versie 4.0.0 is Java 17 noodzakelijk. Java 21 zal in de toekomst ondersteund worden.
 Er kan gebruik gemaakt worden van de Oracle Java maar ook open source distributies zoals
 de [Adoptium Temurin](https://adoptium.net/temurin/releases/?version=17).
 
@@ -36,7 +36,7 @@ Voor een aantal basisregistraties is naast de webapplicatie ook een command-line
 De Docker tag `latest` verwijst altijd naar de laatste release. Er kunnen nieuwere versies sinds de laatste release
 beschikbaar zijn onder de `snapshot` tag.
 
-Voor Docker dient Docker Engine versie 25 of hoger gebruikt te worden, zie https://docs.docker.com/engine/release-notes/25.0/
+Voor Docker dient Docker Engine versie 27 of hoger gebruikt te worden, zie https://docs.docker.com/engine/release-notes/27.0/
 
 # Besturingssystemen
 
