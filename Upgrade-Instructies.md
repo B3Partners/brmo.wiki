@@ -2,6 +2,7 @@ Upgrade Instructies van versie naar versie.
 
 ## Versie 5.0.x
 
+- [[Upgrade v5.0.2 naar v5.0.3]]
 - [[Upgrade v5.0.1 naar v5.0.2]]
 - [[Upgrade v5.0.0 naar v5.0.1]]
 - [[Upgrade v4.0.0 naar v5.0.0]]
