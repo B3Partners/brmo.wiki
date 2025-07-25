@@ -21,6 +21,7 @@ In de BRMO zijn de volgende automatische processen beschikbaar:
 * ~~[BRKDirectoryScanner](BRKDirectoryScanner) BRK berichten laden vanuit directory~~ (verwijderd in versie 5.0.0)
 * [[BRK2DirectoryScanner]] BRK Levering v2 berichten laden vanuit directory
 * [GDS2OphalenProces](GDS2OphalenProces) BRK berichten laden vanaf GDS2 Kadaster service 
+* [[KVKMutatieserviceProces]] Lijst van gemuteerde KVK inschrijvingen ophalen
 * ~~[WebMirrorBAGDirectoryScanner](WebMirrorBAGDirectoryScanner) BAG berichten laden vanaf website~~ (verwijderd in versie 4.0.0)
 * [TopNLScannerProces](TopNLScannerProces) BRT bestanden laden vanuit directory
 * [[BGTLoaderProces]] BGT CityGML downloaden en laden van de PDOK mutatie service
