@@ -1,0 +1,3 @@
+Voor dit proces kan een label (process ID) en een cron expressie worden opgegeven. Via een cron expressie kan de frequentie worden opgegeven, zie: [[Geplande taken configuratie]]
+
+Het is mogelijk om berichten van een bepaalde periode op te halen; er kan een `datum vanaf` en een `datum tot en met` worden ingevuld. Indien de waarde `nu` wordt gebruikt voor `datum tot en met` dan is dat het tijdstip dat de job gestart wordt. Tevens is het mogelijk om van een aantal voorgaande dagen (maximaal 3) berichten op te halen; hiertoe wordt de waarde `-1`, `-2` of `-3` gebruikt om het aantal voorafgaande dagen aan te geven. **NB** indien geen tijdstip wordt opgegeven wordt middernacht van de ingevulde datum gebruikt (in de tijdzone van de brmo-service).
