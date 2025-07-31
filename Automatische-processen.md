@@ -17,14 +17,14 @@ In de BRMO zijn de volgende automatische processen beschikbaar:
 ### data laden
 
 * [BAG2MutatieProces](BAG2MutatieProces) BAG 2.0 mutatiebestanden downloaden en/of verwerken.
-* ~~[BAGDirectoryScanner](BAGDirectoryScanner) BAG berichten laden vanuit directory~~ (verwijderd in versie 4.0.0)
-* ~~[BRKDirectoryScanner](BRKDirectoryScanner) BRK berichten laden vanuit directory~~ (verwijderd in versie 5.0.0)
 * [[BRK2DirectoryScanner]] BRK Levering v2 berichten laden vanuit directory
 * [GDS2OphalenProces](GDS2OphalenProces) BRK berichten laden vanaf GDS2 Kadaster service 
 * [[KVKMutatieserviceProces]] Lijst van gemuteerde KVK inschrijvingen ophalen
-* ~~[WebMirrorBAGDirectoryScanner](WebMirrorBAGDirectoryScanner) BAG berichten laden vanaf website~~ (verwijderd in versie 4.0.0)
-* [TopNLScannerProces](TopNLScannerProces) BRT bestanden laden vanuit directory
 * [[BGTLoaderProces]] BGT CityGML downloaden en laden van de PDOK mutatie service
+* ~~[BAGDirectoryScanner](BAGDirectoryScanner) BAG berichten laden vanuit directory~~ (verwijderd in versie 4.0.0)
+* ~~[BRKDirectoryScanner](BRKDirectoryScanner) BRK berichten laden vanuit directory~~ (verwijderd in versie 5.0.0)
+* ~~[WebMirrorBAGDirectoryScanner](WebMirrorBAGDirectoryScanner) BAG berichten laden vanaf website~~ (verwijderd in versie 4.0.0)
+* ~~[TopNLScannerProces](TopNLScannerProces) BRT bestanden laden vanuit directory~~ (verwijderd in versie 6.0.0)
 * ~~[BGTLightDirectoryScanner](BGTLightDirectoryScanner) BGT light bestanden laden vanuit directory~~ (verwijderd in versie 2.1.0)
 * ~~[BGTLightOphaalProces](BGTLightOphaalProces) BGT light bestanden laden vanaf PDOK service~~ (verwijderd in versie 2.1.0) PDOK heeft het gebruikte endpoint laten vervallen, deze ophaal functie werkt niet meer; gebruik het [[BGTLoaderProces]]
 
@@ -32,7 +32,7 @@ In de BRMO zijn de volgende automatische processen beschikbaar:
 
 * [BerichtDoorsturenProces](BerichtDoorsturenProces) Opgehaalde BRK berichten doorsturen naar ESB
 * [BerichtTransformatieUitvoeren](BerichtTransformatieUitvoeren) Berichten transformeren naar RSGB
-* ~~[LaadprocesTransformatieUitvoeren](LaadprocesTransformatieUitvoeren) Bestanden transformeren naar RSGB~~ (verwijderd in versie 5.0.3)
+* ~~[LaadprocesTransformatieUitvoeren](LaadprocesTransformatieUitvoeren) Bestanden transformeren naar RSGB~~ (verwijderd in versie 6.0.0)
 
 ### monitoring
 
