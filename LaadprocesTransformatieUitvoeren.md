@@ -1,3 +1,7 @@
+**Verwijderd in versie 5.0.3** zonder vervanging
+
+***
+
 Het LaadprocesTransformatieUitvoeren proces kan gebruikt worden om niet-bericht-georienteerde registraties 
 welke alleen als laadprocessen in de staging voorkomen te transformeren. Dit automatische proces transformeert alle laadprocessen van een gekozen soort welke status `STAGING_OK` hebben. Een voorbeeld hiervan zijn de `bgtlight` of `topnl` laadprocessen welke via het [[BGTLightOphaalProces]] of [[TopNLScannerProces]] zijn geladen.
 
@@ -10,6 +14,7 @@ Verder kunnen (optioneel) een label en een [cron expressie](Geplande-taken-confi
 
 ![configuratie overzicht Laadprocessen transformatie proces](LaadprocesTransformatieUitvoeren.png)
 
-_beschikbaar vanaf versie 1.3.6_ _(TopNL processen vanaf 1.4.6)_
+_beschikbaar vanaf versie 1.3.6_ _(TopNL processen vanaf 1.4.6), verwijderd in versie 5.0.3_
+
 
 _[[⇤ terug naar automatische processen overzicht|Automatische-processen]]_
