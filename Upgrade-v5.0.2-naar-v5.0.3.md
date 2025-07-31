@@ -13,6 +13,7 @@ updaten (`pull`) en herstarten van de `latest` of upgrade en herstart van de con
 
 **Volledig wijzigingsoverzicht**: https://github.com/B3Partners/brmo/compare/v5.0.2...v5.0.3
 
+In deze versie is onderteuning voor transformatie van laadprocessen verwijderd, zie: [BRMO-412](https://b3partners.atlassian.net/browse/BRMO-412)/[#2480](https://github.com/B3Partners/brmo/pull/2480)
 
 
 
