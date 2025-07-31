@@ -1,3 +1,7 @@
+**Verwijderd in versie 6.0.0** zonder vervanging
+
+***
+
 Het TopNLScannerProces is gemaakt om de BRT bestanden van het bestandssysteem in de database te kunnen laden.
 
 Om de bestanden in te laden, moet u de .gml bestanden op het bestandssysteem plaatsen. Op dit moment staan de namen van de submappen vast:
@@ -94,3 +98,8 @@ ForEach ($kaartblad in $kaartbladen) {
 }
 
 ```
+
+_verwijderd in versie 6.0.0_
+
+
+_[[⇤ terug naar automatische processen overzicht|Automatische-processen]]_
