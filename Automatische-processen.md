@@ -32,7 +32,7 @@ In de BRMO zijn de volgende automatische processen beschikbaar:
 
 * [BerichtDoorsturenProces](BerichtDoorsturenProces) Opgehaalde BRK berichten doorsturen naar ESB
 * [BerichtTransformatieUitvoeren](BerichtTransformatieUitvoeren) Berichten transformeren naar RSGB
-* [LaadprocesTransformatieUitvoeren](LaadprocesTransformatieUitvoeren) Bestanden transformeren naar RSGB
+* ~~[LaadprocesTransformatieUitvoeren](LaadprocesTransformatieUitvoeren) Bestanden transformeren naar RSGB~~ (verwijderd in versie 5.0.3)
 
 ### monitoring
 
