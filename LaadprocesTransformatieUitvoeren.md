@@ -1,4 +1,4 @@
-**Verwijderd in versie 5.0.3** zonder vervanging
+**Verwijderd in versie 6.0.0** zonder vervanging
 
 ***
 
@@ -14,7 +14,7 @@ Verder kunnen (optioneel) een label en een [cron expressie](Geplande-taken-confi
 
 ![configuratie overzicht Laadprocessen transformatie proces](LaadprocesTransformatieUitvoeren.png)
 
-_beschikbaar vanaf versie 1.3.6_ _(TopNL processen vanaf 1.4.6), verwijderd in versie 5.0.3_
+_beschikbaar vanaf versie 1.3.6_ _(TopNL processen vanaf 1.4.6), verwijderd in versie 6.0.0_
 
 
 _[[⇤ terug naar automatische processen overzicht|Automatische-processen]]_
