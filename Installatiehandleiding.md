@@ -25,9 +25,8 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 ## Databaseserver installatie [Postgresql]
 
 * Aanmaken postgresql gebruiker "brmo" met een veilig wachtwoord
-* Aanmaken databases "brmo_staging", "brmo_rsgb", "rsgbbgt", "topnl" met een eigen "owner" per database. Het is van belang dat de installatie van het schema met de "owner" rol wordt uitgevoerd.
+* Aanmaken databases "brmo_staging", "brmo_rsgb", "rsgbbgt" met een eigen "owner" per database. Het is van belang dat de installatie van het schema met de "owner" rol wordt uitgevoerd.
 * Postgis extensie installeren op "rsgbbgt" database via SQL (als superuser):
-* Postgis extensie installeren op "topnl" database via SQL (als superuser):
 * Postgis extensie installeren op "brmo_rsgb" database via SQL (als superuser):
 * Uitvoeren "create-brmo-persistence-postgres.sql" op brmo_staging database, `public` schema
 * In de brmo_staging database staan inloggegevens voor toegang tot de "brmo-service" webapplicatie in de "gebruiker_" tabel. Dit moet gewijzigd worden in een ander wachtwoord, zie daarvoor de [[update wachtwoord procedure]]. Het default beheer account is gebruiker "brmo" met hetzelfde wachtwoord.
@@ -35,7 +34,6 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Uitvoeren "brk2.0_postgresql.sql" als database owner op "brmo_rsgb" database
 * Uitvoeren "brk2.0_commentaar.sql" als database owner op "brmo_rsgb" database, in het "brk" schema
 * Uitvoeren "brk2.0_postgresql_views.sql" als database owner op "brmo_rsgb" database
-* Uitvoeren "postgresql.sql" als database owner op "topnl" database
 * Let op dat de applicatieserver moet kunnen verbinden met de databaseserver. PostgreSQL instellingen hiervoor staan in "pg_hba.conf".
 
 ## Databaseserver installatie [Oracle]
@@ -45,14 +43,12 @@ De berichten worden via een push of pull mechanisme en via de cloud/internet opg
 * Aanmaken user/schema "brmo_brk"
 * Aanmaken user/schema "brmo_bag"
 * Aanmaken user/schema "brmo_rsgbbgt" 
-* Aanmaken user/schema "topnl" 
 * Uitvoeren "create-brmo-persistence-oracle.sql" op brmo_staging schema
 * In het brmo_staging schema staan inloggegevens voor toegang tot de "brmo-service" webapplicatie in de "gebruiker_" tabel. Dit moet gewijzigd worden in een ander wachtwoord, zie daarvoor de [[update wachtwoord procedure]]. Het default beheer account is gebruiker "brmo" met hetzelfde wachtwoord.
 * Uitvoeren "datamodel_oracle.sql" op "brmo_rsgb" schema
 * Uitvoeren "brk2.0_oracle.sql" op "brmo_brk" schema
 * Uitvoeren "brk2.0_commentaar.sql" op "brmo_brk" schema
 * Uitvoeren "brk2.0_oracle_views.sql" op "brmo_brk" schema
-* Uitvoeren "oracletop10nl.sql", "oracletop50nl.sql", "oracletop100nl.sql" en "oracletop250nl.sql"
 
 **NB** Het verdient de voorkeur om de databases aan te maken met een UTF8 of UTF16 default karakterset en de `NLS_LENGTH_SEMANTICS` op `CHAR` te zetten dit zodat 2-byte characters zoals tekens met een diakriet ook in de kolommen passen. Bijvoorbeeld de verkorte straatnaam in de tabel GEM_OPENB_RMTE (zie ook [#240](https://github.com/B3Partners/brmo/issues/240)).
 
@@ -133,20 +129,6 @@ De drivers voor PostgreSQL zijn te vinden in de download zip.
         minEvictableIdleTimeMillis="5000"
 />
 
-<Resource name="jdbc/brmo/rsgbtopnl"
-        auth="Container"
-        type="javax.sql.DataSource"
-        username="topnl"
-        password="**"
-        driverClassName="org.postgresql.Driver"
-        url="jdbc:postgresql://HOSTNAME/topnl?ApplicationName=brmo-service"
-        maxTotal="40" initialSize="0"
-        validationQuery="select 1"
-        timeBetweenEvictionRunsMillis="30000"
-        minEvictableIdleTimeMillis="5000"
-        testOnBorrow="true"
-/>
-
 <!-- BAG 2 vanaf 2.2.0-rc1 -->
 <Resource name="jdbc/brmo/rsgbbag"
         auth="Container"
@@ -219,22 +201,6 @@ Voor Oracle wordt de JDBC Thin Driver gebruikt, deze is te vinden in de download
         driverClassName="oracle.jdbc.OracleDriver"
         url="jdbc:oracle:thin:@HOSTNAME:1521:orcl"
         username="brmo_rsgbbgt"
-        password="**"
-        maxTotal="100" initialSize="0"
-        maxIdle="30"
-        maxWaitMillis="8000"
-        validationQuery="select 1 from dual"
-        timeBetweenEvictionRunsMillis="30000"
-        minEvictableIdleTimeMillis="5000"
-        testOnBorrow="true"
-/>
-
-<Resource name="jdbc/brmo/rsgbtopnl"
-        auth="Container"
-        type="javax.sql.DataSource"
-        driverClassName="oracle.jdbc.OracleDriver"
-        url="jdbc:oracle:thin:@HOSTNAME:1521:orcl"
-        username="brmo_rsgbtopnl"
         password="**"
         maxTotal="100" initialSize="0"
         maxIdle="30"

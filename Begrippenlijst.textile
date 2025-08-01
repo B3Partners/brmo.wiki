@@ -10,11 +10,7 @@ Basisregistratie Grootschalige Topografie
 "Meer info - Geostandaarden":http://imgeo.geostandaarden.nl/toelichting =:
 - BRK := Basisregistratie Kadaster
 "Meer info - Kadaster":https://www.kadaster.nl/brk
-- BRT := 
-Basisregistratie Topografie
-Dit zijn de kleinschalige topografische registraties zoals TOPNL/Top10, Top250 ed. 
-"Meer info - Kadaster":https://www.kadaster.nl/brt =:
-- ESB := Enterprise Service Bus 
+- ESB := Enterprise Service Bus
 - nHR := nieuwe HandelsRegister
 - PDOK := Publieke Dienstverlening Op de Kaart. 
 "Meer info - Kadaster":https://www.kadaster.nl/pdok
@@ -24,8 +20,6 @@ Het Referentiemodel Stelsel van Gemeentelijke Basisgegevens
 - RSIN := 
 Rechtspersonen en Samenwerkingsverbanden Informatienummer (RSIN)
 "Meer info - KvK":https://www.kvk.nl/over-de-kvk/over-het-handelsregister/wat-staat-er-in-het-handelsregister/nummers-in-het-handelsregister/rsin-nummer/ =:
-- TOPNL := 1:10000 topografische basisregistratie bestand, zie BRT
-- TOP10 := 1:10000 topografische basisregistratie bestand, zie BRT
-- WOZ := Basisregistratie Waarde Onroerende Zaken. 
+- WOZ := Basisregistratie Waarde Onroerende Zaken.
 "Meer info - Kadaster":https://www.kadaster.nl/woz
 
