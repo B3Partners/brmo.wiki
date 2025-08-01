@@ -17,13 +17,24 @@ In deze versie is ondersteuning voor transformatie van laadprocessen verwijderd,
 
 In deze versie is een nieuwe Oracle JDBC driver toegevoegd, zie: [#2483](https://github.com/B3Partners/brmo/pull/2483). Bij upgrade dient de oude `ojdbc11` jar file verwijderd te worden en vervangen door de nieuwe `ojdbc17` jar file.
 
+In deze versie is de ondersteuning voor `topnl` verwijderd, zie: [BRMO-411](https://b3partners.atlassian.net/browse/BRMO-411)/[#2484](https://github.com/B3Partners/brmo/pull/2484).
 
+## Upgrade instructies servlet container
+
+De oude `ojdbc11` driver dient te worden verwijderd en vervangen door de nieuwe `ojdbc17` driver, deze is beschikbaar in de
+download zip-file en de docker image. De oude `ojdbc11` jar file is te vinden in de servlet container in de `lib` directory, bijvoorbeeld: 
+`/opt/tomcat/lib/ojdbc11.jar`.
+
+De JNDI-resource voor de TopNL database verbindingen (`jdbc/brmo/rsgbtopnl`) dient te worden verwijderd, deze is niet meer nodig en wordt niet meer ondersteund.
+De JNDI resource is te vinden in de `server.xml` van de servlet container, bijvoorbeeld:
+`/opt/tomcat/conf/server.xml`.
 
 ## Upgrade instructies database
 
 ### schema updates
 De database schema's "staging", "rsgb", "bag", "brk" en "rsgbbgt" dienen bijgewerkt te worden met behulp van
-onderstaande scripts om het database/schema versienummer bij te werken en een aantal aanpassingen door te voeren. 
+onderstaande scripts om het database/schema versienummer bij te werken en een aantal aanpassingen door te voeren.
+De "topnl" database schema's en users dienen verwijderd te worden, de scripts hiervoor zijn beschikbaar hieronder.
 
 **NB** Indien er maatwerk views zijn gemaakt of er "oude", niet meer ondersteunde views in de database zitten
 dan moeten deze mogelijk ook aangepast en/of verwijderd en/of nieuw aangemaakt worden, dit is afhankelijk van de database engine.
@@ -69,8 +80,10 @@ Alle genoemde SQL scripts zijn ook beschikbaar in de download zip-file en de doc
 ### TOPNL schema
 
 #### upgrade scripts
-- oracle:     geen updates
-- postgresql: geen updates
+Ondersteuning voor `topnl` is verwijderd in deze versie, de volgende scripts kunnen gebruikt worden om de database op te 
+ruimen (users, schemas, etc. te verwijderen):
+- oracle:     https://github.com/B3Partners/brmo/blob/v6.0.0/datamodel/upgrade_scripts/5.0.2-6.0.0/oracle/topnl.sql
+- postgresql: https://github.com/B3Partners/brmo/blob/v6.0.0/datamodel/upgrade_scripts/5.0.2-6.0.0/postgresql/topnl.sql
 
 
 ***
