@@ -29,6 +29,10 @@ De JNDI-resource voor de TopNL database verbindingen (`jdbc/brmo/rsgbtopnl`) die
 De JNDI resource is te vinden in de `server.xml` van de servlet container, bijvoorbeeld:
 `/opt/tomcat/conf/server.xml`.
 
+## Upgrade docker deployment
+
+De, niet langer gebruikte, omgevingsvariabelen `DB_USER_TOPNL`, `DB_PASS_TOPNL` en `DB_NAME_TOPNL` dienen te worden verwijderd,
+
 ## Upgrade instructies database
 
 ### schema updates
