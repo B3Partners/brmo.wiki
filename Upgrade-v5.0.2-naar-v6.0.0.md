@@ -5,7 +5,7 @@
 Upgrade de database schema's middels hieronder beschreven procedures, upgrade daarna de database drivers in de servlet
 container en daarna de web applicatie(s).
 Voor docker scenarios volstaat het upgraden van de database schema's en het
-updaten (`pull`) en herstarten van de `latest` of upgrade en herstart van de container naar `6.0.0` tag.
+updaten (`pull`), het verwijderen van de `DB_USER_TOPNL`, `DB_PASS_TOPNL` en `DB_NAME_TOPNL` omgevingsvariabelen en herstarten van de `latest` of upgrade en herstart van de container naar `6.0.0` tag.
 
 ### Release
 
@@ -31,7 +31,7 @@ De JNDI resource is te vinden in de `server.xml` van de servlet container, bijvo
 
 ## Upgrade docker deployment
 
-De, niet langer gebruikte, omgevingsvariabelen `DB_USER_TOPNL`, `DB_PASS_TOPNL` en `DB_NAME_TOPNL` dienen te worden verwijderd,
+De, niet langer gebruikte, omgevingsvariabelen `DB_USER_TOPNL`, `DB_PASS_TOPNL` en `DB_NAME_TOPNL` dienen te worden verwijderd.
 
 ## Upgrade instructies database
 
