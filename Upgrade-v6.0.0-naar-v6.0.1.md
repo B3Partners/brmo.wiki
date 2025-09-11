@@ -13,7 +13,7 @@ updaten (`pull`) en herstarten van de `latest` of upgrade en herstart van de con
 
 **Volledig wijzigingsoverzicht**: https://github.com/B3Partners/brmo/compare/v6.0.0...v6.0.1
 
-In deze versie is een andere manier om het BAG geografisch filter toe te passen op openbareruimte geimplementeerd (zie: [BRMO-420](https://b3partners.atlassian.net/browse/BRMO-412)/[#2516](https://github.com/B3Partners/brmo/pull/2516)). Als er eerder al een geografisch filter is toegepast op de BAG dan dient de (of een nieuwe) stand opnieuw geladen te worden en alle mutaties opnieuw toegepast aangezien er nu minder openbare ruimten verwijderd worden (het is niet mogelijk verwijderde data te verwijderen) 
+In deze versie is een andere manier om het BAG geografisch filter toe te passen op openbareruimte geimplementeerd (zie: [BRMO-420](https://b3partners.atlassian.net/browse/BRMO-412)/[#2516](https://github.com/B3Partners/brmo/pull/2516)). Als er eerder al een geografisch filter is toegepast op de BAG dan dient de (of een nieuwe) stand opnieuw geladen te worden en alle mutaties opnieuw toegepast aangezien er nu minder openbare ruimten verwijderd worden (het is niet mogelijk verwijderde data te herstellen) 
 
 
 ## Upgrade instructies servlet container
