@@ -1,11 +1,3 @@
-* [Handleiding 1.2 (pdf)](https://github.com/B3Partners/brmo/blob/master/docs/Handleiding%20BRMO%201.2.pdf)
-
-De provincie Zuid-Holland heeft een aanvulling geschreven op de handleiding mbt de BAG. Via onderstaande link kunt u het document inzien. Als u vragen of opmerkingen heeft, dan horen we deze graag.
-
-* [Aanvulling handleiding 1.2 (pdf)](https://github.com/B3Partners/brmo/blob/master/docs/Handleiding_BRMO_1_2%20aanvullingen.pdf)
-
-Na verwerking van de opmerkingen zal deze aanvulling worden opgenomen in de volgende versie van de handleiding.
-
 ## ontsluiting van de data
 
 Onlangs zijn nieuwe views gemaakt voor de ontsluiting van de data. Het doel van deze views is om de complexiteit van het onderliggende RSGB-model te verbergen. Het RSGB model is complex qua tabellenstructuur en bevat veel attributen die nooit door de basisregistraties worden gevuld. Deze nieuwe views maken de data inzichtelijker door een eenvoudige structuur en het bieden van attributen die op zijn minst soms gevuld zijn.
