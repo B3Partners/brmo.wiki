@@ -1,6 +1,7 @@
 Upgrade Instructies van versie naar versie.
 
 ## Versie 6.0.x
+- [[Upgrade v6.0.1 naar v6.0.2]]
 - [[Upgrade v6.0.0 naar v6.0.1]]
 - [[Upgrade v5.0.2 naar v6.0.0]]
 

@@ -1,7 +1,3 @@
-⚠️ **Deze versie is nog niet beschikbaar / aan deze versie wordt nog gewerkt** ⚠️
-
-***
-
 Upgrade de database schema's middels hieronder beschreven procedures, upgrade daarna de database drivers in de servlet
 container en daarna de webapplicatie(s).
 Voor docker scenarios volstaat het upgraden van de database schema's en het
