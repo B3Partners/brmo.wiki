@@ -15,10 +15,6 @@ Als er eerder al een geografisch filter is toegepast op de BAG dan dient de (of 
 worden en alle mutaties opnieuw toegepast aangezien er nu minder openbare ruimten verwijderd worden (het is niet
 mogelijk verwijderde data te herstellen)
 
-## Upgrade instructies servlet container
-
-## Upgrade docker deployment
-
 ## Upgrade instructies database
 
 ### schema updates
