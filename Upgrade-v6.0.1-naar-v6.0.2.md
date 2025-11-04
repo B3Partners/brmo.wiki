@@ -15,6 +15,9 @@ updaten (`pull`) en herstarten van de `latest` of upgrade en herstart van de con
 
 In deze versie ...
 
+Voor docker scenarios volstaat het upgraden van de database middels dump/restore [#2562](https://github.com/B3Partners/brmo/pull/2562) en daarna upgrade van de database schema's en het updaten (pull) en herstarten van de latest of 6.0.2 versie en herstart van de container naar 6.0.2 tag.
+
+
 ## Upgrade instructies servlet container
 
 ## Upgrade docker deployment
