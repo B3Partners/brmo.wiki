@@ -1,7 +1,3 @@
-⚠️ **Deze versie is nog niet beschikbaar / aan deze versie wordt nog gewerkt** ⚠️
-
-***
-
 Upgrade de database schema's middels hieronder beschreven procedures, upgrade daarna de database drivers in de servlet
 container en daarna de webapplicatie(s).
 Voor docker scenarios volstaat het upgraden van de database schema's en het
@@ -13,14 +9,14 @@ updaten (`pull`) en herstarten van de `latest` of upgrade en herstart van de con
 
 **Volledig wijzigingsoverzicht**: https://github.com/B3Partners/brmo/compare/v6.0.1...v6.0.2
 
-In deze versie ...
-
-Voor docker scenarios volstaat het upgraden van de database middels dump/restore [#2562](https://github.com/B3Partners/brmo/pull/2562) en daarna upgrade van de database schema's en het updaten (pull) en herstarten van de latest of 6.0.2 versie en herstart van de container naar 6.0.2 tag.
-
 
 ## Upgrade instructies servlet container
 
+Zorg dat de meest recente versie van Tomcat 9.0 wordt gebruikt.
+
 ## Upgrade docker deployment
+
+Voor docker scenarios volstaat het upgraden van de database middels dump/restore [#2562](https://github.com/B3Partners/brmo/pull/2562) en daarna upgrade van de database schema's en het updaten (pull) en herstarten van de latest of 6.0.2 versie en herstart van de container naar 6.0.2 tag.
 
 ## Upgrade instructies database
 
@@ -61,16 +57,14 @@ Alle genoemde SQL scripts zijn ook beschikbaar in de download zip-file en de doc
 #### upgrade scripts
 
 - oracle:     https://github.com/B3Partners/brmo/blob/v6.0.2/datamodel/upgrade_scripts/6.0.1-6.0.2/oracle/rsgbbgt.sql
--
-postgresql: https://github.com/B3Partners/brmo/blob/v6.0.2/datamodel/upgrade_scripts/6.0.1-6.0.2/postgresql/rsgbbgt.sql
+- postgresql: https://github.com/B3Partners/brmo/blob/v6.0.2/datamodel/upgrade_scripts/6.0.1-6.0.2/postgresql/rsgbbgt.sql
 
 ### STAGING schema
 
 #### upgrade scripts
 
 - oracle:     https://github.com/B3Partners/brmo/blob/v6.0.2/datamodel/upgrade_scripts/6.0.1-6.0.2/oracle/staging.sql
--
-postgresql: https://github.com/B3Partners/brmo/blob/v6.0.2/datamodel/upgrade_scripts/6.0.1-6.0.2/postgresql/staging.sql
+- postgresql: https://github.com/B3Partners/brmo/blob/v6.0.2/datamodel/upgrade_scripts/6.0.1-6.0.2/postgresql/staging.sql
 
 ***
 
