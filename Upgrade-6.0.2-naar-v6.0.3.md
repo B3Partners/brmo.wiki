@@ -15,10 +15,13 @@ updaten (`pull`) en herstarten van de `latest` of upgrade en herstart van de con
 
 **Volledig wijzigingsoverzicht**: https://github.com/B3Partners/brmo/compare/v6.0.2...v6.0.3
 
+## Java4Shell (CVE-2026-114938)
+
+Deze versie voorziet in Java runtimes voor de docker images welke zijn voorzien van een oplossing voor de Java4Shell bug ([CVE-2026-114938](https://www.cve.org/CVERecord?id=CVE-2026-114938))
 
 ## Upgrade instructies servlet container
 
-Zorg dat de meest recente versie van Tomcat 9.0 wordt gebruikt.
+Zorg dat de meest recente versie van Tomcat 9.0 en Java 17 wordt gebruikt.
 
 ## Upgrade docker deployment
 
